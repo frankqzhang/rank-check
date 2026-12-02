@@ -1,10 +1,15 @@
-"""Collect rankings, results and scores into site/data.json, which site/index.html reads.
+"""Collect rankings, results and scores into site/data.json, which the site's pages read.
 
 Run after score.py:  python scripts/build_site.py 2026          (every position with season scores)
                      python scripts/build_site.py 2026 WR RB    (just these)
-The page itself (site/index.html) is static; serve the site/ folder from any static host.
+                     python scripts/build_site.py --stamp       (only re-stamp asset versions, after editing app.js / style.css)
+The pages (site/index.html, players.html, breakouts.html) are static and share site/app.js and site/style.css;
+serve the site/ folder from any static host. Each run stamps the pages' app.js?v=... and style.css?v=... links with
+a hash of the file, so a browser never pairs a new page with an old cached script.
 """
+import hashlib
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -131,8 +136,30 @@ def main(season, positions=None):
     dest.parent.mkdir(exist_ok=True)
     dest.write_text(json.dumps(out, separators=(",", ":")), encoding="utf-8")
     print(f"wrote {dest.relative_to(ROOT)} ({dest.stat().st_size // 1024} KB)")
+    stamp()
+
+
+ASSETS = ["app.js", "style.css"]
+
+
+def stamp():
+    """Point every page at the current version of each shared asset: app.js?v=<hash of app.js>."""
+    site = ROOT / "site"
+    # hash with LF line endings, so a Windows checkout (CRLF) doesn't re-stamp unchanged files
+    ver = {a: hashlib.sha256((site / a).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:10] for a in ASSETS}
+    for page in sorted(site.glob("*.html")):
+        s = page.read_text(encoding="utf-8")
+        t = s
+        for a, v in ver.items():
+            t = re.sub(re.escape(a) + r"\?v=[0-9a-z]*", f"{a}?v={v}", t)
+        if t != s:
+            page.write_text(t, encoding="utf-8")
+            print(f"stamped {page.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
     a = sys.argv[1:] or ["2026"]
-    main(a[0], [x.upper() for x in a[1:]])
+    if a[0] == "--stamp":
+        stamp()
+    else:
+        main(a[0], [x.upper() for x in a[1:]])

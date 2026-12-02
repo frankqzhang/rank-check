@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Every ranked player · Rank Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Every player the YouTube fantasy football boards ranked each week, next to how he actually finished.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=349e013354">
+</head>
+<body data-page="players">
+<header class="turf band slim" style="padding-bottom:clamp(28px,4vw,48px)">
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="./"><i></i>Rank Check</a>
+      <nav><a href="./">Summary</a><a href="players.html" data-to="players.html" aria-current="page">Every player</a><a href="breakouts.html" data-to="breakouts.html">Breakouts</a><a href="./#method">How it's scored</a></nav>
+      <div class="segs">
+      <div class="seg" role="group" aria-label="Position"><button data-p="WR" title="Wide receivers">WR</button><button data-p="RB" title="Running backs">RB</button></div>
+      <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
+    </div>
+    <h1 id="title">Every ranked player</h1>
+    <p class="sub" id="sub">Each week's boards side by side with how every player they ranked actually finished.</p>
+    <p id="status">Loading…</p>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="weeks">
+    <div class="wrap">
+      <div class="chips" id="chips" role="group" aria-label="Week"></div>
+      <h2 id="week-title">Week</h2>
+      <p class="lede" id="week-lede"></p>
+      <div class="tools">
+        <label><input type="checkbox" id="pool-only"> Only players all three ranked (the pair-accuracy pool)</label>
+        <span class="key">Ranked too high <span class="ramp"></span> Ranked too low</span>
+        <span class="key"><span style="width:3px;height:18px;background:var(--ink)"></span>In the pair-accuracy pool</span>
+      </div>
+      <div class="scroll"><table id="players"></table></div>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
+<script src="app.js?v=8bf8fa8408"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Breakouts · Rank Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Every week's fantasy football breakouts and busts, and which YouTube rankers saw each one coming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=349e013354">
+</head>
+<body data-page="breakouts">
+<header class="turf band slim" style="padding-bottom:clamp(28px,4vw,48px)">
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="./"><i></i>Rank Check</a>
+      <nav><a href="./">Summary</a><a href="players.html" data-to="players.html">Every player</a><a href="breakouts.html" data-to="breakouts.html" aria-current="page">Breakouts</a><a href="./#method">How it's scored</a></nav>
+      <div class="segs">
+      <div class="seg" role="group" aria-label="Position"><button data-p="WR" title="Wide receivers">WR</button><button data-p="RB" title="Running backs">RB</button></div>
+      <div class="seg" role="group" aria-label="Headline score"><button data-m="balanced" title="Breakouts and busts">Balanced</button><button data-m="breakouts" title="Breakouts only">Breakouts</button></div>
+      <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
+    </div>
+    <h1 id="title">Breakouts</h1>
+    <p class="sub" id="sub">When a player finishes far better than where the boards ranked him, we check which rankers saw it coming.</p>
+    <p id="status">Loading…</p>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="weeks">
+    <div class="wrap">
+      <div class="chips" id="chips" role="group" aria-label="Week"></div>
+      <h2 id="sp-title">Week</h2>
+      <div class="tally" id="sp-tally"></div>
+      <p class="lede" id="sp-lede"></p>
+      <div class="tools"><label for="bold">Show</label>
+        <select id="bold">
+          <option value="0">All surprises</option>
+          <option value="12">Bold calls: a ranker more than 12 spots from the consensus</option>
+          <option value="8">Bold calls: a ranker more than 8 spots from the consensus</option>
+          <option value="6">Bold calls: a ranker more than 6 spots from the consensus</option>
+          <option value="4">Bold calls: a ranker more than 4 spots from the consensus</option>
+        </select></div>
+      <div class="scroll"><table class="stack" id="surprises"></table></div>
+      <p class="more"><a href="./#method">How surprise calls are scored</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
+<script src="app.js?v=8bf8fa8408"></script>
+</body>
+</html>

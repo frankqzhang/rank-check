@@ -32,6 +32,12 @@ Then, once for all positions:
 
 ## Hosting
 
-Live at https://frankqzhang.github.io/rank-check/ (WR/RB switch at the top; links like `#rb-week-5` open a position and week).
+Live at https://frankqzhang.github.io/rank-check/. Three pages, with the WR/RB, score and PPR switches on each:
 
-`site/` is a static site: `index.html` plus `data.json`. GitHub Pages serves it. `.github/workflows/pages.yml` redeploys whenever `site/` changes on `main`, and it can also be run by hand from the Actions tab. To view it locally: `python -m http.server 8765 --directory site`.
+- `index.html`: summary (headline, weekly chart, season standings, each week's ranker cards, how the scoring works)
+- `players.html`: every ranked player each week, next to his finish
+- `breakouts.html`: each week's breakouts (and busts, under Balanced), who called them, and the bold-call filter
+
+A link like `breakouts.html#rb-week-5` opens a position and week on any page, and the week carries between pages during a visit.
+
+`site/` is a static site: the three pages share `app.js` and `style.css` and read `data.json`. `build_site.py` stamps the pages' `app.js?v=…` and `style.css?v=…` links with a hash of each file, so browsers never pair a new page with a cached old script. After editing `app.js` or `style.css` by hand, run `python scripts/build_site.py --stamp`. GitHub Pages serves the site. `.github/workflows/pages.yml` redeploys whenever `site/` changes on `main`, and it can also be run by hand from the Actions tab. To view it locally: `python -m http.server 8765 --directory site`.
