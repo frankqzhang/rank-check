@@ -15,8 +15,8 @@
   "Rhamondre Stevenson",
   "Chuba Hubbard",
   "Jahmyr Gibbs",
-  "Blake Corum",
   "Jadarian Price",
+  "Blake Corum",
   "Breece Hall",
   "Chase Brown",
   "Zach Charbonnet",
@@ -32,9 +32,257 @@
   "Derrick Henry",
   "Quinshon Judkins",
   "Braelon Allen",
-  "Aaron Jones Sr.",
   "D'Andre Swift",
+  "Aaron Jones Sr.",
   "Josh Jacobs"
+ ],
+ "surprise_spots": 12,
+ "surprise_depth": 32,
+ "surprises": [
+  {
+   "player": "Mike Washington Jr.",
+   "consensus": 31.7,
+   "finish": 96.0,
+   "points": -0.3,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 31,
+    "flock": 31,
+    "ffr": null
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "Josh Jacobs",
+   "consensus": 11.0,
+   "finish": 66.5,
+   "points": 0.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 9,
+    "flock": 11,
+    "ffr": 13
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "D'Andre Swift",
+   "consensus": 9.0,
+   "finish": 54.5,
+   "points": 3.1,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 10,
+    "flock": 10,
+    "ffr": 7
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Derrick Henry",
+   "consensus": 17.7,
+   "finish": 43.0,
+   "points": 5.58,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 21,
+    "flock": 18,
+    "ffr": 14
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Quinshon Judkins",
+   "consensus": 21.0,
+   "finish": 44.5,
+   "points": 5.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 23,
+    "flock": 19,
+    "ffr": 21
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Aaron Jones Sr.",
+   "consensus": 31.7,
+   "finish": 54.5,
+   "points": 3.1,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 37,
+    "flock": 35,
+    "ffr": 29
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Braelon Allen",
+   "consensus": 27.7,
+   "finish": 46.5,
+   "points": 5.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 32,
+    "flock": 26,
+    "ffr": 25
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Kyren Williams",
+   "consensus": 8.0,
+   "finish": 25.0,
+   "points": 9.1,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 12,
+    "flock": 6,
+    "ffr": 6
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Ollie Gordon II",
+   "consensus": 17.7,
+   "finish": 33.0,
+   "points": 7.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 17,
+    "flock": 21,
+    "ffr": 15
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "consensus": 11.3,
+   "finish": 26.0,
+   "points": 8.9,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 13,
+    "flock": 12,
+    "ffr": 9
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Ashton Jeanty",
+   "consensus": 20.0,
+   "finish": 34.5,
+   "points": 7.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 26,
+    "flock": 17,
+    "ffr": 17
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Jadarian Price",
+   "consensus": 28.3,
+   "finish": 14.5,
+   "points": 11.8,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 28,
+    "flock": 29,
+    "ffr": 28
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jonathan Taylor",
+   "consensus": 11.0,
+   "finish": 23.5,
+   "points": 9.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 11,
+    "flock": 14,
+    "ffr": 8
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  }
  ],
  "scores": [
   {
@@ -81,7 +329,43 @@
      "finished_in_pool": 11.5,
      "points": 11.8
     }
-   ]
+   ],
+   "surprise_accuracy": 0.75,
+   "surprise_calls": [
+    9,
+    12
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    8,
+    3
+   ],
+   "best_call": {
+    "player": "Ashton Jeanty",
+    "rank": 26,
+    "consensus": 20.0,
+    "finish": 34.5,
+    "points": 7.0,
+    "kind": "bust",
+    "hit": true,
+    "lean": 6.0,
+    "gap": 14.5
+   },
+   "worst_call": {
+    "player": "Josh Jacobs",
+    "rank": 9,
+    "consensus": 11.0,
+    "finish": 66.5,
+    "points": 0.5,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 55.5
+   }
   },
   {
    "id": "flock",
@@ -126,7 +410,43 @@
      "finished_in_pool": 11.5,
      "points": 11.8
     }
-   ]
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    6,
+    12
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    6,
+    5
+   ],
+   "best_call": {
+    "player": "Ollie Gordon II",
+    "rank": 21,
+    "consensus": 17.7,
+    "finish": 33.0,
+    "points": 7.4,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.3,
+    "gap": 15.3
+   },
+   "worst_call": {
+    "player": "Ashton Jeanty",
+    "rank": 17,
+    "consensus": 20.0,
+    "finish": 34.5,
+    "points": 7.0,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 14.5
+   }
   },
   {
    "id": "ffr",
@@ -171,7 +491,43 @@
      "finished_in_pool": 11.5,
      "points": 11.8
     }
-   ]
+   ],
+   "surprise_accuracy": 0.25,
+   "surprise_calls": [
+    3,
+    12
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    2,
+    9
+   ],
+   "best_call": {
+    "player": "Josh Jacobs",
+    "rank": 13,
+    "consensus": 11.0,
+    "finish": 66.5,
+    "points": 0.5,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.0,
+    "gap": 55.5
+   },
+   "worst_call": {
+    "player": "Derrick Henry",
+    "rank": 14,
+    "consensus": 17.7,
+    "finish": 43.0,
+    "points": 5.58,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 25.3
+   }
   }
  ],
  "players": [
@@ -276,16 +632,6 @@
    "ffr": 1
   },
   {
-   "player": "Blake Corum",
-   "team": "LAR",
-   "points": 11.8,
-   "finish": 14.5,
-   "played": true,
-   "josh-hayden": 21,
-   "flock": 28,
-   "ffr": 22
-  },
-  {
    "player": "Jadarian Price",
    "team": "SEA",
    "points": 11.8,
@@ -294,6 +640,16 @@
    "josh-hayden": 27,
    "flock": 29,
    "ffr": 27
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "points": 11.8,
+   "finish": 14.5,
+   "played": true,
+   "josh-hayden": 21,
+   "flock": 28,
+   "ffr": 22
   },
   {
    "player": "Breece Hall",
@@ -346,16 +702,6 @@
    "ffr": 29
   },
   {
-   "player": "Jonathan Taylor",
-   "team": "IND",
-   "points": 9.4,
-   "finish": 23.5,
-   "played": true,
-   "josh-hayden": 11,
-   "flock": 14,
-   "ffr": 8
-  },
-  {
    "player": "Emmett Johnson",
    "team": "KC",
    "points": 9.4,
@@ -364,6 +710,16 @@
    "josh-hayden": null,
    "flock": 40,
    "ffr": null
+  },
+  {
+   "player": "Jonathan Taylor",
+   "team": "IND",
+   "points": 9.4,
+   "finish": 23.5,
+   "played": true,
+   "josh-hayden": 11,
+   "flock": 14,
+   "ffr": 8
   },
   {
    "player": "Kyren Williams",
@@ -536,16 +892,6 @@
    "ffr": null
   },
   {
-   "player": "Aaron Jones Sr.",
-   "team": "MIN",
-   "points": 3.1,
-   "finish": 54.5,
-   "played": true,
-   "josh-hayden": 34,
-   "flock": 35,
-   "ffr": 28
-  },
-  {
    "player": "D'Andre Swift",
    "team": "CHI",
    "points": 3.1,
@@ -554,6 +900,16 @@
    "josh-hayden": 10,
    "flock": 10,
    "ffr": 7
+  },
+  {
+   "player": "Aaron Jones Sr.",
+   "team": "MIN",
+   "points": 3.1,
+   "finish": 54.5,
+   "played": true,
+   "josh-hayden": 34,
+   "flock": 35,
+   "ffr": 28
   },
   {
    "player": "Josh Jacobs",

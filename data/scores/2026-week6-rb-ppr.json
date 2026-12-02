@@ -31,6 +31,257 @@
   "MarShawn Lloyd",
   "Cam Skattebo"
  ],
+ "surprise_spots": 12,
+ "surprise_depth": 30,
+ "surprises": [
+  {
+   "player": "Cam Skattebo",
+   "consensus": 19.3,
+   "finish": 80.5,
+   "points": 0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 21,
+    "flock": 19,
+    "ffr": 18
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "consensus": 22.0,
+   "finish": 62.5,
+   "points": 1.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 20,
+    "flock": 20,
+    "ffr": 26
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "consensus": 11.3,
+   "finish": 47.5,
+   "points": 3.6,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 10,
+    "flock": 8,
+    "ffr": 16
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "Derrick Henry",
+   "consensus": 6.0,
+   "finish": 40.0,
+   "points": 5.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 7,
+    "flock": 7,
+    "ffr": 4
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Bijan Robinson",
+   "consensus": 1.7,
+   "finish": 32.0,
+   "points": 7.3,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 3,
+    "flock": 1,
+    "ffr": 1
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Emanuel Wilson",
+   "consensus": 17.3,
+   "finish": 39.0,
+   "points": 5.2,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 16,
+    "flock": 17,
+    "ffr": 19
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "Brian Robinson Jr.",
+   "consensus": 30.7,
+   "finish": 50.5,
+   "points": 3.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 30,
+    "flock": null,
+    "ffr": null
+   },
+   "right": [
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Kyren Williams",
+   "consensus": 5.3,
+   "finish": 24.0,
+   "points": 9.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 6,
+    "flock": 5,
+    "ffr": 5
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Bucky Irving",
+   "consensus": 16.0,
+   "finish": 34.0,
+   "points": 6.9,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 17,
+    "flock": 14,
+    "ffr": 17
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Dameon Pierce",
+   "consensus": 27.0,
+   "finish": 11.0,
+   "points": 15.0,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 28,
+    "flock": 22,
+    "ffr": null
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr"
+   ]
+  },
+  {
+   "player": "RJ Harvey",
+   "consensus": 27.7,
+   "finish": 13.0,
+   "points": 14.6,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 36,
+    "flock": 27,
+    "ffr": 25
+   },
+   "right": [
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Alvin Kamara",
+   "consensus": 26.0,
+   "finish": 12.0,
+   "points": 14.9,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 31,
+    "flock": 25,
+    "ffr": 22
+   },
+   "right": [
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Blake Corum",
+   "consensus": 28.0,
+   "finish": 15.0,
+   "points": 14.0,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 29,
+    "flock": 24,
+    "ffr": null
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr"
+   ]
+  }
+ ],
  "scores": [
   {
    "id": "ffr",
@@ -77,7 +328,43 @@
      "finished_in_pool": 10.0,
      "points": 14.6
     }
-   ]
+   ],
+   "surprise_accuracy": 0.5385,
+   "surprise_calls": [
+    7,
+    13
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    2
+   ],
+   "bust_calls": [
+    5,
+    4
+   ],
+   "best_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": 16,
+    "consensus": 11.3,
+    "finish": 47.5,
+    "points": 3.6,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 36.2
+   },
+   "worst_call": {
+    "player": "Dameon Pierce",
+    "rank": null,
+    "consensus": 27.0,
+    "finish": 11.0,
+    "points": 15.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 16.0
+   }
   },
   {
    "id": "flock",
@@ -124,7 +411,43 @@
      "finished_in_pool": 22.0,
      "points": 5.0
     }
-   ]
+   ],
+   "surprise_accuracy": 0.4615,
+   "surprise_calls": [
+    6,
+    13
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    4,
+    0
+   ],
+   "bust_calls": [
+    2,
+    7
+   ],
+   "best_call": {
+    "player": "Dameon Pierce",
+    "rank": 22,
+    "consensus": 27.0,
+    "finish": 11.0,
+    "points": 15.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.0,
+    "gap": 16.0
+   },
+   "worst_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": 8,
+    "consensus": 11.3,
+    "finish": 47.5,
+    "points": 3.6,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.3,
+    "gap": 36.2
+   }
   },
   {
    "id": "josh-hayden",
@@ -170,7 +493,43 @@
      "finished_in_pool": 9.0,
      "points": 14.9
     }
-   ]
+   ],
+   "surprise_accuracy": 0.3846,
+   "surprise_calls": [
+    5,
+    13
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    4
+   ],
+   "bust_calls": [
+    5,
+    4
+   ],
+   "best_call": {
+    "player": "Cam Skattebo",
+    "rank": 21,
+    "consensus": 19.3,
+    "finish": 80.5,
+    "points": 0,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.7,
+    "gap": 61.2
+   },
+   "worst_call": {
+    "player": "Alvin Kamara",
+    "rank": 31,
+    "consensus": 26.0,
+    "finish": 12.0,
+    "points": 14.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.0,
+    "gap": 14.0
+   }
   }
  ],
  "players": [
@@ -545,16 +904,6 @@
    "ffr": 16
   },
   {
-   "player": "Dylan Sampson",
-   "team": "CLE",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 38,
-   "ffr": null
-  },
-  {
    "player": "Jacory Croskey-Merritt",
    "team": "WAS",
    "points": null,
@@ -563,16 +912,6 @@
    "josh-hayden": 36,
    "flock": 37,
    "ffr": 30
-  },
-  {
-   "player": "Breece Hall",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 28
   },
   {
    "player": "Saquon Barkley",
@@ -595,6 +934,16 @@
    "ffr": null
   },
   {
+   "player": "Breece Hall",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": 28
+  },
+  {
    "player": "Jeremiyah Love",
    "team": null,
    "points": null,
@@ -603,6 +952,16 @@
    "josh-hayden": 34,
    "flock": 35,
    "ffr": 29
+  },
+  {
+   "player": "Dylan Sampson",
+   "team": "CLE",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 38,
+   "ffr": null
   }
  ]
 }

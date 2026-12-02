@@ -16,48 +16,49 @@
   11,
   12
  ],
+ "surprise_spots": 12,
+ "surprises": 169,
  "leaderboard": [
-  {
-   "id": "josh-hayden",
-   "creator": "Yahoo Fantasy Football - Josh & Hayden",
-   "weeks_scored": 12,
-   "pairwise_accuracy_shared": 0.6569,
-   "pairwise_shared": [
-    3094,
-    4710
-   ],
-   "avg_weekly_accuracy": 0.6515,
-   "weeks_won": 4,
-   "avg_spearman": 0.4293,
-   "top12_hit_rate": 0.5347,
-   "top24_hit_rate": 0.6632,
-   "avg_top12_points": 227.6,
-   "weekly_accuracy": {
-    "1": 0.7075,
-    "2": 0.716,
-    "3": 0.6713,
-    "4": 0.5954,
-    "5": 0.6536,
-    "6": 0.6033,
-    "7": 0.5232,
-    "8": 0.5621,
-    "9": 0.7252,
-    "10": 0.6866,
-    "11": 0.7333,
-    "12": 0.6404
-   }
-  },
   {
    "id": "flock",
    "creator": "Flock Fantasy",
    "weeks_scored": 12,
+   "surprise_accuracy": 0.5443,
+   "surprise_calls": [
+    86,
+    158
+   ],
+   "surprise_pushes": 11,
+   "breakout_calls": [
+    22,
+    13
+   ],
+   "bust_calls": [
+    64,
+    59
+   ],
+   "weeks_won": 5,
+   "weekly_surprise_accuracy": {
+    "1": 0.4167,
+    "2": 0.5,
+    "3": 0.2857,
+    "4": 0.7222,
+    "5": 0.5333,
+    "6": 0.4615,
+    "7": 0.7857,
+    "8": 0.6429,
+    "9": 0.5,
+    "10": 0.4167,
+    "11": 0.5714,
+    "12": 0.5833
+   },
    "pairwise_accuracy_shared": 0.6501,
    "pairwise_shared": [
     3062,
     4710
    ],
    "avg_weekly_accuracy": 0.646,
-   "weeks_won": 5,
+   "weeks_won_pairs": 5,
    "avg_spearman": 0.4112,
    "top12_hit_rate": 0.5139,
    "top24_hit_rate": 0.6632,
@@ -78,16 +79,104 @@
    }
   },
   {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "weeks_scored": 12,
+   "surprise_accuracy": 0.4713,
+   "surprise_calls": [
+    74,
+    157
+   ],
+   "surprise_pushes": 12,
+   "breakout_calls": [
+    10,
+    27
+   ],
+   "bust_calls": [
+    64,
+    56
+   ],
+   "weeks_won": 5,
+   "weekly_surprise_accuracy": {
+    "1": 0.5833,
+    "2": 0.4444,
+    "3": 0.6154,
+    "4": 0.2941,
+    "5": 0.2667,
+    "6": 0.3846,
+    "7": 0.375,
+    "8": 0.5,
+    "9": 0.75,
+    "10": 0.5,
+    "11": 0.6154,
+    "12": 0.4545
+   },
+   "pairwise_accuracy_shared": 0.6569,
+   "pairwise_shared": [
+    3094,
+    4710
+   ],
+   "avg_weekly_accuracy": 0.6515,
+   "weeks_won_pairs": 4,
+   "avg_spearman": 0.4293,
+   "top12_hit_rate": 0.5347,
+   "top24_hit_rate": 0.6632,
+   "avg_top12_points": 227.6,
+   "weekly_accuracy": {
+    "1": 0.7075,
+    "2": 0.716,
+    "3": 0.6713,
+    "4": 0.5954,
+    "5": 0.6536,
+    "6": 0.6033,
+    "7": 0.5232,
+    "8": 0.5621,
+    "9": 0.7252,
+    "10": 0.6866,
+    "11": 0.7333,
+    "12": 0.6404
+   }
+  },
+  {
    "id": "ffr",
    "creator": "Fantasy Football Roundup",
    "weeks_scored": 12,
+   "surprise_accuracy": 0.4562,
+   "surprise_calls": [
+    73,
+    160
+   ],
+   "surprise_pushes": 9,
+   "breakout_calls": [
+    19,
+    19
+   ],
+   "bust_calls": [
+    54,
+    68
+   ],
+   "weeks_won": 4,
+   "weekly_surprise_accuracy": {
+    "1": 0.3,
+    "2": 0.3333,
+    "3": 0.6,
+    "4": 0.5,
+    "5": 0.625,
+    "6": 0.5385,
+    "7": 0.4,
+    "8": 0.4286,
+    "9": 0.25,
+    "10": 0.5,
+    "11": 0.2857,
+    "12": 0.5833
+   },
    "pairwise_accuracy_shared": 0.6378,
    "pairwise_shared": [
     3004,
     4710
    ],
    "avg_weekly_accuracy": 0.635,
-   "weeks_won": 3,
+   "weeks_won_pairs": 3,
    "avg_spearman": 0.4,
    "top12_hit_rate": 0.5,
    "top24_hit_rate": 0.6771,

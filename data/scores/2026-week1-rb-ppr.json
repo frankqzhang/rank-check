@@ -37,6 +37,236 @@
   "MarShawn Lloyd",
   "J.K. Dobbins"
  ],
+ "surprise_spots": 12,
+ "surprise_depth": 32,
+ "surprises": [
+  {
+   "player": "Omarion Hampton",
+   "consensus": 6.0,
+   "finish": 33.0,
+   "points": 8.3,
+   "kind": "bust",
+   "ranks": {
+    "flock": 7,
+    "ffr": 4,
+    "josh-hayden": 7
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "consensus": 25.7,
+   "finish": 52.0,
+   "points": 3.7,
+   "kind": "bust",
+   "ranks": {
+    "flock": 25,
+    "ffr": 28,
+    "josh-hayden": 24
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Saquon Barkley",
+   "consensus": 5.0,
+   "finish": 30.0,
+   "points": 9.0,
+   "kind": "bust",
+   "ranks": {
+    "flock": 8,
+    "ffr": 3,
+    "josh-hayden": 4
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "J.K. Dobbins",
+   "consensus": 32.0,
+   "finish": 53.0,
+   "points": 3.6,
+   "kind": "bust",
+   "ranks": {
+    "flock": 35,
+    "ffr": 32,
+    "josh-hayden": 31
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "De'Von Achane",
+   "consensus": 5.7,
+   "finish": 24.0,
+   "points": 10.6,
+   "kind": "bust",
+   "ranks": {
+    "flock": 5,
+    "ffr": 6,
+    "josh-hayden": 6
+   },
+   "right": [
+    "ffr",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Tony Pollard",
+   "consensus": 26.3,
+   "finish": 44.5,
+   "points": 4.4,
+   "kind": "bust",
+   "ranks": {
+    "flock": 28,
+    "ffr": 21,
+    "josh-hayden": 30
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Rico Dowdle",
+   "consensus": 29.3,
+   "finish": 47.5,
+   "points": 4.1,
+   "kind": "bust",
+   "ranks": {
+    "flock": 31,
+    "ffr": 29,
+    "josh-hayden": 28
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "James Cook III",
+   "consensus": 10.7,
+   "finish": 27.0,
+   "points": 9.9,
+   "kind": "bust",
+   "ranks": {
+    "flock": 10,
+    "ffr": 10,
+    "josh-hayden": 12
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Chuba Hubbard",
+   "consensus": 26.0,
+   "finish": 10.0,
+   "points": 23.7,
+   "kind": "breakout",
+   "ranks": {
+    "flock": 30,
+    "ffr": 26,
+    "josh-hayden": 22
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Christian McCaffrey",
+   "consensus": 4.7,
+   "finish": 19.5,
+   "points": 13.8,
+   "kind": "bust",
+   "ranks": {
+    "flock": 3,
+    "ffr": 8,
+    "josh-hayden": 3
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "David Montgomery",
+   "consensus": 21.7,
+   "finish": 7.0,
+   "points": 28.9,
+   "kind": "breakout",
+   "ranks": {
+    "flock": 22,
+    "ffr": 22,
+    "josh-hayden": 21
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Quinshon Judkins",
+   "consensus": 25.0,
+   "finish": 39.0,
+   "points": 7.0,
+   "kind": "bust",
+   "ranks": {
+    "flock": 23,
+    "ffr": 23,
+    "josh-hayden": 29
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  }
+ ],
  "scores": [
   {
    "id": "josh-hayden",
@@ -78,7 +308,43 @@
      "finished_in_pool": 18.0,
      "points": 13.8
     }
-   ]
+   ],
+   "surprise_accuracy": 0.5833,
+   "surprise_calls": [
+    7,
+    12
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    0
+   ],
+   "bust_calls": [
+    5,
+    5
+   ],
+   "best_call": {
+    "player": "Chuba Hubbard",
+    "rank": 22,
+    "consensus": 26.0,
+    "finish": 10.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 16.0
+   },
+   "worst_call": {
+    "player": "MarShawn Lloyd",
+    "rank": 24,
+    "consensus": 25.7,
+    "finish": 52.0,
+    "points": 3.7,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.7,
+    "gap": 26.3
+   }
   },
   {
    "id": "flock",
@@ -120,7 +386,43 @@
      "finished_in_pool": 24.0,
      "points": 9.0
     }
-   ]
+   ],
+   "surprise_accuracy": 0.4167,
+   "surprise_calls": [
+    5,
+    12
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    2
+   ],
+   "bust_calls": [
+    5,
+    5
+   ],
+   "best_call": {
+    "player": "Saquon Barkley",
+    "rank": 8,
+    "consensus": 5.0,
+    "finish": 30.0,
+    "points": 9.0,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 25.0
+   },
+   "worst_call": {
+    "player": "Chuba Hubbard",
+    "rank": 30,
+    "consensus": 26.0,
+    "finish": 10.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 16.0
+   }
   },
   {
    "id": "ffr",
@@ -162,7 +464,43 @@
      "finished_in_pool": 10.0,
      "points": 23.7
     }
-   ]
+   ],
+   "surprise_accuracy": 0.3,
+   "surprise_calls": [
+    3,
+    10
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    3,
+    6
+   ],
+   "best_call": {
+    "player": "Christian McCaffrey",
+    "rank": 8,
+    "consensus": 4.7,
+    "finish": 19.5,
+    "points": 13.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.3,
+    "gap": 14.8
+   },
+   "worst_call": {
+    "player": "Tony Pollard",
+    "rank": 21,
+    "consensus": 26.3,
+    "finish": 44.5,
+    "points": 4.4,
+    "kind": "bust",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 18.2
+   }
   }
  ],
  "players": [

@@ -97,6 +97,11 @@ td strong{font-weight:700}
 .ramp{width:150px;height:12px;border-radius:3px;background:linear-gradient(90deg,color-mix(in srgb,var(--hi) 45%,var(--bg)),var(--bg) 40% 60%,color-mix(in srgb,var(--lo) 45%,var(--bg)));border:1px solid var(--rule)}
 .rk small{color:var(--mute);margin-left:4px;font-size:13px}
 tr.dnp td{color:var(--mute)}
+.sec-h{font:700 26px/1.1 "Saira Condensed",sans-serif;margin:34px 0 6px}
+td.ok{font-weight:700}
+td.no{color:var(--mute)}
+td.ok small,td.no small,td.push small{font-size:13px;margin-left:4px}
+td.push small{color:var(--mute)}
 tr.pool td:first-child{box-shadow:inset 3px 0 0 var(--ink)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:12px 48px}
 .cols h3{font-size:19px;margin:0 0 6px}
@@ -120,12 +125,12 @@ footer{color:var(--mute);font-size:14px}
       <div class="seg" role="group" aria-label="Scoring format"><button id="f-ppr" data-f="ppr">PPR</button><button id="f-half" data-f="half_ppr">Half-PPR</button></div></div>
     </div>
     <h1 id="title">Who ranks fantasy football players best?</h1>
-    <p class="sub" id="sub">Every week we read the position rankings three YouTube channels publish, then check every pair of players they ranked against what actually happened.</p>
+    <p class="sub" id="sub">Every week we read the position rankings three YouTube channels publish. When a player finishes far from where the boards ranked him, we check who saw it coming.</p>
     <div class="hero">
       <div class="panel">
-        <h3 id="chart-title">Share of player pairs ranked in the right order, by week</h3>
+        <h3 id="chart-title">Share of surprises called right, by week</h3>
         <div class="legend" id="legend"></div>
-        <div class="fig" id="chart"><svg role="img" aria-label="Weekly pair accuracy by ranker"></svg></div>
+        <div class="fig" id="chart"><svg role="img" aria-label="Weekly share of surprises called right, by ranker"></svg></div>
       </div>
       <div class="board" id="scoreboard"><p id="status">Loading scores…</p></div>
     </div>
@@ -147,10 +152,15 @@ footer{color:var(--mute);font-size:14px}
       <h2 id="week-title">Week</h2>
       <p class="lede" id="week-lede"></p>
       <div class="cards" id="cards"></div>
+      <h3 class="sec-h" id="sp-title">Surprises</h3>
+      <p class="lede" id="sp-lede"></p>
+      <div class="scroll"><table class="stack" id="surprises"></table></div>
+      <h3 class="sec-h">Every ranked player</h3>
+      <p class="lede">Finish is the player's rank in fantasy points among everyone at the position who played. Shading shows how far each ranker was from it.</p>
       <div class="tools">
-        <label><input type="checkbox" id="pool-only"> Only players all three ranked (the scored pool)</label>
+        <label><input type="checkbox" id="pool-only"> Only players all three ranked (the pair-accuracy pool)</label>
         <span class="key">Ranked too high <span class="ramp"></span> Ranked too low</span>
-        <span class="key"><span style="width:3px;height:18px;background:var(--ink)"></span>In the scored pool</span>
+        <span class="key"><span style="width:3px;height:18px;background:var(--ink)"></span>In the pair-accuracy pool</span>
       </div>
       <div class="scroll"><table id="players"></table></div>
     </div>
@@ -161,14 +171,16 @@ footer{color:var(--mute);font-size:14px}
       <h2>How the scoring works</h2>
       <div class="cols">
         <div>
-          <h3>Pair accuracy</h3>
-          <p>Take any two players a ranker listed at a position. If the one ranked higher scored more fantasy points that week, that pair is right. Pair accuracy is the share of pairs a ranker got right. Guessing at random lands near 50%.</p>
-          <p>We only count players all three rankers listed and who played, so everyone is graded on the same calls. Tied scores are skipped. Players who sat out are dropped from every metric.</p>
+          <h3>Surprise calls</h3>
+          <p>Anyone can copy the consensus, so we score the weeks the consensus got wrong. A player's consensus rank is the average of his rank on the three boards. If he finishes more than <span class="spots">12</span> spots better than that, it's a breakout. More than <span class="spots">12</span> spots worse is a bust. Those are the surprises.</p>
+          <p>On each surprise, a ranker who had the player on the right side of the consensus gets a hit: higher than the consensus before a breakout, lower before a bust. The wrong side is a miss. A ranker exactly on the consensus gets a push, which doesn't count. The score is hits out of hits plus misses, so picking sides at random lands near 50%.</p>
+          <p>Boards run to different lengths, so each week every board is cut at the length of the shortest one. A player ranked past that point, or not at all, counts as ranked one spot past it. Finish is the player's rank in fantasy points among everyone at the position who played. Players who sat out are left out.</p>
           <h3>The other columns</h3>
           <ul>
-            <li><b>Weeks won</b>: the best pair accuracy that week. Ties count for both.</li>
-            <li><b>Rank correlation</b>: Spearman correlation between the ranker's order and actual points, averaged over weeks. 1 is perfect, 0 is no better than chance.</li>
-            <li><b>Top-12 / top-24 hits</b>: of a ranker's top 12 (or 24), how many finished top 12 (or 24) among every player at that position who played.</li>
+            <li><b>Weeks won</b>: the best surprise score that week. Ties count for both.</li>
+            <li><b>Breakouts / busts</b>: right–wrong calls on each kind of surprise.</li>
+            <li><b>Pair accuracy</b>: of every pair of players all three ranked, the share put in the right order (the higher-ranked one scored more). It was our headline score before surprise calls.</li>
+            <li><b>Top-12 hits</b>: of a ranker's top 12, how many finished top 12 among every player at that position who played.</li>
             <li><b>Top-12 points</b>: total points scored by a ranker's top 12, averaged per week.</li>
           </ul>
         </div>
@@ -196,8 +208,8 @@ const ordn = n => { const s = ['th','st','nd','rd'], v = n % 100; return n + (s[
 const fin = f => Number.isInteger(f) ? String(f) : 'T' + Math.floor(f);
 let D = null, P = null, fmt = 'ppr', pos = 'WR', week = null, poolOnly = false;
 try { fmt = localStorage.getItem('rc-fmt') || 'ppr'; pos = localStorage.getItem('rc-pos') || 'WR'; } catch (e) {}
-const NOUN = {WR: ['wide receiver', 'receivers'], RB: ['running back', 'running backs']};
-const N = () => NOUN[pos] || [pos, pos + 's'];
+const NOUN = {WR: ['wide receiver', 'receivers', 'receiver'], RB: ['running back', 'running backs', 'running back']};
+const N = () => NOUN[pos] || [pos, pos + 's', pos];
 const C = id => D.creators.find(c => c.id === id);
 const col = id => `var(--c${C(id).slot})`;
 const chip = id => `<span class="sw" style="background:${col(id)}"></span>`;
@@ -205,64 +217,83 @@ const fi = () => D.formats.indexOf(fmt);
 const label = () => fmt === 'ppr' ? 'PPR' : 'half-PPR';
 const W = w => P.weeks.find(x => x.week === w);
 const hashFor = w => pos.toLowerCase() + '-week-' + w;
+const rate = x => x == null ? '–' : pct(x);
+const hm = a => `${num(a[0])}–${num(a[1])}`;
+const hmRate = a => a[0] + a[1] ? a[0] / (a[0] + a[1]) : -1;
+const plural = (n, one, many) => `${num(n)} ${n === 1 ? one : many}`;
+const kinds = list => [list.filter(x => x.kind === 'breakout').length, list.filter(x => x.kind === 'bust').length];
+const acc = (r, w) => r.weekly_surprise_accuracy[w];
 
 function hero() {
-  const lb = P.season_scores[fmt], a = lb[0], b = lb[1];
-  const diff = a.pairwise_shared[0] - b.pairwise_shared[0], wks = P.weeks.map(w => w.week);
-  $('#title').textContent = diff > 0
-    ? `${C(a.id).name} lead the ${D.season} ${pos} rankings by ${num(diff)} correct calls out of ${num(a.pairwise_shared[1])}`
-    : `${C(a.id).name} and ${C(b.id).name} are tied atop the ${D.season} ${pos} rankings`;
-  $('#sub').textContent = `Every week we read the ${N()[0]} rankings ${D.creators.length} YouTube channels publish, then check every pair of players they ranked against what actually happened. Weeks ${wks[0]}–${wks[wks.length - 1]}, ${label()} scoring.`;
+  const lb = P.season_scores[fmt], a = lb[0], b = lb[1], wks = P.weeks.map(w => w.week);
+  $('#title').textContent = a.surprise_accuracy === b.surprise_accuracy
+    ? `${C(a.id).name} and ${C(b.id).name} are tied at calling ${D.season} ${pos} surprises`
+    : `${C(a.id).name} called ${D.season} ${pos} surprises best: right on ${num(a.surprise_calls[0])} of ${num(a.surprise_calls[1])}`;
+  $('#sub').textContent = `Every week we read the ${N()[0]} rankings ${D.creators.length} YouTube channels publish. When a player finishes more than ${P.surprise_spots} spots from his average rank across the boards, we check who saw it coming: who had him higher before a breakout, or lower before a bust. ${num(P.surprises[fmt])} surprises in weeks ${wks[0]}–${wks[wks.length - 1]}, ${label()} scoring.`;
   $('#scoreboard').innerHTML = lb.map((r, i) => `<div class="sb${i ? '' : ' lead'}"><span class="pos">${i + 1}</span>
     <span class="who">${chip(r.id)}<a href="${esc(C(r.id).channel_url)}">${esc(C(r.id).name)}</a></span>
-    <span class="big">${pct(r.pairwise_accuracy_shared)}</span>
-    <span class="meta">${num(r.pairwise_shared[0])} of ${num(r.pairwise_shared[1])} pairs right<br>${r.weeks_won} ${r.weeks_won === 1 ? 'week' : 'weeks'} won</span></div>`).join('');
+    <span class="big">${rate(r.surprise_accuracy)}</span>
+    <span class="meta">${num(r.surprise_calls[0])} of ${num(r.surprise_calls[1])} surprises right<br>${plural(r.weeks_won, 'week', 'weeks')} won</span></div>`).join('');
   $('#legend').innerHTML = lb.map(r => `<span>${chip(r.id)}${esc(C(r.id).name)}</span>`).join('');
   document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f ? b.dataset.f === fmt : b.dataset.p === pos));
+  document.querySelectorAll('.spots').forEach(e => { e.textContent = P.surprise_spots; });
 }
 
 function standings() {
-  const lb = P.season_scores[fmt], a = lb[0], b = lb[1], z = lb[lb.length - 1];
-  const gap = (a.pairwise_accuracy_shared - b.pairwise_accuracy_shared) * 100;
-  $('#season-title').textContent = gap < 1 ? `First and second are ${gap.toFixed(1)} points apart` : `${C(a.id).name} lead by ${gap.toFixed(1)} points`;
-  $('#season-lede').textContent = `Over ${num(a.pairwise_shared[1])} shared pairs, ${C(a.id).name} got ${num(a.pairwise_shared[0] - b.pairwise_shared[0])} more right than ${C(b.id).name} and ${num(a.pairwise_shared[0] - z.pairwise_shared[0])} more than ${C(z.id).name}. Bold marks the best in each column.`;
-  const cols = [['Pair accuracy', r => r.pairwise_accuracy_shared, v => pct(v)], ['Pairs right', r => r.pairwise_shared[0], v => num(v)],
-    ['Weeks won', r => r.weeks_won, v => v], ['Rank corr.', r => r.avg_spearman, v => v.toFixed(3)], ['Top-12 hits', r => r.top12_hit_rate, v => pct(v, 0)],
-    ['Top-24 hits', r => r.top24_hit_rate, v => pct(v, 0)], ['Top-12 pts / wk', r => r.avg_top12_points, v => v.toFixed(1)]];
+  const lb = P.season_scores[fmt], a = lb[0], b = lb[1];
+  const gap = ((a.surprise_accuracy ?? 0) - (b.surprise_accuracy ?? 0)) * 100;
+  $('#season-title').textContent = gap < 1 ? `First and second are ${gap.toFixed(1)} points apart` : `A ${gap.toFixed(1)}-point lead for ${C(a.id).name}`;
+  const all = P.weeks.flatMap(w => w.surprises[fmt]), [nb, nu] = kinds(all);
+  $('#season-lede').textContent = `${num(all.length)} ${N()[1]} finished more than ${P.surprise_spots} spots from their consensus rank this season: ${plural(nb, 'breakout', 'breakouts')} and ${plural(nu, 'bust', 'busts')}. Called right: ${lb.map(r => `${C(r.id).name} ${num(r.surprise_calls[0])} of ${num(r.surprise_calls[1])}`).join(', ')}. Breakouts and busts show right–wrong calls. Bold marks the best in each column.`;
+  const cols = [
+    ['Surprises right', r => r.surprise_accuracy ?? -1, r => rate(r.surprise_accuracy)],
+    ['Right–wrong', r => 2 * r.surprise_calls[0] - r.surprise_calls[1], r => hm([r.surprise_calls[0], r.surprise_calls[1] - r.surprise_calls[0]])],
+    ['Breakouts', r => hmRate(r.breakout_calls), r => hm(r.breakout_calls)],
+    ['Busts', r => hmRate(r.bust_calls), r => hm(r.bust_calls)],
+    ['Weeks won', r => r.weeks_won, r => r.weeks_won],
+    ['Pair accuracy', r => r.pairwise_accuracy_shared, r => pct(r.pairwise_accuracy_shared)],
+    ['Top-12 hits', r => r.top12_hit_rate, r => pct(r.top12_hit_rate, 0)],
+    ['Top-12 pts / wk', r => r.avg_top12_points, r => r.avg_top12_points.toFixed(1)]];
   const best = cols.map(([, g]) => Math.max(...lb.map(g)));
   $('#standings').innerHTML = `<thead><tr><th>Ranker</th>${cols.map(c => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${lb.map(r =>
-    `<tr><td class="name" data-l="Ranker">${chip(r.id)} ${esc(C(r.id).name)}</td>${cols.map(([h, g, f], i) => {
-      const v = g(r), t = f(v); return `<td data-l="${h}">${v === best[i] ? `<strong>${t}</strong>` : t}</td>`; }).join('')}</tr>`).join('')}</tbody>`;
+    `<tr><td class="name" data-l="Ranker">${chip(r.id)} ${esc(C(r.id).name)}</td>${cols.map(([h, g, f], i) =>
+      `<td data-l="${h}">${g(r) === best[i] ? `<strong>${f(r)}</strong>` : f(r)}</td>`).join('')}</tr>`).join('')}</tbody>`;
 }
 
 function weekWinner(w) {
-  const s = W(w).scores[fmt], best = Math.max(...Object.values(s).map(x => x.pairwise_accuracy_shared));
-  return Object.keys(s).filter(id => s[id].pairwise_accuracy_shared === best);
+  const s = W(w).scores[fmt], v = Object.values(s).map(x => x.surprise_accuracy).filter(x => x != null);
+  if (!v.length) return [];
+  const best = Math.max(...v);
+  return Object.keys(s).filter(id => s[id].surprise_accuracy === best);
 }
 
 function drawChart() {
   const box = $('#chart'), svg = box.querySelector('svg'), Wd = box.clientWidth, H = box.clientHeight;
   if (!D || !Wd) return;
   const lb = P.season_scores[fmt], wks = P.weeks.map(w => w.week), narrow = Wd < 520;
-  const vals = lb.flatMap(r => Object.values(r.weekly_accuracy));
-  const lo = Math.min(.45, Math.floor((Math.min(...vals) - .02) * 20) / 20), hi = Math.ceil((Math.max(...vals) + .02) * 20) / 20;
+  const vals = lb.flatMap(r => wks.map(w => acc(r, w))).filter(v => v != null);
+  const vmin = Math.min(...vals, .5), vmax = Math.max(...vals, .5), st = vmax - vmin > .35 ? .1 : .05;
+  const k0 = Math.max(0, Math.floor((vmin - .02) / st)), k1 = Math.min(Math.round(1 / st), Math.ceil((vmax + .02) / st));
+  const lo = k0 * st, hi = k1 * st;
   const m = {l: 40, r: narrow ? 52 : 104, t: 12, b: 62};
   const x = w => m.l + (wks.indexOf(w) + .5) * (Wd - m.l - m.r) / wks.length;
   const y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
   const step = (Wd - m.l - m.r) / wks.length;
   let g = '';
-  for (let v = lo; v <= hi + 1e-9; v += .05) g += `<line x1="${m.l}" x2="${Wd - m.r}" y1="${y(v)}" y2="${y(v)}" style="stroke:var(--rule)"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${Math.round(v * 100)}%</text>`;
+  for (let k = k0; k <= k1; k++) { const v = k * st; g += `<line x1="${m.l}" x2="${Wd - m.r}" y1="${y(v)}" y2="${y(v)}" style="stroke:var(--rule)"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${Math.round(v * 100)}%</text>`; }
   g += `<line x1="${m.l}" x2="${Wd - m.r}" y1="${y(.5)}" y2="${y(.5)}" style="stroke:var(--mute)" stroke-dasharray="4 4"/><text x="${m.l + 6}" y="${y(.5) - 6}">Coin flip</text>`;
   if (week) g += `<rect x="${x(week) - step / 2}" y="${m.t}" width="${step}" height="${H - m.t - m.b + 28}" style="fill:var(--soft)"/>`;
   wks.forEach((w, i) => { if (step >= 22 || i % 2 === 0 || w === week) g += `<text x="${x(w)}" y="${H - m.b + 18}" text-anchor="middle">${step < 46 ? w : 'Wk ' + w}</text>`; });
   if (step < 46) g += `<text x="${m.l - 6}" y="${H - m.b + 18}" text-anchor="end">Wk</text>`;
   g += `<text x="${m.l - 6}" y="${H - 14}" text-anchor="end">Best</text>`;
-  wks.forEach(w => { const win = weekWinner(w), bw = Math.min(16, step - 4) / win.length;
+  wks.forEach(w => { const win = weekWinner(w), bw = Math.min(16, step - 4) / Math.max(1, win.length);
     win.forEach((id, k) => g += `<rect x="${x(w) - Math.min(16, step - 4) / 2 + k * bw}" y="${H - 26}" width="${bw - (win.length > 1 ? 1 : 0)}" height="16" rx="3" style="fill:${col(id)}"><title>Week ${w}: ${esc(C(id).name)}</title></rect>`); });
-  D.creators.forEach(c => { const r = lb.find(z => z.id === c.id), pts = wks.map(w => [x(w), y(r.weekly_accuracy[w])]);
-    g += `<path class="line" d="M${pts.map(p => p.join(',')).join('L')}" fill="none" style="stroke:${col(c.id)}" stroke-width="2" stroke-linejoin="round"/>`;
-    g += pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="4" style="fill:${col(c.id)};stroke:var(--bg)" stroke-width="2"/>`).join(''); });
-  const last = wks[wks.length - 1], ends = lb.map(r => ({id: r.id, y: y(r.weekly_accuracy[last])})).sort((a, b) => a.y - b.y);
+  D.creators.forEach(c => { const r = lb.find(z => z.id === c.id); let d = '', pen = false;
+    wks.forEach(w => { const v = acc(r, w); if (v == null) { pen = false; return; } d += `${pen ? 'L' : 'M'}${x(w)},${y(v)}`; pen = true; });
+    g += `<path class="line" d="${d}" fill="none" style="stroke:${col(c.id)}" stroke-width="2" stroke-linejoin="round"/>`;
+    g += wks.filter(w => acc(r, w) != null).map(w => `<circle cx="${x(w)}" cy="${y(acc(r, w))}" r="4" style="fill:${col(c.id)};stroke:var(--bg)" stroke-width="2"/>`).join(''); });
+  const last = wks[wks.length - 1], lastVal = r => { for (let i = wks.length - 1; i >= 0; i--) if (acc(r, wks[i]) != null) return acc(r, wks[i]); return .5; };
+  const ends = lb.map(r => ({id: r.id, y: y(lastVal(r))})).sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) ends[i].y = Math.max(ends[i].y, ends[i - 1].y + 16);
   ends.forEach(e => g += `<text x="${x(last) + 10}" y="${e.y + 4}" style="fill:var(--ink)">${esc(narrow || C(e.id).name.length > 14 ? C(e.id).abbr : C(e.id).name)}</text>`);
   g += wks.map(w => `<rect data-w="${w}" x="${x(w) - step / 2}" y="${m.t}" width="${step}" height="${H - m.t}" fill="transparent" style="cursor:pointer"/>`).join('');
@@ -272,8 +303,9 @@ function drawChart() {
   svg.querySelectorAll('rect[data-w]').forEach(r => {
     const w = +r.dataset.w, show = () => {
       const xh = svg.querySelector('#xh'); xh.setAttribute('x1', x(w)); xh.setAttribute('x2', x(w)); xh.setAttribute('visibility', 'visible');
-      const rows = lb.map(z => [z.id, z.weekly_accuracy[w]]).sort((a, b) => b[1] - a[1]), win = weekWinner(w);
-      tip.innerHTML = `<b>Week ${w}</b>` + rows.map(([id, v]) => `<div>${chip(id)}${esc(C(id).name)}${win.includes(id) ? ' ★' : ''}<em>${pct(v)}</em></div>`).join('');
+      const s = W(w).scores[fmt], rows = lb.map(z => [z.id, acc(z, w)]).sort((a, b) => (b[1] ?? -1) - (a[1] ?? -1)), win = weekWinner(w);
+      tip.innerHTML = `<b>Week ${w}: ${plural(W(w).surprises[fmt].length, 'surprise', 'surprises')}</b>` + rows.map(([id, v]) =>
+        `<div>${chip(id)}${esc(C(id).name)}${win.includes(id) ? ' ★' : ''}<em>${rate(v)} · ${s[id].surprise_calls[0]} of ${s[id].surprise_calls[1]}</em></div>`).join('');
       tip.hidden = false; const tw = tip.offsetWidth; tip.style.left = (x(w) + 14 + tw > Wd ? x(w) - 14 - tw : x(w) + 14) + 'px'; tip.style.top = m.t + 'px'; };
     r.addEventListener('mouseenter', show); r.addEventListener('focus', show);
     r.addEventListener('mouseleave', () => { tip.hidden = true; svg.querySelector('#xh')?.setAttribute('visibility', 'hidden'); });
@@ -281,22 +313,43 @@ function drawChart() {
   });
 }
 
+function callLine(c, lbl) {
+  if (!c) return '';
+  const where = c.rank ? `ranked ${ordn(c.rank)}` : 'left off the board';
+  return `<p class="miss"><b>${lbl}:</b> ${esc(c.player)}, ${where} against a consensus of ${c.consensus}. ${c.kind === 'breakout' ? 'Broke out' : 'Busted'}: finished ${ordn(Math.round(c.finish))} (${c.points} pts).</p>`;
+}
+
 function weekView() {
-  const wk = W(week), s = wk.scores[fmt], i = fi();
-  const order = Object.keys(s).sort((a, b) => s[b].pairwise_accuracy_shared - s[a].pairwise_accuracy_shared), win = weekWinner(week);
+  const wk = W(week), s = wk.scores[fmt], i = fi(), ids = D.creators.map(c => c.id), sp = wk.surprises[fmt], [nb, nu] = kinds(sp);
+  const order = Object.keys(s).sort((a, b) => (s[b].surprise_accuracy ?? -1) - (s[a].surprise_accuracy ?? -1) || s[b].pairwise_accuracy_shared - s[a].pairwise_accuracy_shared);
+  const win = weekWinner(week);
   $('#chips').innerHTML = P.weeks.map(w => `<button data-w="${w.week}" aria-pressed="${w.week === week}">Wk ${w.week}</button>`).join('');
-  $('#week-title').textContent = `Week ${week}: ${win.map(id => C(id).name).join(' and ')} had the best board`;
-  const pool = s[order[0]].shared_pool_size;
-  $('#week-lede').textContent = `${pct(s[win[0]].pairwise_accuracy_shared)} of pairs right among the ${pool} ${N()[1]} all three ranked who played. ${wk.players_who_played} ${N()[1]} played; ${label()} scoring.`;
-  $('#cards').innerHTML = order.map((id, k) => { const r = s[id], src = wk.sources[id], m = r.biggest_misses_shared[0];
-    return `<article class="card"><div class="hd">${chip(id)}${esc(C(id).name)}<small>${ordn(k + 1)} this week</small></div>
-      <div class="big">${pct(r.pairwise_accuracy_shared)}<small>${num(r.pairwise_shared[0])} of ${num(r.pairwise_shared[1])} pairs</small></div>
-      <dl class="facts"><dt>Top-12 hits</dt><dt>Top-12 points</dt><dd>${r.top12_hits} of 12</dd><dd>${r.top12_points.toFixed(1)}</dd>
+  $('#week-title').textContent = win.length ? `Week ${week}: ${win.map(id => C(id).name).join(' and ')} called the surprises best` : `Week ${week}: no surprises to call`;
+  $('#week-lede').textContent = `${plural(sp.length, N()[2], N()[1])} finished more than ${P.surprise_spots} spots from their consensus rank: ${plural(nb, 'breakout', 'breakouts')} and ${plural(nu, 'bust', 'busts')}. ${wk.players_who_played} ${N()[1]} played; ${label()} scoring.`;
+  const sa = id => s[id].surprise_accuracy ?? -1;
+  const place = id => { const above = order.filter(o => sa(o) > sa(id)).length, tied = order.filter(o => o !== id && sa(o) === sa(id)).length;
+    return `${tied ? 'Tied ' : ''}${ordn(above + 1)} this week`; };
+  $('#cards').innerHTML = order.map(id => { const r = s[id], src = wk.sources[id];
+    const rw = a => `${a[0]} right, ${a[1]} wrong`;
+    return `<article class="card"><div class="hd">${chip(id)}${esc(C(id).name)}<small>${place(id)}</small></div>
+      <div class="big">${rate(r.surprise_accuracy)}<small>${r.surprise_calls[0]} of ${r.surprise_calls[1]} surprises</small></div>
+      <dl class="facts"><dt>Breakouts</dt><dt>Busts</dt><dd>${rw(r.breakout_calls)}</dd><dd>${rw(r.bust_calls)}</dd>
+      <dt>Pair accuracy</dt><dt>Top-12 hits</dt><dd>${pct(r.pairwise_accuracy_shared)}</dd><dd>${r.top12_hits} of 12</dd>
       <dt>Players ranked</dt><dt>Sat out</dt><dd>${r.ranked}</dd><dd>${r.did_not_play.length ? esc(r.did_not_play.join(', ')) : 'None'}</dd></dl>
-      ${m ? `<p class="miss"><b>Biggest miss:</b> ${esc(m.player)}, ranked ${ordn(m.ranked_in_pool)} of the pool, finished ${ordn(Math.round(m.finished_in_pool))} (${m.points} pts).</p>` : ''}
+      ${callLine(r.best_call, 'Best call')}${callLine(r.worst_call, 'Worst call')}
       <details><summary>How this board was read</summary>${esc(src.captured_from)}</details>
       <a class="vid" href="${esc(src.video_url)}">${esc(src.title)}</a></article>`; }).join('');
-  const ids = D.creators.map(c => c.id);
+
+  const team = Object.fromEntries(wk.players.map(p => [p.n, p.t])), depth = wk.surprise_depth;
+  $('#sp-title').textContent = `Week ${week} surprises`;
+  $('#sp-lede').textContent = sp.length
+    ? `Each ranker's rank for the player: ✓ means they were on the right side of the consensus, ✗ the wrong side. Boards were cut at ${depth}, the length of the shortest one, so a player ranked past ${depth} or left off (–) counts as ${depth + 1}.`
+    : 'No player finished far enough from the consensus this week.';
+  const cell = (x, id) => { const r = x.ranks[id], ok = x.right.includes(id), no = x.wrong.includes(id);
+    return `<td class="${ok ? 'ok' : no ? 'no' : 'push'}" data-l="${esc(C(id).name)}"><span>${r ?? '–'}<small>${ok ? '✓' : no ? '✗' : 'push'}</small></span></td>`; };
+  $('#surprises').innerHTML = sp.length ? `<thead><tr><th class="name">Player</th><th>Surprise</th><th>Consensus</th><th>Finish</th><th>Pts</th>${ids.map(id => `<th title="${esc(C(id).name)}">${chip(id)} ${esc(C(id).abbr)}</th>`).join('')}</tr></thead><tbody>${sp.map(x =>
+    `<tr><td class="name" data-l="Player"><span>${esc(x.player)}<small>${esc(team[x.player] || '')}</small></span></td><td data-l="Surprise">${x.kind === 'breakout' ? 'Breakout' : 'Bust'}</td><td data-l="Consensus">${x.consensus}</td><td data-l="Finish">${fin(x.finish)}</td><td data-l="Pts">${Number(x.points).toFixed(1)}</td>${ids.map(id => cell(x, id)).join('')}</tr>`).join('')}</tbody>` : '';
+
   const tint = (rank, f) => { if (f == null) return ''; const d = f - rank, a = Math.max(0, Math.min(Math.abs(d), 30) - 4) / 26 * 45;
     return a ? `background:color-mix(in srgb,var(${d > 0 ? '--hi' : '--lo'}) ${a.toFixed(0)}%,var(--bg))` : ''; };
   const rows = wk.players.filter(p => !poolOnly || p.s).slice().sort((a, b) => (a.fin == null) - (b.fin == null) || (a.fin && b.fin ? a.fin[i] - b.fin[i] : 0));

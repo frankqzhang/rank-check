@@ -10,8 +10,8 @@
   "Derrick Henry",
   "Kenneth Walker III",
   "Christian McCaffrey",
-  "James Cook III",
   "Jeremiyah Love",
+  "James Cook III",
   "Jaylen Warren",
   "Kyren Williams",
   "Javonte Williams",
@@ -36,51 +36,312 @@
   "De'Von Achane",
   "Jadarian Price"
  ],
- "scores": [
+ "surprise_spots": 12,
+ "surprise_depth": 31,
+ "surprises": [
   {
-   "id": "josh-hayden",
-   "creator": "Yahoo Fantasy Football - Josh & Hayden",
-   "ranked": 42,
-   "did_not_play": [
-    "Jonah Coleman"
+   "player": "De'Von Achane",
+   "consensus": 12.3,
+   "finish": 64.0,
+   "points": 1.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 15,
+    "flock": 11,
+    "ffr": 11
+   },
+   "right": [
+    "josh-hayden"
    ],
-   "shared_pool_size": 30,
-   "pairwise_accuracy_shared": 0.6889,
-   "pairwise_shared": [
-    299,
-    434
-   ],
-   "pairwise_accuracy_full_list": 0.7497,
-   "pairwise_full_list": [
-    611,
-    815
-   ],
-   "spearman_shared": 0.5144,
-   "mean_rank_error_shared": 6.8,
-   "top12_hits": 6,
-   "top24_hits": 16,
-   "top12_points": 200.9,
-   "biggest_misses_shared": [
-    {
-     "player": "Jeremiyah Love",
-     "ranked_in_pool": 24,
-     "finished_in_pool": 6.5,
-     "points": 19.4
-    },
-    {
-     "player": "Omarion Hampton",
-     "ranked_in_pool": 11,
-     "finished_in_pool": 26.0,
-     "points": 5.6
-    },
-    {
-     "player": "De'Von Achane",
-     "ranked_in_pool": 15,
-     "finished_in_pool": 29.0,
-     "points": 1.7
-    }
+   "wrong": [
+    "flock",
+    "ffr"
    ]
   },
+  {
+   "player": "Jadarian Price",
+   "consensus": 24.3,
+   "finish": 71.0,
+   "points": 0.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 26,
+    "flock": 22,
+    "ffr": 25
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Omarion Hampton",
+   "consensus": 12.3,
+   "finish": 38.0,
+   "points": 5.6,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 11,
+    "flock": 14,
+    "ffr": 12
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Blake Corum",
+   "consensus": 31.0,
+   "finish": 54.0,
+   "points": 2.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 31,
+    "flock": 30,
+    "ffr": null
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jonathan Taylor",
+   "consensus": 6.3,
+   "finish": 28.0,
+   "points": 8.2,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 8,
+    "flock": 6,
+    "ffr": 5
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Chase Brown",
+   "consensus": 8.7,
+   "finish": 30.0,
+   "points": 7.9,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 9,
+    "flock": 9,
+    "ffr": 8
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Breece Hall",
+   "consensus": 12.3,
+   "finish": 33.5,
+   "points": 7.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 10,
+    "flock": 13,
+    "ffr": 14
+   },
+   "right": [
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "consensus": 31.7,
+   "finish": 52.0,
+   "points": 2.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 40,
+    "flock": 31,
+    "ffr": null
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "TreVeyon Henderson",
+   "consensus": 25.3,
+   "finish": 45.0,
+   "points": 3.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 29,
+    "flock": 27,
+    "ffr": 20
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Jaylen Warren",
+   "consensus": 26.3,
+   "finish": 8.0,
+   "points": 19.1,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 21,
+    "flock": 29,
+    "ffr": 29
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "ffr"
+   ]
+  },
+  {
+   "player": "David Montgomery",
+   "consensus": 20.0,
+   "finish": 36.5,
+   "points": 5.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 20,
+    "flock": 18,
+    "ffr": 22
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Bucky Irving",
+   "consensus": 18.7,
+   "finish": 35.0,
+   "points": 6.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 18,
+    "flock": 15,
+    "ffr": 23
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "Jeremiyah Love",
+   "consensus": 21.0,
+   "finish": 6.5,
+   "points": 19.4,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 24,
+    "flock": 21,
+    "ffr": 18
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Tony Pollard",
+   "consensus": 28.3,
+   "finish": 16.0,
+   "points": 11.6,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 27,
+    "flock": 35,
+    "ffr": 26
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Saquon Barkley",
+   "consensus": 13.7,
+   "finish": 26.0,
+   "points": 8.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 12,
+    "flock": 10,
+    "ffr": 19
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "Ashton Jeanty",
+   "consensus": 7.7,
+   "finish": 20.0,
+   "points": 10.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 6,
+    "flock": 8,
+    "ffr": 9
+   },
+   "right": [
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  }
+ ],
+ "scores": [
   {
    "id": "ffr",
    "creator": "Fantasy Football Roundup",
@@ -123,7 +384,123 @@
      "finished_in_pool": 20.0,
      "points": 8.2
     }
-   ]
+   ],
+   "surprise_accuracy": 0.625,
+   "surprise_calls": [
+    10,
+    16
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    1
+   ],
+   "bust_calls": [
+    8,
+    5
+   ],
+   "best_call": {
+    "player": "Saquon Barkley",
+    "rank": 19,
+    "consensus": 13.7,
+    "finish": 26.0,
+    "points": 8.5,
+    "kind": "bust",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 12.3
+   },
+   "worst_call": {
+    "player": "TreVeyon Henderson",
+    "rank": 20,
+    "consensus": 25.3,
+    "finish": 45.0,
+    "points": 3.4,
+    "kind": "bust",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 19.7
+   }
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 42,
+   "did_not_play": [
+    "Jonah Coleman"
+   ],
+   "shared_pool_size": 30,
+   "pairwise_accuracy_shared": 0.6889,
+   "pairwise_shared": [
+    299,
+    434
+   ],
+   "pairwise_accuracy_full_list": 0.7497,
+   "pairwise_full_list": [
+    611,
+    815
+   ],
+   "spearman_shared": 0.5144,
+   "mean_rank_error_shared": 6.8,
+   "top12_hits": 6,
+   "top24_hits": 16,
+   "top12_points": 200.9,
+   "biggest_misses_shared": [
+    {
+     "player": "Jeremiyah Love",
+     "ranked_in_pool": 24,
+     "finished_in_pool": 6.5,
+     "points": 19.4
+    },
+    {
+     "player": "Omarion Hampton",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 26.0,
+     "points": 5.6
+    },
+    {
+     "player": "De'Von Achane",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 29.0,
+     "points": 1.7
+    }
+   ],
+   "surprise_accuracy": 0.5714,
+   "surprise_calls": [
+    8,
+    14
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    2,
+    1
+   ],
+   "bust_calls": [
+    6,
+    5
+   ],
+   "best_call": {
+    "player": "Jaylen Warren",
+    "rank": 21,
+    "consensus": 26.3,
+    "finish": 8.0,
+    "points": 19.1,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 18.3
+   },
+   "worst_call": {
+    "player": "Jeremiyah Love",
+    "rank": 24,
+    "consensus": 21.0,
+    "finish": 6.5,
+    "points": 19.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 14.5
+   }
   },
   {
    "id": "flock",
@@ -165,7 +542,43 @@
      "finished_in_pool": 14.0,
      "points": 11.6
     }
-   ]
+   ],
+   "surprise_accuracy": 0.3333,
+   "surprise_calls": [
+    5,
+    15
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    2
+   ],
+   "bust_calls": [
+    5,
+    8
+   ],
+   "best_call": {
+    "player": "Omarion Hampton",
+    "rank": 14,
+    "consensus": 12.3,
+    "finish": 38.0,
+    "points": 5.6,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.7,
+    "gap": 25.7
+   },
+   "worst_call": {
+    "player": "Bucky Irving",
+    "rank": 15,
+    "consensus": 18.7,
+    "finish": 35.0,
+    "points": 6.8,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 16.3
+   }
   }
  ],
  "players": [
@@ -220,16 +633,6 @@
    "ffr": 7
   },
   {
-   "player": "James Cook III",
-   "team": "BUF",
-   "points": 19.4,
-   "finish": 6.5,
-   "played": true,
-   "josh-hayden": 7,
-   "flock": 7,
-   "ffr": 6
-  },
-  {
    "player": "Jeremiyah Love",
    "team": "ARI",
    "points": 19.4,
@@ -238,6 +641,16 @@
    "josh-hayden": 24,
    "flock": 21,
    "ffr": 18
+  },
+  {
+   "player": "James Cook III",
+   "team": "BUF",
+   "points": 19.4,
+   "finish": 6.5,
+   "played": true,
+   "josh-hayden": 7,
+   "flock": 7,
+   "ffr": 6
   },
   {
    "player": "Jaylen Warren",
@@ -550,14 +963,14 @@
    "ffr": null
   },
   {
-   "player": "De'Von Achane",
-   "team": "MIA",
+   "player": "Kaelon Black",
+   "team": "SF",
    "points": 1.7,
    "finish": 64.0,
    "played": true,
-   "josh-hayden": 15,
-   "flock": 11,
-   "ffr": 11
+   "josh-hayden": 38,
+   "flock": null,
+   "ffr": null
   },
   {
    "player": "Emmett Johnson",
@@ -570,14 +983,14 @@
    "ffr": null
   },
   {
-   "player": "Kaelon Black",
-   "team": "SF",
+   "player": "De'Von Achane",
+   "team": "MIA",
    "points": 1.7,
    "finish": 64.0,
    "played": true,
-   "josh-hayden": 38,
-   "flock": null,
-   "ffr": null
+   "josh-hayden": 15,
+   "flock": 11,
+   "ffr": 11
   },
   {
    "player": "Jadarian Price",

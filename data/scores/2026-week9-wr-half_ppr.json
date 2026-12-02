@@ -31,6 +31,349 @@
   "Jameson Williams",
   "Jaylen Waddle"
  ],
+ "surprise_spots": 12,
+ "surprise_depth": 32,
+ "surprises": [
+  {
+   "player": "Adonai Mitchell",
+   "consensus": 29.7,
+   "finish": 127.5,
+   "points": 0,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 29,
+    "josh-hayden": 27
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Jaylen Waddle",
+   "consensus": 26.0,
+   "finish": 78.5,
+   "points": 2.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 28,
+    "flock": 26,
+    "josh-hayden": 24
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Malik Washington",
+   "consensus": 31.0,
+   "finish": 71.0,
+   "points": 3.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 27,
+    "josh-hayden": 36
+   },
+   "right": [
+    "ffr",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jameson Williams",
+   "consensus": 20.3,
+   "finish": 59.0,
+   "points": 4.5,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 24,
+    "flock": 19,
+    "josh-hayden": 18
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Zay Flowers",
+   "consensus": 26.7,
+   "finish": 63.0,
+   "points": 3.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 25,
+    "flock": 22,
+    "josh-hayden": null
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Jalen Coker",
+   "consensus": 20.7,
+   "finish": 57.0,
+   "points": 4.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 18,
+    "flock": 21,
+    "josh-hayden": 23
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Malik Nabers",
+   "consensus": 9.0,
+   "finish": 44.0,
+   "points": 6.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 10,
+    "flock": 9,
+    "josh-hayden": 8
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "consensus": 1.3,
+   "finish": 34.5,
+   "points": 8.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "flock": 2,
+    "josh-hayden": 1
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "DJ Moore",
+   "consensus": 20.7,
+   "finish": 52.0,
+   "points": 5.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 20,
+    "flock": 23,
+    "josh-hayden": 19
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Justin Jefferson",
+   "consensus": 12.0,
+   "finish": 42.5,
+   "points": 7.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 16,
+    "flock": 10,
+    "josh-hayden": 10
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Keenan Allen",
+   "consensus": 31.3,
+   "finish": 57.0,
+   "points": 4.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 28,
+    "josh-hayden": 33
+   },
+   "right": [
+    "ffr",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Drake London",
+   "consensus": 5.7,
+   "finish": 31.0,
+   "points": 9.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 5,
+    "flock": 6,
+    "josh-hayden": 6
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Rashee Rice",
+   "consensus": 16.0,
+   "finish": 41.0,
+   "points": 7.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 19,
+    "flock": 15,
+    "josh-hayden": 14
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Emeka Egbuka",
+   "consensus": 26.3,
+   "finish": 50.0,
+   "points": 5.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 32,
+    "flock": 25,
+    "josh-hayden": 22
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Stefon Diggs",
+   "consensus": 22.3,
+   "finish": 45.0,
+   "points": 6.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 23,
+    "flock": 24,
+    "josh-hayden": 20
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "KC Concepcion Jr.",
+   "consensus": 31.3,
+   "finish": 10.0,
+   "points": 16.8,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 30,
+    "flock": 31,
+    "josh-hayden": 39
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Rome Odunze",
+   "consensus": 32.3,
+   "finish": 13.0,
+   "points": 14.0,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 33,
+    "josh-hayden": 31
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "consensus": 6.0,
+   "finish": 24.0,
+   "points": 12.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 5,
+    "josh-hayden": 7
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  }
+ ],
  "scores": [
   {
    "id": "ffr",
@@ -77,7 +420,124 @@
      "finished_in_pool": 12.0,
      "points": 12.8
     }
-   ]
+   ],
+   "surprise_accuracy": 0.6471,
+   "surprise_calls": [
+    11,
+    17
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    1
+   ],
+   "bust_calls": [
+    10,
+    5
+   ],
+   "best_call": {
+    "player": "Emeka Egbuka",
+    "rank": 32,
+    "consensus": 26.3,
+    "finish": 50.0,
+    "points": 5.4,
+    "kind": "bust",
+    "hit": true,
+    "lean": 5.7,
+    "gap": 23.7
+   },
+   "worst_call": {
+    "player": "Jalen Coker",
+    "rank": 18,
+    "consensus": 20.7,
+    "finish": 57.0,
+    "points": 4.6,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.7,
+    "gap": 36.3
+   }
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 40,
+   "did_not_play": [
+    "George Pickens",
+    "Ladd McConkey"
+   ],
+   "shared_pool_size": 25,
+   "pairwise_accuracy_shared": 0.6533,
+   "pairwise_shared": [
+    196,
+    300
+   ],
+   "pairwise_accuracy_full_list": 0.6795,
+   "pairwise_full_list": [
+    477,
+    702
+   ],
+   "spearman_shared": 0.4423,
+   "mean_rank_error_shared": 6.08,
+   "top12_hits": 5,
+   "top24_hits": 11,
+   "top12_points": 198.7,
+   "biggest_misses_shared": [
+    {
+     "player": "KC Concepcion Jr.",
+     "ranked_in_pool": 25,
+     "finished_in_pool": 8.0,
+     "points": 16.8
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 16.0,
+     "points": 8.6
+    },
+    {
+     "player": "Denzel Boston",
+     "ranked_in_pool": 24,
+     "finished_in_pool": 12.0,
+     "points": 12.8
+    }
+   ],
+   "surprise_accuracy": 0.3889,
+   "surprise_calls": [
+    7,
+    18
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    1,
+    1
+   ],
+   "bust_calls": [
+    6,
+    10
+   ],
+   "best_call": {
+    "player": "Zay Flowers",
+    "rank": null,
+    "consensus": 26.7,
+    "finish": 63.0,
+    "points": 3.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 6.3,
+    "gap": 36.3
+   },
+   "worst_call": {
+    "player": "Emeka Egbuka",
+    "rank": 22,
+    "consensus": 26.3,
+    "finish": 50.0,
+    "points": 5.4,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.3,
+    "gap": 23.7
+   }
   },
   {
    "id": "flock",
@@ -123,52 +583,43 @@
      "finished_in_pool": 12.0,
      "points": 12.8
     }
-   ]
-  },
-  {
-   "id": "josh-hayden",
-   "creator": "Yahoo Fantasy Football - Josh & Hayden",
-   "ranked": 40,
-   "did_not_play": [
-    "George Pickens",
-    "Ladd McConkey"
    ],
-   "shared_pool_size": 25,
-   "pairwise_accuracy_shared": 0.6533,
-   "pairwise_shared": [
-    196,
-    300
+   "surprise_accuracy": 0.375,
+   "surprise_calls": [
+    6,
+    16
    ],
-   "pairwise_accuracy_full_list": 0.6795,
-   "pairwise_full_list": [
-    477,
-    702
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    1,
+    1
    ],
-   "spearman_shared": 0.4423,
-   "mean_rank_error_shared": 6.08,
-   "top12_hits": 5,
-   "top24_hits": 11,
-   "top12_points": 198.7,
-   "biggest_misses_shared": [
-    {
-     "player": "KC Concepcion Jr.",
-     "ranked_in_pool": 25,
-     "finished_in_pool": 8.0,
-     "points": 16.8
-    },
-    {
-     "player": "Jaxon Smith-Njigba",
-     "ranked_in_pool": 1,
-     "finished_in_pool": 16.0,
-     "points": 8.6
-    },
-    {
-     "player": "Denzel Boston",
-     "ranked_in_pool": 24,
-     "finished_in_pool": 12.0,
-     "points": 12.8
-    }
-   ]
+   "bust_calls": [
+    5,
+    9
+   ],
+   "best_call": {
+    "player": "DJ Moore",
+    "rank": 23,
+    "consensus": 20.7,
+    "finish": 52.0,
+    "points": 5.1,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.3,
+    "gap": 31.3
+   },
+   "worst_call": {
+    "player": "Zay Flowers",
+    "rank": 22,
+    "consensus": 26.7,
+    "finish": 63.0,
+    "points": 3.8,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.7,
+    "gap": 36.3
+   }
   }
  ],
  "players": [
@@ -413,16 +864,6 @@
    "josh-hayden": null
   },
   {
-   "player": "Xavier Worthy",
-   "team": "KC",
-   "points": 7.8,
-   "finish": 38.5,
-   "played": true,
-   "ffr": null,
-   "flock": 45,
-   "josh-hayden": null
-  },
-  {
    "player": "Khalil Shakir",
    "team": "BUF",
    "points": 7.8,
@@ -430,6 +871,16 @@
    "played": true,
    "ffr": null,
    "flock": 38,
+   "josh-hayden": null
+  },
+  {
+   "player": "Xavier Worthy",
+   "team": "KC",
+   "points": 7.8,
+   "finish": 38.5,
+   "played": true,
+   "ffr": null,
+   "flock": 45,
    "josh-hayden": null
   },
   {
@@ -513,16 +964,6 @@
    "josh-hayden": 18
   },
   {
-   "player": "Keenan Allen",
-   "team": "IND",
-   "points": 4.6,
-   "finish": 57.0,
-   "played": true,
-   "ffr": null,
-   "flock": 26,
-   "josh-hayden": 31
-  },
-  {
    "player": "Jalen Coker",
    "team": "CAR",
    "points": 4.6,
@@ -531,6 +972,16 @@
    "ffr": 17,
    "flock": 19,
    "josh-hayden": 22
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "IND",
+   "points": 4.6,
+   "finish": 57.0,
+   "played": true,
+   "ffr": null,
+   "flock": 26,
+   "josh-hayden": 31
   },
   {
    "player": "Jameson Williams",
@@ -563,16 +1014,6 @@
    "josh-hayden": 32
   },
   {
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "points": 3.8,
-   "finish": 63.0,
-   "played": true,
-   "ffr": null,
-   "flock": 48,
-   "josh-hayden": null
-  },
-  {
    "player": "Jordan Addison",
    "team": "MIN",
    "points": 3.8,
@@ -590,6 +1031,16 @@
    "played": true,
    "ffr": 22,
    "flock": 20,
+   "josh-hayden": null
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "points": 3.8,
+   "finish": 63.0,
+   "played": true,
+   "ffr": null,
+   "flock": 48,
    "josh-hayden": null
   },
   {
@@ -613,16 +1064,6 @@
    "josh-hayden": 34
   },
   {
-   "player": "Jordyn Tyson",
-   "team": "NO",
-   "points": 3.0,
-   "finish": 73.5,
-   "played": true,
-   "ffr": null,
-   "flock": 39,
-   "josh-hayden": 35
-  },
-  {
    "player": "Marvin Harrison Jr.",
    "team": "HOU",
    "points": 3.0,
@@ -631,6 +1072,16 @@
    "ffr": null,
    "flock": 44,
    "josh-hayden": null
+  },
+  {
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "points": 3.0,
+   "finish": 73.5,
+   "played": true,
+   "ffr": null,
+   "flock": 39,
+   "josh-hayden": 35
   },
   {
    "player": "Devaughn Vele",
@@ -673,16 +1124,6 @@
    "josh-hayden": null
   },
   {
-   "player": "Mike Evans",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 29,
-   "flock": null,
-   "josh-hayden": null
-  },
-  {
    "player": "George Pickens",
    "team": null,
    "points": null,
@@ -691,6 +1132,16 @@
    "ffr": 31,
    "flock": 49,
    "josh-hayden": 39
+  },
+  {
+   "player": "Mike Evans",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 29,
+   "flock": null,
+   "josh-hayden": null
   },
   {
    "player": "Ladd McConkey",

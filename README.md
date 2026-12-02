@@ -2,6 +2,12 @@
 
 Grades public fantasy football rankings against what actually happened. Season 2026, wide receivers and running backs, three YouTube channels so far.
 
+## Scoring
+
+The headline score is **surprise calls**. A player's consensus rank is his average rank across the boards. A player who finishes more than 12 spots better than that (a breakout) or worse (a bust) is a surprise. On each surprise, a ranker who had him on the right side of the consensus (higher before a breakout, lower before a bust) gets a hit, the wrong side a miss, exactly on it a push. Score = hits / (hits + misses). Each week every board is cut at the length of the shortest one; a player ranked past that or not at all counts as one spot past it. The threshold is `SURPRISE_SPOTS` in `scripts/score.py`.
+
+Pair accuracy (the old headline), top-12 hits and the rest are still computed and shown as secondary columns. Full definitions are in the `scripts/score.py` docstring and the site's "How it's scored" section.
+
 ## Weekly update
 
 Do this once per position (`WR`, `RB`; file names use the lower-case form, e.g. `-rb`).

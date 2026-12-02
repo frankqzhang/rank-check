@@ -32,6 +32,387 @@
   "Nico Collins",
   "Jalen Coker"
  ],
+ "surprise_spots": 12,
+ "surprise_depth": 32,
+ "surprises": [
+  {
+   "player": "Jalen Coker",
+   "consensus": 15.0,
+   "finish": 81.0,
+   "points": 1.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 11,
+    "flock": 18,
+    "josh-hayden": 16
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Nico Collins",
+   "consensus": 10.3,
+   "finish": 73.5,
+   "points": 2.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 8,
+    "flock": 11,
+    "josh-hayden": 12
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Garrett Wilson",
+   "consensus": 17.0,
+   "finish": 56.0,
+   "points": 4.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 15,
+    "flock": 17,
+    "josh-hayden": 19
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Xavier Worthy",
+   "consensus": 30.7,
+   "finish": 60.0,
+   "points": 4.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 32,
+    "josh-hayden": 27
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Justin Jefferson",
+   "consensus": 8.0,
+   "finish": 32.0,
+   "points": 8.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "flock": 6,
+    "josh-hayden": 9
+   },
+   "right": [
+    "ffr",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Omar Cooper Jr.",
+   "consensus": 32.0,
+   "finish": 9.0,
+   "points": 22.5,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 36,
+    "josh-hayden": 30
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Germie Bernard",
+   "consensus": 25.7,
+   "finish": 46.5,
+   "points": 5.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 28,
+    "flock": 24,
+    "josh-hayden": 25
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "consensus": 14.0,
+   "finish": 34.0,
+   "points": 8.0,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 12,
+    "flock": 15,
+    "josh-hayden": 15
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Jameson Williams",
+   "consensus": 24.0,
+   "finish": 4.0,
+   "points": 26.1,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 24,
+    "flock": 25,
+    "josh-hayden": 23
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Tre Tucker",
+   "consensus": 29.7,
+   "finish": 11.0,
+   "points": 21.3,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 25,
+    "flock": 39,
+    "josh-hayden": 31
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Luther Burden III",
+   "consensus": 25.3,
+   "finish": 7.0,
+   "points": 23.7,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 22,
+    "flock": 21,
+    "josh-hayden": null
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Denzel Boston",
+   "consensus": 29.7,
+   "finish": 46.5,
+   "points": 5.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 31,
+    "flock": 30,
+    "josh-hayden": 28
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Christian Watson",
+   "consensus": 8.3,
+   "finish": 25.0,
+   "points": 10.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 7,
+    "flock": 12,
+    "josh-hayden": 6
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Matthew Golden",
+   "consensus": 12.3,
+   "finish": 27.5,
+   "points": 9.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 17,
+    "flock": 13,
+    "josh-hayden": 7
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "DK Metcalf",
+   "consensus": 23.0,
+   "finish": 38.0,
+   "points": 7.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 27,
+    "flock": 22,
+    "josh-hayden": 20
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Devaughn Vele",
+   "consensus": 31.7,
+   "finish": 17.0,
+   "points": 16.4,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 38,
+    "josh-hayden": 29
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Tee Higgins",
+   "consensus": 17.0,
+   "finish": 3.0,
+   "points": 26.8,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 14,
+    "flock": 20,
+    "josh-hayden": 17
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Chris Olave",
+   "consensus": 8.7,
+   "finish": 22.0,
+   "points": 11.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 9,
+    "josh-hayden": 11
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "consensus": 3.3,
+   "finish": 16.0,
+   "points": 17.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "flock": 5,
+    "josh-hayden": 4
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "A.J. Brown",
+   "consensus": 23.3,
+   "finish": 35.5,
+   "points": 7.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 21,
+    "flock": 16,
+    "josh-hayden": null
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  }
+ ],
  "scores": [
   {
    "id": "josh-hayden",
@@ -76,52 +457,43 @@
      "finished_in_pool": 3.0,
      "points": 26.8
     }
-   ]
-  },
-  {
-   "id": "ffr",
-   "creator": "Fantasy Football Roundup",
-   "ranked": 32,
-   "did_not_play": [
-    "DeVonta Smith",
-    "Emeka Egbuka"
    ],
-   "shared_pool_size": 26,
-   "pairwise_accuracy_shared": 0.6378,
-   "pairwise_shared": [
-    206,
-    323
+   "surprise_accuracy": 0.5789,
+   "surprise_calls": [
+    11,
+    19
    ],
-   "pairwise_accuracy_full_list": 0.6319,
-   "pairwise_full_list": [
-    273,
-    432
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    3,
+    2
    ],
-   "spearman_shared": 0.3735,
-   "mean_rank_error_shared": 6.85,
-   "top12_hits": 5,
-   "top24_hits": 14,
-   "top12_points": 189.8,
-   "biggest_misses_shared": [
-    {
-     "player": "Jameson Williams",
-     "ranked_in_pool": 21,
-     "finished_in_pool": 4.0,
-     "points": 26.1
-    },
-    {
-     "player": "Nico Collins",
-     "ranked_in_pool": 8,
-     "finished_in_pool": 25.0,
-     "points": 2.6
-    },
-    {
-     "player": "Jalen Coker",
-     "ranked_in_pool": 11,
-     "finished_in_pool": 26.0,
-     "points": 1.9
-    }
-   ]
+   "bust_calls": [
+    8,
+    6
+   ],
+   "best_call": {
+    "player": "A.J. Brown",
+    "rank": null,
+    "consensus": 23.3,
+    "finish": 35.5,
+    "points": 7.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 9.7,
+    "gap": 12.2
+   },
+   "worst_call": {
+    "player": "Luther Burden III",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 7.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.7,
+    "gap": 18.3
+   }
   },
   {
    "id": "flock",
@@ -167,7 +539,124 @@
      "finished_in_pool": 3.0,
      "points": 26.8
     }
-   ]
+   ],
+   "surprise_accuracy": 0.5263,
+   "surprise_calls": [
+    10,
+    19
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    5
+   ],
+   "bust_calls": [
+    9,
+    4
+   ],
+   "best_call": {
+    "player": "Luther Burden III",
+    "rank": 21,
+    "consensus": 25.3,
+    "finish": 7.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.3,
+    "gap": 18.3
+   },
+   "worst_call": {
+    "player": "A.J. Brown",
+    "rank": 16,
+    "consensus": 23.3,
+    "finish": 35.5,
+    "points": 7.8,
+    "kind": "bust",
+    "hit": false,
+    "lean": 7.3,
+    "gap": 12.2
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 32,
+   "did_not_play": [
+    "DeVonta Smith",
+    "Emeka Egbuka"
+   ],
+   "shared_pool_size": 26,
+   "pairwise_accuracy_shared": 0.6378,
+   "pairwise_shared": [
+    206,
+    323
+   ],
+   "pairwise_accuracy_full_list": 0.6319,
+   "pairwise_full_list": [
+    273,
+    432
+   ],
+   "spearman_shared": 0.3735,
+   "mean_rank_error_shared": 6.85,
+   "top12_hits": 5,
+   "top24_hits": 14,
+   "top12_points": 189.8,
+   "biggest_misses_shared": [
+    {
+     "player": "Jameson Williams",
+     "ranked_in_pool": 21,
+     "finished_in_pool": 4.0,
+     "points": 26.1
+    },
+    {
+     "player": "Nico Collins",
+     "ranked_in_pool": 8,
+     "finished_in_pool": 25.0,
+     "points": 2.6
+    },
+    {
+     "player": "Jalen Coker",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 26.0,
+     "points": 1.9
+    }
+   ],
+   "surprise_accuracy": 0.4737,
+   "surprise_calls": [
+    9,
+    19
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    3,
+    2
+   ],
+   "bust_calls": [
+    6,
+    8
+   ],
+   "best_call": {
+    "player": "Tre Tucker",
+    "rank": 25,
+    "consensus": 29.7,
+    "finish": 11.0,
+    "points": 21.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 18.7
+   },
+   "worst_call": {
+    "player": "Jalen Coker",
+    "rank": 11,
+    "consensus": 15.0,
+    "finish": 81.0,
+    "points": 1.9,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 66.0
+   }
   }
  ],
  "players": [
@@ -622,6 +1111,16 @@
    "josh-hayden": 15
   },
   {
+   "player": "Christian Kirk",
+   "team": "SF",
+   "points": 0,
+   "finish": 117.0,
+   "played": true,
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": 37
+  },
+  {
    "player": "Kalif Raymond",
    "team": "CHI",
    "points": 0,
@@ -632,14 +1131,14 @@
    "josh-hayden": null
   },
   {
-   "player": "Christian Kirk",
-   "team": "SF",
-   "points": 0,
-   "finish": 117.0,
-   "played": true,
-   "ffr": null,
-   "flock": null,
-   "josh-hayden": 37
+   "player": "Emeka Egbuka",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 32,
+   "flock": 48,
+   "josh-hayden": 40
   },
   {
    "player": "DeVonta Smith",
@@ -660,16 +1159,6 @@
    "ffr": null,
    "flock": 49,
    "josh-hayden": null
-  },
-  {
-   "player": "Emeka Egbuka",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 32,
-   "flock": 48,
-   "josh-hayden": 40
   }
  ]
 }

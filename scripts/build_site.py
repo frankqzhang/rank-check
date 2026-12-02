@@ -18,7 +18,8 @@ SHORT = {"josh-hayden": "Josh & Hayden"}
 ABBR = {"josh-hayden": "J&H", "flock": "Flock", "ffr": "FFR"}
 WEEK_FIELDS = ["pairwise_accuracy_shared", "pairwise_shared", "spearman_shared", "mean_rank_error_shared",
                "top12_hits", "top24_hits", "top12_points", "ranked", "did_not_play", "shared_pool_size",
-               "biggest_misses_shared"]
+               "biggest_misses_shared", "surprise_accuracy", "surprise_calls", "surprise_pushes", "breakout_calls",
+               "bust_calls", "best_call", "worst_call"]
 POSITIONS = ["WR", "RB"]
 
 
@@ -93,10 +94,12 @@ def build(season, pos):
             })
         rows.sort(key=lambda x: (x["fin"] is None, x["fin"][0] if x["fin"] else 0, x["n"]))
 
-        scores = {}
+        scores, surprises = {}, {}
         for f in FORMATS:
             wk = load(ROOT / "data" / "scores" / f"{stem}-{f}.json")
             scores[f] = {s["id"]: {k: s[k] for k in WEEK_FIELDS} for s in wk["scores"]}
+            surprises[f] = wk["surprises"]
+            depth = wk["surprise_depth"]
 
         weeks.append({
             "week": w,
@@ -104,11 +107,14 @@ def build(season, pos):
             "sources": {s["id"]: {"video_url": s["video_url"], "title": s["title"], "published": s["published"],
                                   "captured_from": s["captured_from"]} for s in rankings["sources"]},
             "scores": scores,
+            "surprise_depth": depth,
+            "surprises": surprises,
             "players": rows,
         })
 
     print(f"  {pos}: weeks {weeks_scored}")
-    return {"line_cols": [h for h, _ in line], "season_scores": {f: seasons[f]["leaderboard"] for f in FORMATS},
+    return {"line_cols": [h for h, _ in line], "surprise_spots": seasons["ppr"]["surprise_spots"],
+            "surprises": {f: seasons[f]["surprises"] for f in FORMATS}, "season_scores": {f: seasons[f]["leaderboard"] for f in FORMATS},
             "weeks": weeks}
 
 

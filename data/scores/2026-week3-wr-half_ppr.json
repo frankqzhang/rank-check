@@ -31,6 +31,497 @@
   "Jalen Coker",
   "Tetairoa McMillan"
  ],
+ "surprise_spots": 12,
+ "surprise_depth": 32,
+ "surprises": [
+  {
+   "player": "Khalil Shakir",
+   "consensus": 31.3,
+   "finish": 110.0,
+   "points": 1.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": null,
+    "josh-hayden": 28
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "consensus": 18.3,
+   "finish": 88.0,
+   "points": 2.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 21,
+    "flock": 20,
+    "josh-hayden": 14
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Justin Jefferson",
+   "consensus": 7.0,
+   "finish": 73.0,
+   "points": 4.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 8,
+    "flock": 6,
+    "josh-hayden": 7
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jalen Coker",
+   "consensus": 26.0,
+   "finish": 86.5,
+   "points": 2.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 32,
+    "flock": 25,
+    "josh-hayden": 21
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Jaylen Waddle",
+   "consensus": 16.3,
+   "finish": 63.5,
+   "points": 5.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 18,
+    "flock": 19,
+    "josh-hayden": 12
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Malik Nabers",
+   "consensus": 20.7,
+   "finish": 66.0,
+   "points": 5.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 25,
+    "flock": 21,
+    "josh-hayden": 16
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Rashod Bateman",
+   "consensus": 30.3,
+   "finish": 67.0,
+   "points": 4.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 42,
+    "josh-hayden": 25
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Stefon Diggs",
+   "consensus": 31.7,
+   "finish": 65.0,
+   "points": 5.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 31,
+    "flock": 32,
+    "josh-hayden": 32
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Devaughn Vele",
+   "consensus": 30.7,
+   "finish": 63.5,
+   "points": 5.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 33,
+    "josh-hayden": 26
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "consensus": 2.3,
+   "finish": 35.0,
+   "points": 9.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 3,
+    "flock": 2,
+    "josh-hayden": 2
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Rome Odunze",
+   "consensus": 30.7,
+   "finish": 60.0,
+   "points": 5.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 26,
+    "flock": 40,
+    "josh-hayden": null
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Jameson Williams",
+   "consensus": 24.7,
+   "finish": 53.0,
+   "points": 6.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 29,
+    "flock": 27,
+    "josh-hayden": 18
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "DeVonta Smith",
+   "consensus": 10.3,
+   "finish": 38.0,
+   "points": 9.5,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "flock": 11,
+    "josh-hayden": 11
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Michael Wilson",
+   "consensus": 30.3,
+   "finish": 4.0,
+   "points": 20.4,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 28,
+    "flock": 41,
+    "josh-hayden": 30
+   },
+   "right": [
+    "ffr",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Tre Tucker",
+   "consensus": 32.0,
+   "finish": 56.5,
+   "points": 6.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 30,
+    "flock": 39,
+    "josh-hayden": 35
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Ladd McConkey",
+   "consensus": 20.7,
+   "finish": 43.5,
+   "points": 8.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 22,
+    "flock": 23,
+    "josh-hayden": 17
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Matthew Golden",
+   "consensus": 28.7,
+   "finish": 7.0,
+   "points": 18.5,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 27,
+    "flock": 26,
+    "josh-hayden": null
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Emeka Egbuka",
+   "consensus": 23.3,
+   "finish": 41.5,
+   "points": 8.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 24,
+    "flock": 22,
+    "josh-hayden": 24
+   },
+   "right": [
+    "ffr",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "DJ Moore",
+   "consensus": 20.0,
+   "finish": 37.0,
+   "points": 9.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 16,
+    "flock": 24,
+    "josh-hayden": 20
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Denzel Boston",
+   "consensus": 32.3,
+   "finish": 49.0,
+   "points": 7.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 38,
+    "josh-hayden": 31
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Drake London",
+   "consensus": 18.7,
+   "finish": 2.0,
+   "points": 23.9,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 11,
+    "flock": 12,
+    "josh-hayden": null
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "George Pickens",
+   "consensus": 10.0,
+   "finish": 26.5,
+   "points": 11.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 10,
+    "flock": 10,
+    "josh-hayden": 10
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Parker Washington",
+   "consensus": 12.7,
+   "finish": 28.0,
+   "points": 11.5,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 13,
+    "flock": 17,
+    "josh-hayden": 8
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Chris Olave",
+   "consensus": 5.0,
+   "finish": 19.5,
+   "points": 15.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "flock": 7,
+    "josh-hayden": 4
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Luther Burden III",
+   "consensus": 29.0,
+   "finish": 15.0,
+   "points": 16.3,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 23,
+    "flock": 31,
+    "josh-hayden": null
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Mike Evans",
+   "consensus": 16.7,
+   "finish": 29.0,
+   "points": 10.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 17,
+    "flock": 18,
+    "josh-hayden": 15
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  }
+ ],
  "scores": [
   {
    "id": "ffr",
@@ -74,7 +565,43 @@
      "finished_in_pool": 13.0,
      "points": 9.9
     }
-   ]
+   ],
+   "surprise_accuracy": 0.76,
+   "surprise_calls": [
+    19,
+    25
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    4,
+    0
+   ],
+   "bust_calls": [
+    15,
+    6
+   ],
+   "best_call": {
+    "player": "Drake London",
+    "rank": 11,
+    "consensus": 18.7,
+    "finish": 2.0,
+    "points": 23.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 7.7,
+    "gap": 16.7
+   },
+   "worst_call": {
+    "player": "Rome Odunze",
+    "rank": 26,
+    "consensus": 30.7,
+    "finish": 60.0,
+    "points": 5.9,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.7,
+    "gap": 29.3
+   }
   },
   {
    "id": "flock",
@@ -119,7 +646,43 @@
      "finished_in_pool": 13.0,
      "points": 9.9
     }
-   ]
+   ],
+   "surprise_accuracy": 0.76,
+   "surprise_calls": [
+    19,
+    25
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    2,
+    2
+   ],
+   "bust_calls": [
+    17,
+    4
+   ],
+   "best_call": {
+    "player": "Drake London",
+    "rank": 12,
+    "consensus": 18.7,
+    "finish": 2.0,
+    "points": 23.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.7,
+    "gap": 16.7
+   },
+   "worst_call": {
+    "player": "Michael Wilson",
+    "rank": 41,
+    "consensus": 30.3,
+    "finish": 4.0,
+    "points": 20.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.7,
+    "gap": 26.3
+   }
   },
   {
    "id": "josh-hayden",
@@ -163,7 +726,43 @@
      "finished_in_pool": 25.0,
      "points": 2.7
     }
-   ]
+   ],
+   "surprise_accuracy": 0.2609,
+   "surprise_calls": [
+    6,
+    23
+   ],
+   "surprise_pushes": 3,
+   "breakout_calls": [
+    1,
+    3
+   ],
+   "bust_calls": [
+    5,
+    14
+   ],
+   "best_call": {
+    "player": "Rome Odunze",
+    "rank": null,
+    "consensus": 30.7,
+    "finish": 60.0,
+    "points": 5.9,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.3,
+    "gap": 29.3
+   },
+   "worst_call": {
+    "player": "Drake London",
+    "rank": null,
+    "consensus": 18.7,
+    "finish": 2.0,
+    "points": 23.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 14.3,
+    "gap": 16.7
+   }
   }
  ],
  "players": [
@@ -268,16 +867,6 @@
    "josh-hayden": 6
   },
   {
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "points": 16.7,
-   "finish": 13.5,
-   "played": true,
-   "ffr": 5,
-   "flock": 4,
-   "josh-hayden": 5
-  },
-  {
    "player": "Terry McLaurin",
    "team": "WAS",
    "points": 16.7,
@@ -286,6 +875,16 @@
    "ffr": null,
    "flock": 41,
    "josh-hayden": null
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "points": 16.7,
+   "finish": 13.5,
+   "played": true,
+   "ffr": 5,
+   "flock": 4,
+   "josh-hayden": 5
   },
   {
    "player": "Luther Burden III",
@@ -318,16 +917,6 @@
    "josh-hayden": 23
   },
   {
-   "player": "Wan'Dale Robinson",
-   "team": "TEN",
-   "points": 15.2,
-   "finish": 19.5,
-   "played": true,
-   "ffr": null,
-   "flock": 48,
-   "josh-hayden": null
-  },
-  {
    "player": "Chris Olave",
    "team": "NO",
    "points": 15.2,
@@ -336,6 +925,16 @@
    "ffr": 4,
    "flock": 6,
    "josh-hayden": 4
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "team": "TEN",
+   "points": 15.2,
+   "finish": 19.5,
+   "played": true,
+   "ffr": null,
+   "flock": 48,
+   "josh-hayden": null
   },
   {
    "player": "Zay Flowers",
@@ -678,16 +1277,6 @@
    "josh-hayden": 27
   },
   {
-   "player": "Adonai Mitchell",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": null,
-   "flock": 50,
-   "josh-hayden": 39
-  },
-  {
    "player": "Puka Nacua",
    "team": null,
    "points": null,
@@ -696,6 +1285,16 @@
    "ffr": 32,
    "flock": 49,
    "josh-hayden": null
+  },
+  {
+   "player": "Adonai Mitchell",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 50,
+   "josh-hayden": 39
   }
  ]
 }
