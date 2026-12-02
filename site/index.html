@@ -102,6 +102,8 @@ td.ok{font-weight:700}
 td.no{color:var(--mute)}
 td.ok small,td.no small,td.push small{font-size:13px;margin-left:4px}
 td.push small{color:var(--mute)}
+td.bold{box-shadow:inset 0 0 0 2px var(--ink);border-radius:4px}
+.tools select{font:inherit;min-height:40px;padding:6px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);max-width:100%}
 tr.pool td:first-child{box-shadow:inset 3px 0 0 var(--ink)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:12px 48px}
 .cols h3{font-size:19px;margin:0 0 6px}
@@ -155,6 +157,14 @@ footer{color:var(--mute);font-size:14px}
       <div class="cards" id="cards"></div>
       <h3 class="sec-h" id="sp-title">Surprises</h3>
       <p class="lede" id="sp-lede"></p>
+      <div class="tools"><label for="bold">Show</label>
+        <select id="bold">
+          <option value="0">All surprises</option>
+          <option value="12">Bold calls: a ranker more than 12 spots from the consensus</option>
+          <option value="8">Bold calls: a ranker more than 8 spots from the consensus</option>
+          <option value="6">Bold calls: a ranker more than 6 spots from the consensus</option>
+          <option value="4">Bold calls: a ranker more than 4 spots from the consensus</option>
+        </select></div>
       <div class="scroll"><table class="stack" id="surprises"></table></div>
       <h3 class="sec-h">Every ranked player</h3>
       <p class="lede">Finish is the player's rank in fantasy points among everyone at the position who played. Shading shows how far each ranker was from it.</p>
@@ -209,7 +219,9 @@ const pct = (x, d = 1) => (x * 100).toFixed(d) + '%';
 const num = n => Number(n).toLocaleString('en-US');
 const ordn = n => { const s = ['th','st','nd','rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
 const fin = f => Number.isInteger(f) ? String(f) : 'T' + Math.floor(f);
-let D = null, P = null, fmt = 'ppr', pos = 'WR', metric = 'balanced', week = null, poolOnly = false;
+let D = null, P = null, fmt = 'ppr', pos = 'WR', metric = 'balanced', week = null, poolOnly = false, bold = 0;
+try { bold = +localStorage.getItem('rc-bold') || 0; } catch (e) {}
+if (![0, 4, 6, 8, 12].includes(bold)) bold = 0;
 try { fmt = localStorage.getItem('rc-fmt') || 'ppr'; pos = localStorage.getItem('rc-pos') || 'WR'; metric = localStorage.getItem('rc-score') || 'balanced'; } catch (e) {}
 if (!['balanced', 'breakouts'].includes(metric)) metric = 'balanced';
 const NOUN = {WR: ['wide receiver', 'receivers', 'receiver'], RB: ['running back', 'running backs', 'running back']};
@@ -358,13 +370,21 @@ function weekView() {
       <a class="vid" href="${esc(src.video_url)}">${esc(src.title)}</a></article>`; }).join('');
 
   const team = Object.fromEntries(wk.players.map(p => [p.n, p.t])), depth = wk.surprise_depth;
-  const shown = BAL() ? sp : sp.filter(x => x.kind === 'breakout');
+  const base = BAL() ? sp : sp.filter(x => x.kind === 'breakout');
+  // how far a ranker sat from the consensus, using the same cut-off ranks the consensus was built from
+  const off = (x, id) => { const r = x.ranks[id]; return (r == null || r > depth ? depth + 1 : r) - x.consensus; };
+  const isBold = (x, id) => bold > 0 && Math.abs(off(x, id)) > bold;
+  const shown = bold ? base.filter(x => ids.some(id => isBold(x, id))) : base;
   $('#sp-title').textContent = `Week ${week} ${what()}`;
-  $('#sp-lede').textContent = shown.length
-    ? `Each ranker's rank for the player: ✓ means they were on the right side of the consensus, ✗ the wrong side. Boards were cut at ${depth}, the length of the shortest one, so a player ranked past ${depth} or left off (–) counts as ${depth + 1}.`
-    : BAL() ? 'No player finished far enough from the consensus this week.' : 'No player finished far enough above the consensus this week.';
-  const cell = (x, id) => { const r = x.ranks[id], ok = x.right.includes(id), no = x.wrong.includes(id);
-    return `<td class="${ok ? 'ok' : no ? 'no' : 'push'}" data-l="${esc(C(id).name)}"><span>${r ?? '–'}<small>${ok ? '✓' : no ? '✗' : 'push'}</small></span></td>`; };
+  const how = `Each ranker's rank for the player: ✓ means they were on the right side of the consensus, ✗ the wrong side. Boards were cut at ${depth}, the length of the shortest one, so a player ranked past ${depth} or left off (–) counts as ${depth + 1}.`;
+  $('#sp-lede').textContent = !base.length
+    ? (BAL() ? 'No player finished far enough from the consensus this week.' : 'No player finished far enough above the consensus this week.')
+    : !shown.length
+      ? `No ranker was more than ${bold} spots from the consensus on any of this week's ${plural(base.length, what().slice(0, -1), what())}.`
+      : how + (bold ? ` Showing ${shown.length} of ${base.length} ${what()}: the outlined ranks are more than ${bold} spots from the consensus.` : '');
+  const cell = (x, id) => { const r = x.ranks[id], ok = x.right.includes(id), no = x.wrong.includes(id), b = isBold(x, id), d = off(x, id);
+    const tip = b ? ` title="${Math.abs(d).toFixed(1)} spots ${d < 0 ? 'higher' : 'lower'} than the consensus"` : '';
+    return `<td class="${ok ? 'ok' : no ? 'no' : 'push'}${b ? ' bold' : ''}"${tip} data-l="${esc(C(id).name)}"><span>${r ?? '–'}<small>${ok ? '✓' : no ? '✗' : 'push'}</small></span></td>`; };
   $('#surprises').innerHTML = shown.length ? `<thead><tr><th class="name">Player</th><th>Surprise</th><th>Consensus</th><th>Finish</th><th>Pts</th>${ids.map(id => `<th title="${esc(C(id).name)}">${chip(id)} ${esc(C(id).abbr)}</th>`).join('')}</tr></thead><tbody>${shown.map(x =>
     `<tr><td class="name" data-l="Player"><span>${esc(x.player)}<small>${esc(team[x.player] || '')}</small></span></td><td data-l="Surprise">${x.kind === 'breakout' ? 'Breakout' : 'Bust'}</td><td data-l="Consensus">${x.consensus}</td><td data-l="Finish">${fin(x.finish)}</td><td data-l="Pts">${Number(x.points).toFixed(1)}</td>${ids.map(id => cell(x, id)).join('')}</tr>`).join('')}</tbody>` : '';
 
@@ -398,6 +418,8 @@ document.querySelectorAll('.seg button[data-p]').forEach(b => b.addEventListener
   if (/week-\d+$/.test(location.hash)) history.replaceState(null, '', '#' + hashFor(week)); all(); }));
 $('#chips').addEventListener('click', e => { const b = e.target.closest('button[data-w]'); if (b) location.hash = hashFor(b.dataset.w); });
 $('#pool-only').addEventListener('change', e => { poolOnly = e.target.checked; weekView(); });
+$('#bold').value = String(bold);
+$('#bold').addEventListener('change', e => { bold = +e.target.value; try { localStorage.setItem('rc-bold', bold); } catch (err) {} if (D) weekView(); });
 window.addEventListener('hashchange', route);
 const ro = new ResizeObserver(() => drawChart()); ro.observe($('#chart'));
 
