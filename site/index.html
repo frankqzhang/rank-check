@@ -160,10 +160,10 @@ footer{color:var(--mute);font-size:14px}
       <div class="tools"><label for="bold">Show</label>
         <select id="bold">
           <option value="0">All surprises</option>
-          <option value="12">Bold calls: a ranker more than 12 spots from the other two</option>
-          <option value="8">Bold calls: a ranker more than 8 spots from the other two</option>
-          <option value="6">Bold calls: a ranker more than 6 spots from the other two</option>
-          <option value="4">Bold calls: a ranker more than 4 spots from the other two</option>
+          <option value="12">Bold calls: a ranker more than 12 spots from the consensus</option>
+          <option value="8">Bold calls: a ranker more than 8 spots from the consensus</option>
+          <option value="6">Bold calls: a ranker more than 6 spots from the consensus</option>
+          <option value="4">Bold calls: a ranker more than 4 spots from the consensus</option>
         </select></div>
       <div class="scroll"><table class="stack" id="surprises"></table></div>
       <h3 class="sec-h">Every ranked player</h3>
@@ -371,10 +371,8 @@ function weekView() {
 
   const team = Object.fromEntries(wk.players.map(p => [p.n, p.t])), depth = wk.surprise_depth;
   const base = BAL() ? sp : sp.filter(x => x.kind === 'breakout');
-  // how far a ranker sat from the average of the other rankers, using the same cut-off ranks as the consensus
-  const capR = (x, id) => { const r = x.ranks[id]; return r == null || r > depth ? depth + 1 : r; };
-  const rest = (x, id) => { const o = ids.filter(k => k !== id); return o.reduce((t, k) => t + capR(x, k), 0) / o.length; };
-  const off = (x, id) => capR(x, id) - rest(x, id);
+  // how far a ranker sat from the consensus, using the same cut-off ranks the consensus was built from
+  const off = (x, id) => { const r = x.ranks[id]; return (r == null || r > depth ? depth + 1 : r) - x.consensus; };
   const isBold = (x, id) => bold > 0 && Math.abs(off(x, id)) > bold;
   const shown = bold ? base.filter(x => ids.some(id => isBold(x, id))) : base;
   $('#sp-title').textContent = `Week ${week} ${what()}`;
@@ -382,10 +380,10 @@ function weekView() {
   $('#sp-lede').textContent = !base.length
     ? (BAL() ? 'No player finished far enough from the consensus this week.' : 'No player finished far enough above the consensus this week.')
     : !shown.length
-      ? `No ranker was more than ${bold} spots from the other two rankers' average on any of this week's ${plural(base.length, what().slice(0, -1), what())}.`
-      : how + (bold ? ` Showing ${shown.length} of ${base.length} ${what()}: the outlined ranks are more than ${bold} spots from the other two rankers' average.` : '');
+      ? `No ranker was more than ${bold} spots from the consensus on any of this week's ${plural(base.length, what().slice(0, -1), what())}.`
+      : how + (bold ? ` Showing ${shown.length} of ${base.length} ${what()}: the outlined ranks are more than ${bold} spots from the consensus.` : '');
   const cell = (x, id) => { const r = x.ranks[id], ok = x.right.includes(id), no = x.wrong.includes(id), b = isBold(x, id), d = off(x, id);
-    const tip = b ? ` title="${Math.abs(d).toFixed(1)} spots ${d < 0 ? 'higher' : 'lower'} than the other two rankers' average (${rest(x, id).toFixed(1)})"` : '';
+    const tip = b ? ` title="${Math.abs(d).toFixed(1)} spots ${d < 0 ? 'higher' : 'lower'} than the consensus"` : '';
     return `<td class="${ok ? 'ok' : no ? 'no' : 'push'}${b ? ' bold' : ''}"${tip} data-l="${esc(C(id).name)}"><span>${r ?? '–'}<small>${ok ? '✓' : no ? '✗' : 'push'}</small></span></td>`; };
   $('#surprises').innerHTML = shown.length ? `<thead><tr><th class="name">Player</th><th>Surprise</th><th>Consensus</th><th>Finish</th><th>Pts</th>${ids.map(id => `<th title="${esc(C(id).name)}">${chip(id)} ${esc(C(id).abbr)}</th>`).join('')}</tr></thead><tbody>${shown.map(x =>
     `<tr><td class="name" data-l="Player"><span>${esc(x.player)}<small>${esc(team[x.player] || '')}</small></span></td><td data-l="Surprise">${x.kind === 'breakout' ? 'Breakout' : 'Bust'}</td><td data-l="Consensus">${x.consensus}</td><td data-l="Finish">${fin(x.finish)}</td><td data-l="Pts">${Number(x.points).toFixed(1)}</td>${ids.map(id => cell(x, id)).join('')}</tr>`).join('')}</tbody>` : '';
