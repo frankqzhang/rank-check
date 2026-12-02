@@ -423,6 +423,9 @@
     8,
     3
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.7273,
+   "balanced_accuracy": 0.8637,
    "best_call": {
     "player": "Tony Pollard",
     "rank": 19,
@@ -444,7 +447,19 @@
     "hit": false,
     "lean": 3.3,
     "gap": 14.7
-   }
+   },
+   "best_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 19,
+    "consensus": 25.3,
+    "finish": 1.0,
+    "points": 36.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.3,
+    "gap": 24.3
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "ffr",
@@ -504,6 +519,9 @@
     2,
     8
    ],
+   "breakout_accuracy": 0.8,
+   "bust_accuracy": 0.2,
+   "balanced_accuracy": 0.5,
    "best_call": {
     "player": "Woody Marks",
     "rank": 23,
@@ -516,6 +534,28 @@
     "gap": 18.0
    },
    "worst_call": {
+    "player": "Tony Pollard",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 1.0,
+    "points": 36.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.7,
+    "gap": 24.3
+   },
+   "best_breakout_call": {
+    "player": "Emanuel Wilson",
+    "rank": 25,
+    "consensus": 28.0,
+    "finish": 13.0,
+    "points": 18.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 15.0
+   },
+   "worst_breakout_call": {
     "player": "Tony Pollard",
     "rank": null,
     "consensus": 25.3,
@@ -586,6 +626,9 @@
     6,
     5
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5455,
+   "balanced_accuracy": 0.2727,
    "best_call": {
     "player": "Chase Brown",
     "rank": 15,
@@ -607,6 +650,18 @@
     "hit": false,
     "lean": 6.0,
     "gap": 18.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Quinshon Judkins",
+    "rank": 28,
+    "consensus": 24.0,
+    "finish": 3.0,
+    "points": 23.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 21.0
    }
   }
  ],
@@ -1032,16 +1087,6 @@
    "ffr": 24
   },
   {
-   "player": "Tyjae Spears",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 41,
-   "ffr": null
-  },
-  {
    "player": "Zach Charbonnet",
    "team": null,
    "points": null,
@@ -1060,6 +1105,16 @@
    "josh-hayden": 38,
    "flock": null,
    "ffr": 29
+  },
+  {
+   "player": "Tyjae Spears",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 41,
+   "ffr": null
   },
   {
    "player": "Brian Robinson Jr.",

@@ -416,20 +416,6 @@
    ]
   },
   {
-   "player": "CeeDee Lamb",
-   "consensus": 3.0,
-   "finish": 18.0,
-   "points": 16.0,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 3,
-    "flock": 3,
-    "josh-hayden": 3
-   },
-   "right": [],
-   "wrong": []
-  },
-  {
    "player": "Josh Downs",
    "consensus": 27.0,
    "finish": 42.0,
@@ -446,6 +432,20 @@
    "wrong": [
     "josh-hayden"
    ]
+  },
+  {
+   "player": "CeeDee Lamb",
+   "consensus": 3.0,
+   "finish": 18.0,
+   "points": 16.0,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 3,
+    "flock": 3,
+    "josh-hayden": 3
+   },
+   "right": [],
+   "wrong": []
   },
   {
    "player": "Stefon Diggs",
@@ -561,6 +561,9 @@
     10,
     9
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5263,
+   "balanced_accuracy": 0.7631,
    "best_call": {
     "player": "Rome Odunze",
     "rank": 32,
@@ -582,7 +585,19 @@
     "hit": false,
     "lean": 2.3,
     "gap": 31.2
-   }
+   },
+   "best_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 22,
+    "consensus": 24.7,
+    "finish": 11.0,
+    "points": 19.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 13.7
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "ffr",
@@ -641,6 +656,9 @@
     10,
     10
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
    "best_call": {
     "player": "Mike Evans",
     "rank": 16,
@@ -653,6 +671,28 @@
     "gap": 20.7
    },
    "worst_call": {
+    "player": "DK Metcalf",
+    "rank": 27,
+    "consensus": 21.7,
+    "finish": 9.0,
+    "points": 20.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 12.7
+   },
+   "best_breakout_call": {
+    "player": "Emeka Egbuka",
+    "rank": 28,
+    "consensus": 29.0,
+    "finish": 12.0,
+    "points": 17.8,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 17.0
+   },
+   "worst_breakout_call": {
     "player": "DK Metcalf",
     "rank": 27,
     "consensus": 21.7,
@@ -719,6 +759,9 @@
     9,
     11
    ],
+   "breakout_accuracy": 0.25,
+   "bust_accuracy": 0.45,
+   "balanced_accuracy": 0.35,
    "best_call": {
     "player": "Jaylen Waddle",
     "rank": null,
@@ -740,6 +783,28 @@
     "hit": false,
     "lean": 5.3,
     "gap": 61.2
+   },
+   "best_breakout_call": {
+    "player": "DK Metcalf",
+    "rank": 17,
+    "consensus": 21.7,
+    "finish": 9.0,
+    "points": 20.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 12.7
+   },
+   "worst_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 27,
+    "consensus": 24.7,
+    "finish": 11.0,
+    "points": 19.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 13.7
    }
   }
  ],
@@ -955,16 +1020,6 @@
    "josh-hayden": 30
   },
   {
-   "player": "George Pickens",
-   "team": "DAL",
-   "points": 13.3,
-   "finish": 27.5,
-   "played": true,
-   "ffr": 8,
-   "flock": 15,
-   "josh-hayden": 12
-  },
-  {
    "player": "Jakobi Meyers",
    "team": "JAX",
    "points": 13.3,
@@ -973,6 +1028,16 @@
    "ffr": null,
    "flock": 36,
    "josh-hayden": 35
+  },
+  {
+   "player": "George Pickens",
+   "team": "DAL",
+   "points": 13.3,
+   "finish": 27.5,
+   "played": true,
+   "ffr": 8,
+   "flock": 15,
+   "josh-hayden": 12
   },
   {
    "player": "Zay Flowers",

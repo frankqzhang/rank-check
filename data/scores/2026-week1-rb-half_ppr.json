@@ -22,8 +22,8 @@
   "Kyren Williams",
   "Jeremiyah Love",
   "Rhamondre Stevenson",
-  "Travis Etienne Jr.",
   "Christian McCaffrey",
+  "Travis Etienne Jr.",
   "Bhayshul Tuten",
   "De'Von Achane",
   "Saquon Barkley",
@@ -98,25 +98,6 @@
    ]
   },
   {
-   "player": "MarShawn Lloyd",
-   "consensus": 25.7,
-   "finish": 47.0,
-   "points": 3.7,
-   "kind": "bust",
-   "ranks": {
-    "flock": 25,
-    "ffr": 28,
-    "josh-hayden": 24
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock",
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "De'Von Achane",
    "consensus": 5.7,
    "finish": 27.0,
@@ -133,6 +114,25 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "consensus": 25.7,
+   "finish": 47.0,
+   "points": 3.7,
+   "kind": "bust",
+   "ranks": {
+    "flock": 25,
+    "ffr": 28,
+    "josh-hayden": 24
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
    ]
   },
   {
@@ -193,24 +193,6 @@
    ]
   },
   {
-   "player": "J.K. Dobbins",
-   "consensus": 32.0,
-   "finish": 49.0,
-   "points": 3.6,
-   "kind": "bust",
-   "ranks": {
-    "flock": 35,
-    "ffr": 32,
-    "josh-hayden": 31
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Chuba Hubbard",
    "consensus": 26.0,
    "finish": 9.0,
@@ -226,6 +208,24 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "J.K. Dobbins",
+   "consensus": 32.0,
+   "finish": 49.0,
+   "points": 3.6,
+   "kind": "bust",
+   "ranks": {
+    "flock": 35,
+    "ffr": 32,
+    "josh-hayden": 31
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
    ]
   },
   {
@@ -342,6 +342,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.75,
    "best_call": {
     "player": "Chuba Hubbard",
     "rank": 22,
@@ -363,7 +366,19 @@
     "hit": false,
     "lean": 1.7,
     "gap": 21.3
-   }
+   },
+   "best_breakout_call": {
+    "player": "Chuba Hubbard",
+    "rank": 22,
+    "consensus": 26.0,
+    "finish": 9.0,
+    "points": 22.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 17.0
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "flock",
@@ -420,6 +435,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.25,
    "best_call": {
     "player": "Saquon Barkley",
     "rank": 8,
@@ -432,6 +450,18 @@
     "gap": 23.0
    },
    "worst_call": {
+    "player": "Chuba Hubbard",
+    "rank": 30,
+    "consensus": 26.0,
+    "finish": 9.0,
+    "points": 22.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 17.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
     "player": "Chuba Hubbard",
     "rank": 30,
     "consensus": 26.0,
@@ -498,6 +528,9 @@
     3,
     6
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.1666,
    "best_call": {
     "player": "Christian McCaffrey",
     "rank": 8,
@@ -519,6 +552,18 @@
     "hit": false,
     "lean": 5.3,
     "gap": 18.7
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "David Montgomery",
+    "rank": 22,
+    "consensus": 21.7,
+    "finish": 6.0,
+    "points": 27.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 15.7
    }
   }
  ],
@@ -714,16 +759,6 @@
    "josh-hayden": 32
   },
   {
-   "player": "Travis Etienne Jr.",
-   "team": "NO",
-   "points": 11.3,
-   "finish": 22.5,
-   "played": true,
-   "flock": 16,
-   "ffr": 18,
-   "josh-hayden": 14
-  },
-  {
    "player": "Christian McCaffrey",
    "team": "SF",
    "points": 11.3,
@@ -732,6 +767,16 @@
    "flock": 3,
    "ffr": 8,
    "josh-hayden": 3
+  },
+  {
+   "player": "Travis Etienne Jr.",
+   "team": "NO",
+   "points": 11.3,
+   "finish": 22.5,
+   "played": true,
+   "flock": 16,
+   "ffr": 18,
+   "josh-hayden": 14
   },
   {
    "player": "Aaron Jones Sr.",
@@ -914,16 +959,6 @@
    "josh-hayden": 28
   },
   {
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "points": 2.3,
-   "finish": 60.0,
-   "played": true,
-   "flock": null,
-   "ffr": null,
-   "josh-hayden": 33
-  },
-  {
    "player": "Kenny Gainwell",
    "team": "TB",
    "points": 2.3,
@@ -932,6 +967,16 @@
    "flock": 36,
    "ffr": null,
    "josh-hayden": 34
+  },
+  {
+   "player": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "points": 2.3,
+   "finish": 60.0,
+   "played": true,
+   "flock": null,
+   "ffr": null,
+   "josh-hayden": 33
   }
  ]
 }

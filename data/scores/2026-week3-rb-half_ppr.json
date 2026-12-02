@@ -10,8 +10,8 @@
   "Derrick Henry",
   "Kenneth Walker III",
   "Christian McCaffrey",
-  "Jeremiyah Love",
   "James Cook III",
+  "Jeremiyah Love",
   "Jaylen Warren",
   "Kyren Williams",
   "Javonte Williams",
@@ -399,6 +399,9 @@
     8,
     5
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.6154,
+   "balanced_accuracy": 0.641,
    "best_call": {
     "player": "Saquon Barkley",
     "rank": 19,
@@ -420,6 +423,28 @@
     "hit": false,
     "lean": 5.3,
     "gap": 19.7
+   },
+   "best_breakout_call": {
+    "player": "Jeremiyah Love",
+    "rank": 18,
+    "consensus": 21.0,
+    "finish": 6.5,
+    "points": 19.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 14.5
+   },
+   "worst_breakout_call": {
+    "player": "Jaylen Warren",
+    "rank": 29,
+    "consensus": 26.3,
+    "finish": 8.0,
+    "points": 19.1,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.7,
+    "gap": 18.3
    }
   },
   {
@@ -479,6 +504,9 @@
     6,
     5
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.5455,
+   "balanced_accuracy": 0.6061,
    "best_call": {
     "player": "Jaylen Warren",
     "rank": 21,
@@ -491,6 +519,28 @@
     "gap": 18.3
    },
    "worst_call": {
+    "player": "Jeremiyah Love",
+    "rank": 24,
+    "consensus": 21.0,
+    "finish": 6.5,
+    "points": 19.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 14.5
+   },
+   "best_breakout_call": {
+    "player": "Jaylen Warren",
+    "rank": 21,
+    "consensus": 26.3,
+    "finish": 8.0,
+    "points": 19.1,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 18.3
+   },
+   "worst_breakout_call": {
     "player": "Jeremiyah Love",
     "rank": 24,
     "consensus": 21.0,
@@ -557,6 +607,9 @@
     5,
     8
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3846,
+   "balanced_accuracy": 0.1923,
    "best_call": {
     "player": "Omarion Hampton",
     "rank": 14,
@@ -578,6 +631,18 @@
     "hit": false,
     "lean": 3.7,
     "gap": 16.3
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 35,
+    "consensus": 28.3,
+    "finish": 16.0,
+    "points": 11.6,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 12.3
    }
   }
  ],
@@ -633,16 +698,6 @@
    "ffr": 7
   },
   {
-   "player": "Jeremiyah Love",
-   "team": "ARI",
-   "points": 19.4,
-   "finish": 6.5,
-   "played": true,
-   "josh-hayden": 24,
-   "flock": 21,
-   "ffr": 18
-  },
-  {
    "player": "James Cook III",
    "team": "BUF",
    "points": 19.4,
@@ -651,6 +706,16 @@
    "josh-hayden": 7,
    "flock": 7,
    "ffr": 6
+  },
+  {
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "points": 19.4,
+   "finish": 6.5,
+   "played": true,
+   "josh-hayden": 24,
+   "flock": 21,
+   "ffr": 18
   },
   {
    "player": "Jaylen Warren",
@@ -973,16 +1038,6 @@
    "ffr": null
   },
   {
-   "player": "Emmett Johnson",
-   "team": "KC",
-   "points": 1.7,
-   "finish": 64.0,
-   "played": true,
-   "josh-hayden": 41,
-   "flock": null,
-   "ffr": null
-  },
-  {
    "player": "De'Von Achane",
    "team": "MIA",
    "points": 1.7,
@@ -991,6 +1046,16 @@
    "josh-hayden": 15,
    "flock": 11,
    "ffr": 11
+  },
+  {
+   "player": "Emmett Johnson",
+   "team": "KC",
+   "points": 1.7,
+   "finish": 64.0,
+   "played": true,
+   "josh-hayden": 41,
+   "flock": null,
+   "ffr": null
   },
   {
    "player": "Jadarian Price",

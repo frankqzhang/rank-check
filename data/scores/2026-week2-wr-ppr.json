@@ -415,6 +415,102 @@
  ],
  "scores": [
   {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 43,
+   "did_not_play": [
+    "Puka Nacua",
+    "Michael Pittman Jr."
+   ],
+   "shared_pool_size": 24,
+   "pairwise_accuracy_shared": 0.6667,
+   "pairwise_shared": [
+    184,
+    276
+   ],
+   "pairwise_accuracy_full_list": 0.6614,
+   "pairwise_full_list": [
+    541,
+    818
+   ],
+   "spearman_shared": 0.4235,
+   "mean_rank_error_shared": 5.5,
+   "top12_hits": 5,
+   "top24_hits": 12,
+   "top12_points": 223.7,
+   "biggest_misses_shared": [
+    {
+     "player": "Davante Adams",
+     "ranked_in_pool": 19,
+     "finished_in_pool": 2.0,
+     "points": 39.5
+    },
+    {
+     "player": "Justin Jefferson",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 17.0,
+     "points": 8.5
+    },
+    {
+     "player": "Malik Nabers",
+     "ranked_in_pool": 9,
+     "finished_in_pool": 24.0,
+     "points": 1.1
+    }
+   ],
+   "surprise_accuracy": 0.4,
+   "surprise_calls": [
+    8,
+    20
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    3,
+    0
+   ],
+   "bust_calls": [
+    5,
+    12
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.2941,
+   "balanced_accuracy": 0.6471,
+   "best_call": {
+    "player": "DJ Moore",
+    "rank": null,
+    "consensus": 18.0,
+    "finish": 166.0,
+    "points": -0.1,
+    "kind": "bust",
+    "hit": true,
+    "lean": 13.0,
+    "gap": 148.0
+   },
+   "worst_call": {
+    "player": "Rome Odunze",
+    "rank": 17,
+    "consensus": 25.0,
+    "finish": 49.5,
+    "points": 7.3,
+    "kind": "bust",
+    "hit": false,
+    "lean": 8.0,
+    "gap": 24.5
+   },
+   "best_breakout_call": {
+    "player": "Jaylen Waddle",
+    "rank": 15,
+    "consensus": 22.0,
+    "finish": 9.5,
+    "points": 21.8,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 7.0,
+    "gap": 12.5
+   },
+   "worst_breakout_call": null
+  },
+  {
    "id": "flock",
    "creator": "Flock Fantasy",
    "ranked": 50,
@@ -474,6 +570,9 @@
     11,
     6
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.6471,
+   "balanced_accuracy": 0.4902,
    "best_call": {
     "player": "Mike Evans",
     "rank": 21,
@@ -495,6 +594,28 @@
     "hit": false,
     "lean": 6.0,
     "gap": 148.0
+   },
+   "best_breakout_call": {
+    "player": "Stefon Diggs",
+    "rank": 29,
+    "consensus": 29.7,
+    "finish": 11.0,
+    "points": 21.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.7,
+    "gap": 18.7
+   },
+   "worst_breakout_call": {
+    "player": "Jaylen Waddle",
+    "rank": 26,
+    "consensus": 22.0,
+    "finish": 9.5,
+    "points": 21.8,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 12.5
    }
   },
   {
@@ -556,6 +677,9 @@
     9,
     7
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5625,
+   "balanced_accuracy": 0.2812,
    "best_call": {
     "player": "Drake London",
     "rank": 29,
@@ -577,87 +701,18 @@
     "hit": false,
     "lean": 7.7,
     "gap": 13.3
-   }
-  },
-  {
-   "id": "josh-hayden",
-   "creator": "Yahoo Fantasy Football - Josh & Hayden",
-   "ranked": 43,
-   "did_not_play": [
-    "Puka Nacua",
-    "Michael Pittman Jr."
-   ],
-   "shared_pool_size": 24,
-   "pairwise_accuracy_shared": 0.6667,
-   "pairwise_shared": [
-    184,
-    276
-   ],
-   "pairwise_accuracy_full_list": 0.6614,
-   "pairwise_full_list": [
-    541,
-    818
-   ],
-   "spearman_shared": 0.4235,
-   "mean_rank_error_shared": 5.5,
-   "top12_hits": 5,
-   "top24_hits": 12,
-   "top12_points": 223.7,
-   "biggest_misses_shared": [
-    {
-     "player": "Davante Adams",
-     "ranked_in_pool": 19,
-     "finished_in_pool": 2.0,
-     "points": 39.5
-    },
-    {
-     "player": "Justin Jefferson",
-     "ranked_in_pool": 1,
-     "finished_in_pool": 17.0,
-     "points": 8.5
-    },
-    {
-     "player": "Malik Nabers",
-     "ranked_in_pool": 9,
-     "finished_in_pool": 24.0,
-     "points": 1.1
-    }
-   ],
-   "surprise_accuracy": 0.4,
-   "surprise_calls": [
-    8,
-    20
-   ],
-   "surprise_pushes": 0,
-   "breakout_calls": [
-    3,
-    0
-   ],
-   "bust_calls": [
-    5,
-    12
-   ],
-   "best_call": {
-    "player": "DJ Moore",
-    "rank": null,
-    "consensus": 18.0,
-    "finish": 166.0,
-    "points": -0.1,
-    "kind": "bust",
-    "hit": true,
-    "lean": 13.0,
-    "gap": 148.0
    },
-   "worst_call": {
-    "player": "Rome Odunze",
-    "rank": 17,
-    "consensus": 25.0,
-    "finish": 49.5,
-    "points": 7.3,
-    "kind": "bust",
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Jaylen Waddle",
+    "rank": 25,
+    "consensus": 22.0,
+    "finish": 9.5,
+    "points": 21.8,
+    "kind": "breakout",
     "hit": false,
-    "lean": 8.0,
-    "gap": 24.5
+    "lean": 3.0,
+    "gap": 12.5
    }
   }
  ],
@@ -743,16 +798,6 @@
    "josh-hayden": 6
   },
   {
-   "player": "Rashod Bateman",
-   "team": "BAL",
-   "points": 21.8,
-   "finish": 9.5,
-   "played": true,
-   "ffr": null,
-   "flock": null,
-   "josh-hayden": 40
-  },
-  {
    "player": "Jaylen Waddle",
    "team": "DEN",
    "points": 21.8,
@@ -761,6 +806,16 @@
    "ffr": 22,
    "flock": 23,
    "josh-hayden": 14
+  },
+  {
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "points": 21.8,
+   "finish": 9.5,
+   "played": true,
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": 40
   },
   {
    "player": "Stefon Diggs",
@@ -953,16 +1008,6 @@
    "josh-hayden": 16
   },
   {
-   "player": "Brian Thomas Jr.",
-   "team": "JAX",
-   "points": 7.0,
-   "finish": 51.5,
-   "played": true,
-   "ffr": null,
-   "flock": 32,
-   "josh-hayden": null
-  },
-  {
    "player": "Terry McLaurin",
    "team": "WAS",
    "points": 7.0,
@@ -971,6 +1016,16 @@
    "ffr": 20,
    "flock": 25,
    "josh-hayden": 17
+  },
+  {
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "points": 7.0,
+   "finish": 51.5,
+   "played": true,
+   "ffr": null,
+   "flock": 32,
+   "josh-hayden": null
   },
   {
    "player": "DK Metcalf",
@@ -983,16 +1038,6 @@
    "josh-hayden": 25
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 6.5,
-   "finish": 59.5,
-   "played": true,
-   "ffr": 23,
-   "flock": 21,
-   "josh-hayden": 21
-  },
-  {
    "player": "Deebo Samuel Sr.",
    "team": "SF",
    "points": 6.5,
@@ -1001,6 +1046,16 @@
    "ffr": null,
    "flock": 28,
    "josh-hayden": 27
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 6.5,
+   "finish": 59.5,
+   "played": true,
+   "ffr": 23,
+   "flock": 21,
+   "josh-hayden": 21
   },
   {
    "player": "Luther Burden III",
@@ -1053,16 +1108,6 @@
    "josh-hayden": 32
   },
   {
-   "player": "Michael Wilson",
-   "team": "ARI",
-   "points": 3.8,
-   "finish": 82.0,
-   "played": true,
-   "ffr": 27,
-   "flock": 40,
-   "josh-hayden": 38
-  },
-  {
    "player": "Jakobi Meyers",
    "team": "JAX",
    "points": 3.8,
@@ -1071,6 +1116,16 @@
    "ffr": null,
    "flock": 46,
    "josh-hayden": null
+  },
+  {
+   "player": "Michael Wilson",
+   "team": "ARI",
+   "points": 3.8,
+   "finish": 82.0,
+   "played": true,
+   "ffr": 27,
+   "flock": 40,
+   "josh-hayden": 38
   },
   {
    "player": "Quentin Johnston",
@@ -1153,6 +1208,16 @@
    "josh-hayden": null
   },
   {
+   "player": "Zay Flowers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 30,
+   "flock": 49,
+   "josh-hayden": null
+  },
+  {
    "player": "Nico Collins",
    "team": null,
    "points": null,
@@ -1171,16 +1236,6 @@
    "ffr": 28,
    "flock": 47,
    "josh-hayden": 42
-  },
-  {
-   "player": "Zay Flowers",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 30,
-   "flock": 49,
-   "josh-hayden": null
   },
   {
    "player": "Michael Pittman Jr.",

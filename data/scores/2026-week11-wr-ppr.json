@@ -23,14 +23,14 @@
   "Jaylen Waddle",
   "DeVonta Smith",
   "Jalen Coker",
-  "Rome Odunze",
   "Stefon Diggs",
+  "Rome Odunze",
   "Ja'Marr Chase",
   "Deebo Samuel Sr.",
   "Garrett Wilson",
   "Keenan Allen",
-  "Caleb Douglas",
   "Adonai Mitchell",
+  "Caleb Douglas",
   "Emeka Egbuka",
   "Luther Burden III",
   "Jordyn Tyson",
@@ -452,25 +452,6 @@
    ]
   },
   {
-   "player": "Rashee Rice",
-   "consensus": 17.3,
-   "finish": 30.0,
-   "points": 11.3,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 17,
-    "flock": 14,
-    "ffr": 21
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "flock"
-   ]
-  },
-  {
    "player": "DJ Moore",
    "consensus": 15.7,
    "finish": 3.0,
@@ -486,6 +467,25 @@
     "ffr"
    ],
    "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Rashee Rice",
+   "consensus": 17.3,
+   "finish": 30.0,
+   "points": 11.3,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 17,
+    "flock": 14,
+    "ffr": 21
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
     "flock"
    ]
   }
@@ -546,6 +546,9 @@
     12,
     7
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.6316,
+   "balanced_accuracy": 0.6492,
    "best_call": {
     "player": "Mike Evans",
     "rank": 20,
@@ -567,6 +570,28 @@
     "hit": false,
     "lean": 6.7,
     "gap": 17.3
+   },
+   "best_breakout_call": {
+    "player": "Mike Evans",
+    "rank": 20,
+    "consensus": 25.3,
+    "finish": 4.0,
+    "points": 22.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 21.3
+   },
+   "worst_breakout_call": {
+    "player": "Ladd McConkey",
+    "rank": null,
+    "consensus": 30.7,
+    "finish": 8.0,
+    "points": 20.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 22.7
    }
   },
   {
@@ -624,6 +649,9 @@
     8,
     12
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.4,
+   "balanced_accuracy": 0.5333,
    "best_call": {
     "player": "Ladd McConkey",
     "rank": 26,
@@ -636,6 +664,28 @@
     "gap": 22.7
    },
    "worst_call": {
+    "player": "Mike Evans",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 4.0,
+    "points": 22.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.7,
+    "gap": 21.3
+   },
+   "best_breakout_call": {
+    "player": "Ladd McConkey",
+    "rank": 26,
+    "consensus": 30.7,
+    "finish": 8.0,
+    "points": 20.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 22.7
+   },
+   "worst_breakout_call": {
     "player": "Mike Evans",
     "rank": null,
     "consensus": 25.3,
@@ -702,6 +752,9 @@
     9,
     11
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.45,
+   "balanced_accuracy": 0.3916,
    "best_call": {
     "player": "Jalen Coker",
     "rank": 31,
@@ -723,6 +776,28 @@
     "hit": false,
     "lean": 4.7,
     "gap": 33.3
+   },
+   "best_breakout_call": {
+    "player": "Mike Evans",
+    "rank": 23,
+    "consensus": 25.3,
+    "finish": 4.0,
+    "points": 22.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.3,
+    "gap": 21.3
+   },
+   "worst_breakout_call": {
+    "player": "DJ Moore",
+    "rank": 20,
+    "consensus": 15.7,
+    "finish": 3.0,
+    "points": 23.1,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.3,
+    "gap": 12.7
    }
   }
  ],
@@ -978,16 +1053,6 @@
    "ffr": 25
   },
   {
-   "player": "Rome Odunze",
-   "team": "CHI",
-   "points": 8.5,
-   "finish": 43.5,
-   "played": true,
-   "josh-hayden": 21,
-   "flock": 21,
-   "ffr": 22
-  },
-  {
    "player": "Stefon Diggs",
    "team": "WAS",
    "points": 8.5,
@@ -996,6 +1061,16 @@
    "josh-hayden": 18,
    "flock": 18,
    "ffr": 17
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "points": 8.5,
+   "finish": 43.5,
+   "played": true,
+   "josh-hayden": 21,
+   "flock": 21,
+   "ffr": 22
   },
   {
    "player": "Ja'Marr Chase",
@@ -1058,16 +1133,6 @@
    "ffr": 31
   },
   {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "points": 5.7,
-   "finish": 59.0,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 47,
-   "ffr": null
-  },
-  {
    "player": "Elic Ayomanor",
    "team": "TEN",
    "points": 5.7,
@@ -1075,6 +1140,16 @@
    "played": true,
    "josh-hayden": 41,
    "flock": 29,
+   "ffr": null
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "points": 5.7,
+   "finish": 59.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 47,
    "ffr": null
   },
   {
@@ -1088,16 +1163,6 @@
    "ffr": null
   },
   {
-   "player": "Caleb Douglas",
-   "team": "MIA",
-   "points": 5.0,
-   "finish": 63.0,
-   "played": true,
-   "josh-hayden": 32,
-   "flock": 25,
-   "ffr": 32
-  },
-  {
    "player": "Adonai Mitchell",
    "team": "NYJ",
    "points": 5.0,
@@ -1106,6 +1171,16 @@
    "josh-hayden": 27,
    "flock": 32,
    "ffr": 29
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "points": 5.0,
+   "finish": 63.0,
+   "played": true,
+   "josh-hayden": 32,
+   "flock": 25,
+   "ffr": 32
   },
   {
    "player": "Tre' Harris",
@@ -1148,16 +1223,6 @@
    "ffr": null
   },
   {
-   "player": "Luther Burden III",
-   "team": "CHI",
-   "points": 3.3,
-   "finish": 74.5,
-   "played": true,
-   "josh-hayden": 10,
-   "flock": 13,
-   "ffr": 5
-  },
-  {
    "player": "Xavier Hutchinson",
    "team": "HOU",
    "points": 3.3,
@@ -1166,6 +1231,16 @@
    "josh-hayden": null,
    "flock": 42,
    "ffr": null
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "points": 3.3,
+   "finish": 74.5,
+   "played": true,
+   "josh-hayden": 10,
+   "flock": 13,
+   "ffr": 5
   },
   {
    "player": "Ryan Flournoy",
@@ -1218,16 +1293,6 @@
    "ffr": 28
   },
   {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "points": 0,
-   "finish": 113.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 38,
-   "ffr": null
-  },
-  {
    "player": "Ja'Kobi Lane",
    "team": "BAL",
    "points": 0,
@@ -1235,6 +1300,16 @@
    "played": true,
    "josh-hayden": 35,
    "flock": 46,
+   "ffr": null
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "points": 0,
+   "finish": 113.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 38,
    "ffr": null
   }
  ]

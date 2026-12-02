@@ -323,6 +323,9 @@
     5,
     4
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.5556,
+   "balanced_accuracy": 0.6111,
    "best_call": {
     "player": "Tyler Allgeier",
     "rank": 32,
@@ -344,6 +347,28 @@
     "hit": false,
     "lean": 2.0,
     "gap": 30.5
+   },
+   "best_breakout_call": {
+    "player": "Cam Skattebo",
+    "rank": 15,
+    "consensus": 17.7,
+    "finish": 5.0,
+    "points": 25.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 12.7
+   },
+   "worst_breakout_call": {
+    "player": "Kaelon Black",
+    "rank": null,
+    "consensus": 32.7,
+    "finish": 17.0,
+    "points": 13.6,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 15.7
    }
   },
   {
@@ -404,6 +429,9 @@
     4,
     5
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.4444,
+   "balanced_accuracy": 0.5555,
    "best_call": {
     "player": "Tyler Allgeier",
     "rank": 31,
@@ -425,6 +453,28 @@
     "hit": false,
     "lean": 6.0,
     "gap": 30.5
+   },
+   "best_breakout_call": {
+    "player": "Cam Skattebo",
+    "rank": 16,
+    "consensus": 17.7,
+    "finish": 5.0,
+    "points": 25.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.7,
+    "gap": 12.7
+   },
+   "worst_breakout_call": {
+    "player": "Omarion Hampton",
+    "rank": 33,
+    "consensus": 31.7,
+    "finish": 11.0,
+    "points": 17.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.3,
+    "gap": 20.7
    }
   },
   {
@@ -484,6 +534,9 @@
     4,
     5
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.4444,
+   "balanced_accuracy": 0.2222,
    "best_call": {
     "player": "Audric Estime",
     "rank": null,
@@ -505,6 +558,18 @@
     "hit": false,
     "lean": 7.7,
     "gap": 31.3
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Cam Skattebo",
+    "rank": 22,
+    "consensus": 17.7,
+    "finish": 5.0,
+    "points": 25.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.3,
+    "gap": 12.7
    }
   }
  ],
@@ -810,16 +875,6 @@
    "ffr": 28
   },
   {
-   "player": "Rachaad White",
-   "team": "WAS",
-   "points": 5.7,
-   "finish": 34.5,
-   "played": true,
-   "josh-hayden": 23,
-   "flock": 23,
-   "ffr": 20
-  },
-  {
    "player": "Dylan Sampson",
    "team": "CLE",
    "points": 5.7,
@@ -828,6 +883,16 @@
    "josh-hayden": 34,
    "flock": 32,
    "ffr": null
+  },
+  {
+   "player": "Rachaad White",
+   "team": "WAS",
+   "points": 5.7,
+   "finish": 34.5,
+   "played": true,
+   "josh-hayden": 23,
+   "flock": 23,
+   "ffr": 20
   },
   {
    "player": "Braelon Allen",

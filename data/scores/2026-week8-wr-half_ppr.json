@@ -27,8 +27,8 @@
   "Drake London",
   "DK Metcalf",
   "Omar Cooper Jr.",
-  "Zay Flowers",
-  "Tre Tucker"
+  "Tre Tucker",
+  "Zay Flowers"
  ],
  "surprise_spots": 12,
  "surprise_depth": 32,
@@ -508,6 +508,9 @@
     5,
     10
    ],
+   "breakout_accuracy": 0.7143,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.5238,
    "best_call": {
     "player": "Tetairoa McMillan",
     "rank": null,
@@ -520,6 +523,28 @@
     "gap": 17.0
    },
    "worst_call": {
+    "player": "Matthew Golden",
+    "rank": null,
+    "consensus": 21.0,
+    "finish": 7.0,
+    "points": 17.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 12.0,
+    "gap": 14.0
+   },
+   "best_breakout_call": {
+    "player": "Jaylen Waddle",
+    "rank": 23,
+    "consensus": 28.7,
+    "finish": 14.0,
+    "points": 13.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.7,
+    "gap": 14.7
+   },
+   "worst_breakout_call": {
     "player": "Matthew Golden",
     "rank": null,
     "consensus": 21.0,
@@ -590,6 +615,9 @@
     6,
     8
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.4286,
+   "balanced_accuracy": 0.4643,
    "best_call": {
     "player": "Rashee Rice",
     "rank": 19,
@@ -611,6 +639,28 @@
     "hit": false,
     "lean": 6.7,
     "gap": 16.3
+   },
+   "best_breakout_call": {
+    "player": "Rashee Rice",
+    "rank": 19,
+    "consensus": 25.3,
+    "finish": 12.0,
+    "points": 14.8,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.3,
+    "gap": 13.3
+   },
+   "worst_breakout_call": {
+    "player": "Jameson Williams",
+    "rank": 26,
+    "consensus": 23.3,
+    "finish": 11.0,
+    "points": 15.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.7,
+    "gap": 12.3
    }
   },
   {
@@ -673,6 +723,9 @@
     8,
     7
    ],
+   "breakout_accuracy": 0.1429,
+   "bust_accuracy": 0.5333,
+   "balanced_accuracy": 0.3381,
    "best_call": {
     "player": "Matthew Golden",
     "rank": 13,
@@ -694,6 +747,28 @@
     "hit": false,
     "lean": 9.0,
     "gap": 17.0
+   },
+   "best_breakout_call": {
+    "player": "Matthew Golden",
+    "rank": 13,
+    "consensus": 21.0,
+    "finish": 7.0,
+    "points": 17.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 8.0,
+    "gap": 14.0
+   },
+   "worst_breakout_call": {
+    "player": "Rashee Rice",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 12.0,
+    "points": 14.8,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.7,
+    "gap": 13.3
    }
   }
  ],
@@ -759,16 +834,6 @@
    "josh-hayden": null
   },
   {
-   "player": "DeMario Douglas",
-   "team": "NE",
-   "points": 15.1,
-   "finish": 9.5,
-   "played": true,
-   "ffr": null,
-   "flock": 43,
-   "josh-hayden": null
-  },
-  {
    "player": "Luther Burden III",
    "team": "CHI",
    "points": 15.1,
@@ -777,6 +842,16 @@
    "ffr": 18,
    "flock": 21,
    "josh-hayden": 19
+  },
+  {
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "points": 15.1,
+   "finish": 9.5,
+   "played": true,
+   "ffr": null,
+   "flock": 43,
+   "josh-hayden": null
   },
   {
    "player": "Jameson Williams",
@@ -1059,16 +1134,6 @@
    "josh-hayden": 25
   },
   {
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "points": 3.4,
-   "finish": 58.5,
-   "played": true,
-   "ffr": 24,
-   "flock": 31,
-   "josh-hayden": 31
-  },
-  {
    "player": "Kendrick Bourne",
    "team": "ARI",
    "points": 3.4,
@@ -1077,6 +1142,16 @@
    "ffr": null,
    "flock": 35,
    "josh-hayden": 35
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": "JAX",
+   "points": 3.4,
+   "finish": 58.5,
+   "played": true,
+   "ffr": 24,
+   "flock": 31,
+   "josh-hayden": 31
   },
   {
    "player": "Parker Washington",
@@ -1119,16 +1194,6 @@
    "josh-hayden": 9
   },
   {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "points": 0.9,
-   "finish": 82.0,
-   "played": true,
-   "ffr": null,
-   "flock": 47,
-   "josh-hayden": null
-  },
-  {
    "player": "DK Metcalf",
    "team": "PIT",
    "points": 0.9,
@@ -1137,6 +1202,16 @@
    "ffr": 26,
    "flock": 20,
    "josh-hayden": 15
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "points": 0.9,
+   "finish": 82.0,
+   "played": true,
+   "ffr": null,
+   "flock": 47,
+   "josh-hayden": null
   },
   {
    "player": "Omar Cooper Jr.",
@@ -1149,14 +1224,14 @@
    "josh-hayden": 26
   },
   {
-   "player": "Zay Flowers",
-   "team": "BAL",
+   "player": "Tre Tucker",
+   "team": "LV",
    "points": 0,
    "finish": 115.5,
    "played": true,
-   "ffr": 7,
-   "flock": 7,
-   "josh-hayden": 5
+   "ffr": 20,
+   "flock": 24,
+   "josh-hayden": 21
   },
   {
    "player": "Chris Godwin Jr.",
@@ -1169,24 +1244,14 @@
    "josh-hayden": 20
   },
   {
-   "player": "Tre Tucker",
-   "team": "LV",
+   "player": "Zay Flowers",
+   "team": "BAL",
    "points": 0,
    "finish": 115.5,
    "played": true,
-   "ffr": 20,
-   "flock": 24,
-   "josh-hayden": 21
-  },
-  {
-   "player": "A.J. Brown",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 29,
-   "flock": 48,
-   "josh-hayden": 38
+   "ffr": 7,
+   "flock": 7,
+   "josh-hayden": 5
   },
   {
    "player": "Emeka Egbuka",
@@ -1199,14 +1264,14 @@
    "josh-hayden": null
   },
   {
-   "player": "DeVonta Smith",
+   "player": "A.J. Brown",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "ffr": 30,
-   "flock": null,
-   "josh-hayden": null
+   "ffr": 29,
+   "flock": 48,
+   "josh-hayden": 38
   },
   {
    "player": "Carnell Tate",
@@ -1216,6 +1281,16 @@
    "played": false,
    "ffr": 31,
    "flock": 49,
+   "josh-hayden": null
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 30,
+   "flock": null,
    "josh-hayden": null
   }
  ]

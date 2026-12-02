@@ -14,8 +14,8 @@
   "Jaxon Smith-Njigba",
   "Davante Adams",
   "Matthew Golden",
-  "Drake London",
   "Justin Jefferson",
+  "Drake London",
   "Jameson Williams",
   "Zay Flowers",
   "Amon-Ra St. Brown",
@@ -491,6 +491,9 @@
     13,
     5
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.7222,
+   "balanced_accuracy": 0.8611,
    "best_call": {
     "player": "Michael Wilson",
     "rank": 17,
@@ -512,6 +515,126 @@
     "hit": false,
     "lean": 11.3,
     "gap": 74.7
+   },
+   "best_breakout_call": {
+    "player": "George Pickens",
+    "rank": 14,
+    "consensus": 19.7,
+    "finish": 5.0,
+    "points": 28.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.7,
+    "gap": 14.7
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 38,
+   "did_not_play": [
+    "DJ Moore",
+    "Ladd McConkey",
+    "Jordan Addison",
+    "Marvin Harrison Jr."
+   ],
+   "shared_pool_size": 24,
+   "pairwise_accuracy_shared": 0.6655,
+   "pairwise_shared": [
+    183,
+    275
+   ],
+   "pairwise_accuracy_full_list": 0.703,
+   "pairwise_full_list": [
+    393,
+    559
+   ],
+   "spearman_shared": 0.4731,
+   "mean_rank_error_shared": 5.5,
+   "top12_hits": 6,
+   "top24_hits": 14,
+   "top12_points": 235.6,
+   "biggest_misses_shared": [
+    {
+     "player": "Mike Evans",
+     "ranked_in_pool": 20,
+     "finished_in_pool": 5.0,
+     "points": 26.3
+    },
+    {
+     "player": "Michael Wilson",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 19.0,
+     "points": 7.28
+    },
+    {
+     "player": "Parker Washington",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 3.0,
+     "points": 30.4
+    }
+   ],
+   "surprise_accuracy": 0.3333,
+   "surprise_calls": [
+    7,
+    21
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    1
+   ],
+   "bust_calls": [
+    5,
+    13
+   ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.2778,
+   "balanced_accuracy": 0.4722,
+   "best_call": {
+    "player": "CeeDee Lamb",
+    "rank": null,
+    "consensus": 12.3,
+    "finish": 87.0,
+    "points": 2.9,
+    "kind": "bust",
+    "hit": true,
+    "lean": 18.7,
+    "gap": 74.7
+   },
+   "worst_call": {
+    "player": "George Pickens",
+    "rank": null,
+    "consensus": 19.7,
+    "finish": 5.0,
+    "points": 28.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 11.3,
+    "gap": 14.7
+   },
+   "best_breakout_call": {
+    "player": "Mike Evans",
+    "rank": 20,
+    "consensus": 22.0,
+    "finish": 6.0,
+    "points": 26.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.0,
+    "gap": 16.0
+   },
+   "worst_breakout_call": {
+    "player": "George Pickens",
+    "rank": null,
+    "consensus": 19.7,
+    "finish": 5.0,
+    "points": 28.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 11.3,
+    "gap": 14.7
    }
   },
   {
@@ -575,6 +698,9 @@
     11,
     7
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.6111,
+   "balanced_accuracy": 0.4722,
    "best_call": {
     "player": "George Pickens",
     "rank": 14,
@@ -596,89 +722,28 @@
     "hit": false,
     "lean": 7.3,
     "gap": 74.7
-   }
-  },
-  {
-   "id": "josh-hayden",
-   "creator": "Yahoo Fantasy Football - Josh & Hayden",
-   "ranked": 38,
-   "did_not_play": [
-    "DJ Moore",
-    "Ladd McConkey",
-    "Jordan Addison",
-    "Marvin Harrison Jr."
-   ],
-   "shared_pool_size": 24,
-   "pairwise_accuracy_shared": 0.6655,
-   "pairwise_shared": [
-    183,
-    275
-   ],
-   "pairwise_accuracy_full_list": 0.703,
-   "pairwise_full_list": [
-    393,
-    559
-   ],
-   "spearman_shared": 0.4731,
-   "mean_rank_error_shared": 5.5,
-   "top12_hits": 6,
-   "top24_hits": 14,
-   "top12_points": 235.6,
-   "biggest_misses_shared": [
-    {
-     "player": "Mike Evans",
-     "ranked_in_pool": 20,
-     "finished_in_pool": 5.0,
-     "points": 26.3
-    },
-    {
-     "player": "Michael Wilson",
-     "ranked_in_pool": 6,
-     "finished_in_pool": 19.0,
-     "points": 7.28
-    },
-    {
-     "player": "Parker Washington",
-     "ranked_in_pool": 15,
-     "finished_in_pool": 3.0,
-     "points": 30.4
-    }
-   ],
-   "surprise_accuracy": 0.3333,
-   "surprise_calls": [
-    7,
-    21
-   ],
-   "surprise_pushes": 0,
-   "breakout_calls": [
-    2,
-    1
-   ],
-   "bust_calls": [
-    5,
-    13
-   ],
-   "best_call": {
-    "player": "CeeDee Lamb",
-    "rank": null,
-    "consensus": 12.3,
-    "finish": 87.0,
-    "points": 2.9,
-    "kind": "bust",
-    "hit": true,
-    "lean": 18.7,
-    "gap": 74.7
    },
-   "worst_call": {
+   "best_breakout_call": {
     "player": "George Pickens",
-    "rank": null,
+    "rank": 14,
     "consensus": 19.7,
     "finish": 5.0,
     "points": 28.0,
     "kind": "breakout",
-    "hit": false,
-    "lean": 11.3,
+    "hit": true,
+    "lean": 5.7,
     "gap": 14.7
+   },
+   "worst_breakout_call": {
+    "player": "Mike Evans",
+    "rank": 24,
+    "consensus": 22.0,
+    "finish": 6.0,
+    "points": 26.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 16.0
    }
   }
  ],
@@ -794,16 +859,6 @@
    "josh-hayden": null
   },
   {
-   "player": "Drake London",
-   "team": "ATL",
-   "points": 18.8,
-   "finish": 13.5,
-   "played": true,
-   "ffr": 8,
-   "flock": 6,
-   "josh-hayden": 4
-  },
-  {
    "player": "Justin Jefferson",
    "team": "MIN",
    "points": 18.8,
@@ -812,6 +867,16 @@
    "ffr": 9,
    "flock": 9,
    "josh-hayden": 8
+  },
+  {
+   "player": "Drake London",
+   "team": "ATL",
+   "points": 18.8,
+   "finish": 13.5,
+   "played": true,
+   "ffr": 8,
+   "flock": 6,
+   "josh-hayden": 4
   },
   {
    "player": "Jameson Williams",
@@ -1164,13 +1229,13 @@
    "josh-hayden": null
   },
   {
-   "player": "Quentin Johnston",
+   "player": "Stefon Diggs",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "ffr": null,
-   "flock": 49,
+   "ffr": 29,
+   "flock": 46,
    "josh-hayden": null
   },
   {
@@ -1184,26 +1249,6 @@
    "josh-hayden": 37
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": null,
-   "flock": 47,
-   "josh-hayden": 36
-  },
-  {
-   "player": "Stefon Diggs",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 29,
-   "flock": 46,
-   "josh-hayden": null
-  },
-  {
    "player": "DJ Moore",
    "team": null,
    "points": null,
@@ -1212,6 +1257,26 @@
    "ffr": 30,
    "flock": null,
    "josh-hayden": 35
+  },
+  {
+   "player": "Quentin Johnston",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 49,
+   "josh-hayden": null
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 47,
+   "josh-hayden": 36
   },
   {
    "player": "Marvin Harrison Jr.",

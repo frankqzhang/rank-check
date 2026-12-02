@@ -580,6 +580,9 @@
     15,
     6
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.7143,
+   "balanced_accuracy": 0.8572,
    "best_call": {
     "player": "Drake London",
     "rank": 11,
@@ -601,7 +604,19 @@
     "hit": false,
     "lean": 4.7,
     "gap": 29.3
-   }
+   },
+   "best_breakout_call": {
+    "player": "Drake London",
+    "rank": 11,
+    "consensus": 18.7,
+    "finish": 2.0,
+    "points": 23.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 7.7,
+    "gap": 16.7
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "flock",
@@ -661,6 +676,9 @@
     17,
     4
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.8095,
+   "balanced_accuracy": 0.6547,
    "best_call": {
     "player": "Drake London",
     "rank": 12,
@@ -673,6 +691,28 @@
     "gap": 16.7
    },
    "worst_call": {
+    "player": "Michael Wilson",
+    "rank": 41,
+    "consensus": 30.3,
+    "finish": 4.0,
+    "points": 20.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.7,
+    "gap": 26.3
+   },
+   "best_breakout_call": {
+    "player": "Drake London",
+    "rank": 12,
+    "consensus": 18.7,
+    "finish": 2.0,
+    "points": 23.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.7,
+    "gap": 16.7
+   },
+   "worst_breakout_call": {
     "player": "Michael Wilson",
     "rank": 41,
     "consensus": 30.3,
@@ -741,6 +781,9 @@
     5,
     14
    ],
+   "breakout_accuracy": 0.25,
+   "bust_accuracy": 0.2632,
+   "balanced_accuracy": 0.2566,
    "best_call": {
     "player": "Rome Odunze",
     "rank": null,
@@ -753,6 +796,28 @@
     "gap": 29.3
    },
    "worst_call": {
+    "player": "Drake London",
+    "rank": null,
+    "consensus": 18.7,
+    "finish": 2.0,
+    "points": 23.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 14.3,
+    "gap": 16.7
+   },
+   "best_breakout_call": {
+    "player": "Michael Wilson",
+    "rank": 30,
+    "consensus": 30.3,
+    "finish": 4.0,
+    "points": 20.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.3,
+    "gap": 26.3
+   },
+   "worst_breakout_call": {
     "player": "Drake London",
     "rank": null,
     "consensus": 18.7,
@@ -1057,16 +1122,6 @@
    "josh-hayden": 24
   },
   {
-   "player": "Malik Washington",
-   "team": "MIA",
-   "points": 8.6,
-   "finish": 43.5,
-   "played": true,
-   "ffr": null,
-   "flock": null,
-   "josh-hayden": 35
-  },
-  {
    "player": "Ladd McConkey",
    "team": "LAC",
    "points": 8.6,
@@ -1075,6 +1130,16 @@
    "ffr": 21,
    "flock": 22,
    "josh-hayden": 17
+  },
+  {
+   "player": "Malik Washington",
+   "team": "MIA",
+   "points": 8.6,
+   "finish": 43.5,
+   "played": true,
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": 35
   },
   {
    "player": "Denzel Boston",
@@ -1197,16 +1262,6 @@
    "josh-hayden": 25
   },
   {
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "points": 4.2,
-   "finish": 73.0,
-   "played": true,
-   "ffr": 7,
-   "flock": 5,
-   "josh-hayden": 7
-  },
-  {
    "player": "Dontayvion Wicks",
    "team": "PHI",
    "points": 4.2,
@@ -1215,6 +1270,16 @@
    "ffr": null,
    "flock": null,
    "josh-hayden": 33
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": 4.2,
+   "finish": 73.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 5,
+   "josh-hayden": 7
   },
   {
    "player": "Chris Godwin Jr.",
@@ -1277,16 +1342,6 @@
    "josh-hayden": 27
   },
   {
-   "player": "Puka Nacua",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 32,
-   "flock": 49,
-   "josh-hayden": null
-  },
-  {
    "player": "Adonai Mitchell",
    "team": null,
    "points": null,
@@ -1295,6 +1350,16 @@
    "ffr": null,
    "flock": 50,
    "josh-hayden": 39
+  },
+  {
+   "player": "Puka Nacua",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 32,
+   "flock": 49,
+   "josh-hayden": null
   }
  ]
 }

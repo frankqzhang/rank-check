@@ -573,84 +573,6 @@
  ],
  "scores": [
   {
-   "id": "flock",
-   "creator": "Flock Fantasy",
-   "ranked": 50,
-   "did_not_play": [],
-   "shared_pool_size": 34,
-   "pairwise_accuracy_shared": 0.5786,
-   "pairwise_shared": [
-    324,
-    560
-   ],
-   "pairwise_accuracy_full_list": 0.6262,
-   "pairwise_full_list": [
-    764,
-    1220
-   ],
-   "spearman_shared": 0.2387,
-   "mean_rank_error_shared": 9.24,
-   "top12_hits": 5,
-   "top24_hits": 9,
-   "top12_points": 192.3,
-   "biggest_misses_shared": [
-    {
-     "player": "Ja'Marr Chase",
-     "ranked_in_pool": 1,
-     "finished_in_pool": 33.0,
-     "points": 3.2
-    },
-    {
-     "player": "Christian Watson",
-     "ranked_in_pool": 25,
-     "finished_in_pool": 1.0,
-     "points": 32.7
-    },
-    {
-     "player": "A.J. Brown",
-     "ranked_in_pool": 8,
-     "finished_in_pool": 28.5,
-     "points": 5.6
-    }
-   ],
-   "surprise_accuracy": 0.56,
-   "surprise_calls": [
-    14,
-    25
-   ],
-   "surprise_pushes": 3,
-   "breakout_calls": [
-    2,
-    3
-   ],
-   "bust_calls": [
-    12,
-    8
-   ],
-   "best_call": {
-    "player": "DJ Moore",
-    "rank": 26,
-    "consensus": 31.3,
-    "finish": 9.0,
-    "points": 21.0,
-    "kind": "breakout",
-    "hit": true,
-    "lean": 5.3,
-    "gap": 22.3
-   },
-   "worst_call": {
-    "player": "Rashee Rice",
-    "rank": 14,
-    "consensus": 20.3,
-    "finish": 36.0,
-    "points": 9.9,
-    "kind": "bust",
-    "hit": false,
-    "lean": 6.3,
-    "gap": 15.7
-   }
-  },
-  {
    "id": "josh-hayden",
    "creator": "Yahoo Fantasy Football - Josh & Hayden",
    "ranked": 48,
@@ -705,6 +627,9 @@
     9,
     12
    ],
+   "breakout_accuracy": 0.8,
+   "bust_accuracy": 0.4286,
+   "balanced_accuracy": 0.6143,
    "best_call": {
     "player": "Parker Washington",
     "rank": 21,
@@ -726,6 +651,131 @@
     "hit": false,
     "lean": 3.3,
     "gap": 53.2
+   },
+   "best_breakout_call": {
+    "player": "Parker Washington",
+    "rank": 21,
+    "consensus": 26.7,
+    "finish": 11.0,
+    "points": 19.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.7,
+    "gap": 15.7
+   },
+   "worst_breakout_call": {
+    "player": "Stefon Diggs",
+    "rank": null,
+    "consensus": 35.3,
+    "finish": 18.0,
+    "points": 15.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.7,
+    "gap": 17.3
+   }
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 50,
+   "did_not_play": [],
+   "shared_pool_size": 34,
+   "pairwise_accuracy_shared": 0.5786,
+   "pairwise_shared": [
+    324,
+    560
+   ],
+   "pairwise_accuracy_full_list": 0.6262,
+   "pairwise_full_list": [
+    764,
+    1220
+   ],
+   "spearman_shared": 0.2387,
+   "mean_rank_error_shared": 9.24,
+   "top12_hits": 5,
+   "top24_hits": 9,
+   "top12_points": 192.3,
+   "biggest_misses_shared": [
+    {
+     "player": "Ja'Marr Chase",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 33.0,
+     "points": 3.2
+    },
+    {
+     "player": "Christian Watson",
+     "ranked_in_pool": 25,
+     "finished_in_pool": 1.0,
+     "points": 32.7
+    },
+    {
+     "player": "A.J. Brown",
+     "ranked_in_pool": 8,
+     "finished_in_pool": 28.5,
+     "points": 5.6
+    }
+   ],
+   "surprise_accuracy": 0.56,
+   "surprise_calls": [
+    14,
+    25
+   ],
+   "surprise_pushes": 3,
+   "breakout_calls": [
+    2,
+    3
+   ],
+   "bust_calls": [
+    12,
+    8
+   ],
+   "breakout_accuracy": 0.4,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.5,
+   "best_call": {
+    "player": "DJ Moore",
+    "rank": 26,
+    "consensus": 31.3,
+    "finish": 9.0,
+    "points": 21.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 22.3
+   },
+   "worst_call": {
+    "player": "Rashee Rice",
+    "rank": 14,
+    "consensus": 20.3,
+    "finish": 36.0,
+    "points": 9.9,
+    "kind": "bust",
+    "hit": false,
+    "lean": 6.3,
+    "gap": 15.7
+   },
+   "best_breakout_call": {
+    "player": "DJ Moore",
+    "rank": 26,
+    "consensus": 31.3,
+    "finish": 9.0,
+    "points": 21.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 22.3
+   },
+   "worst_breakout_call": {
+    "player": "Parker Washington",
+    "rank": 32,
+    "consensus": 26.7,
+    "finish": 11.0,
+    "points": 19.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 15.7
    }
   },
   {
@@ -783,6 +833,9 @@
     9,
     14
    ],
+   "breakout_accuracy": 0.2,
+   "bust_accuracy": 0.3913,
+   "balanced_accuracy": 0.2956,
    "best_call": {
     "player": "Drake London",
     "rank": 25,
@@ -804,6 +857,28 @@
     "hit": false,
     "lean": 6.7,
     "gap": 47.3
+   },
+   "best_breakout_call": {
+    "player": "Stefon Diggs",
+    "rank": 32,
+    "consensus": 35.3,
+    "finish": 18.0,
+    "points": 15.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.3,
+    "gap": 17.3
+   },
+   "worst_breakout_call": {
+    "player": "DJ Moore",
+    "rank": null,
+    "consensus": 31.3,
+    "finish": 9.0,
+    "points": 21.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.7,
+    "gap": 22.3
    }
   }
  ],
@@ -939,16 +1014,6 @@
    "josh-hayden": 28
   },
   {
-   "player": "Matthew Golden",
-   "team": "GB",
-   "points": 15.5,
-   "finish": 18.0,
-   "played": true,
-   "ffr": null,
-   "flock": 44,
-   "josh-hayden": 35
-  },
-  {
    "player": "Stefon Diggs",
    "team": "WAS",
    "points": 15.5,
@@ -957,6 +1022,16 @@
    "ffr": 32,
    "flock": 39,
    "josh-hayden": null
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "points": 15.5,
+   "finish": 18.0,
+   "played": true,
+   "ffr": null,
+   "flock": 44,
+   "josh-hayden": 35
   },
   {
    "player": "CeeDee Lamb",
@@ -1069,16 +1144,6 @@
    "josh-hayden": 12
   },
   {
-   "player": "Michael Pittman Jr.",
-   "team": "PIT",
-   "points": 8.8,
-   "finish": 43.5,
-   "played": true,
-   "ffr": null,
-   "flock": 37,
-   "josh-hayden": 48
-  },
-  {
    "player": "Wan'Dale Robinson",
    "team": "TEN",
    "points": 8.8,
@@ -1087,6 +1152,16 @@
    "ffr": 35,
    "flock": 41,
    "josh-hayden": 39
+  },
+  {
+   "player": "Michael Pittman Jr.",
+   "team": "PIT",
+   "points": 8.8,
+   "finish": 43.5,
+   "played": true,
+   "ffr": null,
+   "flock": 37,
+   "josh-hayden": 48
   },
   {
    "player": "Jameson Williams",
@@ -1099,16 +1174,6 @@
    "josh-hayden": 20
   },
   {
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "points": 8.3,
-   "finish": 46.5,
-   "played": true,
-   "ffr": null,
-   "flock": 30,
-   "josh-hayden": 40
-  },
-  {
    "player": "DeVonta Smith",
    "team": "PHI",
    "points": 8.3,
@@ -1117,6 +1182,16 @@
    "ffr": 11,
    "flock": 13,
    "josh-hayden": 11
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "points": 8.3,
+   "finish": 46.5,
+   "played": true,
+   "ffr": null,
+   "flock": 30,
+   "josh-hayden": 40
   },
   {
    "player": "DK Metcalf",
@@ -1309,16 +1384,6 @@
    "josh-hayden": 18
   },
   {
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "points": 0,
-   "finish": 137.5,
-   "played": true,
-   "ffr": null,
-   "flock": 36,
-   "josh-hayden": 36
-  },
-  {
    "player": "De'Zhaun Stribling",
    "team": "SF",
    "points": 0,
@@ -1327,6 +1392,16 @@
    "ffr": null,
    "flock": 49,
    "josh-hayden": null
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "points": 0,
+   "finish": 137.5,
+   "played": true,
+   "ffr": null,
+   "flock": 36,
+   "josh-hayden": 36
   },
   {
    "player": "Romeo Doubs",

@@ -491,6 +491,9 @@
     11,
     4
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.7333,
+   "balanced_accuracy": 0.8666,
    "best_call": {
     "player": "George Pickens",
     "rank": 14,
@@ -512,7 +515,19 @@
     "hit": false,
     "lean": 10.0,
     "gap": 34.0
-   }
+   },
+   "best_breakout_call": {
+    "player": "George Pickens",
+    "rank": 14,
+    "consensus": 16.7,
+    "finish": 1.0,
+    "points": 43.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 15.7
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "ffr",
@@ -571,6 +586,9 @@
     8,
     8
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
    "best_call": {
     "player": "A.J. Brown",
     "rank": null,
@@ -592,6 +610,28 @@
     "hit": false,
     "lean": 7.0,
     "gap": 34.0
+   },
+   "best_breakout_call": {
+    "player": "Stefon Diggs",
+    "rank": 18,
+    "consensus": 25.3,
+    "finish": 8.0,
+    "points": 20.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 7.3,
+    "gap": 17.3
+   },
+   "worst_breakout_call": {
+    "player": "George Pickens",
+    "rank": 22,
+    "consensus": 16.7,
+    "finish": 1.0,
+    "points": 43.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 15.7
    }
   },
   {
@@ -652,6 +692,9 @@
     8,
     9
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.4706,
+   "balanced_accuracy": 0.4853,
    "best_call": {
     "player": "Malik Nabers",
     "rank": null,
@@ -664,6 +707,28 @@
     "gap": 34.0
    },
    "worst_call": {
+    "player": "Stefon Diggs",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 8.0,
+    "points": 20.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.7,
+    "gap": 17.3
+   },
+   "best_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 24,
+    "consensus": 28.0,
+    "finish": 5.0,
+    "points": 25.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 23.0
+   },
+   "worst_breakout_call": {
     "player": "Stefon Diggs",
     "rank": null,
     "consensus": 25.3,
@@ -1178,16 +1243,6 @@
    "josh-hayden": 36
   },
   {
-   "player": "Jordan Addison",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": null,
-   "flock": 50,
-   "josh-hayden": 41
-  },
-  {
    "player": "Carnell Tate",
    "team": null,
    "points": null,
@@ -1196,6 +1251,16 @@
    "ffr": 32,
    "flock": null,
    "josh-hayden": null
+  },
+  {
+   "player": "Jordan Addison",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 50,
+   "josh-hayden": 41
   },
   {
    "player": "Ladd McConkey",

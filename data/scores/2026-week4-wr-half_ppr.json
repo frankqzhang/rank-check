@@ -25,13 +25,13 @@
   "George Pickens",
   "Christian Watson",
   "Davante Adams",
-  "Ja'Marr Chase",
   "Garrett Wilson",
+  "Ja'Marr Chase",
   "Josh Downs",
   "DJ Moore",
   "Parker Washington",
-  "Rashee Rice",
-  "Ladd McConkey"
+  "Ladd McConkey",
+  "Rashee Rice"
  ],
  "surprise_spots": 12,
  "surprise_depth": 31,
@@ -490,6 +490,9 @@
     11,
     5
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.6875,
+   "balanced_accuracy": 0.5938,
    "best_call": {
     "player": "Malik Nabers",
     "rank": 22,
@@ -511,6 +514,134 @@
     "hit": false,
     "lean": 3.7,
     "gap": 14.3
+   },
+   "best_breakout_call": {
+    "player": "Malik Nabers",
+    "rank": 22,
+    "consensus": 26.3,
+    "finish": 10.0,
+    "points": 20.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.3,
+    "gap": 16.3
+   },
+   "worst_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 34,
+    "consensus": 28.3,
+    "finish": 14.0,
+    "points": 15.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 14.3
+   }
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 43,
+   "did_not_play": [
+    "Terry McLaurin",
+    "Keenan Allen"
+   ],
+   "shared_pool_size": 27,
+   "pairwise_accuracy_shared": 0.5788,
+   "pairwise_shared": [
+    202,
+    349
+   ],
+   "pairwise_accuracy_full_list": 0.6017,
+   "pairwise_full_list": [
+    491,
+    816
+   ],
+   "spearman_shared": 0.2302,
+   "mean_rank_error_shared": 8.04,
+   "top12_hits": 5,
+   "top24_hits": 10,
+   "top12_points": 202.5,
+   "biggest_misses_shared": [
+    {
+     "player": "Ja'Marr Chase",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 21.5,
+     "points": 4.2
+    },
+    {
+     "player": "Malik Nabers",
+     "ranked_in_pool": 25,
+     "finished_in_pool": 7.0,
+     "points": 20.2
+    },
+    {
+     "player": "Jameson Williams",
+     "ranked_in_pool": 26,
+     "finished_in_pool": 10.0,
+     "points": 13.2
+    }
+   ],
+   "surprise_accuracy": 0.4211,
+   "surprise_calls": [
+    8,
+    19
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    3,
+    1
+   ],
+   "bust_calls": [
+    5,
+    10
+   ],
+   "breakout_accuracy": 0.75,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.5416,
+   "best_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 22,
+    "consensus": 28.3,
+    "finish": 14.0,
+    "points": 15.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.3,
+    "gap": 14.3
+   },
+   "worst_call": {
+    "player": "Jordan Addison",
+    "rank": 18,
+    "consensus": 25.3,
+    "finish": 48.5,
+    "points": 7.1,
+    "kind": "bust",
+    "hit": false,
+    "lean": 7.3,
+    "gap": 23.2
+   },
+   "best_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 22,
+    "consensus": 28.3,
+    "finish": 14.0,
+    "points": 15.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.3,
+    "gap": 14.3
+   },
+   "worst_breakout_call": {
+    "player": "Malik Nabers",
+    "rank": 27,
+    "consensus": 26.3,
+    "finish": 10.0,
+    "points": 20.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.7,
+    "gap": 16.3
    }
   },
   {
@@ -572,6 +703,9 @@
     12,
     3
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.8,
+   "balanced_accuracy": 0.4,
    "best_call": {
     "player": "Jordan Addison",
     "rank": null,
@@ -593,87 +727,18 @@
     "hit": false,
     "lean": 8.0,
     "gap": 107.0
-   }
-  },
-  {
-   "id": "josh-hayden",
-   "creator": "Yahoo Fantasy Football - Josh & Hayden",
-   "ranked": 43,
-   "did_not_play": [
-    "Terry McLaurin",
-    "Keenan Allen"
-   ],
-   "shared_pool_size": 27,
-   "pairwise_accuracy_shared": 0.5788,
-   "pairwise_shared": [
-    202,
-    349
-   ],
-   "pairwise_accuracy_full_list": 0.6017,
-   "pairwise_full_list": [
-    491,
-    816
-   ],
-   "spearman_shared": 0.2302,
-   "mean_rank_error_shared": 8.04,
-   "top12_hits": 5,
-   "top24_hits": 10,
-   "top12_points": 202.5,
-   "biggest_misses_shared": [
-    {
-     "player": "Ja'Marr Chase",
-     "ranked_in_pool": 3,
-     "finished_in_pool": 21.5,
-     "points": 4.2
-    },
-    {
-     "player": "Malik Nabers",
-     "ranked_in_pool": 25,
-     "finished_in_pool": 7.0,
-     "points": 20.2
-    },
-    {
-     "player": "Jameson Williams",
-     "ranked_in_pool": 26,
-     "finished_in_pool": 10.0,
-     "points": 13.2
-    }
-   ],
-   "surprise_accuracy": 0.4211,
-   "surprise_calls": [
-    8,
-    19
-   ],
-   "surprise_pushes": 2,
-   "breakout_calls": [
-    3,
-    1
-   ],
-   "bust_calls": [
-    5,
-    10
-   ],
-   "best_call": {
-    "player": "Deebo Samuel Sr.",
-    "rank": 22,
-    "consensus": 28.3,
-    "finish": 14.0,
-    "points": 15.5,
-    "kind": "breakout",
-    "hit": true,
-    "lean": 6.3,
-    "gap": 14.3
    },
-   "worst_call": {
-    "player": "Jordan Addison",
-    "rank": 18,
-    "consensus": 25.3,
-    "finish": 48.5,
-    "points": 7.1,
-    "kind": "bust",
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Tetairoa McMillan",
+    "rank": 20,
+    "consensus": 15.0,
+    "finish": 1.0,
+    "points": 38.2,
+    "kind": "breakout",
     "hit": false,
-    "lean": 7.3,
-    "gap": 23.2
+    "lean": 5.0,
+    "gap": 14.0
    }
   }
  ],
@@ -1059,6 +1124,16 @@
    "josh-hayden": 32
   },
   {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 4.2,
+   "finish": 71.5,
+   "played": true,
+   "ffr": 9,
+   "flock": 7,
+   "josh-hayden": 6
+  },
+  {
    "player": "Ja'Marr Chase",
    "team": "CIN",
    "points": 4.2,
@@ -1077,16 +1152,6 @@
    "ffr": null,
    "flock": null,
    "josh-hayden": 34
-  },
-  {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "points": 4.2,
-   "finish": 71.5,
-   "played": true,
-   "ffr": 9,
-   "flock": 7,
-   "josh-hayden": 6
   },
   {
    "player": "Dontayvion Wicks",
@@ -1159,16 +1224,6 @@
    "josh-hayden": 37
   },
   {
-   "player": "Rashee Rice",
-   "team": "KC",
-   "points": 0,
-   "finish": 134.0,
-   "played": true,
-   "ffr": 19,
-   "flock": 18,
-   "josh-hayden": 23
-  },
-  {
    "player": "Ladd McConkey",
    "team": "LAC",
    "points": 0,
@@ -1179,6 +1234,26 @@
    "josh-hayden": 31
   },
   {
+   "player": "Rashee Rice",
+   "team": "KC",
+   "points": 0,
+   "finish": 134.0,
+   "played": true,
+   "ffr": 19,
+   "flock": 18,
+   "josh-hayden": 23
+  },
+  {
+   "player": "Keenan Allen",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 50,
+   "josh-hayden": 43
+  },
+  {
    "player": "Terry McLaurin",
    "team": null,
    "points": null,
@@ -1187,6 +1262,16 @@
    "ffr": null,
    "flock": 49,
    "josh-hayden": 42
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 29,
+   "flock": 48,
+   "josh-hayden": null
   },
   {
    "player": "Jalen Coker",
@@ -1207,26 +1292,6 @@
    "ffr": 30,
    "flock": 47,
    "josh-hayden": null
-  },
-  {
-   "player": "DeVonta Smith",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 29,
-   "flock": 48,
-   "josh-hayden": null
-  },
-  {
-   "player": "Keenan Allen",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": null,
-   "flock": 50,
-   "josh-hayden": 43
   }
  ]
 }

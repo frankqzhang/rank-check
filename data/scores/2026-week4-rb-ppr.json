@@ -229,6 +229,20 @@
    ]
   },
   {
+   "player": "Jahmyr Gibbs",
+   "consensus": 1.0,
+   "finish": 17.0,
+   "points": 17.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 1,
+    "flock": 1,
+    "ffr": 1
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
    "player": "Derrick Henry",
    "consensus": 5.0,
    "finish": 21.0,
@@ -248,18 +262,23 @@
    ]
   },
   {
-   "player": "Jahmyr Gibbs",
-   "consensus": 1.0,
-   "finish": 17.0,
-   "points": 17.7,
-   "kind": "bust",
+   "player": "Rhamondre Stevenson",
+   "consensus": 30.7,
+   "finish": 15.0,
+   "points": 18.4,
+   "kind": "breakout",
    "ranks": {
-    "josh-hayden": 1,
-    "flock": 1,
-    "ffr": 1
+    "josh-hayden": 35,
+    "flock": 28,
+    "ffr": null
    },
-   "right": [],
-   "wrong": []
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr"
+   ]
   },
   {
    "player": "Ollie Gordon II",
@@ -278,25 +297,6 @@
    "wrong": [
     "josh-hayden",
     "flock"
-   ]
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "consensus": 30.7,
-   "finish": 15.0,
-   "points": 18.4,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 35,
-    "flock": 28,
-    "ffr": null
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "ffr"
    ]
   },
   {
@@ -454,6 +454,9 @@
     8,
     2
    ],
+   "breakout_accuracy": 0.625,
+   "bust_accuracy": 0.8,
+   "balanced_accuracy": 0.7125,
    "best_call": {
     "player": "Javonte Williams",
     "rank": 10,
@@ -466,6 +469,28 @@
     "gap": 13.0
    },
    "worst_call": {
+    "player": "Kyren Williams",
+    "rank": 18,
+    "consensus": 13.7,
+    "finish": 1.0,
+    "points": 36.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.3,
+    "gap": 12.7
+   },
+   "best_breakout_call": {
+    "player": "Javonte Williams",
+    "rank": 10,
+    "consensus": 15.0,
+    "finish": 2.0,
+    "points": 31.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.0,
+    "gap": 13.0
+   },
+   "worst_breakout_call": {
     "player": "Kyren Williams",
     "rank": 18,
     "consensus": 13.7,
@@ -534,6 +559,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
    "best_call": {
     "player": "Cam Skattebo",
     "rank": 21,
@@ -555,6 +583,28 @@
     "hit": false,
     "lean": 5.3,
     "gap": 22.7
+   },
+   "best_breakout_call": {
+    "player": "Kyren Williams",
+    "rank": 11,
+    "consensus": 13.7,
+    "finish": 1.0,
+    "points": 36.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 12.7
+   },
+   "worst_breakout_call": {
+    "player": "Javonte Williams",
+    "rank": 18,
+    "consensus": 15.0,
+    "finish": 2.0,
+    "points": 31.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 13.0
    }
   },
   {
@@ -615,6 +665,9 @@
     3,
     7
    ],
+   "breakout_accuracy": 0.2857,
+   "bust_accuracy": 0.3,
+   "balanced_accuracy": 0.2928,
    "best_call": {
     "player": "Bucky Irving",
     "rank": 23,
@@ -636,6 +689,28 @@
     "hit": false,
     "lean": 3.3,
     "gap": 14.2
+   },
+   "best_breakout_call": {
+    "player": "Kyren Williams",
+    "rank": 12,
+    "consensus": 13.7,
+    "finish": 1.0,
+    "points": 36.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.7,
+    "gap": 12.7
+   },
+   "worst_breakout_call": {
+    "player": "Javonte Williams",
+    "rank": 17,
+    "consensus": 15.0,
+    "finish": 2.0,
+    "points": 31.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 13.0
    }
   }
  ],
@@ -1061,16 +1136,6 @@
    "ffr": null
   },
   {
-   "player": "Rachaad White",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 40,
-   "flock": 40,
-   "ffr": null
-  },
-  {
    "player": "Jadarian Price",
    "team": "SEA",
    "points": null,
@@ -1079,6 +1144,16 @@
    "josh-hayden": 39,
    "flock": 39,
    "ffr": 31
+  },
+  {
+   "player": "Rachaad White",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 40,
+   "flock": 40,
+   "ffr": null
   }
  ]
 }

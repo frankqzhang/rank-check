@@ -20,8 +20,8 @@
   "Jameson Williams",
   "Tetairoa McMillan",
   "Stefon Diggs",
-  "George Pickens",
   "Malik Nabers",
+  "George Pickens",
   "Garrett Wilson",
   "KC Concepcion Jr.",
   "Jaylen Waddle",
@@ -477,6 +477,9 @@
     7,
     8
    ],
+   "breakout_accuracy": 0.6,
+   "bust_accuracy": 0.4667,
+   "balanced_accuracy": 0.5333,
    "best_call": {
     "player": "Mike Evans",
     "rank": 19,
@@ -498,6 +501,28 @@
     "hit": false,
     "lean": 3.0,
     "gap": 15.0
+   },
+   "best_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 25,
+    "consensus": 28.3,
+    "finish": 6.0,
+    "points": 22.1,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.3,
+    "gap": 22.3
+   },
+   "worst_breakout_call": {
+    "player": "Rome Odunze",
+    "rank": 29,
+    "consensus": 26.7,
+    "finish": 4.0,
+    "points": 26.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 22.7
    }
   },
   {
@@ -559,6 +584,9 @@
     8,
     7
    ],
+   "breakout_accuracy": 0.2,
+   "bust_accuracy": 0.5333,
+   "balanced_accuracy": 0.3667,
    "best_call": {
     "player": "Garrett Wilson",
     "rank": 25,
@@ -580,6 +608,28 @@
     "hit": false,
     "lean": 6.0,
     "gap": 36.0
+   },
+   "best_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 28,
+    "consensus": 32.0,
+    "finish": 13.5,
+    "points": 16.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 18.5
+   },
+   "worst_breakout_call": {
+    "player": "DeVonta Smith",
+    "rank": 22,
+    "consensus": 19.0,
+    "finish": 1.0,
+    "points": 43.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 18.0
    }
   },
   {
@@ -641,6 +691,9 @@
     6,
     8
    ],
+   "breakout_accuracy": 0.25,
+   "bust_accuracy": 0.4286,
+   "balanced_accuracy": 0.3393,
    "best_call": {
     "player": "Jordyn Tyson",
     "rank": 33,
@@ -662,6 +715,28 @@
     "hit": false,
     "lean": 5.7,
     "gap": 18.8
+   },
+   "best_breakout_call": {
+    "player": "Rome Odunze",
+    "rank": 24,
+    "consensus": 26.7,
+    "finish": 4.0,
+    "points": 26.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 22.7
+   },
+   "worst_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": null,
+    "consensus": 32.0,
+    "finish": 13.5,
+    "points": 16.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 18.5
    }
   }
  ],
@@ -737,16 +812,6 @@
    "josh-hayden": 4
   },
   {
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "points": 20.4,
-   "finish": 9.5,
-   "played": true,
-   "ffr": 3,
-   "flock": 2,
-   "josh-hayden": 3
-  },
-  {
    "player": "Emeka Egbuka",
    "team": "TB",
    "points": 20.4,
@@ -755,6 +820,16 @@
    "ffr": null,
    "flock": 29,
    "josh-hayden": 33
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "points": 20.4,
+   "finish": 9.5,
+   "played": true,
+   "ffr": 3,
+   "flock": 2,
+   "josh-hayden": 3
   },
   {
    "player": "Chris Olave",
@@ -887,6 +962,16 @@
    "josh-hayden": 29
   },
   {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "points": 11.7,
+   "finish": 30.5,
+   "played": true,
+   "ffr": 11,
+   "flock": 7,
+   "josh-hayden": 6
+  },
+  {
    "player": "Devaughn Vele",
    "team": "NO",
    "points": 11.7,
@@ -905,16 +990,6 @@
    "ffr": 9,
    "flock": 6,
    "josh-hayden": 7
-  },
-  {
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "points": 11.7,
-   "finish": 30.5,
-   "played": true,
-   "ffr": 11,
-   "flock": 7,
-   "josh-hayden": 6
   },
   {
    "player": "Garrett Wilson",
@@ -1117,16 +1192,6 @@
    "josh-hayden": 36
   },
   {
-   "player": "Rashod Bateman",
-   "team": "BAL",
-   "points": 0,
-   "finish": 133.5,
-   "played": true,
-   "ffr": null,
-   "flock": 41,
-   "josh-hayden": null
-  },
-  {
    "player": "Ryan Flournoy",
    "team": "DAL",
    "points": 0,
@@ -1137,14 +1202,14 @@
    "josh-hayden": 38
   },
   {
-   "player": "Tee Higgins",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 31,
-   "flock": 49,
-   "josh-hayden": 40
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "points": 0,
+   "finish": 133.5,
+   "played": true,
+   "ffr": null,
+   "flock": 41,
+   "josh-hayden": null
   },
   {
    "player": "Parker Washington",
@@ -1155,6 +1220,16 @@
    "ffr": 32,
    "flock": 48,
    "josh-hayden": 39
+  },
+  {
+   "player": "Tee Higgins",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 31,
+   "flock": 49,
+   "josh-hayden": 40
   },
   {
    "player": "Denzel Boston",

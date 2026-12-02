@@ -32,8 +32,8 @@
   "Derrick Henry",
   "Quinshon Judkins",
   "Braelon Allen",
-  "D'Andre Swift",
   "Aaron Jones Sr.",
+  "D'Andre Swift",
   "Josh Jacobs"
  ],
  "surprise_spots": 12,
@@ -344,6 +344,9 @@
     8,
     3
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.7273,
+   "balanced_accuracy": 0.8637,
    "best_call": {
     "player": "Ashton Jeanty",
     "rank": 26,
@@ -365,88 +368,19 @@
     "hit": false,
     "lean": 2.0,
     "gap": 55.5
-   }
-  },
-  {
-   "id": "flock",
-   "creator": "Flock Fantasy",
-   "ranked": 42,
-   "did_not_play": [
-    "Kendre Miller",
-    "Kyle Monangai"
-   ],
-   "shared_pool_size": 30,
-   "pairwise_accuracy_shared": 0.6813,
-   "pairwise_shared": [
-    295,
-    433
-   ],
-   "pairwise_accuracy_full_list": 0.6731,
-   "pairwise_full_list": [
-    523,
-    777
-   ],
-   "spearman_shared": 0.5056,
-   "mean_rank_error_shared": 6.43,
-   "top12_hits": 7,
-   "top24_hits": 12,
-   "top12_points": 183.9,
-   "biggest_misses_shared": [
-    {
-     "player": "Josh Jacobs",
-     "ranked_in_pool": 11,
-     "finished_in_pool": 30.0,
-     "points": 0.5
-    },
-    {
-     "player": "D'Andre Swift",
-     "ranked_in_pool": 10,
-     "finished_in_pool": 28.5,
-     "points": 3.1
-    },
-    {
-     "player": "Jadarian Price",
-     "ranked_in_pool": 27,
-     "finished_in_pool": 11.5,
-     "points": 11.8
-    }
-   ],
-   "surprise_accuracy": 0.5,
-   "surprise_calls": [
-    6,
-    12
-   ],
-   "surprise_pushes": 1,
-   "breakout_calls": [
-    0,
-    1
-   ],
-   "bust_calls": [
-    6,
-    5
-   ],
-   "best_call": {
-    "player": "Ollie Gordon II",
-    "rank": 21,
-    "consensus": 17.7,
-    "finish": 33.0,
-    "points": 7.4,
-    "kind": "bust",
-    "hit": true,
-    "lean": 3.3,
-    "gap": 15.3
    },
-   "worst_call": {
-    "player": "Ashton Jeanty",
-    "rank": 17,
-    "consensus": 20.0,
-    "finish": 34.5,
-    "points": 7.0,
-    "kind": "bust",
-    "hit": false,
-    "lean": 3.0,
-    "gap": 14.5
-   }
+   "best_breakout_call": {
+    "player": "Jadarian Price",
+    "rank": 28,
+    "consensus": 28.3,
+    "finish": 14.5,
+    "points": 11.8,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.3,
+    "gap": 13.8
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "ffr",
@@ -506,6 +440,9 @@
     2,
     9
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.1818,
+   "balanced_accuracy": 0.5909,
    "best_call": {
     "player": "Josh Jacobs",
     "rank": 13,
@@ -527,6 +464,114 @@
     "hit": false,
     "lean": 3.7,
     "gap": 25.3
+   },
+   "best_breakout_call": {
+    "player": "Jadarian Price",
+    "rank": 28,
+    "consensus": 28.3,
+    "finish": 14.5,
+    "points": 11.8,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.3,
+    "gap": 13.8
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 42,
+   "did_not_play": [
+    "Kendre Miller",
+    "Kyle Monangai"
+   ],
+   "shared_pool_size": 30,
+   "pairwise_accuracy_shared": 0.6813,
+   "pairwise_shared": [
+    295,
+    433
+   ],
+   "pairwise_accuracy_full_list": 0.6731,
+   "pairwise_full_list": [
+    523,
+    777
+   ],
+   "spearman_shared": 0.5056,
+   "mean_rank_error_shared": 6.43,
+   "top12_hits": 7,
+   "top24_hits": 12,
+   "top12_points": 183.9,
+   "biggest_misses_shared": [
+    {
+     "player": "Josh Jacobs",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 30.0,
+     "points": 0.5
+    },
+    {
+     "player": "D'Andre Swift",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 28.5,
+     "points": 3.1
+    },
+    {
+     "player": "Jadarian Price",
+     "ranked_in_pool": 27,
+     "finished_in_pool": 11.5,
+     "points": 11.8
+    }
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    6,
+    12
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    6,
+    5
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5455,
+   "balanced_accuracy": 0.2727,
+   "best_call": {
+    "player": "Ollie Gordon II",
+    "rank": 21,
+    "consensus": 17.7,
+    "finish": 33.0,
+    "points": 7.4,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.3,
+    "gap": 15.3
+   },
+   "worst_call": {
+    "player": "Ashton Jeanty",
+    "rank": 17,
+    "consensus": 20.0,
+    "finish": 34.5,
+    "points": 7.0,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 14.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Jadarian Price",
+    "rank": 29,
+    "consensus": 28.3,
+    "finish": 14.5,
+    "points": 11.8,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.7,
+    "gap": 13.8
    }
   }
  ],
@@ -702,16 +747,6 @@
    "ffr": 29
   },
   {
-   "player": "Emmett Johnson",
-   "team": "KC",
-   "points": 9.4,
-   "finish": 23.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 40,
-   "ffr": null
-  },
-  {
    "player": "Jonathan Taylor",
    "team": "IND",
    "points": 9.4,
@@ -720,6 +755,16 @@
    "josh-hayden": 11,
    "flock": 14,
    "ffr": 8
+  },
+  {
+   "player": "Emmett Johnson",
+   "team": "KC",
+   "points": 9.4,
+   "finish": 23.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 40,
+   "ffr": null
   },
   {
    "player": "Kyren Williams",
@@ -892,16 +937,6 @@
    "ffr": null
   },
   {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "points": 3.1,
-   "finish": 54.5,
-   "played": true,
-   "josh-hayden": 10,
-   "flock": 10,
-   "ffr": 7
-  },
-  {
    "player": "Aaron Jones Sr.",
    "team": "MIN",
    "points": 3.1,
@@ -910,6 +945,16 @@
    "josh-hayden": 34,
    "flock": 35,
    "ffr": 28
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "points": 3.1,
+   "finish": 54.5,
+   "played": true,
+   "josh-hayden": 10,
+   "flock": 10,
+   "ffr": 7
   },
   {
    "player": "Josh Jacobs",

@@ -25,13 +25,13 @@
   "George Pickens",
   "Christian Watson",
   "Davante Adams",
-  "Garrett Wilson",
   "Ja'Marr Chase",
+  "Garrett Wilson",
   "Josh Downs",
   "DJ Moore",
   "Parker Washington",
-  "Ladd McConkey",
-  "Rashee Rice"
+  "Rashee Rice",
+  "Ladd McConkey"
  ],
  "surprise_spots": 12,
  "surprise_depth": 31,
@@ -450,88 +450,6 @@
  ],
  "scores": [
   {
-   "id": "ffr",
-   "creator": "Fantasy Football Roundup",
-   "ranked": 31,
-   "did_not_play": [
-    "DeVonta Smith",
-    "Justin Jefferson",
-    "Jalen Coker"
-   ],
-   "shared_pool_size": 27,
-   "pairwise_accuracy_shared": 0.5415,
-   "pairwise_shared": [
-    189,
-    349
-   ],
-   "pairwise_accuracy_full_list": 0.5413,
-   "pairwise_full_list": [
-    203,
-    375
-   ],
-   "spearman_shared": 0.1499,
-   "mean_rank_error_shared": 8.52,
-   "top12_hits": 5,
-   "top24_hits": 10,
-   "top12_points": 209.0,
-   "biggest_misses_shared": [
-    {
-     "player": "Ja'Marr Chase",
-     "ranked_in_pool": 2,
-     "finished_in_pool": 21.5,
-     "points": 5.7
-    },
-    {
-     "player": "Malik Nabers",
-     "ranked_in_pool": 26,
-     "finished_in_pool": 7.0,
-     "points": 23.2
-    },
-    {
-     "player": "Deebo Samuel Sr.",
-     "ranked_in_pool": 27,
-     "finished_in_pool": 9.0,
-     "points": 18.0
-    }
-   ],
-   "surprise_accuracy": 0.65,
-   "surprise_calls": [
-    13,
-    20
-   ],
-   "surprise_pushes": 2,
-   "breakout_calls": [
-    0,
-    4
-   ],
-   "bust_calls": [
-    13,
-    3
-   ],
-   "best_call": {
-    "player": "Jordan Addison",
-    "rank": null,
-    "consensus": 25.3,
-    "finish": 47.5,
-    "points": 9.1,
-    "kind": "bust",
-    "hit": true,
-    "lean": 6.7,
-    "gap": 22.2
-   },
-   "worst_call": {
-    "player": "Ladd McConkey",
-    "rank": 19,
-    "consensus": 27.0,
-    "finish": 134.5,
-    "points": 0,
-    "kind": "bust",
-    "hit": false,
-    "lean": 8.0,
-    "gap": 107.5
-   }
-  },
-  {
    "id": "flock",
    "creator": "Flock Fantasy",
    "ranked": 50,
@@ -591,6 +509,9 @@
     11,
     6
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.6471,
+   "balanced_accuracy": 0.5736,
    "best_call": {
     "player": "Malik Nabers",
     "rank": 22,
@@ -603,6 +524,28 @@
     "gap": 16.3
    },
    "worst_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 34,
+    "consensus": 28.3,
+    "finish": 14.0,
+    "points": 18.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 14.3
+   },
+   "best_breakout_call": {
+    "player": "Malik Nabers",
+    "rank": 22,
+    "consensus": 26.3,
+    "finish": 10.0,
+    "points": 23.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.3,
+    "gap": 16.3
+   },
+   "worst_breakout_call": {
     "player": "Deebo Samuel Sr.",
     "rank": 34,
     "consensus": 28.3,
@@ -672,6 +615,9 @@
     5,
     11
    ],
+   "breakout_accuracy": 0.75,
+   "bust_accuracy": 0.3125,
+   "balanced_accuracy": 0.5312,
    "best_call": {
     "player": "Deebo Samuel Sr.",
     "rank": 22,
@@ -693,6 +639,125 @@
     "hit": false,
     "lean": 7.3,
     "gap": 22.2
+   },
+   "best_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 22,
+    "consensus": 28.3,
+    "finish": 14.0,
+    "points": 18.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.3,
+    "gap": 14.3
+   },
+   "worst_breakout_call": {
+    "player": "Malik Nabers",
+    "rank": 27,
+    "consensus": 26.3,
+    "finish": 10.0,
+    "points": 23.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.7,
+    "gap": 16.3
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 31,
+   "did_not_play": [
+    "DeVonta Smith",
+    "Justin Jefferson",
+    "Jalen Coker"
+   ],
+   "shared_pool_size": 27,
+   "pairwise_accuracy_shared": 0.5415,
+   "pairwise_shared": [
+    189,
+    349
+   ],
+   "pairwise_accuracy_full_list": 0.5413,
+   "pairwise_full_list": [
+    203,
+    375
+   ],
+   "spearman_shared": 0.1499,
+   "mean_rank_error_shared": 8.52,
+   "top12_hits": 5,
+   "top24_hits": 10,
+   "top12_points": 209.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Ja'Marr Chase",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 21.5,
+     "points": 5.7
+    },
+    {
+     "player": "Malik Nabers",
+     "ranked_in_pool": 26,
+     "finished_in_pool": 7.0,
+     "points": 23.2
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "ranked_in_pool": 27,
+     "finished_in_pool": 9.0,
+     "points": 18.0
+    }
+   ],
+   "surprise_accuracy": 0.65,
+   "surprise_calls": [
+    13,
+    20
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    0,
+    4
+   ],
+   "bust_calls": [
+    13,
+    3
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.8125,
+   "balanced_accuracy": 0.4062,
+   "best_call": {
+    "player": "Jordan Addison",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 47.5,
+    "points": 9.1,
+    "kind": "bust",
+    "hit": true,
+    "lean": 6.7,
+    "gap": 22.2
+   },
+   "worst_call": {
+    "player": "Ladd McConkey",
+    "rank": 19,
+    "consensus": 27.0,
+    "finish": 134.5,
+    "points": 0,
+    "kind": "bust",
+    "hit": false,
+    "lean": 8.0,
+    "gap": 107.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Tetairoa McMillan",
+    "rank": 20,
+    "consensus": 15.0,
+    "finish": 1.0,
+    "points": 45.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.0,
+    "gap": 14.0
    }
   }
  ],
@@ -948,16 +1013,6 @@
    "josh-hayden": 19
   },
   {
-   "player": "Luther Burden III",
-   "team": "CHI",
-   "points": 11.4,
-   "finish": 39.5,
-   "played": true,
-   "ffr": 23,
-   "flock": 25,
-   "josh-hayden": 24
-  },
-  {
    "player": "KC Concepcion Jr.",
    "team": "CLE",
    "points": 11.4,
@@ -968,14 +1023,14 @@
    "josh-hayden": null
   },
   {
-   "player": "Xavier Worthy",
-   "team": "KC",
-   "points": 11.0,
-   "finish": 41.5,
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "points": 11.4,
+   "finish": 39.5,
    "played": true,
-   "ffr": null,
-   "flock": 40,
-   "josh-hayden": null
+   "ffr": 23,
+   "flock": 25,
+   "josh-hayden": 24
   },
   {
    "player": "Wan'Dale Robinson",
@@ -985,6 +1040,16 @@
    "played": true,
    "ffr": null,
    "flock": 42,
+   "josh-hayden": null
+  },
+  {
+   "player": "Xavier Worthy",
+   "team": "KC",
+   "points": 11.0,
+   "finish": 41.5,
+   "played": true,
+   "ffr": null,
+   "flock": 40,
    "josh-hayden": null
   },
   {
@@ -1078,16 +1143,6 @@
    "josh-hayden": 32
   },
   {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "points": 5.7,
-   "finish": 70.0,
-   "played": true,
-   "ffr": 9,
-   "flock": 7,
-   "josh-hayden": 6
-  },
-  {
    "player": "Ja'Marr Chase",
    "team": "CIN",
    "points": 5.7,
@@ -1096,6 +1151,16 @@
    "ffr": 2,
    "flock": 3,
    "josh-hayden": 3
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 5.7,
+   "finish": 70.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 7,
+   "josh-hayden": 6
   },
   {
    "player": "Makai Lemon",
@@ -1178,6 +1243,16 @@
    "josh-hayden": 37
   },
   {
+   "player": "Rashee Rice",
+   "team": "KC",
+   "points": 0,
+   "finish": 134.5,
+   "played": true,
+   "ffr": 19,
+   "flock": 18,
+   "josh-hayden": 23
+  },
+  {
    "player": "Ladd McConkey",
    "team": "LAC",
    "points": 0,
@@ -1188,14 +1263,14 @@
    "josh-hayden": 31
   },
   {
-   "player": "Rashee Rice",
-   "team": "KC",
-   "points": 0,
-   "finish": 134.5,
-   "played": true,
-   "ffr": 19,
-   "flock": 18,
-   "josh-hayden": 23
+   "player": "DeVonta Smith",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 29,
+   "flock": 48,
+   "josh-hayden": null
   },
   {
    "player": "Keenan Allen",
@@ -1218,26 +1293,6 @@
    "josh-hayden": 42
   },
   {
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 30,
-   "flock": 47,
-   "josh-hayden": null
-  },
-  {
-   "player": "DeVonta Smith",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 29,
-   "flock": 48,
-   "josh-hayden": null
-  },
-  {
    "player": "Jalen Coker",
    "team": null,
    "points": null,
@@ -1245,6 +1300,16 @@
    "played": false,
    "ffr": 31,
    "flock": null,
+   "josh-hayden": null
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 30,
+   "flock": 47,
    "josh-hayden": null
   }
  ]

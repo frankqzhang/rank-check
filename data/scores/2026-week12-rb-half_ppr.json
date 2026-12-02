@@ -248,6 +248,24 @@
    ]
   },
   {
+   "player": "Jonathan Taylor",
+   "consensus": 18.0,
+   "finish": 5.0,
+   "points": 31.4,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 18,
+    "flock": 15,
+    "ffr": 21
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
    "player": "Kyle Monangai",
    "consensus": 29.0,
    "finish": 16.0,
@@ -265,105 +283,9 @@
     "josh-hayden",
     "flock"
    ]
-  },
-  {
-   "player": "Jonathan Taylor",
-   "consensus": 18.0,
-   "finish": 5.0,
-   "points": 31.4,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 18,
-    "flock": 15,
-    "ffr": 21
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
   }
  ],
  "scores": [
-  {
-   "id": "ffr",
-   "creator": "Fantasy Football Roundup",
-   "ranked": 31,
-   "did_not_play": [],
-   "shared_pool_size": 29,
-   "pairwise_accuracy_shared": 0.6724,
-   "pairwise_shared": [
-    273,
-    406
-   ],
-   "pairwise_accuracy_full_list": 0.686,
-   "pairwise_full_list": [
-    319,
-    465
-   ],
-   "spearman_shared": 0.565,
-   "mean_rank_error_shared": 6.55,
-   "top12_hits": 7,
-   "top24_hits": 18,
-   "top12_points": 287.2,
-   "biggest_misses_shared": [
-    {
-     "player": "Jonathan Taylor",
-     "ranked_in_pool": 20,
-     "finished_in_pool": 4.0,
-     "points": 31.4
-    },
-    {
-     "player": "Saquon Barkley",
-     "ranked_in_pool": 13,
-     "finished_in_pool": 29.0,
-     "points": 0.7
-    },
-    {
-     "player": "Breece Hall",
-     "ranked_in_pool": 15,
-     "finished_in_pool": 28.0,
-     "points": 2.3
-    }
-   ],
-   "surprise_accuracy": 0.6154,
-   "surprise_calls": [
-    8,
-    13
-   ],
-   "surprise_pushes": 0,
-   "breakout_calls": [
-    2,
-    3
-   ],
-   "bust_calls": [
-    6,
-    2
-   ],
-   "best_call": {
-    "player": "Cam Skattebo",
-    "rank": 18,
-    "consensus": 11.0,
-    "finish": 33.5,
-    "points": 6.8,
-    "kind": "bust",
-    "hit": true,
-    "lean": 7.0,
-    "gap": 22.5
-   },
-   "worst_call": {
-    "player": "Rhamondre Stevenson",
-    "rank": null,
-    "consensus": 28.3,
-    "finish": 3.0,
-    "points": 40.0,
-    "kind": "breakout",
-    "hit": false,
-    "lean": 3.7,
-    "gap": 25.3
-   }
-  },
   {
    "id": "flock",
    "creator": "Flock Fantasy",
@@ -419,6 +341,9 @@
     3,
     5
    ],
+   "breakout_accuracy": 0.8,
+   "bust_accuracy": 0.375,
+   "balanced_accuracy": 0.5875,
    "best_call": {
     "player": "Chris Rodriguez Jr.",
     "rank": 23,
@@ -440,6 +365,131 @@
     "hit": false,
     "lean": 4.3,
     "gap": 18.7
+   },
+   "best_breakout_call": {
+    "player": "Chris Rodriguez Jr.",
+    "rank": 23,
+    "consensus": 29.0,
+    "finish": 10.0,
+    "points": 21.8,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.0,
+    "gap": 19.0
+   },
+   "worst_breakout_call": {
+    "player": "Kyle Monangai",
+    "rank": 32,
+    "consensus": 29.0,
+    "finish": 16.0,
+    "points": 15.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 13.0
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 31,
+   "did_not_play": [],
+   "shared_pool_size": 29,
+   "pairwise_accuracy_shared": 0.6724,
+   "pairwise_shared": [
+    273,
+    406
+   ],
+   "pairwise_accuracy_full_list": 0.686,
+   "pairwise_full_list": [
+    319,
+    465
+   ],
+   "spearman_shared": 0.565,
+   "mean_rank_error_shared": 6.55,
+   "top12_hits": 7,
+   "top24_hits": 18,
+   "top12_points": 287.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Jonathan Taylor",
+     "ranked_in_pool": 20,
+     "finished_in_pool": 4.0,
+     "points": 31.4
+    },
+    {
+     "player": "Saquon Barkley",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 29.0,
+     "points": 0.7
+    },
+    {
+     "player": "Breece Hall",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 28.0,
+     "points": 2.3
+    }
+   ],
+   "surprise_accuracy": 0.6154,
+   "surprise_calls": [
+    8,
+    13
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    3
+   ],
+   "bust_calls": [
+    6,
+    2
+   ],
+   "breakout_accuracy": 0.4,
+   "bust_accuracy": 0.75,
+   "balanced_accuracy": 0.575,
+   "best_call": {
+    "player": "Cam Skattebo",
+    "rank": 18,
+    "consensus": 11.0,
+    "finish": 33.5,
+    "points": 6.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 7.0,
+    "gap": 22.5
+   },
+   "worst_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": null,
+    "consensus": 28.3,
+    "finish": 3.0,
+    "points": 40.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 25.3
+   },
+   "best_breakout_call": {
+    "player": "Kyle Monangai",
+    "rank": 23,
+    "consensus": 29.0,
+    "finish": 16.0,
+    "points": 15.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.0,
+    "gap": 13.0
+   },
+   "worst_breakout_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": null,
+    "consensus": 28.3,
+    "finish": 3.0,
+    "points": 40.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 25.3
    }
   },
   {
@@ -500,6 +550,9 @@
     5,
     3
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.625,
+   "balanced_accuracy": 0.3125,
    "best_call": {
     "player": "Chase Brown",
     "rank": 17,
@@ -512,6 +565,18 @@
     "gap": 34.0
    },
    "worst_call": {
+    "player": "Omarion Hampton",
+    "rank": 32,
+    "consensus": 25.7,
+    "finish": 12.0,
+    "points": 18.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 6.3,
+    "gap": 13.7
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
     "player": "Omarion Hampton",
     "rank": 32,
     "consensus": 25.7,
@@ -826,16 +891,6 @@
    "ffr": 25
   },
   {
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "points": 6.8,
-   "finish": 33.5,
-   "played": true,
-   "josh-hayden": 7,
-   "flock": 7,
-   "ffr": 18
-  },
-  {
    "player": "Woody Marks",
    "team": "HOU",
    "points": 6.8,
@@ -844,6 +899,16 @@
    "josh-hayden": null,
    "flock": 33,
    "ffr": null
+  },
+  {
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "points": 6.8,
+   "finish": 33.5,
+   "played": true,
+   "josh-hayden": 7,
+   "flock": 7,
+   "ffr": 18
   },
   {
    "player": "Samaje Perine",
@@ -856,16 +921,6 @@
    "ffr": null
   },
   {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "points": 5.9,
-   "finish": 37.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 40,
-   "ffr": null
-  },
-  {
    "player": "David Montgomery",
    "team": "HOU",
    "points": 5.9,
@@ -874,6 +929,16 @@
    "josh-hayden": 25,
    "flock": 29,
    "ffr": 27
+  },
+  {
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "points": 5.9,
+   "finish": 37.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 40,
+   "ffr": null
   },
   {
    "player": "Jaylen Warren",
@@ -966,22 +1031,22 @@
    "ffr": 14
   },
   {
-   "player": "Bhayshul Tuten",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 36,
-   "flock": null,
-   "ffr": null
-  },
-  {
    "player": "Kenneth Walker III",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "josh-hayden": 35,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 36,
    "flock": null,
    "ffr": null
   }

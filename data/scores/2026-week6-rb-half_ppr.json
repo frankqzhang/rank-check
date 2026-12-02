@@ -284,89 +284,6 @@
  ],
  "scores": [
   {
-   "id": "ffr",
-   "creator": "Fantasy Football Roundup",
-   "ranked": 30,
-   "did_not_play": [
-    "Saquon Barkley",
-    "Breece Hall",
-    "Jeremiyah Love",
-    "Jacory Croskey-Merritt"
-   ],
-   "shared_pool_size": 25,
-   "pairwise_accuracy_shared": 0.6221,
-   "pairwise_shared": [
-    186,
-    299
-   ],
-   "pairwise_accuracy_full_list": 0.6265,
-   "pairwise_full_list": [
-    203,
-    324
-   ],
-   "spearman_shared": 0.3605,
-   "mean_rank_error_shared": 6.8,
-   "top12_hits": 7,
-   "top24_hits": 15,
-   "top12_points": 189.2,
-   "biggest_misses_shared": [
-    {
-     "player": "Derrick Henry",
-     "ranked_in_pool": 4,
-     "finished_in_pool": 22.0,
-     "points": 4.5
-    },
-    {
-     "player": "Bijan Robinson",
-     "ranked_in_pool": 1,
-     "finished_in_pool": 18.0,
-     "points": 6.3
-    },
-    {
-     "player": "RJ Harvey",
-     "ranked_in_pool": 22,
-     "finished_in_pool": 10.0,
-     "points": 13.1
-    }
-   ],
-   "surprise_accuracy": 0.5385,
-   "surprise_calls": [
-    7,
-    13
-   ],
-   "surprise_pushes": 0,
-   "breakout_calls": [
-    2,
-    2
-   ],
-   "bust_calls": [
-    5,
-    4
-   ],
-   "best_call": {
-    "player": "Rhamondre Stevenson",
-    "rank": 16,
-    "consensus": 11.3,
-    "finish": 44.0,
-    "points": 3.6,
-    "kind": "bust",
-    "hit": true,
-    "lean": 4.7,
-    "gap": 32.7
-   },
-   "worst_call": {
-    "player": "Dameon Pierce",
-    "rank": null,
-    "consensus": 27.0,
-    "finish": 14.5,
-    "points": 13.0,
-    "kind": "breakout",
-    "hit": false,
-    "lean": 4.0,
-    "gap": 12.5
-   }
-  },
-  {
    "id": "flock",
    "creator": "Flock Fantasy",
    "ranked": 38,
@@ -426,6 +343,9 @@
     2,
     7
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.2222,
+   "balanced_accuracy": 0.6111,
    "best_call": {
     "player": "Dameon Pierce",
     "rank": 22,
@@ -447,6 +367,126 @@
     "hit": false,
     "lean": 3.3,
     "gap": 32.7
+   },
+   "best_breakout_call": {
+    "player": "Dameon Pierce",
+    "rank": 22,
+    "consensus": 27.0,
+    "finish": 14.5,
+    "points": 13.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.0,
+    "gap": 12.5
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 30,
+   "did_not_play": [
+    "Saquon Barkley",
+    "Breece Hall",
+    "Jeremiyah Love",
+    "Jacory Croskey-Merritt"
+   ],
+   "shared_pool_size": 25,
+   "pairwise_accuracy_shared": 0.6221,
+   "pairwise_shared": [
+    186,
+    299
+   ],
+   "pairwise_accuracy_full_list": 0.6265,
+   "pairwise_full_list": [
+    203,
+    324
+   ],
+   "spearman_shared": 0.3605,
+   "mean_rank_error_shared": 6.8,
+   "top12_hits": 7,
+   "top24_hits": 15,
+   "top12_points": 189.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Derrick Henry",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 22.0,
+     "points": 4.5
+    },
+    {
+     "player": "Bijan Robinson",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 18.0,
+     "points": 6.3
+    },
+    {
+     "player": "RJ Harvey",
+     "ranked_in_pool": 22,
+     "finished_in_pool": 10.0,
+     "points": 13.1
+    }
+   ],
+   "surprise_accuracy": 0.5385,
+   "surprise_calls": [
+    7,
+    13
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    2
+   ],
+   "bust_calls": [
+    5,
+    4
+   ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5556,
+   "balanced_accuracy": 0.5278,
+   "best_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": 16,
+    "consensus": 11.3,
+    "finish": 44.0,
+    "points": 3.6,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 32.7
+   },
+   "worst_call": {
+    "player": "Dameon Pierce",
+    "rank": null,
+    "consensus": 27.0,
+    "finish": 14.5,
+    "points": 13.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 12.5
+   },
+   "best_breakout_call": {
+    "player": "Alvin Kamara",
+    "rank": 22,
+    "consensus": 26.0,
+    "finish": 9.0,
+    "points": 13.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 17.0
+   },
+   "worst_breakout_call": {
+    "player": "Dameon Pierce",
+    "rank": null,
+    "consensus": 27.0,
+    "finish": 14.5,
+    "points": 13.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 12.5
    }
   },
   {
@@ -508,6 +548,9 @@
     5,
     4
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5556,
+   "balanced_accuracy": 0.2778,
    "best_call": {
     "player": "Cam Skattebo",
     "rank": 21,
@@ -520,6 +563,18 @@
     "gap": 61.2
    },
    "worst_call": {
+    "player": "Alvin Kamara",
+    "rank": 31,
+    "consensus": 26.0,
+    "finish": 9.0,
+    "points": 13.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.0,
+    "gap": 17.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
     "player": "Alvin Kamara",
     "rank": 31,
     "consensus": 26.0,
@@ -904,26 +959,6 @@
    "ffr": 16
   },
   {
-   "player": "Jacory Croskey-Merritt",
-   "team": "WAS",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 36,
-   "flock": 37,
-   "ffr": 30
-  },
-  {
-   "player": "Saquon Barkley",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 27
-  },
-  {
    "player": "Jeremiyah Love",
    "team": null,
    "points": null,
@@ -932,6 +967,26 @@
    "josh-hayden": 34,
    "flock": 35,
    "ffr": 29
+  },
+  {
+   "player": "Breece Hall",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": 28
+  },
+  {
+   "player": "Jacory Croskey-Merritt",
+   "team": "WAS",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 36,
+   "flock": 37,
+   "ffr": 30
   },
   {
    "player": "Quinshon Judkins",
@@ -944,6 +999,16 @@
    "ffr": null
   },
   {
+   "player": "Saquon Barkley",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": 27
+  },
+  {
    "player": "Dylan Sampson",
    "team": "CLE",
    "points": null,
@@ -952,16 +1017,6 @@
    "josh-hayden": null,
    "flock": 38,
    "ffr": null
-  },
-  {
-   "player": "Breece Hall",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 28
   }
  ]
 }

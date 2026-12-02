@@ -267,6 +267,20 @@
    ]
   },
   {
+   "player": "Bijan Robinson",
+   "consensus": 2.0,
+   "finish": 18.0,
+   "points": 13.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 2,
+    "flock": 2,
+    "ffr": 2
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
    "player": "J.K. Dobbins",
    "consensus": 32.0,
    "finish": 16.0,
@@ -283,20 +297,6 @@
    "wrong": [
     "josh-hayden"
    ]
-  },
-  {
-   "player": "Bijan Robinson",
-   "consensus": 2.0,
-   "finish": 18.0,
-   "points": 13.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 2,
-    "flock": 2,
-    "ffr": 2
-   },
-   "right": [],
-   "wrong": []
   },
   {
    "player": "Tyler Allgeier",
@@ -433,6 +433,9 @@
     7,
     6
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5385,
+   "balanced_accuracy": 0.7692,
    "best_call": {
     "player": "TreVeyon Henderson",
     "rank": 27,
@@ -454,7 +457,19 @@
     "hit": false,
     "lean": 6.7,
     "gap": 17.3
-   }
+   },
+   "best_breakout_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": 26,
+    "consensus": 30.7,
+    "finish": 10.0,
+    "points": 16.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 20.7
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "flock",
@@ -513,6 +528,9 @@
     7,
     6
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.5385,
+   "balanced_accuracy": 0.6026,
    "best_call": {
     "player": "Omarion Hampton",
     "rank": 25,
@@ -534,6 +552,28 @@
     "hit": false,
     "lean": 2.7,
     "gap": 22.8
+   },
+   "best_breakout_call": {
+    "player": "Ollie Gordon II",
+    "rank": 23,
+    "consensus": 25.7,
+    "finish": 13.5,
+    "points": 14.8,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 12.2
+   },
+   "worst_breakout_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": null,
+    "consensus": 30.7,
+    "finish": 10.0,
+    "points": 16.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 20.7
    }
   },
   {
@@ -593,6 +633,9 @@
     4,
     8
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.1666,
    "best_call": {
     "player": "Jeremiyah Love",
     "rank": 19,
@@ -614,6 +657,18 @@
     "hit": false,
     "lean": 6.7,
     "gap": 22.8
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Bucky Irving",
+    "rank": 27,
+    "consensus": 21.7,
+    "finish": 3.0,
+    "points": 30.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 18.7
    }
   }
  ],
@@ -959,6 +1014,16 @@
    "ffr": null
   },
   {
+   "player": "Brian Robinson Jr.",
+   "team": "ATL",
+   "points": 1.6,
+   "finish": 60.0,
+   "played": true,
+   "josh-hayden": 30,
+   "flock": null,
+   "ffr": null
+  },
+  {
    "player": "Alvin Kamara",
    "team": "NO",
    "points": 1.6,
@@ -975,16 +1040,6 @@
    "finish": 60.0,
    "played": true,
    "josh-hayden": 35,
-   "flock": null,
-   "ffr": null
-  },
-  {
-   "player": "Brian Robinson Jr.",
-   "team": "ATL",
-   "points": 1.6,
-   "finish": 60.0,
-   "played": true,
-   "josh-hayden": 30,
    "flock": null,
    "ffr": null
   },

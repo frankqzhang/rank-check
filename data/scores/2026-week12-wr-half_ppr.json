@@ -9,8 +9,8 @@
   "Rome Odunze",
   "Jaxon Smith-Njigba",
   "Zay Flowers",
-  "Amon-Ra St. Brown",
   "Carnell Tate",
+  "Amon-Ra St. Brown",
   "CeeDee Lamb",
   "Chris Olave",
   "Christian Watson",
@@ -458,6 +458,9 @@
     7,
     7
    ],
+   "breakout_accuracy": 0.6,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.55,
    "best_call": {
     "player": "Mike Evans",
     "rank": 19,
@@ -479,88 +482,28 @@
     "hit": false,
     "lean": 3.0,
     "gap": 14.5
-   }
-  },
-  {
-   "id": "ffr",
-   "creator": "Fantasy Football Roundup",
-   "ranked": 33,
-   "did_not_play": [
-    "Tee Higgins",
-    "Parker Washington",
-    "Denzel Boston"
-   ],
-   "shared_pool_size": 29,
-   "pairwise_accuracy_shared": 0.5728,
-   "pairwise_shared": [
-    232,
-    405
-   ],
-   "pairwise_accuracy_full_list": 0.5599,
-   "pairwise_full_list": [
-    243,
-    434
-   ],
-   "spearman_shared": 0.1835,
-   "mean_rank_error_shared": 8.03,
-   "top12_hits": 4,
-   "top24_hits": 11,
-   "top12_points": 145.1,
-   "biggest_misses_shared": [
-    {
-     "player": "Ja'Marr Chase",
-     "ranked_in_pool": 2,
-     "finished_in_pool": 28.0,
-     "points": 2.0
-    },
-    {
-     "player": "Rome Odunze",
-     "ranked_in_pool": 25,
-     "finished_in_pool": 2.0,
-     "points": 23.7
-    },
-    {
-     "player": "Carnell Tate",
-     "ranked_in_pool": 27,
-     "finished_in_pool": 5.5,
-     "points": 18.1
-    }
-   ],
-   "surprise_accuracy": 0.4211,
-   "surprise_calls": [
-    8,
-    19
-   ],
-   "surprise_pushes": 0,
-   "breakout_calls": [
-    1,
-    4
-   ],
-   "bust_calls": [
-    7,
-    7
-   ],
-   "best_call": {
-    "player": "Justin Jefferson",
-    "rank": 12,
-    "consensus": 7.3,
-    "finish": 22.0,
-    "points": 11.4,
-    "kind": "bust",
-    "hit": true,
-    "lean": 4.7,
-    "gap": 14.7
    },
-   "worst_call": {
-    "player": "Luther Burden III",
-    "rank": 6,
-    "consensus": 12.0,
-    "finish": 52.5,
-    "points": 6.0,
-    "kind": "bust",
+   "best_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 25,
+    "consensus": 28.3,
+    "finish": 7.5,
+    "points": 18.1,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.3,
+    "gap": 20.8
+   },
+   "worst_breakout_call": {
+    "player": "Rome Odunze",
+    "rank": 29,
+    "consensus": 26.7,
+    "finish": 3.0,
+    "points": 23.7,
+    "kind": "breakout",
     "hit": false,
-    "lean": 6.0,
-    "gap": 40.5
+    "lean": 2.3,
+    "gap": 23.7
    }
   },
   {
@@ -622,6 +565,9 @@
     6,
     7
    ],
+   "breakout_accuracy": 0.25,
+   "bust_accuracy": 0.4615,
+   "balanced_accuracy": 0.3558,
    "best_call": {
     "player": "Jordyn Tyson",
     "rank": 33,
@@ -643,6 +589,135 @@
     "hit": false,
     "lean": 5.7,
     "gap": 26.3
+   },
+   "best_breakout_call": {
+    "player": "Rome Odunze",
+    "rank": 24,
+    "consensus": 26.7,
+    "finish": 3.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 23.7
+   },
+   "worst_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": null,
+    "consensus": 32.0,
+    "finish": 17.0,
+    "points": 13.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 15.0
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 33,
+   "did_not_play": [
+    "Tee Higgins",
+    "Parker Washington",
+    "Denzel Boston"
+   ],
+   "shared_pool_size": 29,
+   "pairwise_accuracy_shared": 0.5728,
+   "pairwise_shared": [
+    232,
+    405
+   ],
+   "pairwise_accuracy_full_list": 0.5599,
+   "pairwise_full_list": [
+    243,
+    434
+   ],
+   "spearman_shared": 0.1835,
+   "mean_rank_error_shared": 8.03,
+   "top12_hits": 4,
+   "top24_hits": 11,
+   "top12_points": 145.1,
+   "biggest_misses_shared": [
+    {
+     "player": "Ja'Marr Chase",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 28.0,
+     "points": 2.0
+    },
+    {
+     "player": "Rome Odunze",
+     "ranked_in_pool": 25,
+     "finished_in_pool": 2.0,
+     "points": 23.7
+    },
+    {
+     "player": "Carnell Tate",
+     "ranked_in_pool": 27,
+     "finished_in_pool": 5.5,
+     "points": 18.1
+    }
+   ],
+   "surprise_accuracy": 0.4211,
+   "surprise_calls": [
+    8,
+    19
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    1,
+    4
+   ],
+   "bust_calls": [
+    7,
+    7
+   ],
+   "breakout_accuracy": 0.2,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.35,
+   "best_call": {
+    "player": "Justin Jefferson",
+    "rank": 12,
+    "consensus": 7.3,
+    "finish": 22.0,
+    "points": 11.4,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 14.7
+   },
+   "worst_call": {
+    "player": "Luther Burden III",
+    "rank": 6,
+    "consensus": 12.0,
+    "finish": 52.5,
+    "points": 6.0,
+    "kind": "bust",
+    "hit": false,
+    "lean": 6.0,
+    "gap": 40.5
+   },
+   "best_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 28,
+    "consensus": 32.0,
+    "finish": 17.0,
+    "points": 13.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 15.0
+   },
+   "worst_breakout_call": {
+    "player": "DeVonta Smith",
+    "rank": 22,
+    "consensus": 19.0,
+    "finish": 1.0,
+    "points": 37.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 18.0
    }
   }
  ],
@@ -698,16 +773,6 @@
    "josh-hayden": 16
   },
   {
-   "player": "Amon-Ra St. Brown",
-   "team": "DET",
-   "points": 18.1,
-   "finish": 7.5,
-   "played": true,
-   "ffr": 4,
-   "flock": 4,
-   "josh-hayden": 4
-  },
-  {
    "player": "Carnell Tate",
    "team": "TEN",
    "points": 18.1,
@@ -716,6 +781,16 @@
    "ffr": 28,
    "flock": 23,
    "josh-hayden": 27
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "points": 18.1,
+   "finish": 7.5,
+   "played": true,
+   "ffr": 4,
+   "flock": 4,
+   "josh-hayden": 4
   },
   {
    "player": "Emeka Egbuka",
@@ -988,16 +1063,6 @@
    "josh-hayden": 11
   },
   {
-   "player": "Khalil Shakir",
-   "team": "BUF",
-   "points": 4.8,
-   "finish": 60.0,
-   "played": true,
-   "ffr": null,
-   "flock": 34,
-   "josh-hayden": 31
-  },
-  {
    "player": "Ladd McConkey",
    "team": "LAC",
    "points": 4.8,
@@ -1006,6 +1071,16 @@
    "ffr": 30,
    "flock": 25,
    "josh-hayden": 26
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "points": 4.8,
+   "finish": 60.0,
+   "played": true,
+   "ffr": null,
+   "flock": 34,
+   "josh-hayden": 31
   },
   {
    "player": "Matthew Golden",
@@ -1018,16 +1093,6 @@
    "josh-hayden": 9
   },
   {
-   "player": "Rashee Rice",
-   "team": "KC",
-   "points": 2.9,
-   "finish": 70.0,
-   "played": true,
-   "ffr": 21,
-   "flock": 21,
-   "josh-hayden": 24
-  },
-  {
    "player": "Tre Tucker",
    "team": "LV",
    "points": 2.9,
@@ -1036,6 +1101,16 @@
    "ffr": null,
    "flock": 40,
    "josh-hayden": null
+  },
+  {
+   "player": "Rashee Rice",
+   "team": "KC",
+   "points": 2.9,
+   "finish": 70.0,
+   "played": true,
+   "ffr": 21,
+   "flock": 21,
+   "josh-hayden": 24
   },
   {
    "player": "DJ Moore",
@@ -1048,16 +1123,6 @@
    "josh-hayden": 19
   },
   {
-   "player": "Malik Washington",
-   "team": "MIA",
-   "points": 2.3,
-   "finish": 79.0,
-   "played": true,
-   "ffr": null,
-   "flock": 37,
-   "josh-hayden": null
-  },
-  {
    "player": "Keenan Allen",
    "team": "SF",
    "points": 2.3,
@@ -1065,6 +1130,16 @@
    "played": true,
    "ffr": null,
    "flock": 46,
+   "josh-hayden": null
+  },
+  {
+   "player": "Malik Washington",
+   "team": "MIA",
+   "points": 2.3,
+   "finish": 79.0,
+   "played": true,
+   "ffr": null,
+   "flock": 37,
    "josh-hayden": null
   },
   {
@@ -1098,6 +1173,16 @@
    "josh-hayden": 36
   },
   {
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "points": 0,
+   "finish": 133.5,
+   "played": true,
+   "ffr": null,
+   "flock": 41,
+   "josh-hayden": null
+  },
+  {
    "player": "Ryan Flournoy",
    "team": "DAL",
    "points": 0,
@@ -1108,14 +1193,14 @@
    "josh-hayden": 38
   },
   {
-   "player": "Rashod Bateman",
-   "team": "BAL",
-   "points": 0,
-   "finish": 133.5,
-   "played": true,
-   "ffr": null,
-   "flock": 41,
-   "josh-hayden": null
+   "player": "Denzel Boston",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 33,
+   "flock": 50,
+   "josh-hayden": 41
   },
   {
    "player": "Tee Higgins",
@@ -1136,16 +1221,6 @@
    "ffr": 32,
    "flock": 48,
    "josh-hayden": 39
-  },
-  {
-   "player": "Denzel Boston",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 33,
-   "flock": 50,
-   "josh-hayden": 41
   }
  ]
 }

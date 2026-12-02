@@ -323,6 +323,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
    "best_call": {
     "player": "Tyler Allgeier",
     "rank": 32,
@@ -344,6 +347,28 @@
     "hit": false,
     "lean": 2.0,
     "gap": 30.0
+   },
+   "best_breakout_call": {
+    "player": "Omarion Hampton",
+    "rank": 30,
+    "consensus": 31.7,
+    "finish": 13.0,
+    "points": 17.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.7,
+    "gap": 18.7
+   },
+   "worst_breakout_call": {
+    "player": "Kaelon Black",
+    "rank": null,
+    "consensus": 32.7,
+    "finish": 18.0,
+    "points": 14.6,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 14.7
    }
   },
   {
@@ -404,6 +429,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
    "best_call": {
     "player": "Tyler Allgeier",
     "rank": 31,
@@ -425,6 +453,28 @@
     "hit": false,
     "lean": 6.0,
     "gap": 30.0
+   },
+   "best_breakout_call": {
+    "player": "Kaelon Black",
+    "rank": 32,
+    "consensus": 32.7,
+    "finish": 18.0,
+    "points": 14.6,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.7,
+    "gap": 14.7
+   },
+   "worst_breakout_call": {
+    "player": "Omarion Hampton",
+    "rank": 33,
+    "consensus": 31.7,
+    "finish": 13.0,
+    "points": 17.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.3,
+    "gap": 18.7
    }
   },
   {
@@ -484,6 +534,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.25,
    "best_call": {
     "player": "Audric Estime",
     "rank": null,
@@ -505,6 +558,18 @@
     "hit": false,
     "lean": 7.7,
     "gap": 33.8
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Omarion Hampton",
+    "rank": 32,
+    "consensus": 31.7,
+    "finish": 13.0,
+    "points": 17.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 18.7
    }
   }
  ],
@@ -780,16 +845,6 @@
    "ffr": 9
   },
   {
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "points": 7.7,
-   "finish": 31.5,
-   "played": true,
-   "josh-hayden": 6,
-   "flock": 7,
-   "ffr": 10
-  },
-  {
    "player": "Dylan Sampson",
    "team": "CLE",
    "points": 7.7,
@@ -798,6 +853,16 @@
    "josh-hayden": 34,
    "flock": 32,
    "ffr": null
+  },
+  {
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "points": 7.7,
+   "finish": 31.5,
+   "played": true,
+   "josh-hayden": 6,
+   "flock": 7,
+   "ffr": 10
   },
   {
    "player": "Woody Marks",
@@ -950,16 +1015,6 @@
    "ffr": null
   },
   {
-   "player": "Kenneth Walker III",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 37,
-   "flock": 41,
-   "ffr": 32
-  },
-  {
    "player": "TreVeyon Henderson",
    "team": "NE",
    "points": null,
@@ -968,6 +1023,16 @@
    "josh-hayden": 38,
    "flock": null,
    "ffr": null
+  },
+  {
+   "player": "Kenneth Walker III",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 37,
+   "flock": 41,
+   "ffr": 32
   }
  ]
 }

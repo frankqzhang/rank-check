@@ -16,16 +16,16 @@
   "Jonah Coleman",
   "James Cook III",
   "Chase Brown",
-  "Rachaad White",
   "Derrick Henry",
+  "Rachaad White",
   "Blake Corum",
   "Kyren Williams",
   "Kenneth Walker III",
   "Rhamondre Stevenson",
   "Ashton Jeanty",
   "Bijan Robinson",
-  "Ollie Gordon II",
   "Quinshon Judkins",
+  "Ollie Gordon II",
   "Jonathan Taylor",
   "Javonte Williams",
   "Omarion Hampton",
@@ -362,6 +362,9 @@
     7,
     4
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.6364,
+   "balanced_accuracy": 0.6515,
    "best_call": {
     "player": "Emanuel Wilson",
     "rank": null,
@@ -383,6 +386,28 @@
     "hit": false,
     "lean": 4.3,
     "gap": 33.2
+   },
+   "best_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 20,
+    "consensus": 22.3,
+    "finish": 3.0,
+    "points": 28.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.3,
+    "gap": 19.3
+   },
+   "worst_breakout_call": {
+    "player": "Braelon Allen",
+    "rank": 32,
+    "consensus": 30.7,
+    "finish": 8.0,
+    "points": 23.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 22.7
    }
   },
   {
@@ -444,6 +469,9 @@
     6,
     5
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.5455,
+   "balanced_accuracy": 0.4394,
    "best_call": {
     "player": "Kyren Williams",
     "rank": 8,
@@ -465,6 +493,28 @@
     "hit": false,
     "lean": 3.3,
     "gap": 34.7
+   },
+   "best_breakout_call": {
+    "player": "Braelon Allen",
+    "rank": 30,
+    "consensus": 30.7,
+    "finish": 8.0,
+    "points": 23.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.7,
+    "gap": 22.7
+   },
+   "worst_breakout_call": {
+    "player": "Jonah Coleman",
+    "rank": 37,
+    "consensus": 29.0,
+    "finish": 12.0,
+    "points": 20.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 17.0
    }
   },
   {
@@ -524,6 +574,9 @@
     5,
     6
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.4545,
+   "balanced_accuracy": 0.3939,
    "best_call": {
     "player": "Jordan Mason",
     "rank": null,
@@ -545,6 +598,28 @@
     "hit": false,
     "lean": 5.7,
     "gap": 55.8
+   },
+   "best_breakout_call": {
+    "player": "Jonah Coleman",
+    "rank": 28,
+    "consensus": 29.0,
+    "finish": 12.0,
+    "points": 20.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 17.0
+   },
+   "worst_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 24,
+    "consensus": 22.3,
+    "finish": 3.0,
+    "points": 28.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.7,
+    "gap": 19.3
    }
   }
  ],
@@ -690,16 +765,6 @@
    "ffr": 25
   },
   {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "points": 14.0,
-   "finish": 16.0,
-   "played": true,
-   "josh-hayden": 6,
-   "flock": 6,
-   "ffr": 6
-  },
-  {
    "player": "Kenny Gainwell",
    "team": "TB",
    "points": 14.0,
@@ -708,6 +773,16 @@
    "josh-hayden": null,
    "flock": 35,
    "ffr": null
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "points": 14.0,
+   "finish": 16.0,
+   "played": true,
+   "josh-hayden": 6,
+   "flock": 6,
+   "ffr": 6
   },
   {
    "player": "Blake Corum",
@@ -720,16 +795,6 @@
    "ffr": 24
   },
   {
-   "player": "Kyren Williams",
-   "team": "LAR",
-   "points": 12.9,
-   "finish": 19.5,
-   "played": true,
-   "josh-hayden": 8,
-   "flock": 7,
-   "ffr": 4
-  },
-  {
    "player": "Dylan Sampson",
    "team": "CLE",
    "points": 12.9,
@@ -738,6 +803,16 @@
    "josh-hayden": null,
    "flock": 36,
    "ffr": null
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "points": 12.9,
+   "finish": 19.5,
+   "played": true,
+   "josh-hayden": 8,
+   "flock": 7,
+   "ffr": 4
   },
   {
    "player": "Saquon Barkley",
@@ -820,16 +895,6 @@
    "ffr": 2
   },
   {
-   "player": "Ollie Gordon II",
-   "team": "MIA",
-   "points": 6.9,
-   "finish": 32.5,
-   "played": true,
-   "josh-hayden": 21,
-   "flock": 22,
-   "ffr": 17
-  },
-  {
    "player": "Quinshon Judkins",
    "team": "CLE",
    "points": 6.9,
@@ -838,6 +903,16 @@
    "josh-hayden": 24,
    "flock": 21,
    "ffr": 18
+  },
+  {
+   "player": "Ollie Gordon II",
+   "team": "MIA",
+   "points": 6.9,
+   "finish": 32.5,
+   "played": true,
+   "josh-hayden": 21,
+   "flock": 22,
+   "ffr": 17
   },
   {
    "player": "Jonathan Taylor",
@@ -980,14 +1055,14 @@
    "ffr": 20
   },
   {
-   "player": "Breece Hall",
+   "player": "Kyle Monangai",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": 35,
-   "flock": 39,
-   "ffr": 30
+   "josh-hayden": 36,
+   "flock": null,
+   "ffr": null
   },
   {
    "player": "TreVeyon Henderson",
@@ -1000,14 +1075,14 @@
    "ffr": null
   },
   {
-   "player": "Kyle Monangai",
+   "player": "Breece Hall",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": 36,
-   "flock": null,
-   "ffr": null
+   "josh-hayden": 35,
+   "flock": 39,
+   "ffr": 30
   },
   {
    "player": "RJ Harvey",

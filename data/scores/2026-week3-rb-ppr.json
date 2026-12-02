@@ -7,8 +7,8 @@
  "shared_pool": [
   "Jahmyr Gibbs",
   "Bijan Robinson",
-  "Derrick Henry",
   "Jeremiyah Love",
+  "Derrick Henry",
   "Kyren Williams",
   "Christian McCaffrey",
   "Kenneth Walker III",
@@ -29,8 +29,8 @@
   "Chase Brown",
   "Breece Hall",
   "Bucky Irving",
-  "David Montgomery",
   "Rhamondre Stevenson",
+  "David Montgomery",
   "Omarion Hampton",
   "TreVeyon Henderson",
   "De'Von Achane",
@@ -228,25 +228,6 @@
    ]
   },
   {
-   "player": "MarShawn Lloyd",
-   "consensus": 31.7,
-   "finish": 49.0,
-   "points": 3.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 40,
-    "flock": 31,
-    "ffr": null
-   },
-   "right": [
-    "josh-hayden",
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "Saquon Barkley",
    "consensus": 13.7,
    "finish": 31.0,
@@ -262,6 +243,25 @@
    ],
    "wrong": [
     "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "consensus": 31.7,
+   "finish": 49.0,
+   "points": 3.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 40,
+    "flock": 31,
+    "ffr": null
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
     "flock"
    ]
   },
@@ -380,6 +380,9 @@
     6,
     4
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.6333,
    "best_call": {
     "player": "Jaylen Warren",
     "rank": 21,
@@ -392,6 +395,28 @@
     "gap": 18.3
    },
    "worst_call": {
+    "player": "Jeremiyah Love",
+    "rank": 24,
+    "consensus": 21.0,
+    "finish": 3.5,
+    "points": 21.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 17.5
+   },
+   "best_breakout_call": {
+    "player": "Jaylen Warren",
+    "rank": 21,
+    "consensus": 26.3,
+    "finish": 8.0,
+    "points": 20.6,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 18.3
+   },
+   "worst_breakout_call": {
     "player": "Jeremiyah Love",
     "rank": 24,
     "consensus": 21.0,
@@ -460,6 +485,9 @@
     7,
     5
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.5833,
+   "balanced_accuracy": 0.625,
    "best_call": {
     "player": "Saquon Barkley",
     "rank": 19,
@@ -481,6 +509,28 @@
     "hit": false,
     "lean": 5.3,
     "gap": 22.2
+   },
+   "best_breakout_call": {
+    "player": "Jeremiyah Love",
+    "rank": 18,
+    "consensus": 21.0,
+    "finish": 3.5,
+    "points": 21.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 17.5
+   },
+   "worst_breakout_call": {
+    "player": "Jaylen Warren",
+    "rank": 29,
+    "consensus": 26.3,
+    "finish": 8.0,
+    "points": 20.6,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.7,
+    "gap": 18.3
    }
   },
   {
@@ -538,6 +588,9 @@
     4,
     8
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.1666,
    "best_call": {
     "player": "Omarion Hampton",
     "rank": 14,
@@ -559,6 +612,18 @@
     "hit": false,
     "lean": 3.7,
     "gap": 17.3
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 35,
+    "consensus": 28.3,
+    "finish": 16.0,
+    "points": 13.6,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.7,
+    "gap": 12.3
    }
   }
  ],
@@ -584,16 +649,6 @@
    "ffr": 2
   },
   {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "points": 21.9,
-   "finish": 3.5,
-   "played": true,
-   "josh-hayden": 5,
-   "flock": 5,
-   "ffr": 4
-  },
-  {
    "player": "Jeremiyah Love",
    "team": "ARI",
    "points": 21.9,
@@ -602,6 +657,16 @@
    "josh-hayden": 24,
    "flock": 21,
    "ffr": 18
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "points": 21.9,
+   "finish": 3.5,
+   "played": true,
+   "josh-hayden": 5,
+   "flock": 5,
+   "ffr": 4
   },
   {
    "player": "Kyren Williams",
@@ -834,16 +899,6 @@
    "ffr": 23
   },
   {
-   "player": "David Montgomery",
-   "team": "HOU",
-   "points": 6.8,
-   "finish": 36.5,
-   "played": true,
-   "josh-hayden": 20,
-   "flock": 18,
-   "ffr": 22
-  },
-  {
    "player": "Rhamondre Stevenson",
    "team": "NE",
    "points": 6.8,
@@ -852,6 +907,16 @@
    "josh-hayden": 30,
    "flock": 28,
    "ffr": 30
+  },
+  {
+   "player": "David Montgomery",
+   "team": "HOU",
+   "points": 6.8,
+   "finish": 36.5,
+   "played": true,
+   "josh-hayden": 20,
+   "flock": 18,
+   "ffr": 22
   },
   {
    "player": "J.K. Dobbins",
@@ -944,6 +1009,16 @@
    "ffr": null
   },
   {
+   "player": "Kaelon Black",
+   "team": "SF",
+   "points": 1.7,
+   "finish": 65.0,
+   "played": true,
+   "josh-hayden": 38,
+   "flock": null,
+   "ffr": null
+  },
+  {
    "player": "Emmett Johnson",
    "team": "KC",
    "points": 1.7,
@@ -962,16 +1037,6 @@
    "josh-hayden": 15,
    "flock": 11,
    "ffr": 11
-  },
-  {
-   "player": "Kaelon Black",
-   "team": "SF",
-   "points": 1.7,
-   "finish": 65.0,
-   "played": true,
-   "josh-hayden": 38,
-   "flock": null,
-   "ffr": null
   },
   {
    "player": "Jadarian Price",

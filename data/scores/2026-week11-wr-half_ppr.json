@@ -29,8 +29,8 @@
   "Ja'Marr Chase",
   "Garrett Wilson",
   "Keenan Allen",
-  "Adonai Mitchell",
   "Caleb Douglas",
+  "Adonai Mitchell",
   "Emeka Egbuka",
   "Luther Burden III",
   "Jordyn Tyson",
@@ -205,25 +205,6 @@
    ]
   },
   {
-   "player": "Stefon Diggs",
-   "consensus": 17.7,
-   "finish": 45.5,
-   "points": 6.5,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 18,
-    "flock": 18,
-    "ffr": 17
-   },
-   "right": [
-    "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Elic Ayomanor",
    "consensus": 31.7,
    "finish": 59.5,
@@ -240,6 +221,25 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Stefon Diggs",
+   "consensus": 17.7,
+   "finish": 45.5,
+   "points": 6.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 18,
+    "flock": 18,
+    "ffr": 17
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -565,6 +565,9 @@
     13,
     7
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.65,
+   "balanced_accuracy": 0.6583,
    "best_call": {
     "player": "Mike Evans",
     "rank": 20,
@@ -586,6 +589,28 @@
     "hit": false,
     "lean": 6.7,
     "gap": 17.3
+   },
+   "best_breakout_call": {
+    "player": "Mike Evans",
+    "rank": 20,
+    "consensus": 25.3,
+    "finish": 4.0,
+    "points": 19.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 5.3,
+    "gap": 21.3
+   },
+   "worst_breakout_call": {
+    "player": "Ladd McConkey",
+    "rank": null,
+    "consensus": 30.7,
+    "finish": 7.0,
+    "points": 18.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 23.7
    }
   },
   {
@@ -643,6 +668,9 @@
     9,
     12
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.4286,
+   "balanced_accuracy": 0.5476,
    "best_call": {
     "player": "Jalen Coker",
     "rank": 31,
@@ -664,6 +692,28 @@
     "hit": false,
     "lean": 4.7,
     "gap": 32.8
+   },
+   "best_breakout_call": {
+    "player": "Mike Evans",
+    "rank": 23,
+    "consensus": 25.3,
+    "finish": 4.0,
+    "points": 19.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.3,
+    "gap": 21.3
+   },
+   "worst_breakout_call": {
+    "player": "Ladd McConkey",
+    "rank": 39,
+    "consensus": 30.7,
+    "finish": 7.0,
+    "points": 18.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 23.7
    }
   },
   {
@@ -721,6 +771,9 @@
     8,
     13
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.381,
+   "balanced_accuracy": 0.3571,
    "best_call": {
     "player": "Ladd McConkey",
     "rank": 26,
@@ -733,6 +786,28 @@
     "gap": 23.7
    },
    "worst_call": {
+    "player": "Mike Evans",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 4.0,
+    "points": 19.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.7,
+    "gap": 21.3
+   },
+   "best_breakout_call": {
+    "player": "Ladd McConkey",
+    "rank": 26,
+    "consensus": 30.7,
+    "finish": 7.0,
+    "points": 18.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 23.7
+   },
+   "worst_breakout_call": {
     "player": "Mike Evans",
     "rank": null,
     "consensus": 25.3,
@@ -1037,16 +1112,6 @@
    "ffr": null
   },
   {
-   "player": "Ja'Marr Chase",
-   "team": "CIN",
-   "points": 5.6,
-   "finish": 52.5,
-   "played": true,
-   "josh-hayden": 1,
-   "flock": 1,
-   "ffr": 1
-  },
-  {
    "player": "Malik Washington",
    "team": "MIA",
    "points": 5.6,
@@ -1055,6 +1120,16 @@
    "josh-hayden": null,
    "flock": 35,
    "ffr": null
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "points": 5.6,
+   "finish": 52.5,
+   "played": true,
+   "josh-hayden": 1,
+   "flock": 1,
+   "ffr": 1
   },
   {
    "player": "Garrett Wilson",
@@ -1167,16 +1242,6 @@
    "ffr": null
   },
   {
-   "player": "Xavier Hutchinson",
-   "team": "HOU",
-   "points": 2.3,
-   "finish": 77.0,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 42,
-   "ffr": null
-  },
-  {
    "player": "Luther Burden III",
    "team": "CHI",
    "points": 2.3,
@@ -1185,6 +1250,16 @@
    "josh-hayden": 10,
    "flock": 13,
    "ffr": 5
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "points": 2.3,
+   "finish": 77.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 42,
+   "ffr": null
   },
   {
    "player": "Ryan Flournoy",
@@ -1237,16 +1312,6 @@
    "ffr": null
   },
   {
-   "player": "Ja'Kobi Lane",
-   "team": "BAL",
-   "points": 0,
-   "finish": 113.5,
-   "played": true,
-   "josh-hayden": 35,
-   "flock": 46,
-   "ffr": null
-  },
-  {
    "player": "Courtland Sutton",
    "team": "DEN",
    "points": 0,
@@ -1254,6 +1319,16 @@
    "played": true,
    "josh-hayden": null,
    "flock": 38,
+   "ffr": null
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "points": 0,
+   "finish": 113.5,
+   "played": true,
+   "josh-hayden": 35,
+   "flock": 46,
    "ffr": null
   }
  ]

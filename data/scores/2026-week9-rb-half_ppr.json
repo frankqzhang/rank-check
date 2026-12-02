@@ -24,8 +24,8 @@
   "Saquon Barkley",
   "Woody Marks",
   "Kyren Williams",
-  "Ollie Gordon II",
   "Jonathan Taylor",
+  "Ollie Gordon II",
   "Alvin Kamara",
   "Rachaad White",
   "Derrick Henry",
@@ -325,6 +325,9 @@
     8,
     3
    ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.7273,
+   "balanced_accuracy": 0.7273,
    "best_call": {
     "player": "Ashton Jeanty",
     "rank": 26,
@@ -346,7 +349,9 @@
     "hit": false,
     "lean": 2.0,
     "gap": 55.5
-   }
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
   },
   {
    "id": "flock",
@@ -406,6 +411,9 @@
     6,
     5
    ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.5455,
+   "balanced_accuracy": 0.5455,
    "best_call": {
     "player": "Ollie Gordon II",
     "rank": 21,
@@ -427,7 +435,9 @@
     "hit": false,
     "lean": 3.0,
     "gap": 24.0
-   }
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
   },
   {
    "id": "ffr",
@@ -487,6 +497,9 @@
     2,
     9
    ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.1818,
+   "balanced_accuracy": 0.1818,
    "best_call": {
     "player": "Josh Jacobs",
     "rank": 13,
@@ -508,7 +521,9 @@
     "hit": false,
     "lean": 3.7,
     "gap": 20.3
-   }
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
   }
  ],
  "players": [
@@ -623,16 +638,6 @@
    "ffr": 11
   },
   {
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "points": 10.2,
-   "finish": 17.5,
-   "played": true,
-   "josh-hayden": 31,
-   "flock": 33,
-   "ffr": null
-  },
-  {
    "player": "Breece Hall",
    "team": "NYJ",
    "points": 10.2,
@@ -641,6 +646,16 @@
    "josh-hayden": 23,
    "flock": 27,
    "ffr": 20
+  },
+  {
+   "player": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "points": 10.2,
+   "finish": 17.5,
+   "played": true,
+   "josh-hayden": 31,
+   "flock": 33,
+   "ffr": null
   },
   {
    "player": "Jadarian Price",
@@ -663,16 +678,6 @@
    "ffr": null
   },
   {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "points": 9.1,
-   "finish": 21.5,
-   "played": true,
-   "josh-hayden": 28,
-   "flock": 30,
-   "ffr": 29
-  },
-  {
    "player": "Kenny Gainwell",
    "team": "TB",
    "points": 9.1,
@@ -681,6 +686,16 @@
    "josh-hayden": null,
    "flock": 37,
    "ffr": null
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "points": 9.1,
+   "finish": 21.5,
+   "played": true,
+   "josh-hayden": 28,
+   "flock": 30,
+   "ffr": 29
   },
   {
    "player": "Chase Brown",
@@ -733,16 +748,6 @@
    "ffr": 6
   },
   {
-   "player": "Ollie Gordon II",
-   "team": "MIA",
-   "points": 6.9,
-   "finish": 30.5,
-   "played": true,
-   "josh-hayden": 17,
-   "flock": 21,
-   "ffr": 15
-  },
-  {
    "player": "Jonathan Taylor",
    "team": "IND",
    "points": 6.9,
@@ -751,6 +756,16 @@
    "josh-hayden": 11,
    "flock": 14,
    "ffr": 8
+  },
+  {
+   "player": "Ollie Gordon II",
+   "team": "MIA",
+   "points": 6.9,
+   "finish": 30.5,
+   "played": true,
+   "josh-hayden": 17,
+   "flock": 21,
+   "ffr": 15
   },
   {
    "player": "Alvin Kamara",
@@ -913,6 +928,16 @@
    "ffr": null
   },
   {
+   "player": "Kendre Miller",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 37,
+   "flock": 41,
+   "ffr": 32
+  },
+  {
    "player": "Kyle Monangai",
    "team": null,
    "points": null,
@@ -931,16 +956,6 @@
    "josh-hayden": 36,
    "flock": null,
    "ffr": 31
-  },
-  {
-   "player": "Kendre Miller",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 37,
-   "flock": 41,
-   "ffr": 32
   }
  ]
 }

@@ -16,8 +16,8 @@
   "Jonah Coleman",
   "James Cook III",
   "Blake Corum",
-  "Rachaad White",
   "Derrick Henry",
+  "Rachaad White",
   "Kyren Williams",
   "Chase Brown",
   "Rhamondre Stevenson",
@@ -343,6 +343,9 @@
     6,
     4
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.6333,
    "best_call": {
     "player": "Emanuel Wilson",
     "rank": null,
@@ -364,6 +367,28 @@
     "hit": false,
     "lean": 4.3,
     "gap": 32.2
+   },
+   "best_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 20,
+    "consensus": 22.3,
+    "finish": 3.0,
+    "points": 27.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.3,
+    "gap": 19.3
+   },
+   "worst_breakout_call": {
+    "player": "Braelon Allen",
+    "rank": 32,
+    "consensus": 30.7,
+    "finish": 7.0,
+    "points": 22.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 23.7
    }
   },
   {
@@ -425,6 +450,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.4166,
    "best_call": {
     "player": "Emanuel Wilson",
     "rank": 28,
@@ -446,6 +474,28 @@
     "hit": false,
     "lean": 3.3,
     "gap": 32.7
+   },
+   "best_breakout_call": {
+    "player": "Braelon Allen",
+    "rank": 30,
+    "consensus": 30.7,
+    "finish": 7.0,
+    "points": 22.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.7,
+    "gap": 23.7
+   },
+   "worst_breakout_call": {
+    "player": "Jonah Coleman",
+    "rank": 37,
+    "consensus": 29.0,
+    "finish": 12.0,
+    "points": 18.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 17.0
    }
   },
   {
@@ -505,6 +555,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.4166,
    "best_call": {
     "player": "Jordan Mason",
     "rank": null,
@@ -526,6 +579,28 @@
     "hit": false,
     "lean": 5.7,
     "gap": 55.8
+   },
+   "best_breakout_call": {
+    "player": "Jonah Coleman",
+    "rank": 28,
+    "consensus": 29.0,
+    "finish": 12.0,
+    "points": 18.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 17.0
+   },
+   "worst_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 24,
+    "consensus": 22.3,
+    "finish": 3.0,
+    "points": 27.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.7,
+    "gap": 19.3
    }
   }
  ],
@@ -671,16 +746,6 @@
    "ffr": 24
   },
   {
-   "player": "Rachaad White",
-   "team": "WAS",
-   "points": 13.0,
-   "finish": 16.5,
-   "played": true,
-   "josh-hayden": 25,
-   "flock": 23,
-   "ffr": 25
-  },
-  {
    "player": "Derrick Henry",
    "team": "BAL",
    "points": 13.0,
@@ -689,6 +754,16 @@
    "josh-hayden": 6,
    "flock": 6,
    "ffr": 6
+  },
+  {
+   "player": "Rachaad White",
+   "team": "WAS",
+   "points": 13.0,
+   "finish": 16.5,
+   "played": true,
+   "josh-hayden": 25,
+   "flock": 23,
+   "ffr": 25
   },
   {
    "player": "Kyren Williams",
@@ -961,26 +1036,6 @@
    "ffr": 20
   },
   {
-   "player": "RJ Harvey",
-   "team": "DEN",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 37,
-   "flock": 40,
-   "ffr": null
-  },
-  {
-   "player": "Kyle Monangai",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 36,
-   "flock": null,
-   "ffr": null
-  },
-  {
    "player": "TreVeyon Henderson",
    "team": null,
    "points": null,
@@ -999,6 +1054,26 @@
    "josh-hayden": 35,
    "flock": 39,
    "ffr": 30
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 37,
+   "flock": 40,
+   "ffr": null
+  },
+  {
+   "player": "Kyle Monangai",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 36,
+   "flock": null,
+   "ffr": null
   }
  ]
 }

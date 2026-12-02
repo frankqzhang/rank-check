@@ -135,25 +135,6 @@
    ]
   },
   {
-   "player": "Tony Pollard",
-   "consensus": 26.3,
-   "finish": 44.5,
-   "points": 4.4,
-   "kind": "bust",
-   "ranks": {
-    "flock": 28,
-    "ffr": 21,
-    "josh-hayden": 30
-   },
-   "right": [
-    "flock",
-    "josh-hayden"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Rico Dowdle",
    "consensus": 29.3,
    "finish": 47.5,
@@ -170,6 +151,25 @@
    "wrong": [
     "ffr",
     "josh-hayden"
+   ]
+  },
+  {
+   "player": "Tony Pollard",
+   "consensus": 26.3,
+   "finish": 44.5,
+   "points": 4.4,
+   "kind": "bust",
+   "ranks": {
+    "flock": 28,
+    "ffr": 21,
+    "josh-hayden": 30
+   },
+   "right": [
+    "flock",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -323,6 +323,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.75,
    "best_call": {
     "player": "Chuba Hubbard",
     "rank": 22,
@@ -344,7 +347,19 @@
     "hit": false,
     "lean": 1.7,
     "gap": 26.3
-   }
+   },
+   "best_breakout_call": {
+    "player": "Chuba Hubbard",
+    "rank": 22,
+    "consensus": 26.0,
+    "finish": 10.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 16.0
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "flock",
@@ -401,6 +416,9 @@
     5,
     5
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.25,
    "best_call": {
     "player": "Saquon Barkley",
     "rank": 8,
@@ -413,6 +431,18 @@
     "gap": 25.0
    },
    "worst_call": {
+    "player": "Chuba Hubbard",
+    "rank": 30,
+    "consensus": 26.0,
+    "finish": 10.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 16.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
     "player": "Chuba Hubbard",
     "rank": 30,
     "consensus": 26.0,
@@ -479,6 +509,9 @@
     3,
     6
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.1666,
    "best_call": {
     "player": "Christian McCaffrey",
     "rank": 8,
@@ -500,6 +533,18 @@
     "hit": false,
     "lean": 5.3,
     "gap": 18.2
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "David Montgomery",
+    "rank": 22,
+    "consensus": 21.7,
+    "finish": 7.0,
+    "points": 28.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 14.7
    }
   }
  ],

@@ -309,24 +309,6 @@
    ]
   },
   {
-   "player": "Bucky Irving",
-   "consensus": 16.0,
-   "finish": 2.0,
-   "points": 23.5,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 18,
-    "flock": 16,
-    "ffr": 14
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Blake Corum",
    "consensus": 29.0,
    "finish": 15.0,
@@ -342,6 +324,24 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Bucky Irving",
+   "consensus": 16.0,
+   "finish": 2.0,
+   "points": 23.5,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 18,
+    "flock": 16,
+    "ffr": 14
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
    ]
   },
   {
@@ -441,6 +441,9 @@
     7,
     4
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.6364,
+   "balanced_accuracy": 0.8182,
    "best_call": {
     "player": "Tony Pollard",
     "rank": 19,
@@ -462,6 +465,124 @@
     "hit": false,
     "lean": 3.3,
     "gap": 13.7
+   },
+   "best_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": 19,
+    "consensus": 25.3,
+    "finish": 1.0,
+    "points": 35.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.3,
+    "gap": 24.3
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 30,
+   "did_not_play": [
+    "Jeremiyah Love",
+    "Zach Charbonnet"
+   ],
+   "shared_pool_size": 26,
+   "pairwise_accuracy_shared": 0.5108,
+   "pairwise_shared": [
+    165,
+    323
+   ],
+   "pairwise_accuracy_full_list": 0.5452,
+   "pairwise_full_list": [
+    205,
+    376
+   ],
+   "spearman_shared": 0.0554,
+   "mean_rank_error_shared": 8.08,
+   "top12_hits": 4,
+   "top24_hits": 16,
+   "top12_points": 166.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Kenneth Walker III",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 22.0,
+     "points": 7.7
+    },
+    {
+     "player": "Quinshon Judkins",
+     "ranked_in_pool": 21,
+     "finished_in_pool": 2.0,
+     "points": 22.9
+    },
+    {
+     "player": "Derrick Henry",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 23.0,
+     "points": 5.4
+    }
+   ],
+   "surprise_accuracy": 0.4375,
+   "surprise_calls": [
+    7,
+    16
+   ],
+   "surprise_pushes": 3,
+   "breakout_calls": [
+    4,
+    2
+   ],
+   "bust_calls": [
+    3,
+    7
+   ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.3,
+   "balanced_accuracy": 0.4833,
+   "best_call": {
+    "player": "Woody Marks",
+    "rank": 23,
+    "consensus": 16.0,
+    "finish": 30.5,
+    "points": 8.6,
+    "kind": "bust",
+    "hit": true,
+    "lean": 7.0,
+    "gap": 14.5
+   },
+   "worst_call": {
+    "player": "Tony Pollard",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 1.0,
+    "points": 35.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.7,
+    "gap": 24.3
+   },
+   "best_breakout_call": {
+    "player": "Emanuel Wilson",
+    "rank": 25,
+    "consensus": 28.0,
+    "finish": 8.5,
+    "points": 18.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 19.5
+   },
+   "worst_breakout_call": {
+    "player": "Tony Pollard",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 1.0,
+    "points": 35.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.7,
+    "gap": 24.3
    }
   },
   {
@@ -523,6 +644,9 @@
     7,
     4
    ],
+   "breakout_accuracy": 0.1667,
+   "bust_accuracy": 0.6364,
+   "balanced_accuracy": 0.4015,
    "best_call": {
     "player": "Chase Brown",
     "rank": 15,
@@ -544,87 +668,28 @@
     "hit": false,
     "lean": 6.0,
     "gap": 14.5
-   }
-  },
-  {
-   "id": "ffr",
-   "creator": "Fantasy Football Roundup",
-   "ranked": 30,
-   "did_not_play": [
-    "Jeremiyah Love",
-    "Zach Charbonnet"
-   ],
-   "shared_pool_size": 26,
-   "pairwise_accuracy_shared": 0.5108,
-   "pairwise_shared": [
-    165,
-    323
-   ],
-   "pairwise_accuracy_full_list": 0.5452,
-   "pairwise_full_list": [
-    205,
-    376
-   ],
-   "spearman_shared": 0.0554,
-   "mean_rank_error_shared": 8.08,
-   "top12_hits": 4,
-   "top24_hits": 16,
-   "top12_points": 166.2,
-   "biggest_misses_shared": [
-    {
-     "player": "Kenneth Walker III",
-     "ranked_in_pool": 2,
-     "finished_in_pool": 22.0,
-     "points": 7.7
-    },
-    {
-     "player": "Quinshon Judkins",
-     "ranked_in_pool": 21,
-     "finished_in_pool": 2.0,
-     "points": 22.9
-    },
-    {
-     "player": "Derrick Henry",
-     "ranked_in_pool": 4,
-     "finished_in_pool": 23.0,
-     "points": 5.4
-    }
-   ],
-   "surprise_accuracy": 0.4375,
-   "surprise_calls": [
-    7,
-    16
-   ],
-   "surprise_pushes": 3,
-   "breakout_calls": [
-    4,
-    2
-   ],
-   "bust_calls": [
-    3,
-    7
-   ],
-   "best_call": {
-    "player": "Woody Marks",
-    "rank": 23,
-    "consensus": 16.0,
-    "finish": 30.5,
-    "points": 8.6,
-    "kind": "bust",
-    "hit": true,
-    "lean": 7.0,
-    "gap": 14.5
    },
-   "worst_call": {
-    "player": "Tony Pollard",
-    "rank": null,
-    "consensus": 25.3,
-    "finish": 1.0,
-    "points": 35.0,
+   "best_breakout_call": {
+    "player": "Blake Corum",
+    "rank": 27,
+    "consensus": 29.0,
+    "finish": 15.0,
+    "points": 16.6,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.0,
+    "gap": 14.0
+   },
+   "worst_breakout_call": {
+    "player": "Quinshon Judkins",
+    "rank": 28,
+    "consensus": 24.0,
+    "finish": 3.0,
+    "points": 22.9,
     "kind": "breakout",
     "hit": false,
-    "lean": 5.7,
-    "gap": 24.3
+    "lean": 4.0,
+    "gap": 21.0
    }
   }
  ],
@@ -1060,6 +1125,16 @@
    "ffr": 29
   },
   {
+   "player": "Brian Robinson Jr.",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 39,
+   "flock": null,
+   "ffr": null
+  },
+  {
    "player": "Tyjae Spears",
    "team": null,
    "points": null,
@@ -1078,16 +1153,6 @@
    "josh-hayden": 40,
    "flock": null,
    "ffr": 30
-  },
-  {
-   "player": "Brian Robinson Jr.",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 39,
-   "flock": null,
-   "ffr": null
   }
  ]
 }

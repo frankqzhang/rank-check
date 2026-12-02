@@ -414,6 +414,9 @@
     7,
     6
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5385,
+   "balanced_accuracy": 0.7692,
    "best_call": {
     "player": "TreVeyon Henderson",
     "rank": 27,
@@ -435,7 +438,19 @@
     "hit": false,
     "lean": 6.7,
     "gap": 20.8
-   }
+   },
+   "best_breakout_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": 26,
+    "consensus": 30.7,
+    "finish": 9.0,
+    "points": 17.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 21.7
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "flock",
@@ -494,6 +509,9 @@
     7,
     6
    ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5385,
+   "balanced_accuracy": 0.5192,
    "best_call": {
     "player": "Omarion Hampton",
     "rank": 25,
@@ -515,6 +533,28 @@
     "hit": false,
     "lean": 2.7,
     "gap": 25.8
+   },
+   "best_breakout_call": {
+    "player": "Bucky Irving",
+    "rank": 21,
+    "consensus": 21.7,
+    "finish": 3.0,
+    "points": 31.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.7,
+    "gap": 18.7
+   },
+   "worst_breakout_call": {
+    "player": "Rhamondre Stevenson",
+    "rank": null,
+    "consensus": 30.7,
+    "finish": 9.0,
+    "points": 17.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 21.7
    }
   },
   {
@@ -574,6 +614,9 @@
     4,
     8
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.1666,
    "best_call": {
     "player": "Jeremiyah Love",
     "rank": 19,
@@ -595,6 +638,18 @@
     "hit": false,
     "lean": 6.7,
     "gap": 25.8
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Bucky Irving",
+    "rank": 27,
+    "consensus": 21.7,
+    "finish": 3.0,
+    "points": 31.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 18.7
    }
   }
  ],

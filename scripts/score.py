@@ -17,7 +17,11 @@ Headline metric - surprise calls:
   finished more than SURPRISE_SPOTS (12) places from that consensus: a breakout if he finished better,
   a bust if worse. On each surprise, a creator who ranked him on the right side of the consensus (higher
   for a breakout, lower for a bust) gets a hit, the wrong side a miss, and exactly on it a push.
-  surprise_accuracy = hits / (hits + misses). Boards run to different lengths, so each week every board
+  Busts are far more common than breakouts (a player can fall 40 places but can't rise above 1st),
+  so two headline scores are reported:
+    balanced_accuracy  the breakout hit rate and the bust hit rate, averaged (each kind counts equally)
+    breakout_accuracy  the breakout hit rate alone
+  (bust_accuracy and surprise_accuracy = all hits / all calls are kept too.) Boards run to different lengths, so each week every board
   is cut at the length of the shortest one: a player ranked past that point, or not at all, counts as
   ranked one place past it. Players who did not play are left out.
 
@@ -148,12 +152,30 @@ def surprise_calls(board, finish, pts, names, spots=SURPRISE_SPOTS):
     out = {}
     for c, t in tally.items():
         n = t["hits"] + t["misses"]
-        pick = lambda hit: max((x for x in t["calls"] if x["hit"] == hit), key=lambda x: (x["lean"], x["gap"]), default=None)
+        pick = lambda calls, hit: max((x for x in calls if x["hit"] == hit), key=lambda x: (x["lean"], x["gap"]), default=None)
+        broke = [x for x in t["calls"] if x["kind"] == "breakout"]
         out[c] = {"surprise_accuracy": round(t["hits"] / n, 4) if n else None,
                   "surprise_calls": [t["hits"], n], "surprise_pushes": t["pushes"],
                   "breakout_calls": t["breakout"], "bust_calls": t["bust"],
-                  "best_call": pick(True), "worst_call": pick(False)}
+                  **split_rates(t["breakout"], t["bust"]),
+                  "best_call": pick(t["calls"], True), "worst_call": pick(t["calls"], False),
+                  "best_breakout_call": pick(broke, True), "worst_breakout_call": pick(broke, False)}
     return out, found, depth
+
+
+def hit_rate(calls):
+    """[hits, misses] -> hits / (hits + misses), or None with no calls."""
+    return round(calls[0] / (calls[0] + calls[1]), 4) if calls[0] + calls[1] else None
+
+
+def split_rates(breakout, bust):
+    br, bu = hit_rate(breakout), hit_rate(bust)
+    both = [x for x in (br, bu) if x is not None]
+    return {"breakout_accuracy": br, "bust_accuracy": bu,
+            "balanced_accuracy": round(sum(both) / len(both), 4) if both else None}
+
+
+HEADLINES = {"balanced": "balanced_accuracy", "breakouts": "breakout_accuracy"}
 
 
 def score_week(season, week, pos, fmt, roster, quiet=False):
@@ -210,7 +232,7 @@ def score_week(season, week, pos, fmt, roster, quiet=False):
                                        "points": pts[i]} for _, r, a, i in gaps],
             **calls[src["id"]],
         })
-    scores.sort(key=lambda s: (-(s["surprise_accuracy"] or 0), -s["pairwise_accuracy_shared"]))
+    scores.sort(key=lambda s: (-(s["balanced_accuracy"] or 0), -s["pairwise_accuracy_shared"]))
 
     every = set().union(*lists.values()) | {i for v in dnp.values() for i in v}
     out = {
@@ -251,20 +273,22 @@ def score_season(season, pos, fmt):
         wk = score_week(season, w, pos, fmt, roster, quiet=True)
         surprises += len(wk["surprises"])
         best = max(s["pairwise_accuracy_shared"] for s in wk["scores"])
-        best_s = max((s["surprise_accuracy"] for s in wk["scores"] if s["surprise_accuracy"] is not None), default=None)
+        best_by = {m: max((s[f] for s in wk["scores"] if s[f] is not None), default=None) for m, f in HEADLINES.items()}
         for s in wk["scores"]:
             t = tally.setdefault(s["id"], {"id": s["id"], "creator": s["creator"], "weeks": [], "right": 0, "total": 0,
                                            "wins": 0, "top12_hits": 0, "top24_hits": 0, "top12_points": 0.0,
                                            "spearman": [], "weekly": {}, "s_hits": 0, "s_calls": 0, "s_push": 0,
-                                           "breakout": [0, 0], "bust": [0, 0], "s_wins": 0, "s_weekly": {}})
+                                           "breakout": [0, 0], "bust": [0, 0],
+                                           "wins_by": {m: 0 for m in HEADLINES}, "weekly_by": {m: {} for m in HEADLINES}})
             t["weeks"].append(w)
             t["s_hits"] += s["surprise_calls"][0]
             t["s_calls"] += s["surprise_calls"][1]
             t["s_push"] += s["surprise_pushes"]
             for k in ("breakout", "bust"):
                 t[k] = [a + b for a, b in zip(t[k], s[f"{k}_calls"])]
-            t["s_wins"] += best_s is not None and s["surprise_accuracy"] == best_s
-            t["s_weekly"][w] = s["surprise_accuracy"]
+            for m, f in HEADLINES.items():
+                t["wins_by"][m] += best_by[m] is not None and s[f] == best_by[m]
+                t["weekly_by"][m][w] = s[f]
             t["right"] += s["pairwise_shared"][0]
             t["total"] += s["pairwise_shared"][1]
             t["wins"] += s["pairwise_accuracy_shared"] == best
@@ -280,8 +304,8 @@ def score_season(season, pos, fmt):
             "id": t["id"], "creator": t["creator"], "weeks_scored": n,
             "surprise_accuracy": round(t["s_hits"] / t["s_calls"], 4) if t["s_calls"] else None,
             "surprise_calls": [t["s_hits"], t["s_calls"]], "surprise_pushes": t["s_push"],
-            "breakout_calls": t["breakout"], "bust_calls": t["bust"],
-            "weeks_won": t["s_wins"], "weekly_surprise_accuracy": t["s_weekly"],
+            "breakout_calls": t["breakout"], "bust_calls": t["bust"], **split_rates(t["breakout"], t["bust"]),
+            "weeks_won": t["wins_by"]["balanced"], "weeks_won_by": t["wins_by"], "weekly_by": t["weekly_by"],
             "pairwise_accuracy_shared": round(t["right"] / t["total"], 4),
             "pairwise_shared": [t["right"], t["total"]],
             "avg_weekly_accuracy": round(sum(t["weekly"].values()) / n, 4),
@@ -292,7 +316,7 @@ def score_season(season, pos, fmt):
             "avg_top12_points": round(t["top12_points"] / n, 1),
             "weekly_accuracy": t["weekly"],
         })
-    board.sort(key=lambda b: (-(b["surprise_accuracy"] or 0), -b["surprise_calls"][0]))
+    board.sort(key=lambda b: (-(b["balanced_accuracy"] or 0), -b["surprise_calls"][0]))
     path = ROOT / "data" / "scores" / f"{season}-season-{pos.lower()}-{fmt}.json"
     path.write_text(json.dumps({"season": int(season), "position": pos, "scoring": fmt, "weeks": weeks,
                                 "surprise_spots": SURPRISE_SPOTS, "surprises": surprises,
@@ -300,11 +324,13 @@ def score_season(season, pos, fmt):
 
     print(f"{season} season {pos} ({fmt}), weeks {weeks}: {surprises} surprises "
           f"(finished more than {SURPRISE_SPOTS} places from the consensus rank)")
-    print(f"{'creator':40} {'surprises right':>16} {'won':>4} {'breakouts':>10} {'busts':>8}")
+    print(f"{'creator':40} {'balanced':>8} {'won':>4} {'breakouts':>16} {'won':>4} {'busts':>14} {'all':>14}")
+    pr = lambda r: f"{r:.1%}" if r is not None else "-"
     for b in board:
-        sc = f"{b['surprise_calls'][0]}/{b['surprise_calls'][1]}"
-        print(f"{b['creator']:40} {sc:>8} {b['surprise_accuracy']:>6.1%} {b['weeks_won']:>4} "
-              f"{'%d-%d' % tuple(b['breakout_calls']):>10} {'%d-%d' % tuple(b['bust_calls']):>8}")
+        print(f"{b['creator']:40} {pr(b['balanced_accuracy']):>8} {b['weeks_won_by']['balanced']:>4} "
+              f"{'%d-%d' % tuple(b['breakout_calls']):>8} {pr(b['breakout_accuracy']):>7} {b['weeks_won_by']['breakouts']:>4} "
+              f"{'%d-%d' % tuple(b['bust_calls']):>7} {pr(b['bust_accuracy']):>6} "
+              f"{b['surprise_calls'][0]:>4}/{b['surprise_calls'][1]:<4} {pr(b['surprise_accuracy']):>6}")
     print(f"{'creator':40} {'weeks':>5} {'pairs ok':>15} {'acc':>6} {'avg wk':>7} {'won':>4} {'rho':>6} {'top12':>6} {'top24':>6} {'top12 pts':>9}")
     for b in board:
         print(f"{b['creator']:40} {b['weeks_scored']:>5} {b['pairwise_shared'][0]:>7}/{b['pairwise_shared'][1]:<7} "

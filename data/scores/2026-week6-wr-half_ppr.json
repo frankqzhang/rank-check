@@ -25,8 +25,8 @@
   "Parker Washington",
   "Christian Watson",
   "Garrett Wilson",
-  "Rome Odunze",
   "Davante Adams",
+  "Rome Odunze",
   "Michael Wilson",
   "Terry McLaurin",
   "Ladd McConkey",
@@ -542,6 +542,9 @@
     10,
     9
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5263,
+   "balanced_accuracy": 0.7631,
    "best_call": {
     "player": "Rome Odunze",
     "rank": 32,
@@ -563,7 +566,19 @@
     "hit": false,
     "lean": 2.3,
     "gap": 31.7
-   }
+   },
+   "best_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 22,
+    "consensus": 24.7,
+    "finish": 11.0,
+    "points": 16.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 13.7
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "ffr",
@@ -622,6 +637,9 @@
     10,
     10
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5834,
    "best_call": {
     "player": "Mike Evans",
     "rank": 16,
@@ -643,6 +661,28 @@
     "hit": false,
     "lean": 5.0,
     "gap": 55.0
+   },
+   "best_breakout_call": {
+    "player": "Emeka Egbuka",
+    "rank": 28,
+    "consensus": 29.0,
+    "finish": 13.0,
+    "points": 14.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 16.0
+   },
+   "worst_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 25,
+    "consensus": 24.7,
+    "finish": 11.0,
+    "points": 16.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 13.7
    }
   },
   {
@@ -700,6 +740,9 @@
     9,
     11
    ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.45,
+   "balanced_accuracy": 0.225,
    "best_call": {
     "player": "Jaylen Waddle",
     "rank": null,
@@ -721,6 +764,18 @@
     "hit": false,
     "lean": 5.3,
     "gap": 60.2
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 27,
+    "consensus": 24.7,
+    "finish": 11.0,
+    "points": 16.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 13.7
    }
   }
  ],
@@ -756,16 +811,6 @@
    "josh-hayden": 32
   },
   {
-   "player": "Matthew Golden",
-   "team": "GB",
-   "points": 19.4,
-   "finish": 4.5,
-   "played": true,
-   "ffr": 15,
-   "flock": 16,
-   "josh-hayden": 10
-  },
-  {
    "player": "Jaxon Smith-Njigba",
    "team": "SEA",
    "points": 19.4,
@@ -774,6 +819,16 @@
    "ffr": 1,
    "flock": 2,
    "josh-hayden": null
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "points": 19.4,
+   "finish": 4.5,
+   "played": true,
+   "ffr": 15,
+   "flock": 16,
+   "josh-hayden": 10
   },
   {
    "player": "DeVonta Smith",
@@ -826,16 +881,6 @@
    "josh-hayden": 38
   },
   {
-   "player": "Ryan Flournoy",
-   "team": "DAL",
-   "points": 13.5,
-   "finish": 16.5,
-   "played": true,
-   "ffr": null,
-   "flock": 46,
-   "josh-hayden": null
-  },
-  {
    "player": "Luther Burden III",
    "team": "CHI",
    "points": 13.5,
@@ -844,6 +889,16 @@
    "ffr": 25,
    "flock": 20,
    "josh-hayden": 23
+  },
+  {
+   "player": "Ryan Flournoy",
+   "team": "DAL",
+   "points": 13.5,
+   "finish": 16.5,
+   "played": true,
+   "ffr": null,
+   "flock": 46,
+   "josh-hayden": null
   },
   {
    "player": "Stefon Diggs",
@@ -1096,16 +1151,6 @@
    "josh-hayden": null
   },
   {
-   "player": "Rome Odunze",
-   "team": "CHI",
-   "points": 5.4,
-   "finish": 54.5,
-   "played": true,
-   "ffr": 21,
-   "flock": 32,
-   "josh-hayden": 24
-  },
-  {
    "player": "Davante Adams",
    "team": "LAR",
    "points": 5.4,
@@ -1114,6 +1159,16 @@
    "ffr": 6,
    "flock": 11,
    "josh-hayden": 11
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "points": 5.4,
+   "finish": 54.5,
+   "played": true,
+   "ffr": 21,
+   "flock": 32,
+   "josh-hayden": 24
   },
   {
    "player": "Michael Wilson",
@@ -1156,16 +1211,6 @@
    "josh-hayden": 36
   },
   {
-   "player": "Makai Lemon",
-   "team": "PHI",
-   "points": 3.4,
-   "finish": 67.5,
-   "played": true,
-   "ffr": null,
-   "flock": 44,
-   "josh-hayden": null
-  },
-  {
    "player": "Dontayvion Wicks",
    "team": "PHI",
    "points": 3.4,
@@ -1174,6 +1219,16 @@
    "ffr": null,
    "flock": 43,
    "josh-hayden": 37
+  },
+  {
+   "player": "Makai Lemon",
+   "team": "PHI",
+   "points": 3.4,
+   "finish": 67.5,
+   "played": true,
+   "ffr": null,
+   "flock": 44,
+   "josh-hayden": null
   },
   {
    "player": "Terry McLaurin",

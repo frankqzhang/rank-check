@@ -472,6 +472,9 @@
     11,
     4
    ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.7333,
+   "balanced_accuracy": 0.8666,
    "best_call": {
     "player": "George Pickens",
     "rank": 14,
@@ -493,7 +496,19 @@
     "hit": false,
     "lean": 10.0,
     "gap": 39.5
-   }
+   },
+   "best_breakout_call": {
+    "player": "George Pickens",
+    "rank": 14,
+    "consensus": 16.7,
+    "finish": 1.0,
+    "points": 38.0,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 15.7
+   },
+   "worst_breakout_call": null
   },
   {
    "id": "josh-hayden",
@@ -553,6 +568,9 @@
     8,
     9
    ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.4706,
+   "balanced_accuracy": 0.5686,
    "best_call": {
     "player": "Malik Nabers",
     "rank": null,
@@ -565,6 +583,28 @@
     "gap": 39.5
    },
    "worst_call": {
+    "player": "Stefon Diggs",
+    "rank": null,
+    "consensus": 25.3,
+    "finish": 9.0,
+    "points": 17.3,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.7,
+    "gap": 16.3
+   },
+   "best_breakout_call": {
+    "player": "Deebo Samuel Sr.",
+    "rank": 24,
+    "consensus": 28.0,
+    "finish": 5.0,
+    "points": 24.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 23.0
+   },
+   "worst_breakout_call": {
     "player": "Stefon Diggs",
     "rank": null,
     "consensus": 25.3,
@@ -633,6 +673,9 @@
     8,
     8
    ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.4166,
    "best_call": {
     "player": "A.J. Brown",
     "rank": null,
@@ -654,6 +697,28 @@
     "hit": false,
     "lean": 7.0,
     "gap": 39.5
+   },
+   "best_breakout_call": {
+    "player": "Stefon Diggs",
+    "rank": 18,
+    "consensus": 25.3,
+    "finish": 9.0,
+    "points": 17.3,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 7.3,
+    "gap": 16.3
+   },
+   "worst_breakout_call": {
+    "player": "George Pickens",
+    "rank": 22,
+    "consensus": 16.7,
+    "finish": 1.0,
+    "points": 38.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 5.3,
+    "gap": 15.7
    }
   }
  ],
@@ -1049,16 +1114,6 @@
    "josh-hayden": 20
   },
   {
-   "player": "Tutu Atwell",
-   "team": "LAR",
-   "points": 3.6,
-   "finish": 67.5,
-   "played": true,
-   "ffr": null,
-   "flock": 48,
-   "josh-hayden": null
-  },
-  {
    "player": "Tank Dell",
    "team": "HOU",
    "points": 3.6,
@@ -1067,6 +1122,16 @@
    "ffr": null,
    "flock": 41,
    "josh-hayden": 39
+  },
+  {
+   "player": "Tutu Atwell",
+   "team": "LAR",
+   "points": 3.6,
+   "finish": 67.5,
+   "played": true,
+   "ffr": null,
+   "flock": 48,
+   "josh-hayden": null
   },
   {
    "player": "Wan'Dale Robinson",
@@ -1159,14 +1224,14 @@
    "josh-hayden": 36
   },
   {
-   "player": "Jordan Addison",
+   "player": "Ladd McConkey",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "ffr": null,
-   "flock": 50,
-   "josh-hayden": 41
+   "flock": 49,
+   "josh-hayden": 40
   },
   {
    "player": "Carnell Tate",
@@ -1179,14 +1244,14 @@
    "josh-hayden": null
   },
   {
-   "player": "Ladd McConkey",
+   "player": "Jordan Addison",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "ffr": null,
-   "flock": 49,
-   "josh-hayden": 40
+   "flock": 50,
+   "josh-hayden": 41
   }
  ]
 }
