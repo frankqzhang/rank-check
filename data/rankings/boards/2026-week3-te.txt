@@ -1,0 +1,16 @@
+## ffr
+captured: final numbered tier board at 13:17, tight ends first, before the QBs (16 TEs)
+S: Trey McBride
+A: Dalton Kincaid | Travis Kelce | Dalton Schultz | Sam LaPorta
+B: Juwan Johnson | George Kittle | Tucker Kraft | Brock Bowers | Kyle Pitts
+C: Tyler Warren | Pat Freiermuth | Isaiah Likely | Colston Loveland | Oronde Gadsden | Harold Fannin Jr.
+
+## flock
+captured: final TE tier board at 15:20, after the QBs (21 TEs, tiles show last names)
+S: Trey McBride
+A: Brock Bowers | Dalton Kincaid | Sam LaPorta
+B: Dalton Schultz | Tyler Warren | Mark Andrews | Travis Kelce | George Kittle
+C: Tucker Kraft | Isaiah Likely
+D: Colston Loveland | Juwan Johnson | Jake Ferguson | Terrance Ferguson | Harold Fannin Jr.
+E: Kyle Pitts | Hunter Henry | T.J. Hockenson | Brenton Strange | Pat Freiermuth
+note: two "Ferguson" tiles: #14 (vs BAL) is Jake Ferguson of Dallas, #15 (Rams colours, @ DEN) is Terrance Ferguson of the Rams

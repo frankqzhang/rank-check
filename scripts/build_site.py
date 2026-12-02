@@ -26,7 +26,7 @@ WEEK_FIELDS = ["pairwise_accuracy_shared", "pairwise_shared", "spearman_shared",
                "biggest_misses_shared", "surprise_accuracy", "surprise_calls", "surprise_pushes", "breakout_calls",
                "bust_calls", "best_call", "worst_call", "breakout_accuracy", "bust_accuracy", "balanced_accuracy",
                "best_breakout_call", "worst_breakout_call"]
-POSITIONS = ["WR", "RB", "QB"]
+POSITIONS = ["WR", "RB", "QB", "TE"]
 
 
 def _n(x):
@@ -43,6 +43,8 @@ LINES = {
     "QB": [("Cmp–Att", lambda s: f"{_n(s['pass_cmp'])}–{_n(s['pass_att'])}"), ("Pass yds", lambda s: _n(s["pass_yd"])),
            ("TD–INT", lambda s: f"{_n(s['pass_td'])}–{_n(s['pass_int'])}"), ("Rush yds", lambda s: _n(s["rush_yd"])),
            ("Rush TD", lambda s: _n(s["rush_td"]))],
+    "TE": [("Rec–Tgt", lambda s: f"{_n(s['rec'])}–{_n(s['rec_tgt'])}"), ("Yds", lambda s: _n(s["rec_yd"])),
+           ("TD", lambda s: _n(s["rec_td"]))],
 }
 
 

@@ -1,0 +1,588 @@
+{
+ "season": 2026,
+ "week": 11,
+ "position": "TE",
+ "scoring": "half_ppr",
+ "players_who_played": 88,
+ "shared_pool": [
+  "Travis Kelce",
+  "George Kittle",
+  "Colston Loveland",
+  "Trey McBride",
+  "Mike Gesicki",
+  "T.J. Hockenson",
+  "Dallas Goedert",
+  "Isaiah Likely",
+  "Brenton Strange",
+  "Mark Andrews",
+  "Michael Mayer"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Michael Mayer",
+   "consensus": 15.0,
+   "finish": 53.5,
+   "points": 0.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 13,
+    "flock": 18
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Cade Otton",
+   "consensus": 16.5,
+   "finish": 45.5,
+   "points": 1.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 16
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Dalton Schultz",
+   "consensus": 14.5,
+   "finish": 41.5,
+   "points": 1.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 12
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Isaiah Likely",
+   "consensus": 2.5,
+   "finish": 23.0,
+   "points": 4.0,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 3,
+    "flock": 2
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Mark Andrews",
+   "consensus": 12.5,
+   "finish": 33.0,
+   "points": 2.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 14,
+    "flock": 11
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Tommy Tremble",
+   "consensus": 16.0,
+   "finish": 35.5,
+   "points": 2.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 15,
+    "flock": null
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Tyler Warren",
+   "consensus": 11.5,
+   "finish": 31.0,
+   "points": 2.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 6
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Brenton Strange",
+   "consensus": 11.5,
+   "finish": 28.5,
+   "points": 3.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 10,
+    "flock": 13
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Dallas Goedert",
+   "consensus": 11.5,
+   "finish": 21.0,
+   "points": 4.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "flock": 14
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Mike Gesicki",
+   "consensus": 16.5,
+   "finish": 8.0,
+   "points": 10.2,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 16,
+    "flock": 19
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 16,
+   "did_not_play": [
+    "Brock Bowers",
+    "Dalton Kincaid"
+   ],
+   "shared_pool_size": 11,
+   "pairwise_accuracy_shared": 0.7091,
+   "pairwise_shared": [
+    39,
+    55
+   ],
+   "pairwise_accuracy_full_list": 0.7143,
+   "pairwise_full_list": [
+    65,
+    91
+   ],
+   "spearman_shared": 0.5545,
+   "mean_rank_error_shared": 2.0,
+   "top12_hits": 5,
+   "top24_hits": 10,
+   "top12_points": 95.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Mike Gesicki",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 5.0,
+     "points": 10.2
+    },
+    {
+     "player": "Isaiah Likely",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 8.0,
+     "points": 4.0
+    },
+    {
+     "player": "Travis Kelce",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 1.0,
+     "points": 22.4
+    }
+   ],
+   "surprise_accuracy": 0.6,
+   "surprise_calls": [
+    6,
+    10
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    5,
+    4
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5556,
+   "balanced_accuracy": 0.7778,
+   "best_call": {
+    "player": "Tyler Warren",
+    "rank": null,
+    "consensus": 11.5,
+    "finish": 31.0,
+    "points": 2.7,
+    "kind": "bust",
+    "hit": true,
+    "lean": 5.5,
+    "gap": 19.5
+   },
+   "worst_call": {
+    "player": "Dallas Goedert",
+    "rank": 9,
+    "consensus": 11.5,
+    "finish": 21.0,
+    "points": 4.3,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.5,
+    "gap": 9.5
+   },
+   "best_breakout_call": {
+    "player": "Mike Gesicki",
+    "rank": 16,
+    "consensus": 16.5,
+    "finish": 8.0,
+    "points": 10.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 8.5
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [
+    "Brock Bowers",
+    "Dalton Kincaid"
+   ],
+   "shared_pool_size": 11,
+   "pairwise_accuracy_shared": 0.6545,
+   "pairwise_shared": [
+    36,
+    55
+   ],
+   "pairwise_accuracy_full_list": 0.7185,
+   "pairwise_full_list": [
+    97,
+    135
+   ],
+   "spearman_shared": 0.4909,
+   "mean_rank_error_shared": 2.55,
+   "top12_hits": 7,
+   "top24_hits": 10,
+   "top12_points": 98.6,
+   "biggest_misses_shared": [
+    {
+     "player": "Mike Gesicki",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 5.0,
+     "points": 10.2
+    },
+    {
+     "player": "Isaiah Likely",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 8.0,
+     "points": 4.0
+    },
+    {
+     "player": "Travis Kelce",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 1.0,
+     "points": 22.4
+    }
+   ],
+   "surprise_accuracy": 0.4,
+   "surprise_calls": [
+    4,
+    10
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    4,
+    5
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.4444,
+   "balanced_accuracy": 0.2222,
+   "best_call": {
+    "player": "Dallas Goedert",
+    "rank": 14,
+    "consensus": 11.5,
+    "finish": 21.0,
+    "points": 4.3,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.5,
+    "gap": 9.5
+   },
+   "worst_call": {
+    "player": "Tyler Warren",
+    "rank": 6,
+    "consensus": 11.5,
+    "finish": 31.0,
+    "points": 2.7,
+    "kind": "bust",
+    "hit": false,
+    "lean": 5.5,
+    "gap": 19.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Mike Gesicki",
+    "rank": 19,
+    "consensus": 16.5,
+    "finish": 8.0,
+    "points": 10.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 8.5
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 22.4,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 6
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "points": 16.9,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 4
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "points": 10.4,
+   "finish": 5.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 1
+  },
+  {
+   "player": "Trey McBride",
+   "team": "ARI",
+   "points": 10.3,
+   "finish": 7.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 3
+  },
+  {
+   "player": "Mike Gesicki",
+   "team": "CIN",
+   "points": 10.2,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 14,
+   "flock": 17
+  },
+  {
+   "player": "Chig Okonkwo",
+   "team": "WAS",
+   "points": 8.6,
+   "finish": 9.0,
+   "played": true,
+   "ffr": null,
+   "flock": 8
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "points": 8.5,
+   "finish": 10.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 7
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "points": 7.7,
+   "finish": 12.0,
+   "played": true,
+   "ffr": null,
+   "flock": 9
+  },
+  {
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "points": 6.5,
+   "finish": 15.0,
+   "played": true,
+   "ffr": 9,
+   "flock": null
+  },
+  {
+   "player": "Darren Waller",
+   "team": "CAR",
+   "points": 5.7,
+   "finish": 16.0,
+   "played": true,
+   "ffr": 10,
+   "flock": null
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "points": 4.3,
+   "finish": 21.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 13
+  },
+  {
+   "player": "Isaiah Likely",
+   "team": "NYG",
+   "points": 4.0,
+   "finish": 23.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 2
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 3.1,
+   "finish": 28.5,
+   "played": true,
+   "ffr": 8,
+   "flock": 12
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "points": 2.7,
+   "finish": 31.0,
+   "played": true,
+   "ffr": null,
+   "flock": 5
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 2.4,
+   "finish": 33.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 10
+  },
+  {
+   "player": "Gunnar Helm",
+   "team": "TEN",
+   "points": 2.4,
+   "finish": 33.0,
+   "played": true,
+   "ffr": null,
+   "flock": 15
+  },
+  {
+   "player": "Tommy Tremble",
+   "team": "CAR",
+   "points": 2.3,
+   "finish": 35.5,
+   "played": true,
+   "ffr": 13,
+   "flock": null
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "points": 1.6,
+   "finish": 41.5,
+   "played": true,
+   "ffr": null,
+   "flock": 11
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "points": 1.3,
+   "finish": 45.5,
+   "played": true,
+   "ffr": null,
+   "flock": 14
+  },
+  {
+   "player": "Michael Mayer",
+   "team": "LV",
+   "points": 0.9,
+   "finish": 53.5,
+   "played": true,
+   "ffr": 11,
+   "flock": 16
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 16,
+   "flock": 19
+  },
+  {
+   "player": "Brock Bowers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 15,
+   "flock": 18
+  }
+ ]
+}

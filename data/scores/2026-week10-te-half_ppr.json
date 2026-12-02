@@ -1,0 +1,546 @@
+{
+ "season": 2026,
+ "week": 10,
+ "position": "TE",
+ "scoring": "half_ppr",
+ "players_who_played": 98,
+ "shared_pool": [
+  "Isaiah Likely",
+  "Harold Fannin Jr.",
+  "George Kittle",
+  "Tyler Higbee",
+  "Dalton Kincaid",
+  "Trey McBride",
+  "Kyle Pitts Sr.",
+  "Chig Okonkwo",
+  "Travis Kelce",
+  "Brock Bowers",
+  "Tucker Kraft",
+  "Colby Parkinson",
+  "Sam LaPorta",
+  "Tyler Warren"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Tyler Warren",
+   "consensus": 6.0,
+   "finish": 39.5,
+   "points": 1.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 8,
+    "flock": 4
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Brock Bowers",
+   "consensus": 2.0,
+   "finish": 28.5,
+   "points": 2.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "flock": 3
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Sam LaPorta",
+   "consensus": 9.5,
+   "finish": 34.0,
+   "points": 2.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 12,
+    "flock": 7
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Tucker Kraft",
+   "consensus": 9.0,
+   "finish": 32.0,
+   "points": 2.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "flock": 9
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Colby Parkinson",
+   "consensus": 16.0,
+   "finish": 34.0,
+   "points": 2.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 15,
+    "flock": 17
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Travis Kelce",
+   "consensus": 6.0,
+   "finish": 21.5,
+   "points": 4.0,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 6
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Trey McBride",
+   "consensus": 1.5,
+   "finish": 16.0,
+   "points": 6.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "flock": 1
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Hunter Henry",
+   "consensus": 15.0,
+   "finish": 26.0,
+   "points": 3.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 13
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Pat Freiermuth",
+   "consensus": 16.5,
+   "finish": 6.0,
+   "points": 10.5,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 16,
+    "flock": null
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 16,
+   "did_not_play": [
+    "T.J. Hockenson"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.6111,
+   "pairwise_shared": [
+    55,
+    90
+   ],
+   "pairwise_accuracy_full_list": 0.5481,
+   "pairwise_full_list": [
+    57,
+    104
+   ],
+   "spearman_shared": 0.363,
+   "mean_rank_error_shared": 3.64,
+   "top12_hits": 3,
+   "top24_hits": 10,
+   "top12_points": 81.3,
+   "biggest_misses_shared": [
+    {
+     "player": "Tyler Higbee",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 4.0,
+     "points": 9.2
+    },
+    {
+     "player": "Brock Bowers",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 10.0,
+     "points": 2.8
+    },
+    {
+     "player": "Tyler Warren",
+     "ranked_in_pool": 8,
+     "finished_in_pool": 14.0,
+     "points": 1.4
+    }
+   ],
+   "surprise_accuracy": 0.7143,
+   "surprise_calls": [
+    5,
+    7
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    4,
+    2
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.6667,
+   "balanced_accuracy": 0.8334,
+   "best_call": {
+    "player": "Sam LaPorta",
+    "rank": 12,
+    "consensus": 9.5,
+    "finish": 34.0,
+    "points": 2.1,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.5,
+    "gap": 24.5
+   },
+   "worst_call": {
+    "player": "Brock Bowers",
+    "rank": 1,
+    "consensus": 2.0,
+    "finish": 28.5,
+    "points": 2.8,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.0,
+    "gap": 26.5
+   },
+   "best_breakout_call": {
+    "player": "Pat Freiermuth",
+    "rank": 16,
+    "consensus": 16.5,
+    "finish": 6.0,
+    "points": 10.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 10.5
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [
+    "T.J. Hockenson"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5222,
+   "pairwise_shared": [
+    47,
+    90
+   ],
+   "pairwise_accuracy_full_list": 0.5461,
+   "pairwise_full_list": [
+    83,
+    152
+   ],
+   "spearman_shared": 0.0616,
+   "mean_rank_error_shared": 4.93,
+   "top12_hits": 3,
+   "top24_hits": 11,
+   "top12_points": 80.1,
+   "biggest_misses_shared": [
+    {
+     "player": "Tyler Warren",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 14.0,
+     "points": 1.4
+    },
+    {
+     "player": "Tyler Higbee",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 4.0,
+     "points": 9.2
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 2.0,
+     "points": 12.6
+    }
+   ],
+   "surprise_accuracy": 0.2857,
+   "surprise_calls": [
+    2,
+    7
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    2,
+    4
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.1666,
+   "best_call": {
+    "player": "Brock Bowers",
+    "rank": 3,
+    "consensus": 2.0,
+    "finish": 28.5,
+    "points": 2.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 26.5
+   },
+   "worst_call": {
+    "player": "Sam LaPorta",
+    "rank": 7,
+    "consensus": 9.5,
+    "finish": 34.0,
+    "points": 2.1,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.5,
+    "gap": 24.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Pat Freiermuth",
+    "rank": null,
+    "consensus": 16.5,
+    "finish": 6.0,
+    "points": 10.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 10.5
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Isaiah Likely",
+   "team": "NYG",
+   "points": 23.2,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 5
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "points": 12.6,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 10
+  },
+  {
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "points": 10.5,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 15,
+   "flock": null
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "points": 10.4,
+   "finish": 7.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 2
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LAR",
+   "points": 9.2,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 13,
+   "flock": 13
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 7.9,
+   "finish": 11.0,
+   "played": true,
+   "ffr": null,
+   "flock": 14
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "points": 7.6,
+   "finish": 12.5,
+   "played": true,
+   "ffr": null,
+   "flock": 17
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 6.8,
+   "finish": 14.5,
+   "played": true,
+   "ffr": 10,
+   "flock": 9
+  },
+  {
+   "player": "Trey McBride",
+   "team": "ARI",
+   "points": 6.2,
+   "finish": 16.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 1
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 5.0,
+   "finish": 18.0,
+   "played": true,
+   "ffr": 11,
+   "flock": 11
+  },
+  {
+   "player": "Chig Okonkwo",
+   "team": "WAS",
+   "points": 4.4,
+   "finish": 19.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 15
+  },
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 4.0,
+   "finish": 21.5,
+   "played": true,
+   "ffr": 6,
+   "flock": 6
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 3.2,
+   "finish": 26.0,
+   "played": true,
+   "ffr": null,
+   "flock": 12
+  },
+  {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "points": 2.8,
+   "finish": 28.5,
+   "played": true,
+   "ffr": 1,
+   "flock": 3
+  },
+  {
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "points": 2.4,
+   "finish": 32.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 8
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LAR",
+   "points": 2.1,
+   "finish": 34.0,
+   "played": true,
+   "ffr": 14,
+   "flock": 16
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "points": 2.1,
+   "finish": 34.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 7
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "points": 1.4,
+   "finish": 39.5,
+   "played": true,
+   "ffr": 8,
+   "flock": 4
+  },
+  {
+   "player": "Greg Dulcich",
+   "team": "MIA",
+   "points": 0,
+   "finish": 76.0,
+   "played": true,
+   "ffr": null,
+   "flock": 18
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 16,
+   "flock": 19
+  }
+ ]
+}

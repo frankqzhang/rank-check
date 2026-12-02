@@ -1,10 +1,10 @@
 # Rank Check
 
-Grades public fantasy football rankings against what actually happened. Season 2026, quarterbacks, running backs and wide receivers, three YouTube channels so far. Josh & Hayden publish no weekly quarterback rankings, so QB compares the other two channels; the site leaves a channel out of any position it has no boards for.
+Grades public fantasy football rankings against what actually happened. Season 2026, quarterbacks, running backs, wide receivers and tight ends, three YouTube channels so far. Josh & Hayden publish no weekly quarterback or tight end rankings, so QB and TE compare the other two channels; the site leaves a channel out of any position it has no boards for.
 
 ## Scoring
 
-The headline score is **surprise calls**. A player's consensus rank is his average rank across the boards. A player who finishes more than 12 spots better than that (a breakout) or worse (a bust) is a surprise. For quarterbacks the line is 8 spots, since QB boards are only 15–24 deep. On each surprise, a ranker who had him on the right side of the consensus (higher before a breakout, lower before a bust) gets a hit, the wrong side a miss, exactly on it a push.
+The headline score is **surprise calls**. A player's consensus rank is his average rank across the boards. A player who finishes more than 12 spots better than that (a breakout) or worse (a bust) is a surprise. For quarterbacks and tight ends the line is 8 spots, since their boards are only 15–24 deep. On each surprise, a ranker who had him on the right side of the consensus (higher before a breakout, lower before a bust) gets a hit, the wrong side a miss, exactly on it a push.
 
 Busts are about four times as common as breakouts, so the site offers two headline scores (switch at the top of the page):
 
@@ -17,7 +17,7 @@ Pair accuracy (the old headline), top-12 hits and the rest are still computed an
 
 ## Weekly update
 
-Do this once per position (`QB`, `RB`, `WR`; file names use the lower-case form, e.g. `-rb`). For QB, skip Josh & Hayden.
+Do this once per position (`QB`, `RB`, `WR`, `TE`; file names use the lower-case form, e.g. `-rb`). For QB and TE, skip Josh & Hayden.
 
 1. Fetch the week's stats: `python scripts/fetch_results.py 2026 <week> <POS>`
 2. Add each creator's video to `data/videos.json` under `<creator>.videos.<POS>.<week>`.
@@ -32,7 +32,7 @@ Then, once for all positions:
 
 ## Hosting
 
-Live at https://frankqzhang.github.io/rank-check/. Three pages, with the QB/RB/WR, score and PPR switches on each:
+Live at https://frankqzhang.github.io/rank-check/. Three pages, with the QB/RB/WR/TE, score and PPR switches on each:
 
 - `index.html`: summary (headline, weekly chart, season standings, each week's ranker cards, how the scoring works)
 - `players.html`: every ranked player each week, next to his finish

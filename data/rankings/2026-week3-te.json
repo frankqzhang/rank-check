@@ -1,0 +1,217 @@
+{
+ "season": 2026,
+ "week": 3,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "kGdomW-b6mg",
+   "video_url": "https://www.youtube.com/watch?v=kGdomW-b6mg",
+   "title": "Week 3 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2026-09-24",
+   "captured_from": "final numbered tier board at 13:17, tight ends first, before the QBs (16 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "P00o_oMvi_w",
+   "video_url": "https://www.youtube.com/watch?v=P00o_oMvi_w",
+   "title": "Week 3 Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-09-24",
+   "captured_from": "final TE tier board at 15:20, after the QBs (21 TEs, tiles show last names); two \"Ferguson\" tiles: #14 (vs BAL) is Jake Ferguson of Dallas, #15 (Rams colours, @ DEN) is Terrance Ferguson of the Rams",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Terrance Ferguson"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Pat Freiermuth"
+    }
+   ]
+  }
+ ]
+}

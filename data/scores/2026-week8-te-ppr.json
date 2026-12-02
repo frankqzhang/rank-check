@@ -1,0 +1,586 @@
+{
+ "season": 2026,
+ "week": 8,
+ "position": "TE",
+ "scoring": "ppr",
+ "players_who_played": 98,
+ "shared_pool": [
+  "Brock Bowers",
+  "Harold Fannin Jr.",
+  "Trey McBride",
+  "Dalton Kincaid",
+  "Tucker Kraft",
+  "Travis Kelce",
+  "Pat Freiermuth",
+  "Colston Loveland",
+  "Brenton Strange",
+  "Dallas Goedert",
+  "Sam LaPorta",
+  "Hunter Henry",
+  "Tyler Warren",
+  "Kyle Pitts Sr.",
+  "Tyler Higbee"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Kyle Pitts Sr.",
+   "consensus": 8.5,
+   "finish": 41.0,
+   "points": 2.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "flock": 13
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Tyler Higbee",
+   "consensus": 14.5,
+   "finish": 43.0,
+   "points": 2.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 12,
+    "flock": 17
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Tyler Warren",
+   "consensus": 7.5,
+   "finish": 28.0,
+   "points": 5.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 9
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Sam LaPorta",
+   "consensus": 5.0,
+   "finish": 25.0,
+   "points": 6.5,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 7,
+    "flock": 3
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Chig Okonkwo",
+   "consensus": 16.0,
+   "finish": 35.5,
+   "points": 3.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 15
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Mark Andrews",
+   "consensus": 15.5,
+   "finish": 31.0,
+   "points": 4.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 14
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Hunter Henry",
+   "consensus": 12.5,
+   "finish": 26.5,
+   "points": 6.0,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 15,
+    "flock": 10
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Dallas Goedert",
+   "consensus": 10.0,
+   "finish": 21.0,
+   "points": 7.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 8,
+    "flock": 12
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "consensus": 13.0,
+   "finish": 2.0,
+   "points": 23.4,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 10,
+    "flock": 16
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Brenton Strange",
+   "consensus": 11.0,
+   "finish": 20.0,
+   "points": 7.5,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 11,
+    "flock": 11
+   },
+   "right": [],
+   "wrong": []
+  }
+ ],
+ "scores": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 16,
+   "did_not_play": [
+    "Colby Parkinson"
+   ],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.6,
+   "pairwise_shared": [
+    63,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.6,
+   "pairwise_full_list": [
+    63,
+    105
+   ],
+   "spearman_shared": 0.3393,
+   "mean_rank_error_shared": 3.87,
+   "top12_hits": 6,
+   "top24_hits": 10,
+   "top12_points": 151.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 14.0,
+     "points": 2.6
+    },
+    {
+     "player": "Pat Freiermuth",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 7.0,
+     "points": 11.6
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 2.0,
+     "points": 23.4
+    }
+   ],
+   "surprise_accuracy": 0.5556,
+   "surprise_calls": [
+    5,
+    9
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    4,
+    4
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.75,
+   "best_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 10,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 23.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 11.0
+   },
+   "worst_call": {
+    "player": "Kyle Pitts Sr.",
+    "rank": 4,
+    "consensus": 8.5,
+    "finish": 41.0,
+    "points": 2.6,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.5,
+    "gap": 32.5
+   },
+   "best_breakout_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 10,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 23.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 11.0
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 22,
+   "did_not_play": [
+    "Colby Parkinson"
+   ],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.6762,
+   "pairwise_shared": [
+    71,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.6667,
+   "pairwise_full_list": [
+    140,
+    210
+   ],
+   "spearman_shared": 0.4464,
+   "mean_rank_error_shared": 3.33,
+   "top12_hits": 7,
+   "top24_hits": 13,
+   "top12_points": 156.3,
+   "biggest_misses_shared": [
+    {
+     "player": "Harold Fannin Jr.",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 2.0,
+     "points": 23.4
+    },
+    {
+     "player": "Pat Freiermuth",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 7.0,
+     "points": 11.6
+    },
+    {
+     "player": "Sam LaPorta",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 11.0,
+     "points": 6.5
+    }
+   ],
+   "surprise_accuracy": 0.4444,
+   "surprise_calls": [
+    4,
+    9
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    4,
+    4
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.25,
+   "best_call": {
+    "player": "Kyle Pitts Sr.",
+    "rank": 13,
+    "consensus": 8.5,
+    "finish": 41.0,
+    "points": 2.6,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.5,
+    "gap": 32.5
+   },
+   "worst_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 16,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 23.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 11.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 16,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 23.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 11.0
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "points": 28.2,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 2
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "points": 23.4,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 10,
+   "flock": 16
+  },
+  {
+   "player": "Trey McBride",
+   "team": "ARI",
+   "points": 20.2,
+   "finish": 3.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 1
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 18.6,
+   "finish": 4.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 7
+  },
+  {
+   "player": "Mike Gesicki",
+   "team": "CIN",
+   "points": 17.6,
+   "finish": 5.0,
+   "played": true,
+   "ffr": null,
+   "flock": 21
+  },
+  {
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "points": 17.3,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 4
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "points": 15.8,
+   "finish": 7.0,
+   "played": true,
+   "ffr": null,
+   "flock": 8
+  },
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 11.7,
+   "finish": 10.0,
+   "played": true,
+   "ffr": 13,
+   "flock": 5
+  },
+  {
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "points": 11.6,
+   "finish": 11.0,
+   "played": true,
+   "ffr": 15,
+   "flock": 18
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "points": 11.5,
+   "finish": 12.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 6
+  },
+  {
+   "player": "Michael Mayer",
+   "team": "LV",
+   "points": 10.3,
+   "finish": 13.0,
+   "played": true,
+   "ffr": null,
+   "flock": 20
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 7.5,
+   "finish": 20.0,
+   "played": true,
+   "ffr": 11,
+   "flock": 11
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "points": 7.2,
+   "finish": 21.0,
+   "played": true,
+   "ffr": 8,
+   "flock": 12
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "points": 6.5,
+   "finish": 25.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 3
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 6.0,
+   "finish": 26.5,
+   "played": true,
+   "ffr": 14,
+   "flock": 10
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "points": 5.8,
+   "finish": 28.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 9
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 4.4,
+   "finish": 31.0,
+   "played": true,
+   "ffr": null,
+   "flock": 14
+  },
+  {
+   "player": "Chig Okonkwo",
+   "team": "WAS",
+   "points": 3.2,
+   "finish": 35.5,
+   "played": true,
+   "ffr": null,
+   "flock": 15
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 2.6,
+   "finish": 41.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 13
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LAR",
+   "points": 2.4,
+   "finish": 43.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 17
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "points": 0,
+   "finish": 75.5,
+   "played": true,
+   "ffr": null,
+   "flock": 19
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 16,
+   "flock": 22
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "season": 2026,
+ "week": 6,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "4rAQrevuZRg",
+   "video_url": "https://www.youtube.com/watch?v=4rAQrevuZRg",
+   "title": "Week 6 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-10-15",
+   "captured_from": "final numbered tier board at 12:15, tight ends first, before the QBs (17 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Darren Waller"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "8dz--79tEiE",
+   "video_url": "https://www.youtube.com/watch?v=8dz--79tEiE",
+   "title": "Week 6 Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-10-15",
+   "captured_from": "final TE tier board at 12:40, after the QBs (16 TEs, tiles show last names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 9,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 10,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 13,
+     "tier": "E",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Tyler Higbee"
+    }
+   ]
+  }
+ ]
+}

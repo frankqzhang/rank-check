@@ -1,0 +1,207 @@
+{
+ "season": 2026,
+ "week": 1,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "5W37hkWBXms",
+   "video_url": "https://www.youtube.com/watch?v=5W37hkWBXms",
+   "title": "Week 1 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-09-09",
+   "captured_from": "final numbered tier board at 10:44, tight ends first, before the QBs (17 TEs); the #17 label reads \"Dalton Kincaid (vs. BUF)\", a copy slip: Kincaid is already #16, and the Houston tight end facing Buffalo is Dalton Schultz",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "jSAKjv4wgLk",
+   "video_url": "https://www.youtube.com/watch?v=jSAKjv4wgLk",
+   "title": "Week 1 Fantasy Football Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-09-09",
+   "captured_from": "final TE tier board at 17:57, after the QBs and before the defenses (18 TEs, tiles show last names; full names matched to that week's tight ends)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Jake Ferguson"
+    }
+   ]
+  }
+ ]
+}

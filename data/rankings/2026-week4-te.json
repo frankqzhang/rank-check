@@ -1,0 +1,232 @@
+{
+ "season": 2026,
+ "week": 4,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "OrJ9_YqvQzQ",
+   "video_url": "https://www.youtube.com/watch?v=OrJ9_YqvQzQ",
+   "title": "Week 4 Fantasy Football QB & TE Rankings (Top 18)",
+   "published": "2026-10-01",
+   "captured_from": "final numbered tier board at 12:22, tight ends first, before the QBs (18 TEs; #18 Likely sits at the right edge)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Kenyon Sadiq"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "-T0x1S7zYyo",
+   "video_url": "https://www.youtube.com/watch?v=-T0x1S7zYyo",
+   "title": "Week 4 QB, TE, DST Rankings & Tiers",
+   "published": "2026-10-01",
+   "captured_from": "final TE tier board at 15:59, after the QBs (22 TEs, tiles show last names); the Ferguson tile is @ HOU, which is Dallas's game that week, so it is Jake Ferguson",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Kenyon Sadiq"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Pat Freiermuth"
+    }
+   ]
+  }
+ ]
+}

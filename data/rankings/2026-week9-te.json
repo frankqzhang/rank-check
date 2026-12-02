@@ -1,0 +1,222 @@
+{
+ "season": 2026,
+ "week": 9,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "woj8jVgpn7w",
+   "video_url": "https://www.youtube.com/watch?v=woj8jVgpn7w",
+   "title": "Week 9 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-11-05",
+   "captured_from": "final numbered tier board at 21:21, after the QBs (17 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Chig Okonkwo"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Eli Raridon"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "YpFSv_ZrjKE",
+   "video_url": "https://www.youtube.com/watch?v=YpFSv_ZrjKE",
+   "title": "Week 9 QB, TE, DST Rankings & Tiers",
+   "published": "2026-11-05",
+   "captured_from": "final TE tier board at 18:21, after the QBs (21 TEs, tiles show last names); the F row runs off the bottom of the final frame; #17-20 were read at 18:04, and #21 is Dalton Schultz, whose player card the host opened just before placing him (its 9.3 PPR average matches his weeks 1-8)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Greg Dulcich"
+    },
+    {
+     "rank": 17,
+     "tier": "F",
+     "player": "Eli Raridon"
+    },
+    {
+     "rank": 18,
+     "tier": "F",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 19,
+     "tier": "F",
+     "player": "Chig Okonkwo"
+    },
+    {
+     "rank": 20,
+     "tier": "F",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 21,
+     "tier": "F",
+     "player": "Dalton Schultz"
+    }
+   ]
+  }
+ ]
+}

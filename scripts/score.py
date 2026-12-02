@@ -14,8 +14,8 @@ Players who did not play are left out of every metric.
 
 Headline metric - surprise calls:
   A player's consensus rank is the average of every creator's rank for him. A "surprise" is a player who
-  finished more than SURPRISE_SPOTS places from that consensus (12 for WR and RB, 8 for QB, whose boards
-  are only 15-24 deep): a breakout if he finished better,
+  finished more than SURPRISE_SPOTS places from that consensus (12 for WR and RB, 8 for QB and TE,
+  whose boards are only 15-24 deep): a breakout if he finished better,
   a bust if worse. On each surprise, a creator who ranked him on the right side of the consensus (higher
   for a breakout, lower for a bust) gets a hit, the wrong side a miss, and exactly on it a push.
   Busts are far more common than breakouts (a player can fall 40 places but can't rise above 1st),
@@ -45,7 +45,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
-SURPRISE_SPOTS = {"WR": 12, "RB": 12, "QB": 8}  # per position; QB boards are about half as deep
+SURPRISE_SPOTS = {"WR": 12, "RB": 12, "QB": 8, "TE": 8}  # per position; QB and TE boards are about half as deep
 
 
 def key(name):

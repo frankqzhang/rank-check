@@ -1,0 +1,207 @@
+{
+ "season": 2026,
+ "week": 11,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "a93ja6PzqQY",
+   "video_url": "https://www.youtube.com/watch?v=a93ja6PzqQY",
+   "title": "Week 11 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-11-19",
+   "captured_from": "final numbered tier board at 11:35, tight ends first, before the QBs (16 TEs, though the title says Top 17)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Tommy Tremble"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Mike Gesicki"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "K6L46BCTa0g",
+   "video_url": "https://www.youtube.com/watch?v=K6L46BCTa0g",
+   "title": "Week 11 QB, TE, DST Rankings & Tiers",
+   "published": "2026-11-19",
+   "captured_from": "final TE tier board at 16:19, after the QBs and before the defenses (19 TEs, tiles show last names); #19 sits past the usual right edge, half behind the host camera; it reads \"...SICKI\" @ WAS, which is Cincinnati's game, so it is Mike Gesicki. Helm is Gunnar Helm (TEN)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Chig Okonkwo"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Gunnar Helm"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Mike Gesicki"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+## ffr
+captured: final numbered tier board at 12:22, tight ends first, before the QBs (18 TEs; #18 Likely sits at the right edge)
+S: Trey McBride | Brock Bowers
+A: Dalton Kincaid | Travis Kelce | George Kittle | Juwan Johnson
+B: Tyler Warren | Harold Fannin Jr. | Kenyon Sadiq | Sam LaPorta | Tucker Kraft
+C: Dalton Schultz | Colston Loveland | Darren Waller | Kyle Pitts | AJ Barner | Pat Freiermuth | Isaiah Likely
+
+## flock
+captured: final TE tier board at 15:59, after the QBs (22 TEs, tiles show last names)
+S: Brock Bowers | Trey McBride
+A: George Kittle | Tyler Warren | Dalton Kincaid
+B: Sam LaPorta | Travis Kelce
+C: Dalton Schultz | Juwan Johnson | Mark Andrews | Harold Fannin Jr. | Tucker Kraft
+D: Colston Loveland | Kenyon Sadiq | Isaiah Likely | Jake Ferguson | Darren Waller
+E: Tyler Higbee | Hunter Henry | T.J. Hockenson | Brenton Strange | Pat Freiermuth
+note: the Ferguson tile is @ HOU, which is Dallas's game that week, so it is Jake Ferguson

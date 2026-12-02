@@ -1,0 +1,197 @@
+{
+ "season": 2026,
+ "week": 5,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "CeKAsUPvTxg",
+   "video_url": "https://www.youtube.com/watch?v=CeKAsUPvTxg",
+   "title": "Week 5 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-10-09",
+   "captured_from": "final numbered tier board at 12:51, tight ends first, before the QBs (17 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Kenyon Sadiq"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Mike Gesicki"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Brenton Strange"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "Ond5itPipEw",
+   "video_url": "https://www.youtube.com/watch?v=Ond5itPipEw",
+   "title": "Week 5 Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-10-08",
+   "captured_from": "final TE tier board at 14:51, after the QBs (16 TEs, tiles show last names; rows E-G left empty)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Mike Gesicki"
+    }
+   ]
+  }
+ ]
+}

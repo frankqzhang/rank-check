@@ -1,0 +1,207 @@
+{
+ "season": 2026,
+ "week": 2,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "2v9VVUKDg4M",
+   "video_url": "https://www.youtube.com/watch?v=2v9VVUKDg4M",
+   "title": "Week 2 Fantasy Football QB & TE Rankings (Top 15)",
+   "published": "2026-09-17",
+   "captured_from": "final numbered tier board at 11:32, tight ends first, before the QBs (15 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Brenton Strange"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "mQDfEysSL9c",
+   "video_url": "https://www.youtube.com/watch?v=mQDfEysSL9c",
+   "title": "Week 2 Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-09-17",
+   "captured_from": "final TE tier board at 17:34, after the QBs (20 TEs, tiles show last names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "Jake Ferguson"
+    }
+   ]
+  }
+ ]
+}

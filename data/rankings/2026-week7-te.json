@@ -1,0 +1,207 @@
+{
+ "season": 2026,
+ "week": 7,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "f8gO_oOQ6lQ",
+   "video_url": "https://www.youtube.com/watch?v=f8gO_oOQ6lQ",
+   "title": "Week 7 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-10-22",
+   "captured_from": "final numbered tier board at 13:28, tight ends first, before the QBs (17 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Colby Parkinson"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "s51v3LGQv8Y",
+   "video_url": "https://www.youtube.com/watch?v=s51v3LGQv8Y",
+   "title": "Week 7 QB, TE, DST Rankings & Tiers",
+   "published": "2026-10-22",
+   "captured_from": "final TE tier board at 17:06, after the QBs (18 TEs, tiles show last names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Pat Freiermuth"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "season": 2026,
+ "week": 8,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "vaiB87P8qcA",
+   "video_url": "https://www.youtube.com/watch?v=vaiB87P8qcA",
+   "title": "Week 8 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2026-10-29",
+   "captured_from": "final numbered tier board at 9:43, tight ends first, before the QBs (16 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "REkJUDEe64A",
+   "video_url": "https://www.youtube.com/watch?v=REkJUDEe64A",
+   "title": "Week 8 QB, TE, DST Rankings & Tiers",
+   "published": "2026-10-29",
+   "captured_from": "final TE tier board at 17:25, after the QBs (22 TEs, tiles show last names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Chig Okonkwo"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Mike Gesicki"
+    }
+   ]
+  }
+ ]
+}

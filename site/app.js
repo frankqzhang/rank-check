@@ -14,7 +14,7 @@ try { fmt = localStorage.getItem('rc-fmt') || 'ppr'; pos = localStorage.getItem(
 try { week = +sessionStorage.getItem('rc-week') || null; } catch (e) {}  // the week follows you between pages for this visit
 if (!['balanced', 'breakouts'].includes(metric)) metric = 'balanced';
 if (![0, 4, 6, 8, 12].includes(bold)) bold = 0;
-const NOUN = {WR: ['wide receiver', 'receivers', 'receiver'], RB: ['running back', 'running backs', 'running back'], QB: ['quarterback', 'quarterbacks', 'quarterback']};
+const NOUN = {WR: ['wide receiver', 'receivers', 'receiver'], RB: ['running back', 'running backs', 'running back'], QB: ['quarterback', 'quarterbacks', 'quarterback'], TE: ['tight end', 'tight ends', 'tight end']};
 const N = () => NOUN[pos] || [pos, pos + 's', pos];
 const C = id => D.creators.find(c => c.id === id);
 // the rankers with boards at this position (not every channel ranks every position), in the site's fixed order

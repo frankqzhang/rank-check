@@ -1,0 +1,14 @@
+## ffr
+captured: final numbered tier board at 12:51, tight ends first, before the QBs (17 TEs)
+S: Brock Bowers | Trey McBride
+A: George Kittle | Dalton Kincaid | Harold Fannin Jr. | Sam LaPorta
+B: Juwan Johnson | Tucker Kraft | Tyler Warren | Colston Loveland | Kenyon Sadiq
+C: Isaiah Likely | Mike Gesicki | Jake Ferguson | Dallas Goedert | T.J. Hockenson | Brenton Strange
+
+## flock
+captured: final TE tier board at 14:51, after the QBs (16 TEs, tiles show last names; rows E-G left empty)
+S: Trey McBride | Brock Bowers
+A: Sam LaPorta | George Kittle | Tyler Warren
+B: Dalton Kincaid | Tucker Kraft
+C: Isaiah Likely | Juwan Johnson | Harold Fannin Jr.
+D: Hunter Henry | Colston Loveland | Dalton Schultz | T.J. Hockenson | Tyler Higbee | Mike Gesicki
