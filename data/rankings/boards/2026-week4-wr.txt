@@ -1,0 +1,29 @@
+## ffr
+captured: final board at 21:51
+S: Jaxon Smith-Njigba | Ja'Marr Chase | Amon-Ra St. Brown | Chris Olave
+A: CeeDee Lamb | Nico Collins | Zay Flowers | Christian Watson
+B: Garrett Wilson | Drake London | Puka Nacua | Parker Washington @JAX | DeVonta Smith | Tee Higgins | Justin Jefferson
+C: George Pickens | Davante Adams | Michael Wilson | Ladd McConkey | Tetairoa McMillan | Jalen Coker
+D: Rashee Rice | Jaylen Waddle | Josh Downs
+E: Mike Evans | Luther Burden III | DJ Moore | Matthew Golden | Jameson Williams @DET
+F: Malik Nabers | Deebo Samuel
+
+## flock
+captured: numbered tier board at 22:02; #50 is behind the facecam, read from the narration
+S: Jaxon Smith-Njigba | Amon-Ra St. Brown | Ja'Marr Chase
+A: Chris Olave | CeeDee Lamb | Puka Nacua | Garrett Wilson | Justin Jefferson
+B: Drake London | Nico Collins | Parker Washington @JAX | Zay Flowers
+C: Tetairoa McMillan | Davante Adams | DeVonta Smith | Christian Watson | George Pickens
+D: Josh Downs | Tee Higgins | Rashee Rice | Michael Wilson | Malik Nabers | Matthew Golden | Jaylen Waddle
+E: Mike Evans | Jordan Addison | Luther Burden III | DJ Moore | Terry McLaurin | Ladd McConkey | Jameson Williams @DET | Devaughn Vele | Stefon Diggs
+F: Deebo Samuel | Carnell Tate | DK Metcalf | Jakobi Meyers @JAX | Emeka Egbuka | Courtland Sutton | Romeo Doubs
+G: KC Concepcion | Denzel Boston | Keenan Allen | Xavier Worthy | Khalil Shakir | Wan'Dale Robinson | Tre Tucker | Dontayvion Wicks | Chris Godwin | Kalif Raymond
+
+## josh-hayden
+captured: final tier board at 45:40 (Hayden solo episode), read left to right, top to bottom
+note: Marvin Harrison Jr. was added last on air ("begins our F tier") after the final frame, so he is placed last
+S: Jaxon Smith-Njigba | Amon-Ra St. Brown | Ja'Marr Chase | Chris Olave
+A: Drake London | Garrett Wilson | Nico Collins | CeeDee Lamb | Parker Washington @JAX | Puka Nacua | Zay Flowers | Tetairoa McMillan | Christian Watson
+B: Tee Higgins | George Pickens | Davante Adams | Jaylen Waddle | Jordan Addison | Matthew Golden | Michael Wilson | Josh Downs | Deebo Samuel | Rashee Rice
+C: Luther Burden III | DJ Moore | Stefon Diggs | Malik Nabers | Dontayvion Wicks | Jameson Williams @DET | Terry McLaurin | Devaughn Vele | Keenan Allen
+D: Ladd McConkey | Jakobi Meyers @JAX | Emeka Egbuka | Makai Lemon | Malik Washington @MIA | Kalif Raymond | Courtland Sutton | Rome Odunze | Tre Tucker | Romeo Doubs | Marvin Harrison Jr.

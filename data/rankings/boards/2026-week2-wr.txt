@@ -1,0 +1,28 @@
+## ffr
+captured: final board at 23:36 (empty F row below)
+S: Amon-Ra St. Brown | Justin Jefferson | Puka Nacua
+A: Jaxon Smith-Njigba | Ja'Marr Chase | Rashee Rice | CeeDee Lamb | George Pickens
+B: Nico Collins | Chris Olave | DJ Moore | Emeka Egbuka | Zay Flowers
+C: Malik Nabers | Garrett Wilson | Mike Evans | DeVonta Smith | Christian Watson | Tetairoa McMillan
+D: Luther Burden III | Jameson Williams @DET | Tee Higgins | Terry McLaurin | Davante Adams
+E: Jaylen Waddle | Ladd McConkey | Parker Washington @JAX | Rome Odunze | Drake London | Michael Wilson
+
+## flock
+captured: numbered tier board at 20:44-20:52 (the board scrolls; top rows read at 19:10)
+S: Puka Nacua | Amon-Ra St. Brown | Ja'Marr Chase
+A: Justin Jefferson | CeeDee Lamb | Jaxon Smith-Njigba
+B: Chris Olave | George Pickens | Malik Nabers
+C: Rashee Rice | Christian Watson | DJ Moore | DeVonta Smith | Garrett Wilson | Emeka Egbuka | Tetairoa McMillan | Tee Higgins | Drake London
+D: Jameson Williams @DET | Parker Washington @JAX | Mike Evans | Ladd McConkey | Nico Collins | Zay Flowers
+E: Davante Adams | Jaylen Waddle | Luther Burden III | Terry McLaurin | Stefon Diggs | Rome Odunze
+F: Deebo Samuel | Chris Godwin | DK Metcalf | Quentin Johnston | Brian Thomas Jr. | Jalen Coker | Matthew Golden | Marvin Harrison Jr.
+G: Michael Pittman Jr. | Alec Pierce | Jordan Addison | Carnell Tate | Wan'Dale Robinson | Michael Wilson
+H: Courtland Sutton | Josh Downs | Jayden Reed | Romeo Doubs | Pat Bryant | Jakobi Meyers @JAX
+
+## josh-hayden
+captured: final tier board at 1:02:11, read left to right, top to bottom; St. Brown (#2) played Thursday and Collins and Flowers were expected out, so they are not on the board
+S: Puka Nacua | Justin Jefferson | Jaxon Smith-Njigba | Ja'Marr Chase | CeeDee Lamb | George Pickens
+A: Chris Olave | Garrett Wilson | Mike Evans | Malik Nabers | DeVonta Smith | Christian Watson | Emeka Egbuka
+B: Parker Washington @JAX | Jaylen Waddle | Tetairoa McMillan | Rome Odunze | Terry McLaurin | Tee Higgins | Matthew Golden | Davante Adams | Ladd McConkey | Luther Burden III
+C: Drake London | Rashee Rice | DK Metcalf | Jalen Coker | Deebo Samuel | Stefon Diggs | Quentin Johnston | Alec Pierce | Chris Godwin | Jordan Addison
+D: Jayden Reed | Tre Tucker | KC Concepcion | Josh Downs | Courtland Sutton | Michael Wilson | Romeo Doubs | Rashod Bateman | Michael Pittman Jr. | Marvin Harrison Jr.

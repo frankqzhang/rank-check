@@ -1,0 +1,28 @@
+## ffr
+captured: final board at 19:38 (bottom row partly behind the stats table, names still legible)
+S: Jaxon Smith-Njigba | CeeDee Lamb | Ja'Marr Chase | Tee Higgins
+A: Chris Olave | Amon-Ra St. Brown | Christian Watson | Matthew Golden
+B: Malik Nabers | Nico Collins | Tetairoa McMillan | Drake London | Zay Flowers
+C: Parker Washington @JAX | Garrett Wilson | Justin Jefferson | Rashee Rice | Stefon Diggs | DJ Moore
+D: Jameson Williams @DET | Carnell Tate | George Pickens | Jordyn Tyson | Caleb Douglas | Jalen Coker
+E: KC Concepcion | Denzel Boston | DK Metcalf | Germie Bernard | Tre Tucker | Jordan Watkins | Deebo Samuel
+
+## flock
+captured: numbered tier board at 21:35; #28, #37 and #46 behind the facecam, read from the narration
+S: Ja'Marr Chase | CeeDee Lamb | Jaxon Smith-Njigba | Amon-Ra St. Brown
+A: Tee Higgins | Malik Nabers | Justin Jefferson | Chris Olave
+B: Drake London | Zay Flowers | Christian Watson | Matthew Golden | Tetairoa McMillan
+C: George Pickens | Parker Washington @JAX | Nico Collins | Garrett Wilson | Rashee Rice | Jameson Williams @DET
+D: Jalen Coker | DK Metcalf | A.J. Brown @NE | KC Concepcion | DJ Moore | Stefon Diggs | Germie Bernard | Jordyn Tyson | Deebo Samuel
+E: Denzel Boston | Ladd McConkey | Jakobi Meyers @JAX | Jordan Addison | Antonio Williams @WAS | Wan'Dale Robinson | Khalil Shakir | Ryan Flournoy | Caleb Douglas
+F: Malik Washington @MIA | Omar Cooper Jr. | Adonai Mitchell | Keenan Allen | Devaughn Vele | Tank Dell | DeMario Douglas | Tre Tucker | Josh Downs
+G: Keon Coleman | Konata Mumpfield | Ja'Kobi Lane @BAL | Tutu Atwell
+
+## josh-hayden
+captured: final tier board at 48:16, read left to right, top to bottom
+note: Tank Dell is not on the last board frame but was named on air (49:28) with Cooper, Mitchell and Hutchinson as "the rest", so he is placed last
+S: Ja'Marr Chase | Jaxon Smith-Njigba | CeeDee Lamb | Amon-Ra St. Brown | Tee Higgins
+A: Justin Jefferson | Chris Olave | Christian Watson | Drake London | Parker Washington @JAX | Matthew Golden | Zay Flowers | DJ Moore | George Pickens | Tetairoa McMillan
+B: Nico Collins | Jameson Williams @DET | Garrett Wilson | Rashee Rice | A.J. Brown @NE | Jalen Coker | Germie Bernard | DK Metcalf
+C: Deebo Samuel | Denzel Boston | KC Concepcion | Wan'Dale Robinson | DeMario Douglas | Jakobi Meyers @JAX | Keenan Allen
+D: Ladd McConkey | Jordyn Tyson | Khalil Shakir | Jordan Addison | Caleb Douglas | Malik Washington @MIA | Konata Mumpfield | Omar Cooper Jr. | Adonai Mitchell | Xavier Hutchinson | Tank Dell

@@ -1,0 +1,29 @@
+## ffr
+captured: final board at 22:48
+S: Jaxon Smith-Njigba | Christian Watson | CeeDee Lamb
+A: Puka Nacua | Chris Olave | Davante Adams | Nico Collins | George Pickens
+B: Garrett Wilson | Drake London | Zay Flowers | DeVonta Smith | Parker Washington @JAX
+C: Malik Nabers | Matthew Golden | Mike Evans | Jalen Coker | Tetairoa McMillan
+D: Michael Wilson | Rashee Rice | Ladd McConkey | Rome Odunze | Jaylen Waddle
+E: Terry McLaurin | Carnell Tate | Luther Burden III | DK Metcalf | Emeka Egbuka
+F: Denzel Boston | Stefon Diggs | Marvin Harrison Jr.
+
+## flock
+captured: numbered tier board at 20:50; #26, #34 and G-tier #45 onward are behind the facecam, read from the narration
+S: Puka Nacua
+A: Jaxon Smith-Njigba | CeeDee Lamb | Drake London
+B: Chris Olave | Nico Collins | Mike Evans | Christian Watson | Malik Nabers | Zay Flowers | Davante Adams | Garrett Wilson | Parker Washington @JAX
+C: Michael Wilson | George Pickens | Matthew Golden | Tetairoa McMillan
+D: Jalen Coker | DeVonta Smith | Luther Burden III | DK Metcalf | Carnell Tate | Denzel Boston | Jaylen Waddle | Xavier Worthy | Terry McLaurin
+E: Josh Downs | Emeka Egbuka | Ladd McConkey | Stefon Diggs | Devaughn Vele | Rome Odunze | Romeo Doubs | Khalil Shakir
+F: Germie Bernard | Jakobi Meyers @JAX | Wan'Dale Robinson | Keon Coleman | Kendrick Bourne | Courtland Sutton | Keenan Allen
+G: Tre Tucker | Dontayvion Wicks | Makai Lemon | Chris Godwin | Ryan Flournoy | Quentin Johnston | Antonio Williams @WAS | Kalif Raymond | Brian Thomas Jr. | Marvin Harrison Jr.
+
+## josh-hayden
+captured: final tier board at 54:00, read left to right, top to bottom; board number 2 (Smith-Njigba, already played Thursday) and 27 were never placed
+note: the A row and D row run off the right edge of the board; Adams (#12) and Pickens (#13) end the A tier and Brandin Cooks closes the D tier, per the narration
+S: Puka Nacua
+A: Drake London | CeeDee Lamb | Christian Watson | Mike Evans | Chris Olave | Nico Collins | Zay Flowers | Malik Nabers | Matthew Golden | Davante Adams | George Pickens
+B: Garrett Wilson | Parker Washington @JAX | Michael Wilson | DeVonta Smith | DK Metcalf | Denzel Boston | Tetairoa McMillan | Terry McLaurin | Jalen Coker
+C: Josh Downs | Luther Burden III | Rome Odunze | Romeo Doubs | Devaughn Vele | Carnell Tate | Ladd McConkey | Xavier Worthy
+D: Khalil Shakir | Emeka Egbuka | Germie Bernard | Kendrick Bourne | Tre Tucker | Jakobi Meyers @JAX | Wan'Dale Robinson | Dontayvion Wicks | Keon Coleman | Brandin Cooks

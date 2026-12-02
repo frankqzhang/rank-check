@@ -1,0 +1,28 @@
+## ffr
+captured: final board at 23:00
+S: Jaxon Smith-Njigba | Puka Nacua | CeeDee Lamb
+A: Ja'Marr Chase | Christian Watson | Drake London | Zay Flowers | Amon-Ra St. Brown
+B: Tetairoa McMillan | Justin Jefferson | Tee Higgins | Garrett Wilson | Matthew Golden | Parker Washington @JAX
+C: Jalen Coker | George Pickens | Stefon Diggs | Luther Burden III
+D: DJ Moore | AJ Brown | DeVonta Smith | Tre Tucker
+E: Michael Wilson | Carnell Tate | Jameson Williams @DET
+F: Ladd McConkey | Jakobi Meyers @JAX | Omar Cooper Jr. | DK Metcalf | Germie Bernard | Denzel Boston | Emeka Egbuka
+
+## flock
+captured: numbered tier board at 21:08; #41-42 behind the facecam, read from the narration
+S: Jaxon Smith-Njigba | Puka Nacua
+A: Ja'Marr Chase | CeeDee Lamb | Amon-Ra St. Brown
+B: Drake London | Zay Flowers | Justin Jefferson | Parker Washington @JAX | Tee Higgins | Christian Watson | Tetairoa McMillan
+C: George Pickens | Jalen Coker | Garrett Wilson | A.J. Brown @NE | Matthew Golden | Michael Wilson
+D: Rashee Rice | DJ Moore | DK Metcalf | Luther Burden III | Stefon Diggs
+E: Carnell Tate | Emeka Egbuka | Jameson Williams @DET | Tre Tucker | KC Concepcion | Germie Bernard | Jaylen Waddle | Malik Washington @MIA | Ladd McConkey
+F: Omar Cooper Jr. | Jakobi Meyers @JAX | Denzel Boston | Khalil Shakir | Keenan Allen | Kendrick Bourne | Rome Odunze | Jordan Addison | Josh Downs | Makai Lemon
+G: Chris Godwin | Ryan Flournoy | Ja'Kobi Lane @BAL | DeMario Douglas | Wan'Dale Robinson | Xavier Worthy | Courtland Sutton | Keon Coleman
+
+## josh-hayden
+captured: final tier board at 1:02:52, read left to right, top to bottom; board numbers 12, 13, 16, 17, 23 and 43 were never placed
+S: Jaxon Smith-Njigba | Puka Nacua | CeeDee Lamb | Ja'Marr Chase | Zay Flowers | Tee Higgins
+A: Justin Jefferson | Amon-Ra St. Brown | Drake London | Parker Washington @JAX | George Pickens | DJ Moore
+B: Michael Wilson | Garrett Wilson | DK Metcalf | A.J. Brown @NE | Stefon Diggs | Makai Lemon | Jameson Williams @DET | Luther Burden III | Chris Godwin | Tre Tucker
+C: Jaylen Waddle | Rashee Rice | Ladd McConkey | KC Concepcion | Omar Cooper Jr. | Germie Bernard | Wan'Dale Robinson | Jordan Addison | Denzel Boston
+D: Jakobi Meyers @JAX | Josh Downs | Keenan Allen | Rome Odunze | Kendrick Bourne | Ja'Kobi Lane @BAL | Antonio Williams @WAS

@@ -1,0 +1,27 @@
+## ffr
+captured: final board at 22:15
+S: Jaxon Smith-Njigba | Ja'Marr Chase | CeeDee Lamb
+A: Amon-Ra St. Brown | Nico Collins | Luther Burden III | Tee Higgins | Christian Watson | Matthew Golden | George Pickens
+B: Parker Washington @JAX | Justin Jefferson | Malik Nabers | Chris Olave
+C: Mike Evans | Tetairoa McMillan | Drake London | Jameson Williams @DET
+D: Zay Flowers | DJ Moore | Stefon Diggs | DeVonta Smith
+E: Rashee Rice | Jordyn Tyson | Garrett Wilson | KC Concepcion | Rome Odunze | Deebo Samuel | Josh Downs
+F: Carnell Tate | Jaylen Waddle | Denzel Boston | Ladd McConkey
+
+## flock
+captured: numbered tier board at 17:30; #49-50 behind the facecam, read from the narration
+S: Ja'Marr Chase | CeeDee Lamb | Jaxon Smith-Njigba | Amon-Ra St. Brown
+A: Justin Jefferson | George Pickens | Parker Washington @JAX | Tee Higgins | Malik Nabers | Zay Flowers | Christian Watson | Matthew Golden | Chris Olave | Nico Collins
+B: Luther Burden III | DeVonta Smith | Drake London | Garrett Wilson | Mike Evans | Tetairoa McMillan | Jameson Williams @DET
+C: Stefon Diggs | Rashee Rice | DJ Moore | Carnell Tate | KC Concepcion
+D: Ladd McConkey | Caleb Douglas | Rome Odunze | Jordyn Tyson | Emeka Egbuka | Jaylen Waddle | Antonio Williams @WAS
+E: Jakobi Meyers @JAX | Denzel Boston | Jalen Coker | Khalil Shakir | Josh Downs | Deebo Samuel | Malik Washington @MIA | Adonai Mitchell
+F: Ryan Flournoy | Tre Tucker | Rashod Bateman | Tank Dell | Devaughn Vele | Xavier Hutchinson | Makai Lemon | Keenan Allen | DK Metcalf
+
+## josh-hayden
+captured: final tier board at 1:01:50, read left to right, top to bottom; the hosts closed with "is 41 enough?"
+S: Ja'Marr Chase | Jaxon Smith-Njigba | CeeDee Lamb | Amon-Ra St. Brown
+A: Justin Jefferson | Parker Washington @JAX | Malik Nabers | Tee Higgins | George Pickens | Nico Collins | Matthew Golden | Christian Watson | Mike Evans
+B: Jameson Williams @DET | Luther Burden III | Chris Olave | Garrett Wilson | Zay Flowers | DeVonta Smith | Drake London | DJ Moore | Tetairoa McMillan
+C: Denzel Boston | Rome Odunze | Antonio Williams @WAS | Stefon Diggs | Rashee Rice | KC Concepcion | Ladd McConkey | Carnell Tate | Caleb Douglas
+D: Jakobi Meyers @JAX | Jordyn Tyson | Khalil Shakir | Jalen Coker | Emeka Egbuka | Josh Downs | Jaylen Waddle | Xavier Hutchinson | Adonai Mitchell | Ryan Flournoy

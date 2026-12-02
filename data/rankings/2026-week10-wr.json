@@ -1,0 +1,673 @@
+{
+ "season": 2026,
+ "week": 10,
+ "position": "WR",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "kH3nhsizm0s",
+   "video_url": "https://www.youtube.com/watch?v=kH3nhsizm0s",
+   "title": "Top 30 Wide Receiver Rankings For Week 10 Fantasy Football",
+   "published": "2026-11-10",
+   "captured_from": "final board at 19:38 (bottom row partly behind the stats table, names still legible)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Drake London"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Parker Washington",
+     "team": "JAX"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Jameson Williams",
+     "team": "DET"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Carnell Tate"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Jordyn Tyson"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Caleb Douglas"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Jalen Coker"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "KC Concepcion"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Denzel Boston"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Germie Bernard"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "Tre Tucker"
+    },
+    {
+     "rank": 31,
+     "tier": "E",
+     "player": "Jordan Watkins"
+    },
+    {
+     "rank": 32,
+     "tier": "E",
+     "player": "Deebo Samuel"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "OCQcqPo_huQ",
+   "video_url": "https://www.youtube.com/watch?v=OCQcqPo_huQ",
+   "title": "Week 10 Wide Receiver Rankings & Tiers",
+   "published": "2026-11-12",
+   "captured_from": "numbered tier board at 21:35; #28, #37 and #46 behind the facecam, read from the narration",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Drake London"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Parker Washington",
+     "team": "JAX"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Jameson Williams",
+     "team": "DET"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Jalen Coker"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "A.J. Brown",
+     "team": "NE"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "KC Concepcion"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 26,
+     "tier": "D",
+     "player": "Germie Bernard"
+    },
+    {
+     "rank": 27,
+     "tier": "D",
+     "player": "Jordyn Tyson"
+    },
+    {
+     "rank": 28,
+     "tier": "D",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Denzel Boston"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 31,
+     "tier": "E",
+     "player": "Jakobi Meyers",
+     "team": "JAX"
+    },
+    {
+     "rank": 32,
+     "tier": "E",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 33,
+     "tier": "E",
+     "player": "Antonio Williams",
+     "team": "WAS"
+    },
+    {
+     "rank": 34,
+     "tier": "E",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 35,
+     "tier": "E",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 36,
+     "tier": "E",
+     "player": "Ryan Flournoy"
+    },
+    {
+     "rank": 37,
+     "tier": "E",
+     "player": "Caleb Douglas"
+    },
+    {
+     "rank": 38,
+     "tier": "F",
+     "player": "Malik Washington",
+     "team": "MIA"
+    },
+    {
+     "rank": 39,
+     "tier": "F",
+     "player": "Omar Cooper Jr."
+    },
+    {
+     "rank": 40,
+     "tier": "F",
+     "player": "Adonai Mitchell"
+    },
+    {
+     "rank": 41,
+     "tier": "F",
+     "player": "Keenan Allen"
+    },
+    {
+     "rank": 42,
+     "tier": "F",
+     "player": "Devaughn Vele"
+    },
+    {
+     "rank": 43,
+     "tier": "F",
+     "player": "Tank Dell"
+    },
+    {
+     "rank": 44,
+     "tier": "F",
+     "player": "DeMario Douglas"
+    },
+    {
+     "rank": 45,
+     "tier": "F",
+     "player": "Tre Tucker"
+    },
+    {
+     "rank": 46,
+     "tier": "F",
+     "player": "Josh Downs"
+    },
+    {
+     "rank": 47,
+     "tier": "G",
+     "player": "Keon Coleman"
+    },
+    {
+     "rank": 48,
+     "tier": "G",
+     "player": "Konata Mumpfield"
+    },
+    {
+     "rank": 49,
+     "tier": "G",
+     "player": "Ja'Kobi Lane",
+     "team": "BAL"
+    },
+    {
+     "rank": 50,
+     "tier": "G",
+     "player": "Tutu Atwell"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "umOd0OfY2eE",
+   "video_url": "https://www.youtube.com/watch?v=umOd0OfY2eE",
+   "title": "Week 10 Fantasy Football WR Rankings (Top 47)",
+   "published": "2026-11-13",
+   "captured_from": "final tier board at 48:16, read left to right, top to bottom; Tank Dell is not on the last board frame but was named on air (49:28) with Cooper, Mitchell and Hutchinson as \"the rest\", so he is placed last",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Parker Washington",
+     "team": "JAX"
+    },
+    {
+     "rank": 11,
+     "tier": "A",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 12,
+     "tier": "A",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 13,
+     "tier": "A",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 14,
+     "tier": "A",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 15,
+     "tier": "A",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 17,
+     "tier": "B",
+     "player": "Jameson Williams",
+     "team": "DET"
+    },
+    {
+     "rank": 18,
+     "tier": "B",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 19,
+     "tier": "B",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 20,
+     "tier": "B",
+     "player": "A.J. Brown",
+     "team": "NE"
+    },
+    {
+     "rank": 21,
+     "tier": "B",
+     "player": "Jalen Coker"
+    },
+    {
+     "rank": 22,
+     "tier": "B",
+     "player": "Germie Bernard"
+    },
+    {
+     "rank": 23,
+     "tier": "B",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 24,
+     "tier": "C",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 25,
+     "tier": "C",
+     "player": "Denzel Boston"
+    },
+    {
+     "rank": 26,
+     "tier": "C",
+     "player": "KC Concepcion"
+    },
+    {
+     "rank": 27,
+     "tier": "C",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 28,
+     "tier": "C",
+     "player": "DeMario Douglas"
+    },
+    {
+     "rank": 29,
+     "tier": "C",
+     "player": "Jakobi Meyers",
+     "team": "JAX"
+    },
+    {
+     "rank": 30,
+     "tier": "C",
+     "player": "Keenan Allen"
+    },
+    {
+     "rank": 31,
+     "tier": "D",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 32,
+     "tier": "D",
+     "player": "Jordyn Tyson"
+    },
+    {
+     "rank": 33,
+     "tier": "D",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 34,
+     "tier": "D",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 35,
+     "tier": "D",
+     "player": "Caleb Douglas"
+    },
+    {
+     "rank": 36,
+     "tier": "D",
+     "player": "Malik Washington",
+     "team": "MIA"
+    },
+    {
+     "rank": 37,
+     "tier": "D",
+     "player": "Konata Mumpfield"
+    },
+    {
+     "rank": 38,
+     "tier": "D",
+     "player": "Omar Cooper Jr."
+    },
+    {
+     "rank": 39,
+     "tier": "D",
+     "player": "Adonai Mitchell"
+    },
+    {
+     "rank": 40,
+     "tier": "D",
+     "player": "Xavier Hutchinson"
+    },
+    {
+     "rank": 41,
+     "tier": "D",
+     "player": "Tank Dell"
+    }
+   ]
+  }
+ ]
+}

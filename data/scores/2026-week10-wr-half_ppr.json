@@ -1,0 +1,704 @@
+{
+ "season": 2026,
+ "week": 10,
+ "position": "WR",
+ "scoring": "half_ppr",
+ "players_who_played": 145,
+ "shared_pool": [
+  "George Pickens",
+  "Ja'Marr Chase",
+  "Jaxon Smith-Njigba",
+  "Parker Washington",
+  "Deebo Samuel Sr.",
+  "Amon-Ra St. Brown",
+  "Nico Collins",
+  "DJ Moore",
+  "CeeDee Lamb",
+  "DK Metcalf",
+  "Drake London",
+  "Jordyn Tyson",
+  "Garrett Wilson",
+  "Justin Jefferson",
+  "Rashee Rice",
+  "KC Concepcion Jr.",
+  "Matthew Golden",
+  "Tee Higgins",
+  "Caleb Douglas",
+  "Zay Flowers",
+  "Jameson Williams",
+  "Christian Watson",
+  "Tetairoa McMillan",
+  "Chris Olave",
+  "Denzel Boston",
+  "Germie Bernard",
+  "Jalen Coker"
+ ],
+ "scores": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 41,
+   "did_not_play": [
+    "Ladd McConkey",
+    "Jordan Addison"
+   ],
+   "shared_pool_size": 27,
+   "pairwise_accuracy_shared": 0.6154,
+   "pairwise_shared": [
+    216,
+    351
+   ],
+   "pairwise_accuracy_full_list": 0.6459,
+   "pairwise_full_list": [
+    478,
+    740
+   ],
+   "spearman_shared": 0.3346,
+   "mean_rank_error_shared": 7.63,
+   "top12_hits": 5,
+   "top24_hits": 13,
+   "top12_points": 183.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Deebo Samuel Sr.",
+     "ranked_in_pool": 23,
+     "finished_in_pool": 5.0,
+     "points": 24.4
+    },
+    {
+     "player": "Chris Olave",
+     "ranked_in_pool": 7,
+     "finished_in_pool": 24.0,
+     "points": 4.5
+    },
+    {
+     "player": "Jordyn Tyson",
+     "ranked_in_pool": 26,
+     "finished_in_pool": 12.0,
+     "points": 13.5
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 50,
+   "did_not_play": [
+    "Ladd McConkey",
+    "Jordan Addison"
+   ],
+   "shared_pool_size": 27,
+   "pairwise_accuracy_shared": 0.604,
+   "pairwise_shared": [
+    212,
+    351
+   ],
+   "pairwise_accuracy_full_list": 0.6542,
+   "pairwise_full_list": [
+    736,
+    1125
+   ],
+   "spearman_shared": 0.2857,
+   "mean_rank_error_shared": 7.78,
+   "top12_hits": 4,
+   "top24_hits": 12,
+   "top12_points": 163.6,
+   "biggest_misses_shared": [
+    {
+     "player": "Deebo Samuel Sr.",
+     "ranked_in_pool": 25,
+     "finished_in_pool": 5.0,
+     "points": 24.4
+    },
+    {
+     "player": "Chris Olave",
+     "ranked_in_pool": 7,
+     "finished_in_pool": 24.0,
+     "points": 4.5
+    },
+    {
+     "player": "DJ Moore",
+     "ranked_in_pool": 22,
+     "finished_in_pool": 8.0,
+     "points": 17.4
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 32,
+   "did_not_play": [
+    "Carnell Tate"
+   ],
+   "shared_pool_size": 27,
+   "pairwise_accuracy_shared": 0.5812,
+   "pairwise_shared": [
+    204,
+    351
+   ],
+   "pairwise_accuracy_full_list": 0.5892,
+   "pairwise_full_list": [
+    274,
+    465
+   ],
+   "spearman_shared": 0.2357,
+   "mean_rank_error_shared": 7.11,
+   "top12_hits": 5,
+   "top24_hits": 13,
+   "top12_points": 168.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Deebo Samuel Sr.",
+     "ranked_in_pool": 27,
+     "finished_in_pool": 5.0,
+     "points": 24.4
+    },
+    {
+     "player": "Chris Olave",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 24.0,
+     "points": 4.5
+    },
+    {
+     "player": "George Pickens",
+     "ranked_in_pool": 19,
+     "finished_in_pool": 1.0,
+     "points": 38.0
+    }
+   ]
+  }
+ ],
+ "players": [
+  {
+   "player": "George Pickens",
+   "team": "DAL",
+   "points": 38.0,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 21,
+   "flock": 14,
+   "josh-hayden": 14
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "points": 28.6,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 1,
+   "josh-hayden": 1
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "points": 27.1,
+   "finish": 3.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 3,
+   "josh-hayden": 2
+  },
+  {
+   "player": "Parker Washington",
+   "team": "JAX",
+   "points": 24.7,
+   "finish": 4.0,
+   "played": true,
+   "ffr": 14,
+   "flock": 15,
+   "josh-hayden": 10
+  },
+  {
+   "player": "Deebo Samuel Sr.",
+   "team": "SF",
+   "points": 24.4,
+   "finish": 5.0,
+   "played": true,
+   "ffr": 31,
+   "flock": 28,
+   "josh-hayden": 24
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "points": 23.8,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 4,
+   "josh-hayden": 4
+  },
+  {
+   "player": "Nico Collins",
+   "team": "HOU",
+   "points": 19.9,
+   "finish": 7.0,
+   "played": true,
+   "ffr": 10,
+   "flock": 16,
+   "josh-hayden": 16
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "points": 17.4,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 19,
+   "flock": 24,
+   "josh-hayden": 13
+  },
+  {
+   "player": "Stefon Diggs",
+   "team": "WAS",
+   "points": 17.3,
+   "finish": 9.0,
+   "played": true,
+   "ffr": 18,
+   "flock": 25,
+   "josh-hayden": null
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "points": 16.7,
+   "finish": 10.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 2,
+   "josh-hayden": 3
+  },
+  {
+   "player": "Ryan Flournoy",
+   "team": "DAL",
+   "points": 16.1,
+   "finish": 11.0,
+   "played": true,
+   "ffr": null,
+   "flock": 34,
+   "josh-hayden": null
+  },
+  {
+   "player": "DK Metcalf",
+   "team": "PIT",
+   "points": 14.4,
+   "finish": 12.0,
+   "played": true,
+   "ffr": 27,
+   "flock": 21,
+   "josh-hayden": 23
+  },
+  {
+   "player": "Drake London",
+   "team": "ATL",
+   "points": 13.9,
+   "finish": 15.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 9,
+   "josh-hayden": 9
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "points": 13.8,
+   "finish": 16.0,
+   "played": true,
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": 38
+  },
+  {
+   "player": "Jordyn Tyson",
+   "team": "NO",
+   "points": 13.5,
+   "finish": 17.0,
+   "played": true,
+   "ffr": 22,
+   "flock": 27,
+   "josh-hayden": 31
+  },
+  {
+   "player": "Josh Downs",
+   "team": "KC",
+   "points": 13.3,
+   "finish": 18.0,
+   "played": true,
+   "ffr": null,
+   "flock": 44,
+   "josh-hayden": null
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 12.1,
+   "finish": 19.0,
+   "played": true,
+   "ffr": 15,
+   "flock": 17,
+   "josh-hayden": 18
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": 11.9,
+   "finish": 20.5,
+   "played": true,
+   "ffr": 16,
+   "flock": 7,
+   "josh-hayden": 6
+  },
+  {
+   "player": "Malik Washington",
+   "team": "MIA",
+   "points": 11.86,
+   "finish": 22.0,
+   "played": true,
+   "ffr": null,
+   "flock": 36,
+   "josh-hayden": 34
+  },
+  {
+   "player": "Antonio Williams",
+   "team": "WAS",
+   "points": 11.2,
+   "finish": 24.0,
+   "played": true,
+   "ffr": null,
+   "flock": 31,
+   "josh-hayden": null
+  },
+  {
+   "player": "Rashee Rice",
+   "team": "KC",
+   "points": 10.7,
+   "finish": 28.0,
+   "played": true,
+   "ffr": 17,
+   "flock": 18,
+   "josh-hayden": 19
+  },
+  {
+   "player": "KC Concepcion Jr.",
+   "team": "CLE",
+   "points": 10.2,
+   "finish": 30.0,
+   "played": true,
+   "ffr": 25,
+   "flock": 23,
+   "josh-hayden": 26
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LAR",
+   "points": 9.6,
+   "finish": 33.0,
+   "played": true,
+   "ffr": null,
+   "flock": 46,
+   "josh-hayden": 35
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "points": 9.5,
+   "finish": 34.0,
+   "played": true,
+   "ffr": 8,
+   "flock": 12,
+   "josh-hayden": 11
+  },
+  {
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "points": 9.1,
+   "finish": 35.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 5,
+   "josh-hayden": 5
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "points": 8.6,
+   "finish": 39.5,
+   "played": true,
+   "ffr": 23,
+   "flock": 35,
+   "josh-hayden": 33
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "SF",
+   "points": 8.6,
+   "finish": 39.5,
+   "played": true,
+   "ffr": null,
+   "flock": 39,
+   "josh-hayden": 30
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 8.4,
+   "finish": 41.5,
+   "played": true,
+   "ffr": 13,
+   "flock": 10,
+   "josh-hayden": 12
+  },
+  {
+   "player": "Ja'Kobi Lane",
+   "team": "BAL",
+   "points": 7.6,
+   "finish": 45.0,
+   "played": true,
+   "ffr": null,
+   "flock": 47,
+   "josh-hayden": null
+  },
+  {
+   "player": "Adonai Mitchell",
+   "team": "NYJ",
+   "points": 7.4,
+   "finish": 46.0,
+   "played": true,
+   "ffr": null,
+   "flock": 38,
+   "josh-hayden": 37
+  },
+  {
+   "player": "Jameson Williams",
+   "team": "DET",
+   "points": 7.0,
+   "finish": 48.0,
+   "played": true,
+   "ffr": 20,
+   "flock": 19,
+   "josh-hayden": 17
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "points": 6.5,
+   "finish": 49.0,
+   "played": true,
+   "ffr": null,
+   "flock": 33,
+   "josh-hayden": 32
+  },
+  {
+   "player": "Jordan Watkins",
+   "team": "SF",
+   "points": 5.9,
+   "finish": 50.0,
+   "played": true,
+   "ffr": 30,
+   "flock": null,
+   "josh-hayden": null
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "points": 5.2,
+   "finish": 52.5,
+   "played": true,
+   "ffr": 7,
+   "flock": 11,
+   "josh-hayden": 8
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "points": 5.0,
+   "finish": 54.0,
+   "played": true,
+   "ffr": 11,
+   "flock": 13,
+   "josh-hayden": 15
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": "JAX",
+   "points": 4.9,
+   "finish": 55.5,
+   "played": true,
+   "ffr": null,
+   "flock": 30,
+   "josh-hayden": 29
+  },
+  {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "points": 4.9,
+   "finish": 55.5,
+   "played": true,
+   "ffr": 9,
+   "flock": 6,
+   "josh-hayden": null
+  },
+  {
+   "player": "Chris Olave",
+   "team": "NO",
+   "points": 4.5,
+   "finish": 59.5,
+   "played": true,
+   "ffr": 5,
+   "flock": 8,
+   "josh-hayden": 7
+  },
+  {
+   "player": "A.J. Brown",
+   "team": "NE",
+   "points": 3.7,
+   "finish": 65.0,
+   "played": true,
+   "ffr": null,
+   "flock": 22,
+   "josh-hayden": 20
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "points": 3.6,
+   "finish": 67.5,
+   "played": true,
+   "ffr": null,
+   "flock": 41,
+   "josh-hayden": 39
+  },
+  {
+   "player": "Tutu Atwell",
+   "team": "LAR",
+   "points": 3.6,
+   "finish": 67.5,
+   "played": true,
+   "ffr": null,
+   "flock": 48,
+   "josh-hayden": null
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "team": "TEN",
+   "points": 2.5,
+   "finish": 77.5,
+   "played": true,
+   "ffr": null,
+   "flock": 32,
+   "josh-hayden": 27
+  },
+  {
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "points": 2.4,
+   "finish": 79.5,
+   "played": true,
+   "ffr": null,
+   "flock": 40,
+   "josh-hayden": null
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "points": 2.1,
+   "finish": 81.0,
+   "played": true,
+   "ffr": 26,
+   "flock": 29,
+   "josh-hayden": 25
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "points": 1.6,
+   "finish": 85.0,
+   "played": true,
+   "ffr": null,
+   "flock": 45,
+   "josh-hayden": null
+  },
+  {
+   "player": "Tre Tucker",
+   "team": "LV",
+   "points": 1.4,
+   "finish": 86.5,
+   "played": true,
+   "ffr": 29,
+   "flock": 43,
+   "josh-hayden": null
+  },
+  {
+   "player": "Germie Bernard",
+   "team": "PIT",
+   "points": 1.0,
+   "finish": 91.0,
+   "played": true,
+   "ffr": 28,
+   "flock": 26,
+   "josh-hayden": 22
+  },
+  {
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "points": 0.9,
+   "finish": 92.5,
+   "played": true,
+   "ffr": null,
+   "flock": 42,
+   "josh-hayden": 28
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "points": 0.3,
+   "finish": 96.0,
+   "played": true,
+   "ffr": 24,
+   "flock": 20,
+   "josh-hayden": 21
+  },
+  {
+   "player": "Omar Cooper Jr.",
+   "team": "NYJ",
+   "points": 0,
+   "finish": 121.0,
+   "played": true,
+   "ffr": null,
+   "flock": 37,
+   "josh-hayden": 36
+  },
+  {
+   "player": "Carnell Tate",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 32,
+   "flock": null,
+   "josh-hayden": null
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 49,
+   "josh-hayden": 40
+  },
+  {
+   "player": "Jordan Addison",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 50,
+   "josh-hayden": 41
+  }
+ ]
+}

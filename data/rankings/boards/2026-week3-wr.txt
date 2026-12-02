@@ -1,0 +1,28 @@
+## ffr
+captured: final board at 24:44
+S: Ja'Marr Chase | Jaxon Smith-Njigba | Amon-Ra St. Brown
+A: Chris Olave | CeeDee Lamb | Zay Flowers | Puka Nacua
+B: Justin Jefferson | DeVonta Smith | George Pickens | Drake London | Christian Watson
+C: Parker Washington @JAX | Garrett Wilson | Tee Higgins | DJ Moore | Mike Evans
+D: Jaylen Waddle | Davante Adams | Rashee Rice | Tetairoa McMillan | Ladd McConkey
+E: Luther Burden III | Emeka Egbuka | Malik Nabers | Rome Odunze | Matthew Golden | Michael Wilson
+F: Jameson Williams @DET | Tre Tucker | Stefon Diggs | Jalen Coker
+
+## flock
+captured: numbered tier board at 20:56; #49-50 are behind the facecam, read from the narration
+S: Jaxon Smith-Njigba | Amon-Ra St. Brown | Ja'Marr Chase
+A: CeeDee Lamb | Puka Nacua | Justin Jefferson | Chris Olave
+B: Zay Flowers | Christian Watson | George Pickens | DeVonta Smith | Drake London | Garrett Wilson
+C: Rashee Rice | Tee Higgins | Davante Adams | Parker Washington @JAX | Mike Evans | Jaylen Waddle | Tetairoa McMillan | Malik Nabers
+D: Emeka Egbuka | Ladd McConkey | DJ Moore | Jalen Coker | Matthew Golden | Jameson Williams @DET | Deebo Samuel
+E: Josh Downs | DK Metcalf | Luther Burden III | Stefon Diggs | Devaughn Vele
+F: Chris Godwin | Brian Thomas Jr. | Carnell Tate | Adonai Mitchell | Denzel Boston | Tre Tucker | Rome Odunze
+G: Michael Wilson | Rashod Bateman | Terry McLaurin | Romeo Doubs | Xavier Worthy | Quentin Johnston | Jordan Addison | Jakobi Meyers @JAX | Marvin Harrison Jr. | Wan'Dale Robinson
+
+## josh-hayden
+captured: final tier board at 1:02:04, read left to right, top to bottom; board numbers 9, 12 and 17 were never placed
+S: Jaxon Smith-Njigba | Amon-Ra St. Brown | Ja'Marr Chase | Chris Olave | CeeDee Lamb | Davante Adams | Justin Jefferson
+A: Parker Washington @JAX | Garrett Wilson | George Pickens | DeVonta Smith | Jaylen Waddle | Tee Higgins | Tetairoa McMillan | Mike Evans
+B: Malik Nabers | Ladd McConkey | Jameson Williams @DET | Rashee Rice | DJ Moore | Jalen Coker | Josh Downs | Deebo Samuel | Emeka Egbuka | Rashod Bateman
+C: Devaughn Vele | Adonai Mitchell | Khalil Shakir | DK Metcalf | Michael Wilson | Denzel Boston | Stefon Diggs | Jordan Addison | Dontayvion Wicks | Tre Tucker
+D: Malik Washington @MIA | Carnell Tate | Xavier Worthy | Romeo Doubs

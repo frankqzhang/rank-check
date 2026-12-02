@@ -1,0 +1,29 @@
+## ffr
+captured: final board at 22:39 (empty F row below)
+S: CeeDee Lamb | Jaxon Smith-Njigba | Puka Nacua | Amon-Ra St. Brown
+A: Nico Collins | Ja'Marr Chase | Zay Flowers | Drake London
+B: Justin Jefferson | Chris Olave | Christian Watson | Garrett Wilson | Davante Adams
+C: George Pickens | Parker Washington @JAX | Tee Higgins | Michael Wilson | Malik Nabers | Stefon Diggs
+D: Jaylen Waddle | Matthew Golden | Mike Evans | Deebo Samuel | DJ Moore
+E: Jameson Williams @DET | Rome Odunze | Luther Burden III | Josh Downs | DK Metcalf | Carnell Tate
+
+## flock
+captured: numbered tier board at 17:40
+note: Justin Jefferson was left off the board; the host said on air to add him to the A tier without giving a spot, so he is placed last in A
+S: Ja'Marr Chase | Puka Nacua | Jaxon Smith-Njigba | Amon-Ra St. Brown
+A: CeeDee Lamb | Drake London | Chris Olave | Nico Collins | Justin Jefferson
+B: Michael Wilson | Garrett Wilson | Davante Adams | Zay Flowers
+C: George Pickens | Malik Nabers | Parker Washington @JAX | Christian Watson | Matthew Golden | Josh Downs | Jaylen Waddle | Stefon Diggs
+D: Luther Burden III | Jameson Williams @DET | Mike Evans | Carnell Tate | DK Metcalf | Romeo Doubs | Denzel Boston | Deebo Samuel
+E: Jakobi Meyers @JAX | Ladd McConkey | Courtland Sutton | Khalil Shakir | Keon Coleman | Devaughn Vele | Malik Washington @MIA | Rome Odunze
+F: Dontayvion Wicks | KC Concepcion | Emeka Egbuka | Wan'Dale Robinson | Jordan Addison | Tre Tucker | Tre Harris
+G: Chris Godwin | Kalif Raymond | Quentin Johnston | Brian Thomas Jr. | Marvin Harrison Jr. | Makai Lemon
+
+## josh-hayden
+captured: final tier board at 1:00:16, read left to right, top to bottom
+note: the C row runs off the right edge of the board; Malik Washington closes the C tier per the narration (56:06)
+S: Puka Nacua | Amon-Ra St. Brown | Jaxon Smith-Njigba
+A: Drake London | Nico Collins | Michael Wilson | Davante Adams | Justin Jefferson | Chris Olave | Garrett Wilson | Christian Watson
+B: Matthew Golden | Zay Flowers | Malik Nabers | Parker Washington @JAX | Jaylen Waddle | Jameson Williams @DET | DK Metcalf | Josh Downs | Mike Evans
+C: Romeo Doubs | DJ Moore | Luther Burden III | Rome Odunze | Carnell Tate | Dohnte Meyers @CIN | Antonio Williams @WAS | Devaughn Vele | Denzel Boston | Ladd McConkey | Malik Washington @MIA
+D: Deebo Samuel | Jordan Addison | Marvin Harrison Jr. | KC Concepcion | Keon Coleman | Tre Tucker | Jakobi Meyers @JAX

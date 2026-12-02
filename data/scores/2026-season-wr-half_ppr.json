@@ -1,0 +1,111 @@
+{
+ "season": 2026,
+ "position": "WR",
+ "scoring": "half_ppr",
+ "weeks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "leaderboard": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "weeks_scored": 12,
+   "pairwise_accuracy_shared": 0.6232,
+   "pairwise_shared": [
+    2595,
+    4164
+   ],
+   "avg_weekly_accuracy": 0.6256,
+   "weeks_won": 7,
+   "avg_spearman": 0.3519,
+   "top12_hit_rate": 0.3611,
+   "top24_hit_rate": 0.4653,
+   "avg_top12_points": 172.7,
+   "weekly_accuracy": {
+    "1": 0.6165,
+    "2": 0.6825,
+    "3": 0.6633,
+    "4": 0.5788,
+    "5": 0.6582,
+    "6": 0.5247,
+    "7": 0.6347,
+    "8": 0.636,
+    "9": 0.6533,
+    "10": 0.6154,
+    "11": 0.6536,
+    "12": 0.5901
+   }
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "weeks_scored": 12,
+   "pairwise_accuracy_shared": 0.6198,
+   "pairwise_shared": [
+    2581,
+    4164
+   ],
+   "avg_weekly_accuracy": 0.6231,
+   "weeks_won": 2,
+   "avg_spearman": 0.3474,
+   "top12_hit_rate": 0.3681,
+   "top24_hit_rate": 0.4965,
+   "avg_top12_points": 173.8,
+   "weekly_accuracy": {
+    "1": 0.5878,
+    "2": 0.6788,
+    "3": 0.6867,
+    "4": 0.5587,
+    "5": 0.6436,
+    "6": 0.5278,
+    "7": 0.6161,
+    "8": 0.625,
+    "9": 0.67,
+    "10": 0.604,
+    "11": 0.6467,
+    "12": 0.6321
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "weeks_scored": 12,
+   "pairwise_accuracy_shared": 0.6069,
+   "pairwise_shared": [
+    2527,
+    4164
+   ],
+   "avg_weekly_accuracy": 0.6114,
+   "weeks_won": 3,
+   "avg_spearman": 0.3161,
+   "top12_hit_rate": 0.3472,
+   "top24_hit_rate": 0.4896,
+   "avg_top12_points": 169.3,
+   "weekly_accuracy": {
+    "1": 0.5806,
+    "2": 0.6387,
+    "3": 0.7,
+    "4": 0.533,
+    "5": 0.6691,
+    "6": 0.4938,
+    "7": 0.6223,
+    "8": 0.614,
+    "9": 0.6933,
+    "10": 0.5812,
+    "11": 0.6374,
+    "12": 0.5728
+   }
+  }
+ ]
+}

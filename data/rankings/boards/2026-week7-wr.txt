@@ -1,0 +1,28 @@
+## ffr
+captured: final board at 23:50
+S: Ja'Marr Chase | Jaxon Smith-Njigba | Puka Nacua | Amon-Ra St. Brown
+A: CeeDee Lamb | Chris Olave | Christian Watson | Nico Collins
+B: Justin Jefferson | Zay Flowers | Jalen Coker | Tetairoa McMillan | Drake London | Tee Higgins
+C: Garrett Wilson | Malik Nabers | Matthew Golden | George Pickens | DeVonta Smith
+D: Michael Wilson | AJ Brown | Luther Burden III | Carnell Tate
+E: Jameson Williams @DET | Tre Tucker | Marvin Harrison Jr. | DK Metcalf | Germie Bernard | Jaylen Waddle
+F: Emeka Egbuka | Denzel Boston | Rome Odunze
+
+## flock
+captured: numbered tier board at 23:05; #14, #36 and the G tier are behind the facecam or below the frame, read from the narration
+S: Puka Nacua
+A: Amon-Ra St. Brown | Jaxon Smith-Njigba | CeeDee Lamb | Ja'Marr Chase
+B: Justin Jefferson | Drake London | DeVonta Smith | Chris Olave | Zay Flowers | Nico Collins | Christian Watson | Matthew Golden | Malik Nabers
+C: Tetairoa McMillan | A.J. Brown @NE | Garrett Wilson | Jalen Coker | George Pickens | Tee Higgins
+D: Luther Burden III | DK Metcalf | Jaylen Waddle | Germie Bernard | Jameson Williams @DET | Carnell Tate | Michael Wilson
+E: Malik Washington @MIA | Emeka Egbuka | Denzel Boston | Rome Odunze | Xavier Worthy | Keenan Allen | KC Concepcion | Jordan Addison | Omar Cooper Jr.
+F: DeMario Douglas | Devaughn Vele | Tre Tucker | Chris Godwin | Josh Downs | Ja'Kobi Lane @BAL | Wan'Dale Robinson
+G: Kendrick Bourne | Courtland Sutton | Ryan Flournoy | Dontayvion Wicks | Marvin Harrison Jr. | Kalif Raymond
+
+## josh-hayden
+captured: final tier board at 1:02:06, read left to right, top to bottom
+S: Puka Nacua | Jaxon Smith-Njigba | Amon-Ra St. Brown | Ja'Marr Chase | CeeDee Lamb
+A: Christian Watson | Matthew Golden | Drake London | Justin Jefferson | Zay Flowers | Chris Olave | Nico Collins | Malik Nabers | DeVonta Smith
+B: Tetairoa McMillan | Jalen Coker | Tee Higgins | George Pickens | Garrett Wilson | DK Metcalf | Emeka Egbuka | Michael Wilson | Jameson Williams @DET
+C: Jaylen Waddle | Germie Bernard | Carnell Tate | Xavier Worthy | Denzel Boston | Devaughn Vele | Omar Cooper Jr. | Tre Tucker | Chris Godwin | Malik Washington @MIA
+D: Jordan Addison | Keenan Allen | KC Concepcion | Ja'Kobi Lane @BAL | Josh Downs | Christian Kirk | Wan'Dale Robinson

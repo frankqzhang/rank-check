@@ -1,0 +1,28 @@
+## ffr
+captured: final board at 24:03
+S: Puka Nacua | Amon-Ra St. Brown | CeeDee Lamb | George Pickens
+A: Ja'Marr Chase | AJ Brown | Jaxon Smith-Njigba | Justin Jefferson | Nico Collins | Chris Olave | DeVonta Smith
+B: Mike Evans | Davante Adams | Tetairoa McMillan | Ladd McConkey | Jaylen Waddle | Zay Flowers
+C: Malik Nabers | Luther Burden III | Jameson Williams @DET | Emeka Egbuka | Tee Higgins | Garrett Wilson
+D: Rashee Rice | Drake London | DK Metcalf | Parker Washington @JAX | Rome Odunze | Michael Wilson | Christian Watson
+E: Jayden Reed | Stefon Diggs | Quentin Johnston | Tre Tucker | Wan'Dale Robinson | Alec Pierce
+
+## flock
+captured: numbered tier board at 23:18
+S: Ja'Marr Chase | Puka Nacua
+A: Amon-Ra St. Brown | Jaxon Smith-Njigba | CeeDee Lamb | Justin Jefferson
+B: Chris Olave | A.J. Brown @NE | Nico Collins | George Pickens | Drake London
+C: Tee Higgins | DeVonta Smith | Rashee Rice | Zay Flowers | Ladd McConkey | Malik Nabers | Tetairoa McMillan | Jaylen Waddle | Emeka Egbuka
+D: Davante Adams | Garrett Wilson | Jameson Williams @DET | Luther Burden III | Christian Watson | DJ Moore | Rome Odunze | Terry McLaurin | Mike Evans
+E: Chris Godwin | Brian Thomas Jr. | Parker Washington @JAX | Marvin Harrison Jr. | DK Metcalf
+F: Quentin Johnston | Jordan Addison | Michael Pittman Jr. | Courtland Sutton | Stefon Diggs | Carnell Tate | Wan'Dale Robinson
+G: Josh Downs | Michael Wilson | Matthew Golden | Jayden Reed | Deebo Samuel | Alec Pierce | Makai Lemon | De'Zhaun Stribling | Xavier Worthy
+
+## josh-hayden
+captured: numbered board (rows of eight) at 58:42 for ranks 9-48 and 13:02 for ranks 1-8; ranks also read aloud. Rows are rank bands, not tiers
+1-8: Puka Nacua | Ja'Marr Chase | Amon-Ra St. Brown | Justin Jefferson | Chris Olave | Jaxon Smith-Njigba | CeeDee Lamb | George Pickens
+9-16: Nico Collins | A.J. Brown | DeVonta Smith | Tee Higgins | Drake London | Garrett Wilson | Zay Flowers | Tetairoa McMillan
+17-24: Ladd McConkey | Jaylen Waddle | Malik Nabers | Jameson Williams @DET | Parker Washington @JAX | Emeka Egbuka | Rashee Rice | Christian Watson
+25-32: Davante Adams | Rome Odunze | Luther Burden III | Mike Evans | DK Metcalf | Terry McLaurin | DJ Moore | Quentin Johnston
+33-40: Marvin Harrison Jr. | Brian Thomas Jr. | Matthew Golden | Jordan Addison | Michael Wilson | Alec Pierce | Wan'Dale Robinson | Chris Godwin
+41-48: Courtland Sutton | Jayden Reed | Josh Downs | Carnell Tate | Jalen Coker | Tre Tucker | Romeo Doubs | Michael Pittman Jr.

@@ -1,0 +1,28 @@
+## ffr
+captured: final board at 21:58
+S: Jaxon Smith-Njigba | Puka Nacua | CeeDee Lamb
+A: Ja'Marr Chase | Drake London | Amon-Ra St. Brown | Nico Collins | Tee Higgins
+B: Chris Olave | Malik Nabers | Matthew Golden | Christian Watson
+C: Parker Washington @JAX | Mike Evans | Luther Burden III | Justin Jefferson | Tetairoa McMillan | Jalen Coker
+D: Rashee Rice | DJ Moore | Garrett Wilson | George Pickens | Stefon Diggs
+E: Jameson Williams @DET | Zay Flowers | Michael Wilson
+F: Ladd McConkey | Jaylen Waddle | Denzel Boston | KC Concepcion | Makai Lemon | Emeka Egbuka
+
+## flock
+captured: numbered tier board at 23:30; #40-41 and the G tier sit behind the facecam or below the frame, read from the narration
+S: Puka Nacua | Jaxon Smith-Njigba
+A: CeeDee Lamb | Ja'Marr Chase | Amon-Ra St. Brown
+B: Drake London | Tee Higgins | Chris Olave | Malik Nabers | Justin Jefferson
+C: Christian Watson | Matthew Golden | Nico Collins | Luther Burden III | Rashee Rice | Tetairoa McMillan | George Pickens | Parker Washington @JAX
+D: Jameson Williams @DET | Garrett Wilson | Jalen Coker | Zay Flowers | DJ Moore | Stefon Diggs
+E: Emeka Egbuka | Jaylen Waddle | Malik Washington @MIA | Keenan Allen | Adonai Mitchell | Ladd McConkey | KC Concepcion
+F: Makai Lemon | Rome Odunze | Omar Cooper Jr. | DeMario Douglas | Tre Tucker | Antonio Williams @WAS | Josh Downs | Denzel Boston | Jakobi Meyers @JAX | Khalil Shakir
+G: Jordyn Tyson | Caleb Douglas | Jordan Addison | Devaughn Vele | Ryan Flournoy | Marvin Harrison Jr. | Xavier Worthy | Courtland Sutton | Keon Coleman | Chris Godwin
+
+## josh-hayden
+captured: final tier board at 51:46, read left to right, top to bottom; board numbers 16 and 21 were never placed
+S: Jaxon Smith-Njigba | Puka Nacua | CeeDee Lamb | Ja'Marr Chase | Tee Higgins | Drake London | Amon-Ra St. Brown
+A: Malik Nabers | Chris Olave | Justin Jefferson | Christian Watson | Nico Collins | Matthew Golden | Rashee Rice | Luther Burden III
+B: George Pickens | Michael Wilson | Jameson Williams @DET | DJ Moore | Stefon Diggs | Tetairoa McMillan | Emeka Egbuka | Jalen Coker | Jaylen Waddle
+C: Tre Tucker | DeMario Douglas | Adonai Mitchell | Omar Cooper Jr. | Makai Lemon | Denzel Boston | Rome Odunze | Ladd McConkey | Keenan Allen | Josh Downs
+D: Caleb Douglas | Malik Washington @MIA | Jordyn Tyson | Jordan Addison | KC Concepcion | Antonio Williams @WAS
