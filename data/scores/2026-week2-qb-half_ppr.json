@@ -21,7 +21,7 @@
   "Trevor Lawrence",
   "Jaxson Dart"
  ],
- "surprise_spots": 12,
+ "surprise_spots": 8,
  "surprise_depth": 15,
  "surprises": [
   {
@@ -121,92 +121,43 @@
    "wrong": [
     "flock"
    ]
+  },
+  {
+   "player": "Justin Herbert",
+   "consensus": 12.0,
+   "finish": 24.0,
+   "points": 9.88,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 8
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Patrick Mahomes",
+   "consensus": 13.0,
+   "finish": 4.0,
+   "points": 28.98,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 12,
+    "flock": 14
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
   }
  ],
  "scores": [
-  {
-   "id": "flock",
-   "creator": "Flock Fantasy",
-   "ranked": 19,
-   "did_not_play": [],
-   "shared_pool_size": 15,
-   "pairwise_accuracy_shared": 0.5714,
-   "pairwise_shared": [
-    60,
-    105
-   ],
-   "pairwise_accuracy_full_list": 0.5497,
-   "pairwise_full_list": [
-    94,
-    171
-   ],
-   "spearman_shared": 0.2536,
-   "mean_rank_error_shared": 4.4,
-   "top12_hits": 4,
-   "top24_hits": 15,
-   "top12_points": 220.3,
-   "biggest_misses_shared": [
-    {
-     "player": "Caleb Williams",
-     "ranked_in_pool": 3,
-     "finished_in_pool": 13.0,
-     "points": 8.72
-    },
-    {
-     "player": "Jared Goff",
-     "ranked_in_pool": 11,
-     "finished_in_pool": 2.0,
-     "points": 29.78
-    },
-    {
-     "player": "Patrick Mahomes",
-     "ranked_in_pool": 12,
-     "finished_in_pool": 4.0,
-     "points": 28.98
-    }
-   ],
-   "surprise_accuracy": 0.6,
-   "surprise_calls": [
-    3,
-    5
-   ],
-   "surprise_pushes": 1,
-   "breakout_calls": [
-    0,
-    0
-   ],
-   "bust_calls": [
-    3,
-    2
-   ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.6,
-   "balanced_accuracy": 0.6,
-   "best_call": {
-    "player": "Jaxson Dart",
-    "rank": 11,
-    "consensus": 8.5,
-    "finish": 36.0,
-    "points": 0.8,
-    "kind": "bust",
-    "hit": true,
-    "lean": 2.5,
-    "gap": 27.5
-   },
-   "worst_call": {
-    "player": "Caleb Williams",
-    "rank": 3,
-    "consensus": 6.0,
-    "finish": 27.0,
-    "points": 8.72,
-    "kind": "bust",
-    "hit": false,
-    "lean": 3.0,
-    "gap": 21.0
-   },
-   "best_breakout_call": null,
-   "worst_breakout_call": null
-  },
   {
    "id": "ffr",
    "creator": "Fantasy Football Roundup",
@@ -248,33 +199,33 @@
      "points": 27.98
     }
    ],
-   "surprise_accuracy": 0.4,
+   "surprise_accuracy": 0.5714,
    "surprise_calls": [
-    2,
-    5
+    4,
+    7
    ],
    "surprise_pushes": 1,
    "breakout_calls": [
-    0,
+    1,
     0
    ],
    "bust_calls": [
-    2,
+    3,
     3
    ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.4,
-   "balanced_accuracy": 0.4,
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.75,
    "best_call": {
-    "player": "Caleb Williams",
-    "rank": 9,
-    "consensus": 6.0,
-    "finish": 27.0,
-    "points": 8.72,
+    "player": "Justin Herbert",
+    "rank": null,
+    "consensus": 12.0,
+    "finish": 24.0,
+    "points": 9.88,
     "kind": "bust",
     "hit": true,
-    "lean": 3.0,
-    "gap": 21.0
+    "lean": 4.0,
+    "gap": 12.0
    },
    "worst_call": {
     "player": "Jaxson Dart",
@@ -287,8 +238,111 @@
     "lean": 2.5,
     "gap": 27.5
    },
-   "best_breakout_call": null,
+   "best_breakout_call": {
+    "player": "Patrick Mahomes",
+    "rank": 12,
+    "consensus": 13.0,
+    "finish": 4.0,
+    "points": 28.98,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 9.0
+   },
    "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.5714,
+   "pairwise_shared": [
+    60,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.5497,
+   "pairwise_full_list": [
+    94,
+    171
+   ],
+   "spearman_shared": 0.2536,
+   "mean_rank_error_shared": 4.4,
+   "top12_hits": 4,
+   "top24_hits": 15,
+   "top12_points": 220.3,
+   "biggest_misses_shared": [
+    {
+     "player": "Caleb Williams",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 13.0,
+     "points": 8.72
+    },
+    {
+     "player": "Jared Goff",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 2.0,
+     "points": 29.78
+    },
+    {
+     "player": "Patrick Mahomes",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 4.0,
+     "points": 28.98
+    }
+   ],
+   "surprise_accuracy": 0.4286,
+   "surprise_calls": [
+    3,
+    7
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    3,
+    3
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.25,
+   "best_call": {
+    "player": "Jaxson Dart",
+    "rank": 11,
+    "consensus": 8.5,
+    "finish": 36.0,
+    "points": 0.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.5,
+    "gap": 27.5
+   },
+   "worst_call": {
+    "player": "Justin Herbert",
+    "rank": 8,
+    "consensus": 12.0,
+    "finish": 24.0,
+    "points": 9.88,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 12.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Patrick Mahomes",
+    "rank": 14,
+    "consensus": 13.0,
+    "finish": 4.0,
+    "points": 28.98,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.0,
+    "gap": 9.0
+   }
   }
  ],
  "players": [

@@ -21,7 +21,7 @@
   "Bryce Young",
   "Drake Maye"
  ],
- "surprise_spots": 12,
+ "surprise_spots": 8,
  "surprise_depth": 17,
  "surprises": [
   {
@@ -33,23 +33,6 @@
    "ranks": {
     "ffr": 4,
     "flock": 3
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
-   "player": "Tyler Shough",
-   "consensus": 6.5,
-   "finish": 23.0,
-   "points": 10.98,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 7,
-    "flock": 6
    },
    "right": [
     "ffr"
@@ -73,6 +56,23 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Tyler Shough",
+   "consensus": 6.5,
+   "finish": 23.0,
+   "points": 10.98,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 7,
+    "flock": 6
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
    ]
   },
   {

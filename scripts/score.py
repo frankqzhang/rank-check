@@ -14,7 +14,8 @@ Players who did not play are left out of every metric.
 
 Headline metric - surprise calls:
   A player's consensus rank is the average of every creator's rank for him. A "surprise" is a player who
-  finished more than SURPRISE_SPOTS (12) places from that consensus: a breakout if he finished better,
+  finished more than SURPRISE_SPOTS places from that consensus (12 for WR and RB, 8 for QB, whose boards
+  are only 15-24 deep): a breakout if he finished better,
   a bust if worse. On each surprise, a creator who ranked him on the right side of the consensus (higher
   for a breakout, lower for a bust) gets a hit, the wrong side a miss, and exactly on it a push.
   Busts are far more common than breakouts (a player can fall 40 places but can't rise above 1st),
@@ -44,7 +45,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
-SURPRISE_SPOTS = 12
+SURPRISE_SPOTS = {"WR": 12, "RB": 12, "QB": 8}  # per position; QB boards are about half as deep
 
 
 def key(name):
@@ -114,7 +115,7 @@ def pairwise(ordered_ids, pts):
     return right, total
 
 
-def surprise_calls(board, finish, pts, names, spots=SURPRISE_SPOTS):
+def surprise_calls(board, finish, pts, names, spots):
     """board: {creator: {player_id: board rank}}; finish/pts: only players who played.
 
     Returns (per-creator tallies, list of surprises, depth the boards were cut at). Ranks reported in
@@ -199,7 +200,7 @@ def score_week(season, week, pos, fmt, roster, quiet=False):
             board.setdefault(src["id"], {}).setdefault(pid, e["rank"])
             (ids if pid in pts else dnp.setdefault(src["id"], [])).append(pid)
         lists[src["id"]] = ids
-    calls, found, depth = surprise_calls(board, finish, pts, names)
+    calls, found, depth = surprise_calls(board, finish, pts, names, SURPRISE_SPOTS[pos])
     shared = set.intersection(*(set(v) for v in lists.values()))
 
     scores = []
@@ -239,7 +240,7 @@ def score_week(season, week, pos, fmt, roster, quiet=False):
         "season": int(season), "week": int(week), "position": pos, "scoring": fmt,
         "players_who_played": len(played),
         "shared_pool": [names[i] for i in sorted(shared, key=lambda i: -pts[i])],
-        "surprise_spots": SURPRISE_SPOTS, "surprise_depth": depth, "surprises": found,
+        "surprise_spots": SURPRISE_SPOTS[pos], "surprise_depth": depth, "surprises": found,
         "scores": scores,
         "players": [{"player": names[i], "team": stats[i]["team"] if i in stats else None,
                      "points": pts.get(i), "finish": finish.get(i), "played": i in pts,
@@ -319,11 +320,11 @@ def score_season(season, pos, fmt):
     board.sort(key=lambda b: (-(b["balanced_accuracy"] or 0), -b["surprise_calls"][0]))
     path = ROOT / "data" / "scores" / f"{season}-season-{pos.lower()}-{fmt}.json"
     path.write_text(json.dumps({"season": int(season), "position": pos, "scoring": fmt, "weeks": weeks,
-                                "surprise_spots": SURPRISE_SPOTS, "surprises": surprises,
+                                "surprise_spots": SURPRISE_SPOTS[pos], "surprises": surprises,
                                 "leaderboard": board}, indent=1), encoding="utf-8")
 
     print(f"{season} season {pos} ({fmt}), weeks {weeks}: {surprises} surprises "
-          f"(finished more than {SURPRISE_SPOTS} places from the consensus rank)")
+          f"(finished more than {SURPRISE_SPOTS[pos]} places from the consensus rank)")
     print(f"{'creator':40} {'balanced':>8} {'won':>4} {'breakouts':>16} {'won':>4} {'busts':>14} {'all':>14}")
     pr = lambda r: f"{r:.1%}" if r is not None else "-"
     for b in board:
@@ -344,7 +345,7 @@ def score_season(season, pos, fmt):
 
 if __name__ == "__main__":
     a = sys.argv[1:] or ["2026", "11", "WR"]
-    season, week, pos = a[0], a[1], a[2]
+    season, week, pos = a[0], a[1], a[2].upper()
     fmt = a[3] if len(a) > 3 else "ppr"
     if week == "season":
         score_season(season, pos, fmt)

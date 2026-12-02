@@ -15,61 +15,61 @@
   10,
   11
  ],
- "surprise_spots": 12,
- "surprises": 41,
+ "surprise_spots": 8,
+ "surprises": 83,
  "leaderboard": [
   {
    "id": "flock",
    "creator": "Flock Fantasy",
    "weeks_scored": 11,
-   "surprise_accuracy": 0.6216,
+   "surprise_accuracy": 0.56,
    "surprise_calls": [
-    23,
-    37
+    42,
+    75
    ],
-   "surprise_pushes": 4,
+   "surprise_pushes": 8,
    "breakout_calls": [
-    4,
-    0
+    8,
+    6
    ],
    "bust_calls": [
-    19,
-    14
+    34,
+    27
    ],
-   "breakout_accuracy": 1.0,
-   "bust_accuracy": 0.5758,
-   "balanced_accuracy": 0.7879,
-   "weeks_won": 7,
+   "breakout_accuracy": 0.5714,
+   "bust_accuracy": 0.5574,
+   "balanced_accuracy": 0.5644,
+   "weeks_won": 8,
    "weeks_won_by": {
-    "balanced": 7,
-    "breakouts": 3
+    "balanced": 8,
+    "breakouts": 6
    },
    "weekly_by": {
     "balanced": {
-     "1": 0.75,
-     "2": 0.6,
-     "3": 0.3333,
-     "4": 1.0,
-     "5": 0.3333,
-     "6": 1.0,
-     "7": 1.0,
-     "8": 0.3333,
-     "9": 0.0,
+     "1": 0.8125,
+     "2": 0.25,
+     "3": 0.375,
+     "4": 0.8,
+     "5": 0.6,
+     "6": 0.6666,
+     "7": 0.875,
+     "8": 0.5,
+     "9": 0.2,
      "10": 0.5,
-     "11": 1.0
+     "11": 0.75
     },
     "breakouts": {
-     "1": null,
-     "2": null,
+     "1": 1.0,
+     "2": 0.0,
      "3": null,
      "4": 1.0,
      "5": null,
-     "6": 1.0,
+     "6": 0.5,
      "7": 1.0,
-     "8": null,
-     "9": null,
+     "8": 0.5,
+     "9": 0.0,
      "10": null,
-     "11": null
+     "11": 1.0
     }
    },
    "pairwise_accuracy_shared": 0.5875,
@@ -101,54 +101,54 @@
    "id": "ffr",
    "creator": "Fantasy Football Roundup",
    "weeks_scored": 11,
-   "surprise_accuracy": 0.3784,
+   "surprise_accuracy": 0.44,
    "surprise_calls": [
-    14,
-    37
+    33,
+    75
    ],
-   "surprise_pushes": 4,
+   "surprise_pushes": 8,
    "breakout_calls": [
-    0,
-    4
+    6,
+    8
    ],
    "bust_calls": [
-    14,
-    19
+    27,
+    34
    ],
-   "breakout_accuracy": 0.0,
-   "bust_accuracy": 0.4242,
-   "balanced_accuracy": 0.2121,
+   "breakout_accuracy": 0.4286,
+   "bust_accuracy": 0.4426,
+   "balanced_accuracy": 0.4356,
    "weeks_won": 5,
    "weeks_won_by": {
     "balanced": 5,
-    "breakouts": 0
+    "breakouts": 4
    },
    "weekly_by": {
     "balanced": {
-     "1": 0.25,
-     "2": 0.4,
-     "3": 0.6667,
-     "4": 0.0,
-     "5": 0.6667,
-     "6": 0.0,
-     "7": 0.0,
-     "8": 0.6667,
-     "9": 1.0,
+     "1": 0.1875,
+     "2": 0.75,
+     "3": 0.625,
+     "4": 0.2,
+     "5": 0.4,
+     "6": 0.3333,
+     "7": 0.125,
+     "8": 0.5,
+     "9": 0.8,
      "10": 0.5,
-     "11": 0.0
+     "11": 0.25
     },
     "breakouts": {
-     "1": null,
-     "2": null,
+     "1": 0.0,
+     "2": 1.0,
      "3": null,
      "4": 0.0,
      "5": null,
-     "6": 0.0,
+     "6": 0.5,
      "7": 0.0,
-     "8": null,
-     "9": null,
+     "8": 0.5,
+     "9": 1.0,
      "10": null,
-     "11": null
+     "11": 0.0
     }
    },
    "pairwise_accuracy_shared": 0.5898,

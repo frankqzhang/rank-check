@@ -21,7 +21,7 @@
   "Trevor Lawrence",
   "Matthew Stafford"
  ],
- "surprise_spots": 12,
+ "surprise_spots": 8,
  "surprise_depth": 18,
  "surprises": [
   {
@@ -104,6 +104,70 @@
    "wrong": [
     "ffr"
    ]
+  },
+  {
+   "player": "Kyler Murray",
+   "consensus": 16.0,
+   "finish": 28.0,
+   "points": 11.48,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 13
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "C.J. Stroud",
+   "consensus": 16.5,
+   "finish": 5.0,
+   "points": 23.08,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 14
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Daniel Jones",
+   "consensus": 18.5,
+   "finish": 30.0,
+   "points": 8.92,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 18
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Josh Allen",
+   "consensus": 1.0,
+   "finish": 10.0,
+   "points": 19.52,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "flock": 1
+   },
+   "right": [],
+   "wrong": []
   }
  ],
  "scores": [
@@ -148,45 +212,55 @@
      "points": 21.46
     }
    ],
-   "surprise_accuracy": 1.0,
+   "surprise_accuracy": 0.7143,
    "surprise_calls": [
-    4,
-    4
+    5,
+    7
    ],
-   "surprise_pushes": 1,
+   "surprise_pushes": 2,
    "breakout_calls": [
-    1,
+    2,
     0
    ],
    "bust_calls": [
     3,
-    0
+    2
    ],
    "breakout_accuracy": 1.0,
-   "bust_accuracy": 1.0,
-   "balanced_accuracy": 1.0,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.8,
    "best_call": {
-    "player": "Geno Smith",
-    "rank": null,
-    "consensus": 17.5,
-    "finish": 31.0,
-    "points": 8.76,
-    "kind": "bust",
-    "hit": true,
-    "lean": 1.5,
-    "gap": 13.5
-   },
-   "worst_call": null,
-   "best_breakout_call": {
-    "player": "Drake Maye",
-    "rank": 17,
-    "consensus": 17.5,
-    "finish": 1.0,
-    "points": 27.16,
+    "player": "C.J. Stroud",
+    "rank": 14,
+    "consensus": 16.5,
+    "finish": 5.0,
+    "points": 23.08,
     "kind": "breakout",
     "hit": true,
-    "lean": 0.5,
-    "gap": 16.5
+    "lean": 2.5,
+    "gap": 11.5
+   },
+   "worst_call": {
+    "player": "Kyler Murray",
+    "rank": 13,
+    "consensus": 16.0,
+    "finish": 28.0,
+    "points": 11.48,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 12.0
+   },
+   "best_breakout_call": {
+    "player": "C.J. Stroud",
+    "rank": 14,
+    "consensus": 16.5,
+    "finish": 5.0,
+    "points": 23.08,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.5,
+    "gap": 11.5
    },
    "worst_breakout_call": null
   },
@@ -233,46 +307,56 @@
      "points": 15.94
     }
    ],
-   "surprise_accuracy": 0.0,
+   "surprise_accuracy": 0.2857,
    "surprise_calls": [
-    0,
-    4
+    2,
+    7
    ],
-   "surprise_pushes": 1,
+   "surprise_pushes": 2,
    "breakout_calls": [
     0,
-    1
+    2
    ],
    "bust_calls": [
-    0,
+    2,
     3
    ],
    "breakout_accuracy": 0.0,
-   "bust_accuracy": 0.0,
-   "balanced_accuracy": 0.0,
-   "best_call": null,
-   "worst_call": {
-    "player": "Geno Smith",
-    "rank": 16,
-    "consensus": 17.5,
-    "finish": 31.0,
-    "points": 8.76,
+   "bust_accuracy": 0.4,
+   "balanced_accuracy": 0.2,
+   "best_call": {
+    "player": "Kyler Murray",
+    "rank": null,
+    "consensus": 16.0,
+    "finish": 28.0,
+    "points": 11.48,
     "kind": "bust",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 12.0
+   },
+   "worst_call": {
+    "player": "C.J. Stroud",
+    "rank": null,
+    "consensus": 16.5,
+    "finish": 5.0,
+    "points": 23.08,
+    "kind": "breakout",
     "hit": false,
-    "lean": 1.5,
-    "gap": 13.5
+    "lean": 2.5,
+    "gap": 11.5
    },
    "best_breakout_call": null,
    "worst_breakout_call": {
-    "player": "Drake Maye",
-    "rank": 18,
-    "consensus": 17.5,
-    "finish": 1.0,
-    "points": 27.16,
+    "player": "C.J. Stroud",
+    "rank": null,
+    "consensus": 16.5,
+    "finish": 5.0,
+    "points": 23.08,
     "kind": "breakout",
     "hit": false,
-    "lean": 0.5,
-    "gap": 16.5
+    "lean": 2.5,
+    "gap": 11.5
    }
   }
  ],

@@ -22,26 +22,9 @@
   "Bo Nix",
   "Tyler Shough"
  ],
- "surprise_spots": 12,
+ "surprise_spots": 8,
  "surprise_depth": 17,
  "surprises": [
-  {
-   "player": "Bo Nix",
-   "consensus": 12.5,
-   "finish": 27.0,
-   "points": 7.92,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 14,
-    "flock": 11
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
   {
    "player": "Dak Prescott",
    "consensus": 2.5,
@@ -51,6 +34,23 @@
    "ranks": {
     "ffr": 3,
     "flock": 2
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Bo Nix",
+   "consensus": 12.5,
+   "finish": 27.0,
+   "points": 7.92,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 14,
+    "flock": 11
    },
    "right": [
     "ffr"
@@ -75,92 +75,43 @@
    "wrong": [
     "ffr"
    ]
+  },
+  {
+   "player": "Sam Darnold",
+   "consensus": 14.5,
+   "finish": 25.0,
+   "points": 10.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 13,
+    "flock": 16
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Brock Purdy",
+   "consensus": 6.5,
+   "finish": 16.0,
+   "points": 17.16,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 7
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
   }
  ],
  "scores": [
-  {
-   "id": "ffr",
-   "creator": "Fantasy Football Roundup",
-   "ranked": 17,
-   "did_not_play": [],
-   "shared_pool_size": 16,
-   "pairwise_accuracy_shared": 0.7083,
-   "pairwise_shared": [
-    85,
-    120
-   ],
-   "pairwise_accuracy_full_list": 0.7279,
-   "pairwise_full_list": [
-    99,
-    136
-   ],
-   "spearman_shared": 0.5706,
-   "mean_rank_error_shared": 3.38,
-   "top12_hits": 8,
-   "top24_hits": 14,
-   "top12_points": 299.1,
-   "biggest_misses_shared": [
-    {
-     "player": "Dak Prescott",
-     "ranked_in_pool": 3,
-     "finished_in_pool": 12.0,
-     "points": 14.64
-    },
-    {
-     "player": "Drake Maye",
-     "ranked_in_pool": 9,
-     "finished_in_pool": 1.0,
-     "points": 39.46
-    },
-    {
-     "player": "Jordan Love",
-     "ranked_in_pool": 14,
-     "finished_in_pool": 7.0,
-     "points": 25.28
-    }
-   ],
-   "surprise_accuracy": 0.6667,
-   "surprise_calls": [
-    2,
-    3
-   ],
-   "surprise_pushes": 0,
-   "breakout_calls": [
-    0,
-    0
-   ],
-   "bust_calls": [
-    2,
-    1
-   ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.6667,
-   "balanced_accuracy": 0.6667,
-   "best_call": {
-    "player": "Bo Nix",
-    "rank": 14,
-    "consensus": 12.5,
-    "finish": 27.0,
-    "points": 7.92,
-    "kind": "bust",
-    "hit": true,
-    "lean": 1.5,
-    "gap": 14.5
-   },
-   "worst_call": {
-    "player": "Tyler Shough",
-    "rank": 16,
-    "consensus": 17.0,
-    "finish": 31.0,
-    "points": 1.84,
-    "kind": "bust",
-    "hit": false,
-    "lean": 1.0,
-    "gap": 14.0
-   },
-   "best_breakout_call": null,
-   "worst_breakout_call": null
-  },
   {
    "id": "flock",
    "creator": "Flock Fantasy",
@@ -202,10 +153,10 @@
      "points": 32.26
     }
    ],
-   "surprise_accuracy": 0.3333,
+   "surprise_accuracy": 0.6,
    "surprise_calls": [
-    1,
-    3
+    3,
+    5
    ],
    "surprise_pushes": 0,
    "breakout_calls": [
@@ -213,22 +164,22 @@
     0
    ],
    "bust_calls": [
-    1,
+    3,
     2
    ],
    "breakout_accuracy": null,
-   "bust_accuracy": 0.3333,
-   "balanced_accuracy": 0.3333,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.6,
    "best_call": {
-    "player": "Tyler Shough",
-    "rank": 18,
-    "consensus": 17.0,
-    "finish": 31.0,
-    "points": 1.84,
+    "player": "Sam Darnold",
+    "rank": 16,
+    "consensus": 14.5,
+    "finish": 25.0,
+    "points": 10.3,
     "kind": "bust",
     "hit": true,
-    "lean": 1.0,
-    "gap": 14.0
+    "lean": 1.5,
+    "gap": 10.5
    },
    "worst_call": {
     "player": "Bo Nix",
@@ -240,6 +191,89 @@
     "hit": false,
     "lean": 1.5,
     "gap": 14.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 17,
+   "did_not_play": [],
+   "shared_pool_size": 16,
+   "pairwise_accuracy_shared": 0.7083,
+   "pairwise_shared": [
+    85,
+    120
+   ],
+   "pairwise_accuracy_full_list": 0.7279,
+   "pairwise_full_list": [
+    99,
+    136
+   ],
+   "spearman_shared": 0.5706,
+   "mean_rank_error_shared": 3.38,
+   "top12_hits": 8,
+   "top24_hits": 14,
+   "top12_points": 299.1,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 12.0,
+     "points": 14.64
+    },
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 9,
+     "finished_in_pool": 1.0,
+     "points": 39.46
+    },
+    {
+     "player": "Jordan Love",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 7.0,
+     "points": 25.28
+    }
+   ],
+   "surprise_accuracy": 0.4,
+   "surprise_calls": [
+    2,
+    5
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    2,
+    3
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.4,
+   "balanced_accuracy": 0.4,
+   "best_call": {
+    "player": "Bo Nix",
+    "rank": 14,
+    "consensus": 12.5,
+    "finish": 27.0,
+    "points": 7.92,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.5,
+    "gap": 14.5
+   },
+   "worst_call": {
+    "player": "Sam Darnold",
+    "rank": 13,
+    "consensus": 14.5,
+    "finish": 25.0,
+    "points": 10.3,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.5,
+    "gap": 10.5
    },
    "best_breakout_call": null,
    "worst_breakout_call": null

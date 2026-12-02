@@ -22,7 +22,7 @@
   "Jacoby Brissett",
   "Lamar Jackson"
  ],
- "surprise_spots": 12,
+ "surprise_spots": 8,
  "surprise_depth": 18,
  "surprises": [
   {
@@ -75,6 +75,91 @@
    "wrong": [
     "ffr"
    ]
+  },
+  {
+   "player": "Patrick Mahomes",
+   "consensus": 16.5,
+   "finish": 5.0,
+   "points": 25.44,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 18,
+    "flock": 15
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Kirk Cousins",
+   "consensus": 13.0,
+   "finish": 2.0,
+   "points": 28.18,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 9,
+    "flock": 17
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "consensus": 17.0,
+   "finish": 27.0,
+   "points": 2.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 15,
+    "flock": null
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Baker Mayfield",
+   "consensus": 18.5,
+   "finish": 28.0,
+   "points": 1.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 18
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jayden Daniels",
+   "consensus": 6.5,
+   "finish": 16.0,
+   "points": 14.98,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 7
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
   }
  ],
  "scores": [
@@ -119,33 +204,33 @@
      "points": 28.18
     }
    ],
-   "surprise_accuracy": 0.6667,
+   "surprise_accuracy": 0.5,
    "surprise_calls": [
-    2,
-    3
+    4,
+    8
    ],
    "surprise_pushes": 0,
    "breakout_calls": [
-    0,
-    0
-   ],
-   "bust_calls": [
-    2,
+    1,
     1
    ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.6667,
-   "balanced_accuracy": 0.6667,
+   "bust_calls": [
+    3,
+    3
+   ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
    "best_call": {
-    "player": "Lamar Jackson",
-    "rank": 11,
-    "consensus": 7.5,
-    "finish": 33.5,
-    "points": 0,
-    "kind": "bust",
+    "player": "Kirk Cousins",
+    "rank": 9,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 28.18,
+    "kind": "breakout",
     "hit": true,
-    "lean": 3.5,
-    "gap": 26.0
+    "lean": 4.0,
+    "gap": 11.0
    },
    "worst_call": {
     "player": "Matthew Stafford",
@@ -158,8 +243,28 @@
     "lean": 2.5,
     "gap": 14.5
    },
-   "best_breakout_call": null,
-   "worst_breakout_call": null
+   "best_breakout_call": {
+    "player": "Kirk Cousins",
+    "rank": 9,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 28.18,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 11.0
+   },
+   "worst_breakout_call": {
+    "player": "Patrick Mahomes",
+    "rank": 18,
+    "consensus": 16.5,
+    "finish": 5.0,
+    "points": 25.44,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.5,
+    "gap": 11.5
+   }
   },
   {
    "id": "flock",
@@ -202,23 +307,23 @@
      "points": 25.44
     }
    ],
-   "surprise_accuracy": 0.3333,
+   "surprise_accuracy": 0.5,
    "surprise_calls": [
-    1,
-    3
+    4,
+    8
    ],
    "surprise_pushes": 0,
    "breakout_calls": [
-    0,
-    0
+    1,
+    1
    ],
    "bust_calls": [
-    1,
-    2
+    3,
+    3
    ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.3333,
-   "balanced_accuracy": 0.3333,
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
    "best_call": {
     "player": "Matthew Stafford",
     "rank": 10,
@@ -231,18 +336,38 @@
     "gap": 14.5
    },
    "worst_call": {
-    "player": "Lamar Jackson",
-    "rank": 4,
-    "consensus": 7.5,
-    "finish": 33.5,
-    "points": 0,
-    "kind": "bust",
+    "player": "Kirk Cousins",
+    "rank": 17,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 28.18,
+    "kind": "breakout",
     "hit": false,
-    "lean": 3.5,
-    "gap": 26.0
+    "lean": 4.0,
+    "gap": 11.0
    },
-   "best_breakout_call": null,
-   "worst_breakout_call": null
+   "best_breakout_call": {
+    "player": "Patrick Mahomes",
+    "rank": 15,
+    "consensus": 16.5,
+    "finish": 5.0,
+    "points": 25.44,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.5,
+    "gap": 11.5
+   },
+   "worst_breakout_call": {
+    "player": "Kirk Cousins",
+    "rank": 17,
+    "consensus": 13.0,
+    "finish": 2.0,
+    "points": 28.18,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 11.0
+   }
   }
  ],
  "players": [

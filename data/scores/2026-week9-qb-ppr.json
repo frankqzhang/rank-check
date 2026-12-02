@@ -22,7 +22,7 @@
   "Jared Goff",
   "Malik Willis"
  ],
- "surprise_spots": 12,
+ "surprise_spots": 8,
  "surprise_depth": 16,
  "surprises": [
   {
@@ -75,6 +75,74 @@
    "wrong": [
     "flock"
    ]
+  },
+  {
+   "player": "Jordan Love",
+   "consensus": 13.5,
+   "finish": 2.0,
+   "points": 36.18,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 13,
+    "flock": 14
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "C.J. Stroud",
+   "consensus": 11.5,
+   "finish": 1.0,
+   "points": 36.36,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 11,
+    "flock": 12
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Trevor Lawrence",
+   "consensus": 7.0,
+   "finish": 17.0,
+   "points": 13.58,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "flock": 10
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Matthew Stafford",
+   "consensus": 10.0,
+   "finish": 20.0,
+   "points": 12.22,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "flock": 11
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
   }
  ],
  "scores": [
@@ -119,23 +187,23 @@
      "points": 19.7
     }
    ],
-   "surprise_accuracy": 1.0,
+   "surprise_accuracy": 0.7143,
    "surprise_calls": [
-    3,
-    3
+    5,
+    7
    ],
    "surprise_pushes": 0,
    "breakout_calls": [
-    0,
+    2,
     0
    ],
    "bust_calls": [
     3,
-    0
+    2
    ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 1.0,
-   "balanced_accuracy": 1.0,
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.8,
    "best_call": {
     "player": "Jared Goff",
     "rank": 10,
@@ -147,8 +215,28 @@
     "lean": 1.0,
     "gap": 19.0
    },
-   "worst_call": null,
-   "best_breakout_call": null,
+   "worst_call": {
+    "player": "Trevor Lawrence",
+    "rank": 4,
+    "consensus": 7.0,
+    "finish": 17.0,
+    "points": 13.58,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 10.0
+   },
+   "best_breakout_call": {
+    "player": "Jordan Love",
+    "rank": 13,
+    "consensus": 13.5,
+    "finish": 2.0,
+    "points": 36.18,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 11.5
+   },
    "worst_breakout_call": null
   },
   {
@@ -192,24 +280,34 @@
      "points": 13.86
     }
    ],
-   "surprise_accuracy": 0.0,
+   "surprise_accuracy": 0.2857,
    "surprise_calls": [
-    0,
-    3
+    2,
+    7
    ],
    "surprise_pushes": 0,
    "breakout_calls": [
     0,
-    0
+    2
    ],
    "bust_calls": [
-    0,
+    2,
     3
    ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.0,
-   "balanced_accuracy": 0.0,
-   "best_call": null,
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.4,
+   "balanced_accuracy": 0.2,
+   "best_call": {
+    "player": "Trevor Lawrence",
+    "rank": 10,
+    "consensus": 7.0,
+    "finish": 17.0,
+    "points": 13.58,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 10.0
+   },
    "worst_call": {
     "player": "Jared Goff",
     "rank": 8,
@@ -222,7 +320,17 @@
     "gap": 19.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": {
+    "player": "Jordan Love",
+    "rank": 14,
+    "consensus": 13.5,
+    "finish": 2.0,
+    "points": 36.18,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 11.5
+   }
   }
  ],
  "players": [

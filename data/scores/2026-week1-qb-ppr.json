@@ -23,7 +23,7 @@
   "Bo Nix",
   "Matthew Stafford"
  ],
- "surprise_spots": 12,
+ "surprise_spots": 8,
  "surprise_depth": 17,
  "surprises": [
   {
@@ -106,6 +106,91 @@
    "wrong": [
     "ffr"
    ]
+  },
+  {
+   "player": "Dak Prescott",
+   "consensus": 7.0,
+   "finish": 19.0,
+   "points": 15.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 8
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Tyler Shough",
+   "consensus": 17.0,
+   "finish": 6.0,
+   "points": 25.2,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 16
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Drake Maye",
+   "consensus": 12.0,
+   "finish": 23.0,
+   "points": 12.82,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 15,
+    "flock": 9
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Joe Burrow",
+   "consensus": 9.5,
+   "finish": 20.0,
+   "points": 15.16,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 17,
+    "flock": 2
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jared Goff",
+   "consensus": 7.5,
+   "finish": 17.0,
+   "points": 16.44,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "flock": 11
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
   }
  ],
  "scores": [
@@ -150,23 +235,23 @@
      "points": 14.26
     }
    ],
-   "surprise_accuracy": 0.75,
+   "surprise_accuracy": 0.6667,
    "surprise_calls": [
-    3,
-    4
+    6,
+    9
    ],
    "surprise_pushes": 1,
    "breakout_calls": [
-    0,
+    1,
     0
    ],
    "bust_calls": [
-    3,
-    1
+    5,
+    3
    ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.75,
-   "balanced_accuracy": 0.75,
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.625,
+   "balanced_accuracy": 0.8125,
    "best_call": {
     "player": "Matthew Stafford",
     "rank": 14,
@@ -179,17 +264,27 @@
     "gap": 23.5
    },
    "worst_call": {
-    "player": "Kyler Murray",
-    "rank": 12,
-    "consensus": 15.0,
-    "finish": 35.0,
-    "points": 0.62,
+    "player": "Joe Burrow",
+    "rank": 2,
+    "consensus": 9.5,
+    "finish": 20.0,
+    "points": 15.16,
     "kind": "bust",
     "hit": false,
-    "lean": 3.0,
-    "gap": 20.0
+    "lean": 7.5,
+    "gap": 10.5
    },
-   "best_breakout_call": null,
+   "best_breakout_call": {
+    "player": "Tyler Shough",
+    "rank": 16,
+    "consensus": 17.0,
+    "finish": 6.0,
+    "points": 25.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 11.0
+   },
    "worst_breakout_call": null
   },
   {
@@ -233,33 +328,33 @@
      "points": 14.26
     }
    ],
-   "surprise_accuracy": 0.25,
+   "surprise_accuracy": 0.3333,
    "surprise_calls": [
-    1,
-    4
+    3,
+    9
    ],
    "surprise_pushes": 1,
    "breakout_calls": [
     0,
-    0
+    1
    ],
    "bust_calls": [
-    1,
-    3
+    3,
+    5
    ],
-   "breakout_accuracy": null,
-   "bust_accuracy": 0.25,
-   "balanced_accuracy": 0.25,
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.375,
+   "balanced_accuracy": 0.1875,
    "best_call": {
-    "player": "Kyler Murray",
-    "rank": null,
-    "consensus": 15.0,
-    "finish": 35.0,
-    "points": 0.62,
+    "player": "Joe Burrow",
+    "rank": 17,
+    "consensus": 9.5,
+    "finish": 20.0,
+    "points": 15.16,
     "kind": "bust",
     "hit": true,
-    "lean": 3.0,
-    "gap": 20.0
+    "lean": 7.5,
+    "gap": 10.5
    },
    "worst_call": {
     "player": "Matthew Stafford",
@@ -273,7 +368,17 @@
     "gap": 23.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": {
+    "player": "Tyler Shough",
+    "rank": null,
+    "consensus": 17.0,
+    "finish": 6.0,
+    "points": 25.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 1.0,
+    "gap": 11.0
+   }
   }
  ],
  "players": [
