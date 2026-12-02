@@ -1,6 +1,7 @@
 """Collect rankings, results and scores into site/data.json, which site/index.html reads.
 
-Run after score.py:  python scripts/build_site.py 2026 WR
+Run after score.py:  python scripts/build_site.py 2026          (every position with season scores)
+                     python scripts/build_site.py 2026 WR RB    (just these)
 The page itself (site/index.html) is static; serve the site/ folder from any static host.
 """
 import json
@@ -18,24 +19,40 @@ ABBR = {"josh-hayden": "J&H", "flock": "Flock", "ffr": "FFR"}
 WEEK_FIELDS = ["pairwise_accuracy_shared", "pairwise_shared", "spearman_shared", "mean_rank_error_shared",
                "top12_hits", "top24_hits", "top12_points", "ranked", "did_not_play", "shared_pool_size",
                "biggest_misses_shared"]
+POSITIONS = ["WR", "RB"]
+
+
+def _n(x):
+    return int(x or 0)
+
+
+# per-position box-score columns shown beside each player: (header, value from Sleeper stats)
+LINES = {
+    "WR": [("Rec–Tgt", lambda s: f"{_n(s['rec'])}–{_n(s['rec_tgt'])}"), ("Yds", lambda s: _n(s["rec_yd"])),
+           ("TD", lambda s: _n(s["rec_td"]))],
+    "RB": [("Car", lambda s: _n(s["rush_att"])), ("Rush yds", lambda s: _n(s["rush_yd"])),
+           ("Rec", lambda s: _n(s["rec"])), ("Rec yds", lambda s: _n(s["rec_yd"])),
+           ("TD", lambda s: _n(s["rush_td"]) + _n(s["rec_td"]))],
+}
 
 
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def creators(videos):
+    # slot = fixed colour slot from data/videos.json order, so a creator keeps its colour across positions
+    return [{"id": cid, "name": SHORT.get(cid, videos[cid]["creator"]), "abbr": ABBR.get(cid, cid),
+             "full_name": videos[cid]["creator"], "channel_url": videos[cid]["channel_url"],
+             "slot": i + 1} for i, cid in enumerate(videos)]
+
+
 def build(season, pos):
     p = pos.lower()
-    videos = load(ROOT / "data" / "videos.json")
+    line = LINES[pos]
     roster = score.load_roster(season, pos)
     seasons = {f: load(ROOT / "data" / "scores" / f"{season}-season-{p}-{f}.json") for f in FORMATS}
     weeks_scored = seasons["ppr"]["weeks"]
-    order = [b["id"] for b in seasons["ppr"]["leaderboard"]]
-
-    # slot = fixed colour slot from data/videos.json order, so a creator keeps its colour as the standings move
-    creators = [{"id": cid, "name": SHORT.get(cid, videos[cid]["creator"]), "abbr": ABBR.get(cid, cid),
-                 "full_name": videos[cid]["creator"], "channel_url": videos[cid]["channel_url"],
-                 "slot": list(videos).index(cid) + 1} for cid in sorted(videos, key=order.index)]
 
     weeks = []
     for w in weeks_scored:
@@ -70,8 +87,7 @@ def build(season, pos):
                 "n": row["name"], "t": row["team"],
                 "pts": [round(r["stats"][f"pts_{f}"] or 0, 1) for f in FORMATS] if r else None,
                 "fin": [finish[f][pid] for f in FORMATS] if r else None,
-                "line": [int(r["stats"]["rec"] or 0), int(r["stats"]["rec_tgt"] or 0), int(r["stats"]["rec_yd"] or 0),
-                         int(r["stats"]["rec_td"] or 0)] if r else None,
+                "line": [f(r["stats"]) for _, f in line] if r else None,
                 "r": row["ranks"],
                 "s": pid in shared and r is not None,
             })
@@ -91,18 +107,25 @@ def build(season, pos):
             "players": rows,
         })
 
+    print(f"  {pos}: weeks {weeks_scored}")
+    return {"line_cols": [h for h, _ in line], "season_scores": {f: seasons[f]["leaderboard"] for f in FORMATS},
+            "weeks": weeks}
+
+
+def main(season, positions=None):
+    positions = positions or [x for x in POSITIONS
+                              if (ROOT / "data" / "scores" / f"{season}-season-{x.lower()}-ppr.json").exists()]
     out = {
-        "season": int(season), "position": pos, "updated": date.today().isoformat(),
-        "formats": FORMATS, "creators": creators,
-        "season_scores": {f: seasons[f]["leaderboard"] for f in FORMATS},
-        "weeks": weeks,
+        "season": int(season), "updated": date.today().isoformat(), "formats": FORMATS,
+        "creators": creators(load(ROOT / "data" / "videos.json")),
+        "positions": {pos: build(season, pos) for pos in positions},
     }
     dest = ROOT / "site" / "data.json"
     dest.parent.mkdir(exist_ok=True)
     dest.write_text(json.dumps(out, separators=(",", ":")), encoding="utf-8")
-    print(f"wrote {dest.relative_to(ROOT)} ({dest.stat().st_size // 1024} KB, weeks {weeks_scored})")
+    print(f"wrote {dest.relative_to(ROOT)} ({dest.stat().st_size // 1024} KB)")
 
 
 if __name__ == "__main__":
-    a = sys.argv[1:] or ["2026", "WR"]
-    build(a[0], a[1])
+    a = sys.argv[1:] or ["2026"]
+    main(a[0], [x.upper() for x in a[1:]])

@@ -1,0 +1,28 @@
+## josh-hayden
+captured: full tier board at 52:10, read left to right, top to bottom (tile badges after #20 are stale)
+S: Kenneth Walker III | Jonathan Taylor | Bijan Robinson | Christian McCaffrey
+A: D'Andre Swift | Kyren Williams | Derrick Henry | James Cook III | Javonte Williams | Rhamondre Stevenson | Ashton Jeanty | Jaylen Warren
+B: Chuba Hubbard | Bhayshul Tuten | Braelon Allen | Emanuel Wilson | Bucky Irving | Woody Marks | Jeremiyah Love | MarShawn Lloyd | Cam Skattebo
+C: Quinshon Judkins | Tony Pollard | J.K. Dobbins | Jacory Croskey-Merritt | Omarion Hampton | Kendre Miller | Dameon Pierce | Blake Corum
+D: Brian Robinson Jr. | Alvin Kamara | Keaton Mitchell | Tyler Allgeier | Chris Rodriguez Jr. | Rachaad White | RJ Harvey
+
+## flock
+captured: final tier board at 19:10 (S-F) and the scrolled frame at 18:57 for tier G; surnames matched by opponent logo
+S: Bijan Robinson
+A: Kenneth Walker III | Christian McCaffrey | Jonathan Taylor
+B: Kyren Williams | Javonte Williams | Derrick Henry | Rhamondre Stevenson | James Cook III | D'Andre Swift
+C: Chuba Hubbard | Ashton Jeanty | Jaylen Warren | Bucky Irving
+D: Braelon Allen | Bhayshul Tuten | Emanuel Wilson | Woody Marks
+E: Cam Skattebo | MarShawn Lloyd | Jeremiyah Love | Dameon Pierce | Quinshon Judkins | Blake Corum
+F: Alvin Kamara | Tony Pollard | RJ Harvey | Jacory Croskey-Merritt | Omarion Hampton | Tyler Allgeier | J.K. Dobbins
+G: Rachaad White | Keaton Mitchell | Kendre Miller | Kenny Gainwell | Rico Dowdle | Tyjae Spears | Dylan Sampson
+
+## ffr
+captured: final tier board at 21:30; #30 McLaughlin is the last player discussed (stats table) before the outro
+S: Bijan Robinson | Kenneth Walker III | Jonathan Taylor
+A: Derrick Henry | Kyren Williams | Christian McCaffrey | James Cook III
+B: Javonte Williams | Chuba Hubbard | Jaylen Warren | D'Andre Swift | Ashton Jeanty
+C: Bhayshul Tuten | Saquon Barkley | Breece Hall | Rhamondre Stevenson | Bucky Irving
+D: Cam Skattebo | Emanuel Wilson | Jeremiyah Love | Omarion Hampton
+E: Alvin Kamara | Woody Marks | J.K. Dobbins | RJ Harvey | MarShawn Lloyd | Jacory Croskey-Merritt
+F: Tony Pollard | Kendre Miller | Jaleel McLaughlin

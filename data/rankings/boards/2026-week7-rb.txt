@@ -1,0 +1,28 @@
+## josh-hayden
+captured: full tier board at 48:55, read left to right, top to bottom; #25 Johnson is Roschon Johnson (CHI) per the narration
+S: Jahmyr Gibbs | Christian McCaffrey
+A: Bijan Robinson | Derrick Henry | Kenneth Walker III | Kyren Williams | D'Andre Swift | Javonte Williams | Chuba Hubbard | Woody Marks | Braelon Allen | Jonathan Taylor
+B: Jaylen Warren | Ashton Jeanty | Chase Brown | Josh Jacobs | Dameon Pierce | Bucky Irving | Jeremiyah Love | Ollie Gordon II
+C: J.K. Dobbins | Rhamondre Stevenson | Kendre Miller | Aaron Jones Sr. | Roschon Johnson | Tony Pollard | Blake Corum | Quinshon Judkins | Jordan Mason | RJ Harvey
+D: Rico Dowdle | Tyler Allgeier | Cam Skattebo | Tyrone Tracy Jr. | Brian Robinson Jr. | Alvin Kamara | Emanuel Wilson | Kaelon Black | Dylan Sampson | Zach Charbonnet
+
+## flock
+captured: final tier board at 21:38 (S-F) and the scrolled frame at 20:50 for tier G (names cut at the frame edge, read from their tops plus opponent logos)
+S: Jahmyr Gibbs
+A: Christian McCaffrey | Bijan Robinson | Kenneth Walker III
+B: Kyren Williams | Derrick Henry | D'Andre Swift | Javonte Williams | Chuba Hubbard
+C: Chase Brown | Ashton Jeanty | Jaylen Warren | Jonathan Taylor | Braelon Allen | Woody Marks | Bucky Irving | Josh Jacobs
+D: Ollie Gordon II | Tony Pollard | Rhamondre Stevenson
+E: Dameon Pierce | Quinshon Judkins | J.K. Dobbins | Aaron Jones Sr. | Jordan Mason | RJ Harvey | Tyler Allgeier
+F: Emanuel Wilson | Blake Corum | Rico Dowdle | Alvin Kamara | Cam Skattebo | Tyrone Tracy Jr. | Kendre Miller
+G: TreVeyon Henderson | Roschon Johnson | Kenny Gainwell | Tyjae Spears | Dylan Sampson | Samaje Perine | MarShawn Lloyd
+
+## ffr
+captured: final tier board at 22:52 (tiers G and H empty); tier S read at 21:30 because a news overlay covers it at the end
+S: Jahmyr Gibbs | Kenneth Walker III
+A: Bijan Robinson | Derrick Henry | Christian McCaffrey
+B: Kyren Williams | Jonathan Taylor | Chuba Hubbard | Javonte Williams | Chase Brown | D'Andre Swift
+C: Jaylen Warren | Ashton Jeanty | Bucky Irving | Josh Jacobs | Saquon Barkley
+D: Braelon Allen | Ollie Gordon II | Aaron Jones Sr.
+E: Rhamondre Stevenson | J.K. Dobbins | Quinshon Judkins | Woody Marks | Roschon Johnson | Emanuel Wilson
+F: TreVeyon Henderson | Kendre Miller | Alvin Kamara | Jeremiyah Love | Zach Charbonnet

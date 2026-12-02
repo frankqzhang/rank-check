@@ -1,0 +1,603 @@
+{
+ "season": 2026,
+ "week": 3,
+ "position": "RB",
+ "scoring": "ppr",
+ "players_who_played": 110,
+ "shared_pool": [
+  "Jahmyr Gibbs",
+  "Bijan Robinson",
+  "Jeremiyah Love",
+  "Derrick Henry",
+  "Kyren Williams",
+  "Christian McCaffrey",
+  "Kenneth Walker III",
+  "Jaylen Warren",
+  "James Cook III",
+  "Javonte Williams",
+  "Bhayshul Tuten",
+  "Chuba Hubbard",
+  "Aaron Jones Sr.",
+  "Tony Pollard",
+  "Cam Skattebo",
+  "Ashton Jeanty",
+  "D'Andre Swift",
+  "Quinshon Judkins",
+  "Jonathan Taylor",
+  "Saquon Barkley",
+  "Travis Etienne Jr.",
+  "Chase Brown",
+  "Breece Hall",
+  "Bucky Irving",
+  "Rhamondre Stevenson",
+  "David Montgomery",
+  "Omarion Hampton",
+  "TreVeyon Henderson",
+  "De'Von Achane",
+  "Jadarian Price"
+ ],
+ "scores": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 42,
+   "did_not_play": [
+    "Jonah Coleman"
+   ],
+   "shared_pool_size": 30,
+   "pairwise_accuracy_shared": 0.6713,
+   "pairwise_shared": [
+    290,
+    432
+   ],
+   "pairwise_accuracy_full_list": 0.742,
+   "pairwise_full_list": [
+    604,
+    814
+   ],
+   "spearman_shared": 0.4584,
+   "mean_rank_error_shared": 7.33,
+   "top12_hits": 6,
+   "top24_hits": 16,
+   "top12_points": 214.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Jeremiyah Love",
+     "ranked_in_pool": 24,
+     "finished_in_pool": 3.5,
+     "points": 21.9
+    },
+    {
+     "player": "Omarion Hampton",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 27.0,
+     "points": 5.6
+    },
+    {
+     "player": "De'Von Achane",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 29.0,
+     "points": 1.7
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 31,
+   "did_not_play": [
+    "Jonah Coleman"
+   ],
+   "shared_pool_size": 30,
+   "pairwise_accuracy_shared": 0.6644,
+   "pairwise_shared": [
+    287,
+    432
+   ],
+   "pairwise_accuracy_full_list": 0.6644,
+   "pairwise_full_list": [
+    287,
+    432
+   ],
+   "spearman_shared": 0.4589,
+   "mean_rank_error_shared": 6.93,
+   "top12_hits": 7,
+   "top24_hits": 15,
+   "top12_points": 220.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Jaylen Warren",
+     "ranked_in_pool": 29,
+     "finished_in_pool": 8.0,
+     "points": 20.6
+    },
+    {
+     "player": "De'Von Achane",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 29.0,
+     "points": 1.7
+    },
+    {
+     "player": "Omarion Hampton",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 27.0,
+     "points": 5.6
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 35,
+   "did_not_play": [],
+   "shared_pool_size": 30,
+   "pairwise_accuracy_shared": 0.6366,
+   "pairwise_shared": [
+    275,
+    432
+   ],
+   "pairwise_accuracy_full_list": 0.6537,
+   "pairwise_full_list": [
+    387,
+    592
+   ],
+   "spearman_shared": 0.3645,
+   "mean_rank_error_shared": 8.0,
+   "top12_hits": 7,
+   "top24_hits": 14,
+   "top12_points": 220.3,
+   "biggest_misses_shared": [
+    {
+     "player": "Jaylen Warren",
+     "ranked_in_pool": 29,
+     "finished_in_pool": 8.0,
+     "points": 20.6
+    },
+    {
+     "player": "De'Von Achane",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 29.0,
+     "points": 1.7
+    },
+    {
+     "player": "Jeremiyah Love",
+     "ranked_in_pool": 21,
+     "finished_in_pool": 3.5,
+     "points": 21.9
+    }
+   ]
+  }
+ ],
+ "players": [
+  {
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "points": 41.4,
+   "finish": 1.0,
+   "played": true,
+   "josh-hayden": 1,
+   "flock": 1,
+   "ffr": 1
+  },
+  {
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "points": 35.3,
+   "finish": 2.0,
+   "played": true,
+   "josh-hayden": 3,
+   "flock": 3,
+   "ffr": 2
+  },
+  {
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "points": 21.9,
+   "finish": 3.5,
+   "played": true,
+   "josh-hayden": 24,
+   "flock": 21,
+   "ffr": 18
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "points": 21.9,
+   "finish": 3.5,
+   "played": true,
+   "josh-hayden": 5,
+   "flock": 5,
+   "ffr": 4
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "points": 21.8,
+   "finish": 5.0,
+   "played": true,
+   "josh-hayden": 14,
+   "flock": 16,
+   "ffr": 10
+  },
+  {
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "points": 21.6,
+   "finish": 6.0,
+   "played": true,
+   "josh-hayden": 4,
+   "flock": 4,
+   "ffr": 7
+  },
+  {
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "points": 21.3,
+   "finish": 7.0,
+   "played": true,
+   "josh-hayden": 2,
+   "flock": 2,
+   "ffr": 3
+  },
+  {
+   "player": "Jaylen Warren",
+   "team": "PIT",
+   "points": 20.6,
+   "finish": 8.0,
+   "played": true,
+   "josh-hayden": 21,
+   "flock": 29,
+   "ffr": 29
+  },
+  {
+   "player": "James Cook III",
+   "team": "BUF",
+   "points": 19.4,
+   "finish": 9.0,
+   "played": true,
+   "josh-hayden": 7,
+   "flock": 7,
+   "ffr": 6
+  },
+  {
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "points": 18.3,
+   "finish": 10.0,
+   "played": true,
+   "josh-hayden": 16,
+   "flock": 12,
+   "ffr": 15
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "points": 17.0,
+   "finish": 11.0,
+   "played": true,
+   "josh-hayden": 23,
+   "flock": 19,
+   "ffr": 21
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "points": 15.0,
+   "finish": 12.0,
+   "played": true,
+   "josh-hayden": 13,
+   "flock": 17,
+   "ffr": 13
+  },
+  {
+   "player": "Aaron Jones Sr.",
+   "team": "MIN",
+   "points": 14.2,
+   "finish": 14.0,
+   "played": true,
+   "josh-hayden": 19,
+   "flock": 26,
+   "ffr": 24
+  },
+  {
+   "player": "Tony Pollard",
+   "team": "TEN",
+   "points": 13.6,
+   "finish": 16.0,
+   "played": true,
+   "josh-hayden": 27,
+   "flock": 35,
+   "ffr": 26
+  },
+  {
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "points": 13.0,
+   "finish": 17.0,
+   "played": true,
+   "josh-hayden": 22,
+   "flock": 20,
+   "ffr": 17
+  },
+  {
+   "player": "Ashton Jeanty",
+   "team": "LV",
+   "points": 12.3,
+   "finish": 18.0,
+   "played": true,
+   "josh-hayden": 6,
+   "flock": 8,
+   "ffr": 9
+  },
+  {
+   "player": "Rachaad White",
+   "team": "WAS",
+   "points": 11.1,
+   "finish": 20.0,
+   "played": true,
+   "josh-hayden": 37,
+   "flock": 34,
+   "ffr": null
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "points": 10.8,
+   "finish": 22.5,
+   "played": true,
+   "josh-hayden": 17,
+   "flock": 24,
+   "ffr": 16
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "points": 10.7,
+   "finish": 24.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 32,
+   "ffr": null
+  },
+  {
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "points": 9.9,
+   "finish": 25.0,
+   "played": true,
+   "josh-hayden": 25,
+   "flock": 23,
+   "ffr": 27
+  },
+  {
+   "player": "Jonathan Taylor",
+   "team": "IND",
+   "points": 9.2,
+   "finish": 27.0,
+   "played": true,
+   "josh-hayden": 8,
+   "flock": 6,
+   "ffr": 5
+  },
+  {
+   "player": "Woody Marks",
+   "team": "HOU",
+   "points": 9.1,
+   "finish": 28.5,
+   "played": true,
+   "josh-hayden": 36,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "points": 9.0,
+   "finish": 31.0,
+   "played": true,
+   "josh-hayden": 12,
+   "flock": 10,
+   "ffr": 19
+  },
+  {
+   "player": "Travis Etienne Jr.",
+   "team": "NO",
+   "points": 9.0,
+   "finish": 31.0,
+   "played": true,
+   "josh-hayden": 28,
+   "flock": 25,
+   "ffr": 28
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "points": 8.9,
+   "finish": 33.0,
+   "played": true,
+   "josh-hayden": 9,
+   "flock": 9,
+   "ffr": 8
+  },
+  {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "points": 8.5,
+   "finish": 34.0,
+   "played": true,
+   "josh-hayden": 10,
+   "flock": 13,
+   "ffr": 14
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "points": 7.8,
+   "finish": 35.0,
+   "played": true,
+   "josh-hayden": 18,
+   "flock": 15,
+   "ffr": 23
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "points": 6.8,
+   "finish": 36.5,
+   "played": true,
+   "josh-hayden": 30,
+   "flock": 28,
+   "ffr": 30
+  },
+  {
+   "player": "David Montgomery",
+   "team": "HOU",
+   "points": 6.8,
+   "finish": 36.5,
+   "played": true,
+   "josh-hayden": 20,
+   "flock": 18,
+   "ffr": 22
+  },
+  {
+   "player": "J.K. Dobbins",
+   "team": "DEN",
+   "points": 6.3,
+   "finish": 39.0,
+   "played": true,
+   "josh-hayden": 32,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "Omarion Hampton",
+   "team": "LAC",
+   "points": 5.6,
+   "finish": 40.0,
+   "played": true,
+   "josh-hayden": 11,
+   "flock": 14,
+   "ffr": 12
+  },
+  {
+   "player": "Jacory Croskey-Merritt",
+   "team": "WAS",
+   "points": 5.3,
+   "finish": 41.0,
+   "played": true,
+   "josh-hayden": 34,
+   "flock": 33,
+   "ffr": null
+  },
+  {
+   "player": "Braelon Allen",
+   "team": "NYJ",
+   "points": 4.7,
+   "finish": 45.5,
+   "played": true,
+   "josh-hayden": 40,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "points": 3.9,
+   "finish": 47.5,
+   "played": true,
+   "josh-hayden": 29,
+   "flock": 27,
+   "ffr": 20
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "team": "GB",
+   "points": 3.8,
+   "finish": 49.0,
+   "played": true,
+   "josh-hayden": 39,
+   "flock": 31,
+   "ffr": null
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "points": 3.5,
+   "finish": 51.0,
+   "played": true,
+   "josh-hayden": 31,
+   "flock": 30,
+   "ffr": null
+  },
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "points": 3.1,
+   "finish": 53.0,
+   "played": true,
+   "josh-hayden": 33,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "Kaleb Johnson",
+   "team": "GB",
+   "points": 2.6,
+   "finish": 59.0,
+   "played": true,
+   "josh-hayden": 35,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "Emmett Johnson",
+   "team": "KC",
+   "points": 1.7,
+   "finish": 65.0,
+   "played": true,
+   "josh-hayden": 41,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "De'Von Achane",
+   "team": "MIA",
+   "points": 1.7,
+   "finish": 65.0,
+   "played": true,
+   "josh-hayden": 15,
+   "flock": 11,
+   "ffr": 11
+  },
+  {
+   "player": "Kaelon Black",
+   "team": "SF",
+   "points": 1.7,
+   "finish": 65.0,
+   "played": true,
+   "josh-hayden": 38,
+   "flock": null,
+   "ffr": null
+  },
+  {
+   "player": "Jadarian Price",
+   "team": "SEA",
+   "points": 1.2,
+   "finish": 71.0,
+   "played": true,
+   "josh-hayden": 26,
+   "flock": 22,
+   "ffr": 25
+  },
+  {
+   "player": "Jonah Coleman",
+   "team": "DEN",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 42,
+   "flock": null,
+   "ffr": 31
+  }
+ ]
+}

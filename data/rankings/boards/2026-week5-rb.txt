@@ -1,0 +1,28 @@
+## josh-hayden
+captured: full tier board at 59:48, read left to right, top to bottom
+S: Jahmyr Gibbs | Bijan Robinson
+A: Jonathan Taylor | Kyren Williams | James Cook III | Chase Brown | Javonte Williams | Jaylen Warren | Derrick Henry | Christian McCaffrey | TreVeyon Henderson
+B: Ashton Jeanty | D'Andre Swift | Aaron Jones Sr. | Emanuel Wilson | Braelon Allen | Bhayshul Tuten | Quinshon Judkins | Jeremiyah Love | Kyle Monangai | Cam Skattebo
+C: David Montgomery | Omarion Hampton | RJ Harvey | Jacory Croskey-Merritt | Alvin Kamara | Bucky Irving | Will Shipley | Ollie Gordon II
+D: Tyler Allgeier | Brian Robinson Jr. | Keaton Mitchell | Tony Pollard | Woody Marks | J.K. Dobbins | Chris Rodriguez Jr. | MarShawn Lloyd | Mike Washington Jr. | Blake Corum
+
+## flock
+captured: final tier board at 21:50 (S-F) and the scrolled frame at 21:40 for tier G; surnames matched by opponent logo
+S: Jahmyr Gibbs | Bijan Robinson
+A: Christian McCaffrey | Jonathan Taylor
+B: Javonte Williams | Kyren Williams | Chase Brown | Ashton Jeanty | Derrick Henry | James Cook III | Jaylen Warren | Aaron Jones Sr.
+C: Braelon Allen | D'Andre Swift | TreVeyon Henderson | Emanuel Wilson | Jeremiyah Love | Bhayshul Tuten | Cam Skattebo | Quinshon Judkins
+D: Bucky Irving | David Montgomery | Ollie Gordon II | Alvin Kamara | Omarion Hampton
+E: Kyle Monangai | RJ Harvey | Will Shipley
+F: Jacory Croskey-Merritt | Tony Pollard | Tyler Allgeier | J.K. Dobbins | Woody Marks | Blake Corum
+G: Dameon Pierce | Keaton Mitchell
+
+## ffr
+captured: final tier board at 22:45; a frame without the stats table shows tiers G and H empty
+S: Jahmyr Gibbs | Bijan Robinson
+A: Jonathan Taylor | Christian McCaffrey | Derrick Henry | Kyren Williams
+B: James Cook III | Ashton Jeanty | Chase Brown | Javonte Williams | D'Andre Swift
+C: Bhayshul Tuten | Jeremiyah Love | Omarion Hampton | Jaylen Warren
+D: Cam Skattebo | Bucky Irving | Quinshon Judkins | Aaron Jones Sr. | Braelon Allen | Kyle Monangai
+E: Emanuel Wilson | David Montgomery | Jacory Croskey-Merritt | Ollie Gordon II
+F: Rhamondre Stevenson | TreVeyon Henderson | Alvin Kamara | RJ Harvey | Tony Pollard | J.K. Dobbins | Will Shipley

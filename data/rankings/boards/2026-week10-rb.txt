@@ -1,0 +1,28 @@
+## josh-hayden
+captured: full tier board at 52:00, read left to right, top to bottom; the D row runs past the right edge after Ekeler, so #38 Singletary is taken from the narration at 51:19-51:27
+S: Jahmyr Gibbs | Kenneth Walker III | Christian McCaffrey | Bijan Robinson | James Cook III
+A: Chuba Hubbard | Javonte Williams | Bhayshul Tuten | Derrick Henry | Kyren Williams | Jaylen Warren | Jonathan Taylor
+B: Chase Brown | Blake Corum | Woody Marks | Cam Skattebo | Ollie Gordon II | Breece Hall
+C: Audric Estime | Tony Pollard | Corey Kiner | Zach Charbonnet | Ashton Jeanty | Rachaad White | Quinshon Judkins | Chris Rodriguez Jr. | Rico Dowdle
+D: Jadarian Price | Kaleb Johnson | TreVeyon Henderson | Tyler Allgeier | Kaelon Black | Omarion Hampton | Alvin Kamara | Braelon Allen | Dylan Sampson | Austin Ekeler | Devin Singletary
+
+## flock
+captured: final tier board at 20:25 (S-F) and scrolled frame at 19:52 for tier G; #32 Hampton and #38-41 sit behind the host's camera and are taken from the narration at 18:28-20:10
+S: Jahmyr Gibbs
+A: Christian McCaffrey | Bijan Robinson | Kenneth Walker III
+B: Chuba Hubbard | Kyren Williams | James Cook III | Javonte Williams
+C: Jonathan Taylor | Jaylen Warren | Bhayshul Tuten | Chase Brown
+D: Derrick Henry | Ollie Gordon II | Breece Hall | Woody Marks | Ashton Jeanty | Tony Pollard
+E: Zach Charbonnet | Tyler Allgeier | Blake Corum | Cam Skattebo | Jadarian Price | Rachaad White
+F: Corey Kiner | Quinshon Judkins | Travis Etienne Jr. | Rico Dowdle | Braelon Allen | Jordan Mason | Aaron Jones Sr. | Omarion Hampton
+G: Dylan Sampson | Chris Rodriguez Jr. | Kaleb Johnson | Alvin Kamara | Mike Washington Jr. | Emmett Johnson | Kaelon Black | Seth McGowan | Samaje Perine
+
+## ffr
+captured: final tier board at 20:14; tier F names read at 19:10-19:40 before the stats table covered them; #31 Knight and #32 Allgeier are the last two discussed
+S: Jahmyr Gibbs | Kenneth Walker III
+A: Bijan Robinson | Christian McCaffrey | James Cook III
+B: Kyren Williams | Chuba Hubbard | Bhayshul Tuten | Derrick Henry | Jaylen Warren | Javonte Williams | Jonathan Taylor
+C: Ollie Gordon II | Ashton Jeanty | Cam Skattebo | Chase Brown
+D: Tony Pollard | Breece Hall | Blake Corum | Quinshon Judkins | Rachaad White | Woody Marks
+E: Audric Estime | Jadarian Price | Corey Kiner | Zach Charbonnet | Braelon Allen
+F: Aaron Jones Sr. | Jordan Mason | Omarion Hampton | Zonovan Knight | Tyler Allgeier

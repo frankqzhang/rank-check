@@ -1,0 +1,28 @@
+## josh-hayden
+captured: final tier board at 1:03:06, read left to right, top to bottom; the D row runs past the edge of the board, so its last four (Henderson, Allgeier, Rodriguez, Kamara) are taken from the narration at 59:51 in the order named
+S: Jahmyr Gibbs | Bijan Robinson | Christian McCaffrey | Derrick Henry | Kenneth Walker III | Jonathan Taylor
+A: Ashton Jeanty | James Cook III | Saquon Barkley | Javonte Williams | Omarion Hampton | Kyren Williams | De'Von Achane | D'Andre Swift
+B: Breece Hall | Chase Brown | Bucky Irving | David Montgomery | Aaron Jones Sr. | Cam Skattebo
+C: Chuba Hubbard | Travis Etienne Jr. | Rhamondre Stevenson | Bhayshul Tuten | Jeremiyah Love | Jadarian Price | Jaylen Warren
+D: Quinshon Judkins | Jacory Croskey-Merritt | MarShawn Lloyd | Kyle Monangai | J.K. Dobbins | Tony Pollard | Rico Dowdle | RJ Harvey | Blake Corum | Kaelon Black | TreVeyon Henderson | Tyler Allgeier | Chris Rodriguez Jr. | Alvin Kamara
+
+## flock
+captured: tier board at 18:26 (scrolled) and 19:50 for the top rows; matched to players by opponent; the H tier stops at 36
+S: Jahmyr Gibbs | Bijan Robinson
+A: Christian McCaffrey | Kenneth Walker III
+B: Jonathan Taylor | Derrick Henry | James Cook III
+C: Saquon Barkley | Chase Brown | Ashton Jeanty | De'Von Achane | Omarion Hampton | Javonte Williams
+D: Breece Hall | Kyren Williams | D'Andre Swift | Bucky Irving
+E: Cam Skattebo | David Montgomery | Jeremiyah Love | Chuba Hubbard | Travis Etienne Jr.
+F: Bhayshul Tuten | Quinshon Judkins | Jadarian Price | Jaylen Warren | Rhamondre Stevenson
+G: Jordan Mason | Jacory Croskey-Merritt | RJ Harvey | Blake Corum | J.K. Dobbins | MarShawn Lloyd | Tony Pollard
+H: Rico Dowdle | TreVeyon Henderson
+
+## ffr
+captured: final board at 21:51; an on-screen correction ("Jordan Mason to IR; Aaron Jones now at 31") is applied, so Mason (#30 on the board) is dropped and Aaron Jones added at 31
+S: Jahmyr Gibbs | Bijan Robinson | Derrick Henry
+A: James Cook III | Kenneth Walker III | Jonathan Taylor | Ashton Jeanty
+B: Omarion Hampton | Saquon Barkley | Christian McCaffrey | Javonte Williams | D'Andre Swift | Chase Brown | De'Von Achane
+C: Kyren Williams | Cam Skattebo | Jeremiyah Love | Breece Hall | Bucky Irving | Chuba Hubbard | David Montgomery
+D: Rhamondre Stevenson | Travis Etienne Jr. | Jadarian Price | Jacory Croskey-Merritt
+E: Bhayshul Tuten | Quinshon Judkins | MarShawn Lloyd | Jaylen Warren | Kyle Monangai | Aaron Jones Sr.

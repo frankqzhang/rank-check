@@ -28,7 +28,7 @@ def parse(path):
             continue
         if line.startswith("## "):
             sid = line[3:].strip()
-            meta, video = VIDEOS[sid], VIDEOS[sid]["weeks"][week]
+            meta, video = VIDEOS[sid], VIDEOS[sid]["videos"][pos.upper()][week]
             cur = {"id": sid, "creator": meta["creator"], "channel_url": meta["channel_url"],
                    "video_id": video["id"], "video_url": f"https://www.youtube.com/watch?v={video['id']}",
                    "title": video["title"], "published": video["published"], "captured_from": "", "rankings": []}

@@ -1,0 +1,28 @@
+## josh-hayden
+captured: final tier board at 1:06:08, read left to right, top to bottom; three tiles past the board's right edge are named in the narration (#19 Aaron Jones at 44:36, #30 Stevenson at 1:00:59, #41-42 Allen and Emmett Johnson at 1:05:35)
+S: Jahmyr Gibbs | Kenneth Walker III
+A: Bijan Robinson | Christian McCaffrey | Derrick Henry | Ashton Jeanty | James Cook III | Jonathan Taylor
+B: Chase Brown | Breece Hall | Omarion Hampton | Saquon Barkley | Chuba Hubbard | Kyren Williams | De'Von Achane | Javonte Williams | D'Andre Swift | Bucky Irving | Aaron Jones Sr.
+C: David Montgomery | Jaylen Warren | Cam Skattebo | Bhayshul Tuten | Jeremiyah Love | Quinshon Judkins | Jadarian Price | Tony Pollard | Travis Etienne Jr. | TreVeyon Henderson | Rhamondre Stevenson
+D: Blake Corum | J.K. Dobbins | Kyle Monangai | Jonah Coleman | Jacory Croskey-Merritt | Kaleb Johnson | Woody Marks | Rachaad White | Kaelon Black | MarShawn Lloyd | Braelon Allen | Emmett Johnson
+
+## flock
+captured: tier board at 18:48 (scrolled, for #27-35) and 19:15 for the top rows; matched to players by opponent
+S: Jahmyr Gibbs | Kenneth Walker III
+A: Bijan Robinson | Christian McCaffrey
+B: Derrick Henry | Jonathan Taylor | James Cook III | Ashton Jeanty
+C: Chase Brown | Saquon Barkley | De'Von Achane | Javonte Williams
+D: Breece Hall | Omarion Hampton | Bucky Irving | Kyren Williams
+E: Chuba Hubbard | David Montgomery | Bhayshul Tuten
+F: Cam Skattebo | Jeremiyah Love | Jadarian Price | Quinshon Judkins | D'Andre Swift | Travis Etienne Jr. | Aaron Jones Sr.
+G: TreVeyon Henderson | Rhamondre Stevenson | Jaylen Warren | Blake Corum
+H: MarShawn Lloyd | RJ Harvey | Jacory Croskey-Merritt | Rachaad White | Tony Pollard
+
+## ffr
+captured: final board at 20:36; a stats table covers the F row at the end, so the list may stop short of a #32
+S: Jahmyr Gibbs | Bijan Robinson | Kenneth Walker III | Derrick Henry
+A: Jonathan Taylor | James Cook III | Christian McCaffrey | Chase Brown | Ashton Jeanty
+B: Kyren Williams | De'Von Achane | Omarion Hampton | Chuba Hubbard | Breece Hall | Javonte Williams
+C: D'Andre Swift | Cam Skattebo | Jeremiyah Love | Saquon Barkley
+D: TreVeyon Henderson | Bhayshul Tuten | David Montgomery | Bucky Irving | Aaron Jones Sr. | Jadarian Price
+E: Tony Pollard | Quinshon Judkins | Travis Etienne Jr. | Jaylen Warren | Rhamondre Stevenson | Jonah Coleman

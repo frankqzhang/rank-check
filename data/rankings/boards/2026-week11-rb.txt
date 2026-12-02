@@ -1,0 +1,27 @@
+## josh-hayden
+captured: full tier board at 48:28, read left to right, top to bottom
+S: Jahmyr Gibbs | Emmett Johnson | James Cook III | Christian McCaffrey | Chuba Hubbard
+A: Javonte Williams | Bucky Irving | Derrick Henry | Jonah Coleman | Tony Pollard | Chase Brown | D'Andre Swift | Jaylen Warren | Bhayshul Tuten
+B: David Montgomery | Omarion Hampton | Saquon Barkley | Cam Skattebo | Breece Hall | Kyle Monangai
+C: Ollie Gordon II | Jonathan Taylor | Ashton Jeanty | Aaron Jones Sr. | Rico Dowdle | Jordan Mason
+D: Jacory Croskey-Merritt | Travis Etienne Jr. | Braelon Allen | Kenny Gainwell | J.K. Dobbins | Alvin Kamara | Kaelon Black | Tyler Allgeier
+
+## flock
+captured: final tier board at 20:56; surnames matched by opponent logo; #40 Kamara (partly behind the host's camera) is confirmed as the last player by the narration at 19:40
+S: Jahmyr Gibbs
+A: Emmett Johnson | James Cook III | Chuba Hubbard | Christian McCaffrey | Jonah Coleman
+B: Javonte Williams | Bhayshul Tuten | Chase Brown | Tony Pollard | D'Andre Swift | Jaylen Warren | Derrick Henry | Jonathan Taylor | Bucky Irving
+C: Cam Skattebo | Ashton Jeanty | Ollie Gordon II | Breece Hall | David Montgomery | Saquon Barkley | Omarion Hampton
+D: Kyle Monangai | Rachaad White | Rico Dowdle | Travis Etienne Jr. | Aaron Jones Sr.
+E: Braelon Allen | Jordan Mason | Justice Hill | Tyler Allgeier | Samaje Perine
+F: Emari Demercado | Kaelon Black | J.K. Dobbins | Seth McGowan | Mike Washington Jr. | Chris Rodriguez Jr. | Zonovan Knight | Alvin Kamara
+
+## ffr
+captured: final tier board at 22:45; #33 Dowdle is the last player discussed (stats table) before the outro
+S: Jahmyr Gibbs | Christian McCaffrey
+A: James Cook III | Chuba Hubbard | D'Andre Swift | Javonte Williams | Emmett Johnson
+B: Bhayshul Tuten | Bucky Irving | Jaylen Warren | Tony Pollard | Jonah Coleman
+C: Chase Brown | Derrick Henry | Ollie Gordon II | Kyle Monangai
+D: Breece Hall | Omarion Hampton | Cam Skattebo | Saquon Barkley | Jonathan Taylor | Ashton Jeanty
+E: Braelon Allen | Aaron Jones Sr. | Rachaad White | David Montgomery | Travis Etienne Jr.
+F: Seth McGowan | Emari Demercado | Zonovan Knight | Tyler Allgeier | Jordan Mason | Rico Dowdle

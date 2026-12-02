@@ -1,0 +1,579 @@
+{
+ "season": 2026,
+ "week": 5,
+ "position": "RB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "2PsHiLDVk0o",
+   "video_url": "https://www.youtube.com/watch?v=2PsHiLDVk0o",
+   "title": "Week 5 Fantasy Football RB Rankings (Top 39)",
+   "published": "2026-10-07",
+   "captured_from": "full tier board at 59:48, read left to right, top to bottom",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "James Cook III"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 11,
+     "tier": "A",
+     "player": "TreVeyon Henderson"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Aaron Jones Sr."
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "Emanuel Wilson"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "Braelon Allen"
+    },
+    {
+     "rank": 17,
+     "tier": "B",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 18,
+     "tier": "B",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 19,
+     "tier": "B",
+     "player": "Jeremiyah Love"
+    },
+    {
+     "rank": 20,
+     "tier": "B",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 21,
+     "tier": "B",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 22,
+     "tier": "C",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 23,
+     "tier": "C",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 24,
+     "tier": "C",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 25,
+     "tier": "C",
+     "player": "Jacory Croskey-Merritt"
+    },
+    {
+     "rank": 26,
+     "tier": "C",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 27,
+     "tier": "C",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 28,
+     "tier": "C",
+     "player": "Will Shipley"
+    },
+    {
+     "rank": 29,
+     "tier": "C",
+     "player": "Ollie Gordon II"
+    },
+    {
+     "rank": 30,
+     "tier": "D",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 31,
+     "tier": "D",
+     "player": "Brian Robinson Jr."
+    },
+    {
+     "rank": 32,
+     "tier": "D",
+     "player": "Keaton Mitchell"
+    },
+    {
+     "rank": 33,
+     "tier": "D",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 34,
+     "tier": "D",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 35,
+     "tier": "D",
+     "player": "J.K. Dobbins"
+    },
+    {
+     "rank": 36,
+     "tier": "D",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 37,
+     "tier": "D",
+     "player": "MarShawn Lloyd"
+    },
+    {
+     "rank": 38,
+     "tier": "D",
+     "player": "Mike Washington Jr."
+    },
+    {
+     "rank": 39,
+     "tier": "D",
+     "player": "Blake Corum"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "N2hAQWuhMuc",
+   "video_url": "https://www.youtube.com/watch?v=N2hAQWuhMuc",
+   "title": "Week 5 Running Back Rankings & Tiers",
+   "published": "2026-10-07",
+   "captured_from": "final tier board at 21:50 (S-F) and the scrolled frame at 21:40 for tier G; surnames matched by opponent logo",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "James Cook III"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Aaron Jones Sr."
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Braelon Allen"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "TreVeyon Henderson"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Emanuel Wilson"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jeremiyah Love"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Ollie Gordon II"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Will Shipley"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Jacory Croskey-Merritt"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 32,
+     "tier": "F",
+     "player": "J.K. Dobbins"
+    },
+    {
+     "rank": 33,
+     "tier": "F",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 34,
+     "tier": "F",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 35,
+     "tier": "G",
+     "player": "Dameon Pierce"
+    },
+    {
+     "rank": 36,
+     "tier": "G",
+     "player": "Keaton Mitchell"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "dM0J-KKQZxA",
+   "video_url": "https://www.youtube.com/watch?v=dM0J-KKQZxA",
+   "title": "Top 30 Running Back Rankings For Week 5 Fantasy Football",
+   "published": "2026-10-07",
+   "captured_from": "final tier board at 22:45; a frame without the stats table shows tiers G and H empty",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "James Cook III"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Jeremiyah Love"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Aaron Jones Sr."
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Braelon Allen"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Emanuel Wilson"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Jacory Croskey-Merritt"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Ollie Gordon II"
+    },
+    {
+     "rank": 26,
+     "tier": "F",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "TreVeyon Henderson"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "J.K. Dobbins"
+    },
+    {
+     "rank": 32,
+     "tier": "F",
+     "player": "Will Shipley"
+    }
+   ]
+  }
+ ]
+}

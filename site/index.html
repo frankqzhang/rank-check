@@ -30,6 +30,7 @@ a{color:inherit}
 .mark{font:700 26px/1 "Saira Condensed",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
 .mark i{width:22px;height:14px;background:var(--flag);border-radius:2px;transform:skew(-12deg)}
 .top nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+.top .segs{display:flex;gap:10px;flex-wrap:wrap}
 .top nav a{color:var(--chalk2);text-decoration:none;font-weight:600}
 .top nav a:hover{color:var(--chalk)}
 .seg{display:inline-flex;border:1px solid rgb(255 255 255/.35);border-radius:6px;overflow:hidden}
@@ -114,10 +115,12 @@ footer{color:var(--mute);font-size:14px}
     <div class="top">
       <a class="mark" href="#"><i></i>Rank Check</a>
       <nav><a href="#season">Season</a><a href="#weeks">Weeks</a><a href="#method">How it's scored</a></nav>
-      <div class="seg" role="group" aria-label="Scoring format"><button id="f-ppr" data-f="ppr">PPR</button><button id="f-half" data-f="half_ppr">Half-PPR</button></div>
+      <div class="segs">
+      <div class="seg" role="group" aria-label="Position"><button data-p="WR" title="Wide receivers">WR</button><button data-p="RB" title="Running backs">RB</button></div>
+      <div class="seg" role="group" aria-label="Scoring format"><button id="f-ppr" data-f="ppr">PPR</button><button id="f-half" data-f="half_ppr">Half-PPR</button></div></div>
     </div>
-    <h1 id="title">Who ranks wide receivers best?</h1>
-    <p class="sub" id="sub">Every week we read the wide receiver rankings three YouTube channels publish, then check every pair of players they ranked against what actually happened.</p>
+    <h1 id="title">Who ranks fantasy football players best?</h1>
+    <p class="sub" id="sub">Every week we read the position rankings three YouTube channels publish, then check every pair of players they ranked against what actually happened.</p>
     <div class="hero">
       <div class="panel">
         <h3 id="chart-title">Share of player pairs ranked in the right order, by week</h3>
@@ -159,20 +162,20 @@ footer{color:var(--mute);font-size:14px}
       <div class="cols">
         <div>
           <h3>Pair accuracy</h3>
-          <p>Take any two receivers a ranker listed. If the one ranked higher scored more fantasy points that week, that pair is right. Pair accuracy is the share of pairs a ranker got right. Guessing at random lands near 50%.</p>
-          <p>We only count receivers all three rankers listed and who played, so everyone is graded on the same calls. Tied scores are skipped. Players who sat out are dropped from every metric.</p>
+          <p>Take any two players a ranker listed at a position. If the one ranked higher scored more fantasy points that week, that pair is right. Pair accuracy is the share of pairs a ranker got right. Guessing at random lands near 50%.</p>
+          <p>We only count players all three rankers listed and who played, so everyone is graded on the same calls. Tied scores are skipped. Players who sat out are dropped from every metric.</p>
           <h3>The other columns</h3>
           <ul>
             <li><b>Weeks won</b>: the best pair accuracy that week. Ties count for both.</li>
             <li><b>Rank correlation</b>: Spearman correlation between the ranker's order and actual points, averaged over weeks. 1 is perfect, 0 is no better than chance.</li>
-            <li><b>Top-12 / top-24 hits</b>: of a ranker's top 12 (or 24), how many finished top 12 (or 24) among every receiver who played.</li>
+            <li><b>Top-12 / top-24 hits</b>: of a ranker's top 12 (or 24), how many finished top 12 (or 24) among every player at that position who played.</li>
             <li><b>Top-12 points</b>: total points scored by a ranker's top 12, averaged per week.</li>
           </ul>
         </div>
         <div>
           <h3>Where the numbers come from</h3>
-          <p>Rankings are read from each channel's weekly wide receiver video: the final on-screen board, in order, tier by tier. Where tiles are hidden behind a facecam or run off the edge of the board, we fill them from what the hosts say. A player added out loud after the last board shot goes at the end of the list or tier. Each week's notes say how that board was read.</p>
-          <p>Fantasy points come from Sleeper's public stats for every receiver who played. PPR gives a point per catch, half-PPR half a point.</p>
+          <p>Rankings are read from each channel's weekly position videos (wide receivers and running backs): the final on-screen board, in order, tier by tier. Where tiles are hidden behind a facecam or run off the edge of the board, we fill them from what the hosts say. A player added out loud after the last board shot goes at the end of the list or tier. Each week's notes say how that board was read.</p>
+          <p>Fantasy points come from Sleeper's public stats for every player who played. PPR gives a point per catch, half-PPR half a point.</p>
           <h3>Who we cover</h3>
           <p id="who"></p>
         </div>
@@ -191,32 +194,35 @@ const pct = (x, d = 1) => (x * 100).toFixed(d) + '%';
 const num = n => Number(n).toLocaleString('en-US');
 const ordn = n => { const s = ['th','st','nd','rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
 const fin = f => Number.isInteger(f) ? String(f) : 'T' + Math.floor(f);
-let D = null, fmt = 'ppr', week = null, poolOnly = false;
-try { fmt = localStorage.getItem('rc-fmt') || 'ppr'; } catch (e) {}
+let D = null, P = null, fmt = 'ppr', pos = 'WR', week = null, poolOnly = false;
+try { fmt = localStorage.getItem('rc-fmt') || 'ppr'; pos = localStorage.getItem('rc-pos') || 'WR'; } catch (e) {}
+const NOUN = {WR: ['wide receiver', 'receivers'], RB: ['running back', 'running backs']};
+const N = () => NOUN[pos] || [pos, pos + 's'];
 const C = id => D.creators.find(c => c.id === id);
 const col = id => `var(--c${C(id).slot})`;
 const chip = id => `<span class="sw" style="background:${col(id)}"></span>`;
 const fi = () => D.formats.indexOf(fmt);
 const label = () => fmt === 'ppr' ? 'PPR' : 'half-PPR';
-const W = w => D.weeks.find(x => x.week === w);
+const W = w => P.weeks.find(x => x.week === w);
+const hashFor = w => pos.toLowerCase() + '-week-' + w;
 
 function hero() {
-  const lb = D.season_scores[fmt], a = lb[0], b = lb[1];
-  const diff = a.pairwise_shared[0] - b.pairwise_shared[0], wks = D.weeks.map(w => w.week);
+  const lb = P.season_scores[fmt], a = lb[0], b = lb[1];
+  const diff = a.pairwise_shared[0] - b.pairwise_shared[0], wks = P.weeks.map(w => w.week);
   $('#title').textContent = diff > 0
-    ? `${C(a.id).name} lead the ${D.season} WR rankings by ${num(diff)} correct calls out of ${num(a.pairwise_shared[1])}`
-    : `${C(a.id).name} and ${C(b.id).name} are tied atop the ${D.season} WR rankings`;
-  $('#sub').textContent = `Every week we read the wide receiver rankings ${D.creators.length} YouTube channels publish, then check every pair of players they ranked against what actually happened. Weeks ${wks[0]}–${wks[wks.length - 1]}, ${label()} scoring.`;
+    ? `${C(a.id).name} lead the ${D.season} ${pos} rankings by ${num(diff)} correct calls out of ${num(a.pairwise_shared[1])}`
+    : `${C(a.id).name} and ${C(b.id).name} are tied atop the ${D.season} ${pos} rankings`;
+  $('#sub').textContent = `Every week we read the ${N()[0]} rankings ${D.creators.length} YouTube channels publish, then check every pair of players they ranked against what actually happened. Weeks ${wks[0]}–${wks[wks.length - 1]}, ${label()} scoring.`;
   $('#scoreboard').innerHTML = lb.map((r, i) => `<div class="sb${i ? '' : ' lead'}"><span class="pos">${i + 1}</span>
     <span class="who">${chip(r.id)}<a href="${esc(C(r.id).channel_url)}">${esc(C(r.id).name)}</a></span>
     <span class="big">${pct(r.pairwise_accuracy_shared)}</span>
     <span class="meta">${num(r.pairwise_shared[0])} of ${num(r.pairwise_shared[1])} pairs right<br>${r.weeks_won} ${r.weeks_won === 1 ? 'week' : 'weeks'} won</span></div>`).join('');
-  $('#legend').innerHTML = D.creators.map(c => `<span>${chip(c.id)}${esc(c.name)}</span>`).join('');
-  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === fmt));
+  $('#legend').innerHTML = lb.map(r => `<span>${chip(r.id)}${esc(C(r.id).name)}</span>`).join('');
+  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f ? b.dataset.f === fmt : b.dataset.p === pos));
 }
 
 function standings() {
-  const lb = D.season_scores[fmt], a = lb[0], b = lb[1], z = lb[lb.length - 1];
+  const lb = P.season_scores[fmt], a = lb[0], b = lb[1], z = lb[lb.length - 1];
   const gap = (a.pairwise_accuracy_shared - b.pairwise_accuracy_shared) * 100;
   $('#season-title').textContent = gap < 1 ? `First and second are ${gap.toFixed(1)} points apart` : `${C(a.id).name} lead by ${gap.toFixed(1)} points`;
   $('#season-lede').textContent = `Over ${num(a.pairwise_shared[1])} shared pairs, ${C(a.id).name} got ${num(a.pairwise_shared[0] - b.pairwise_shared[0])} more right than ${C(b.id).name} and ${num(a.pairwise_shared[0] - z.pairwise_shared[0])} more than ${C(z.id).name}. Bold marks the best in each column.`;
@@ -237,7 +243,7 @@ function weekWinner(w) {
 function drawChart() {
   const box = $('#chart'), svg = box.querySelector('svg'), Wd = box.clientWidth, H = box.clientHeight;
   if (!D || !Wd) return;
-  const lb = D.season_scores[fmt], wks = D.weeks.map(w => w.week), narrow = Wd < 520;
+  const lb = P.season_scores[fmt], wks = P.weeks.map(w => w.week), narrow = Wd < 520;
   const vals = lb.flatMap(r => Object.values(r.weekly_accuracy));
   const lo = Math.min(.45, Math.floor((Math.min(...vals) - .02) * 20) / 20), hi = Math.ceil((Math.max(...vals) + .02) * 20) / 20;
   const m = {l: 40, r: narrow ? 52 : 104, t: 12, b: 62};
@@ -271,17 +277,17 @@ function drawChart() {
       tip.hidden = false; const tw = tip.offsetWidth; tip.style.left = (x(w) + 14 + tw > Wd ? x(w) - 14 - tw : x(w) + 14) + 'px'; tip.style.top = m.t + 'px'; };
     r.addEventListener('mouseenter', show); r.addEventListener('focus', show);
     r.addEventListener('mouseleave', () => { tip.hidden = true; svg.querySelector('#xh')?.setAttribute('visibility', 'hidden'); });
-    r.addEventListener('click', () => { location.hash = 'week-' + w; });
+    r.addEventListener('click', () => { location.hash = hashFor(w); });
   });
 }
 
 function weekView() {
   const wk = W(week), s = wk.scores[fmt], i = fi();
   const order = Object.keys(s).sort((a, b) => s[b].pairwise_accuracy_shared - s[a].pairwise_accuracy_shared), win = weekWinner(week);
-  $('#chips').innerHTML = D.weeks.map(w => `<button data-w="${w.week}" aria-pressed="${w.week === week}">Wk ${w.week}</button>`).join('');
+  $('#chips').innerHTML = P.weeks.map(w => `<button data-w="${w.week}" aria-pressed="${w.week === week}">Wk ${w.week}</button>`).join('');
   $('#week-title').textContent = `Week ${week}: ${win.map(id => C(id).name).join(' and ')} had the best board`;
   const pool = s[order[0]].shared_pool_size;
-  $('#week-lede').textContent = `${pct(s[win[0]].pairwise_accuracy_shared)} of pairs right among the ${pool} receivers all three ranked who played. ${wk.players_who_played} receivers played; ${label()} scoring.`;
+  $('#week-lede').textContent = `${pct(s[win[0]].pairwise_accuracy_shared)} of pairs right among the ${pool} ${N()[1]} all three ranked who played. ${wk.players_who_played} ${N()[1]} played; ${label()} scoring.`;
   $('#cards').innerHTML = order.map((id, k) => { const r = s[id], src = wk.sources[id], m = r.biggest_misses_shared[0];
     return `<article class="card"><div class="hd">${chip(id)}${esc(C(id).name)}<small>${ordn(k + 1)} this week</small></div>
       <div class="big">${pct(r.pairwise_accuracy_shared)}<small>${num(r.pairwise_shared[0])} of ${num(r.pairwise_shared[1])} pairs</small></div>
@@ -294,29 +300,43 @@ function weekView() {
   const tint = (rank, f) => { if (f == null) return ''; const d = f - rank, a = Math.max(0, Math.min(Math.abs(d), 30) - 4) / 26 * 45;
     return a ? `background:color-mix(in srgb,var(${d > 0 ? '--hi' : '--lo'}) ${a.toFixed(0)}%,var(--bg))` : ''; };
   const rows = wk.players.filter(p => !poolOnly || p.s).slice().sort((a, b) => (a.fin == null) - (b.fin == null) || (a.fin && b.fin ? a.fin[i] - b.fin[i] : 0));
-  $('#players').innerHTML = `<thead><tr><th>Finish</th><th class="name">Receiver</th><th>Pts</th><th class="hide-s">Rec–Tgt</th><th class="hide-s">Yds</th><th class="hide-s">TD</th>${ids.map(id => `<th title="${esc(C(id).name)}">${chip(id)} ${esc(C(id).abbr)}</th>`).join('')}</tr></thead><tbody>${rows.map(p =>
+  $('#players').innerHTML = `<thead><tr><th>Finish</th><th class="name">Player</th><th>Pts</th>${P.line_cols.map(h => `<th class="hide-s">${esc(h)}</th>`).join('')}${ids.map(id => `<th title="${esc(C(id).name)}">${chip(id)} ${esc(C(id).abbr)}</th>`).join('')}</tr></thead><tbody>${rows.map(p =>
     `<tr class="${p.fin ? '' : 'dnp'}${p.s ? ' pool' : ''}"><td>${p.fin ? fin(p.fin[i]) : 'Out'}</td><td class="name">${esc(p.n)}<small>${esc(p.t || '')}</small></td>
-    <td>${p.pts ? p.pts[i].toFixed(1) : '–'}</td><td class="hide-s">${p.line ? p.line[0] + '–' + p.line[1] : ''}</td><td class="hide-s">${p.line ? p.line[2] : ''}</td><td class="hide-s">${p.line ? p.line[3] : ''}</td>
+    <td>${p.pts ? p.pts[i].toFixed(1) : '–'}</td>${P.line_cols.map((_, k) => `<td class="hide-s">${p.line ? esc(p.line[k]) : ''}</td>`).join('')}
     ${ids.map(id => { const r = p.r[id]; return r ? `<td class="rk" style="${tint(r[0], p.fin && p.fin[i])}">${r[0]}<small>${esc(r[1])}</small></td>` : '<td style="color:var(--mute)">–</td>'; }).join('')}</tr>`).join('')}</tbody>`;
 }
 
 function all() { hero(); standings(); weekView(); drawChart(); }
 
-function route() { const m = location.hash.match(/^#week-(\d+)$/); if (m && W(+m[1])) { week = +m[1]; weekView(); drawChart(); $('#weeks').scrollIntoView(); } }
+function setPos(p) {
+  pos = p; P = D.positions[pos]; try { localStorage.setItem('rc-pos', pos); } catch (e) {}
+  if (!week || !W(week)) week = P.weeks[P.weeks.length - 1].week;
+}
 
-document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { fmt = b.dataset.f; try { localStorage.setItem('rc-fmt', fmt); } catch (e) {} if (D) all(); }));
-$('#chips').addEventListener('click', e => { const b = e.target.closest('button[data-w]'); if (b) location.hash = 'week-' + b.dataset.w; });
+function route() {
+  const m = location.hash.match(/^#(?:([a-z]+)-)?week-(\d+)$/i); if (!m) return;
+  const p = (m[1] || pos).toUpperCase(); if (!D.positions[p]) return;
+  if (p !== pos) { setPos(p); all(); }
+  if (W(+m[2])) { week = +m[2]; weekView(); drawChart(); $('#weeks').scrollIntoView(); }
+}
+
+document.querySelectorAll('.seg button[data-f]').forEach(b => b.addEventListener('click', () => { fmt = b.dataset.f; try { localStorage.setItem('rc-fmt', fmt); } catch (e) {} if (D) all(); }));
+document.querySelectorAll('.seg button[data-p]').forEach(b => b.addEventListener('click', () => {
+  if (!D || !D.positions[b.dataset.p]) return; setPos(b.dataset.p);
+  if (/week-\d+$/.test(location.hash)) history.replaceState(null, '', '#' + hashFor(week)); all(); }));
+$('#chips').addEventListener('click', e => { const b = e.target.closest('button[data-w]'); if (b) location.hash = hashFor(b.dataset.w); });
 $('#pool-only').addEventListener('change', e => { poolOnly = e.target.checked; weekView(); });
 window.addEventListener('hashchange', route);
 const ro = new ResizeObserver(() => drawChart()); ro.observe($('#chart'));
 
 fetch('data.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
   D = d; if (!D.formats.includes(fmt)) fmt = 'ppr';
-  week = D.weeks[D.weeks.length - 1].week;
+  document.querySelectorAll('.seg button[data-p]').forEach(b => { b.hidden = !D.positions[b.dataset.p]; });
+  setPos(D.positions[pos] ? pos : Object.keys(D.positions)[0]);
   $('#who').textContent = D.creators.map(c => c.full_name).join(', ') + '. More channels and positions are on the way.';
   $('#foot').textContent = `Rank Check. Updated ${D.updated}. Fantasy points from Sleeper's public stats. Rankings belong to their creators; every week links to the video we graded.`;
   all();
-  if (/^#week-\d+$/.test(location.hash)) route();
+  if (/week-\d+$/.test(location.hash)) route();
 }).catch(e => { $('#status').textContent = `Could not load the scores (${e.message}).`; });
 }
 </script>

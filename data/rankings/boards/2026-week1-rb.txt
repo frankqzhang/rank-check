@@ -1,0 +1,30 @@
+## flock
+captured: tier board at 17:00 for #29-40 and 17:52 for the rest; the board shows surnames and opponents, matched to players by opponent
+S: Jahmyr Gibbs
+A: Bijan Robinson | Christian McCaffrey
+B: Jonathan Taylor | De'Von Achane | Chase Brown | Omarion Hampton
+C: Saquon Barkley | Derrick Henry | James Cook III | Kenneth Walker III
+D: D'Andre Swift | Rhamondre Stevenson | Kyren Williams | Javonte Williams | Travis Etienne Jr. | Breece Hall | Ashton Jeanty
+E: Cam Skattebo | Bucky Irving | Bhayshul Tuten | David Montgomery | Quinshon Judkins | Jeremiyah Love
+F: MarShawn Lloyd | Jaylen Warren | Jadarian Price | Tony Pollard
+G: Jonathon Brooks | Chuba Hubbard | Rico Dowdle | RJ Harvey | Blake Corum | Jordan Mason | J.K. Dobbins
+H: Kenny Gainwell | Jacory Croskey-Merritt | Aaron Jones Sr. | Tyler Allgeier | Rachaad White
+
+## ffr
+captured: final board at 17:52 (a stats overlay covers the top rows there); ranks 1-4 read at 1:58 and from the narration
+S: Jahmyr Gibbs | Bijan Robinson | Saquon Barkley
+A: Omarion Hampton | Chase Brown | De'Von Achane
+B: Derrick Henry | Christian McCaffrey | Jonathan Taylor | James Cook III
+C: Cam Skattebo | Kyren Williams | Javonte Williams | Ashton Jeanty | Kenneth Walker III
+D: D'Andre Swift | Breece Hall | Travis Etienne Jr. | Jeremiyah Love | Bhayshul Tuten
+E: Tony Pollard | David Montgomery | Quinshon Judkins | Rhamondre Stevenson
+F: Bucky Irving | Chuba Hubbard | Jadarian Price | MarShawn Lloyd | Rico Dowdle | Jaylen Warren | RJ Harvey
+G: J.K. Dobbins
+
+## josh-hayden
+captured: final numbered board at 1:19:40, rows of eight (rank bands, not tiers); the title says top 43 but the board stopped at 36
+1-8: Jahmyr Gibbs | Bijan Robinson | Christian McCaffrey | Saquon Barkley | Jonathan Taylor | De'Von Achane | Omarion Hampton | Chase Brown
+9-16: Derrick Henry | Javonte Williams | Kenneth Walker III | James Cook III | D'Andre Swift | Travis Etienne Jr. | Breece Hall | Ashton Jeanty
+17-24: Kyren Williams | Rhamondre Stevenson | Bucky Irving | Cam Skattebo | David Montgomery | Chuba Hubbard | Jadarian Price | MarShawn Lloyd
+25-32: Jeremiyah Love | Jaylen Warren | Bhayshul Tuten | Rico Dowdle | Quinshon Judkins | Tony Pollard | J.K. Dobbins | Jordan Mason
+33-43: Chris Rodriguez Jr. | Kenny Gainwell | Jacory Croskey-Merritt | Blake Corum

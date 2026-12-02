@@ -1,0 +1,28 @@
+## josh-hayden
+captured: full tier board at 1:04:55, read left to right, top to bottom (B-row badges 17/18 are swapped on the board; visual order used)
+S: Jahmyr Gibbs | Christian McCaffrey | Kenneth Walker III | Bucky Irving
+A: Javonte Williams | James Cook III | Jonah Coleman | Cam Skattebo | Bijan Robinson | Chuba Hubbard | Bhayshul Tuten | D'Andre Swift
+B: Kyren Williams | Blake Corum | Breece Hall | Saquon Barkley | Chase Brown | Jonathan Taylor | Derrick Henry | Ashton Jeanty
+C: Quinshon Judkins | Tony Pollard | Jaylen Warren | Ollie Gordon II | Jacory Croskey-Merritt | Aaron Jones Sr. | David Montgomery | Zach Charbonnet
+D: Rhamondre Stevenson | Kaleb Johnson | Travis Etienne Jr. | Omarion Hampton | Braelon Allen | Kyle Monangai | Jordan Mason | Samaje Perine
+
+## flock
+captured: final tier board at 19:55 (S-E) and scrolled frame at 19:32 for tiers F-G; #37 Perine and #44 White sit behind the host's camera and are taken from the narration at 19:11-19:26
+S: Jahmyr Gibbs
+A: Emmett Johnson | Jonah Coleman | Bucky Irving | Christian McCaffrey | Bijan Robinson
+B: Cam Skattebo | Javonte Williams | Chuba Hubbard | James Cook III
+C: Chase Brown | Ashton Jeanty | Breece Hall | Ollie Gordon II | Jonathan Taylor | Kyren Williams
+D: D'Andre Swift | Jaylen Warren | Tony Pollard | Derrick Henry | Blake Corum | Saquon Barkley
+E: Chris Rodriguez Jr. | Rhamondre Stevenson | Omarion Hampton | Zach Charbonnet | Travis Etienne Jr. | Quinshon Judkins | David Montgomery
+F: Jacory Croskey-Merritt | Aaron Jones Sr. | Kyle Monangai | Woody Marks | Braelon Allen | Jordan Mason | Kaleb Johnson | Samaje Perine
+G: Dylan Sampson | Kenny Gainwell | Rico Dowdle | Tyler Allgeier | Jadarian Price | Justice Hill | Rachaad White
+
+## ffr
+captured: final board ~20:10 (S-E); F-tier names read at 19:36 before the stats table covered them; G and H empty
+S: Jahmyr Gibbs | Emmett Johnson | Christian McCaffrey
+A: James Cook III | Bijan Robinson | D'Andre Swift | Bucky Irving | Chuba Hubbard | Javonte Williams | Jonah Coleman
+B: Derrick Henry | Kyren Williams | Blake Corum | Saquon Barkley
+C: Tony Pollard | Breece Hall | Chase Brown | Cam Skattebo
+D: Ollie Gordon II | Omarion Hampton | Jonathan Taylor | Ashton Jeanty | Kyle Monangai
+E: Jacory Croskey-Merritt | Quinshon Judkins | Jaylen Warren | David Montgomery | Braelon Allen | Travis Etienne Jr.
+F: Jadarian Price | Zach Charbonnet

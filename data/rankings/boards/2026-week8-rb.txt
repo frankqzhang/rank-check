@@ -1,0 +1,26 @@
+## josh-hayden
+captured: full tier board at 54:24, read left to right, top to bottom
+S: Jahmyr Gibbs | Kenneth Walker III | Bijan Robinson | James Cook III | Javonte Williams
+A: Derrick Henry | Bucky Irving | Kyren Williams | Bhayshul Tuten | Ashton Jeanty | Chuba Hubbard | Jonathan Taylor | Josh Jacobs
+B: Chase Brown | Jaylen Warren | Saquon Barkley | Jeremiyah Love | Rhamondre Stevenson | D'Andre Swift | Jordan Mason | Breece Hall | Ollie Gordon II | Tony Pollard
+C: Blake Corum | Quinshon Judkins | Rachaad White | Omarion Hampton | Emanuel Wilson | Rico Dowdle | Braelon Allen
+D: Kyle Monangai | Zach Charbonnet | Tyler Allgeier | Mike Washington Jr. | RJ Harvey | J.K. Dobbins | Jonah Coleman
+
+## flock
+captured: final tier board at 22:25 (tier F empty); surnames matched by opponent logo; #40 Henderson (vs MIA) is TreVeyon Henderson
+S: Jahmyr Gibbs | Bijan Robinson | Kenneth Walker III
+A: Javonte Williams | James Cook III | Derrick Henry | Kyren Williams | Chase Brown
+B: Jaylen Warren | D'Andre Swift | Bucky Irving | Chuba Hubbard | Ashton Jeanty | Josh Jacobs | Jonathan Taylor | Bhayshul Tuten | Rhamondre Stevenson
+C: Breece Hall | Jordan Mason | Tony Pollard | Jeremiyah Love | Quinshon Judkins | Ollie Gordon II | Rachaad White
+D: Zach Charbonnet | Omarion Hampton | Blake Corum | Jonah Coleman | Elijah Mitchell | Jadarian Price | RJ Harvey | Braelon Allen | Rico Dowdle
+E: Samaje Perine | Keaton Mitchell | Jaydon Blue | Kenny Gainwell | Dylan Sampson | MarShawn Lloyd | TreVeyon Henderson | J.K. Dobbins
+
+## ffr
+captured: final tier board at 21:08; #30 Dobbins is the last player discussed (stats table) before the outro
+S: Jahmyr Gibbs | Bijan Robinson | Kenneth Walker III
+A: Kyren Williams | James Cook III | Derrick Henry
+B: Jonathan Taylor | Javonte Williams | Chuba Hubbard | Bhayshul Tuten
+C: Ashton Jeanty | Jaylen Warren | Bucky Irving | Josh Jacobs | D'Andre Swift
+D: Chase Brown | Ollie Gordon II | Breece Hall | Quinshon Judkins | Rhamondre Stevenson
+E: Emanuel Wilson | Saquon Barkley | Jeremiyah Love | Tony Pollard
+F: Blake Corum | Rachaad White | Omarion Hampton | Jonah Coleman | Aaron Jones Sr. | J.K. Dobbins
