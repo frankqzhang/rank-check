@@ -1,0 +1,13 @@
+## ffr
+captured: final numbered tier board at 22:15 (17 QBs)
+S: Josh Allen | Joe Burrow
+A: Dak Prescott | Jayden Daniels | Patrick Mahomes
+B: Caleb Williams | C.J. Stroud | Trevor Lawrence | Brock Purdy | Jared Goff | Kirk Cousins
+C: Cam Ward | Bo Nix | Bryce Young | Justin Herbert | Tyler Shough | Jacoby Brissett
+
+## flock
+captured: final QB tier board at 9:42, just before the tight ends (21 QBs, tiles show last names; full names matched to that week's starters)
+S: Joe Burrow | Josh Allen | Dak Prescott
+A: Caleb Williams | C.J. Stroud | Patrick Mahomes | Jayden Daniels
+B: Trevor Lawrence | Jared Goff | Brock Purdy | Cam Ward | Bo Nix | Bryce Young | Justin Herbert
+C: Tyler Shough | Kirk Cousins | Baker Mayfield | Jacoby Brissett | J.J. McCarthy | Aaron Rodgers | Geno Smith

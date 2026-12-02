@@ -1,0 +1,202 @@
+{
+ "season": 2026,
+ "week": 3,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "kGdomW-b6mg",
+   "video_url": "https://www.youtube.com/watch?v=kGdomW-b6mg",
+   "title": "Week 3 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2026-09-24",
+   "captured_from": "final numbered tier board at 24:40 (16 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Kyler Murray"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "P00o_oMvi_w",
+   "video_url": "https://www.youtube.com/watch?v=P00o_oMvi_w",
+   "title": "Week 3 Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-09-24",
+   "captured_from": "final QB tier board at 8:18, just before the tight ends (18 QBs, tiles show last names; full names matched to that week's starters; the cursor covers part of #17, read as Nix from the Broncos tile)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "C.J. Stroud"
+    }
+   ]
+  }
+ ]
+}

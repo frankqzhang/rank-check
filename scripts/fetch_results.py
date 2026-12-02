@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STATS_URL = "https://api.sleeper.com/stats/nfl/{season}/{week}?season_type=regular&position[]={pos}"
-KEEP = ["gp", "gms_active", "off_snp", "tm_off_snp", "rec_tgt", "rec", "rec_yd", "rec_td", "rush_att",
+KEEP = ["gp", "gms_active", "off_snp", "tm_off_snp", "pass_att", "pass_cmp", "pass_yd", "pass_td", "pass_int", "rec_tgt", "rec", "rec_yd", "rec_td", "rush_att",
         "rush_yd", "rush_td", "fum_lost", "pts_ppr", "pts_half_ppr", "pts_std"]
 
 

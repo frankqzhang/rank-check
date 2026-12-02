@@ -1,0 +1,14 @@
+## ffr
+captured: final numbered tier board at 21:30 (19 QBs; the stats table covers the empty E row, and the last players discussed are #18-19)
+S: Josh Allen
+A: Joe Burrow | Trevor Lawrence | Drake Maye | Matthew Stafford
+B: Jayden Daniels | Jordan Love | Dak Prescott | Kirk Cousins | Bryce Young
+C: Lamar Jackson | Caleb Williams | Jacoby Brissett | Jared Goff
+D: Michael Penix Jr. | Geno Smith | Sam Darnold | Patrick Mahomes | Bo Nix
+
+## flock
+captured: final QB tier board at 10:03, just before the tight ends (18 QBs, tiles show last names; full names matched to that week's starters)
+S: Josh Allen
+A: Dak Prescott | Joe Burrow | Lamar Jackson | Trevor Lawrence | Drake Maye
+B: Jayden Daniels | Jacoby Brissett | Jordan Love | Matthew Stafford | Bryce Young | Jared Goff
+C: Kyler Murray | Caleb Williams | Patrick Mahomes | Sam Darnold | Kirk Cousins | Baker Mayfield

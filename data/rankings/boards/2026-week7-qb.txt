@@ -1,0 +1,15 @@
+## ffr
+captured: final numbered tier board at 26:30 (18 QBs)
+S: Jared Goff | Joe Burrow | Brock Purdy
+A: Caleb Williams | Matthew Stafford | Jordan Love | Bryce Young | Drake Maye
+B: C.J. Stroud | Tyler Shough | Dak Prescott | Kirk Cousins
+C: Aaron Rodgers | Sam Darnold | Patrick Mahomes | Tyler Huntley | Deshaun Watson | J.J. McCarthy
+
+## flock
+captured: final QB tier board at 9:18, just before the tight ends (20 QBs, tiles show last names; full names matched to that week's starters)
+S: Lamar Jackson
+A: Drake Maye | Caleb Williams
+B: Jordan Love | Jared Goff | Brock Purdy | Joe Burrow | C.J. Stroud
+C: Dak Prescott | Bryce Young | Matthew Stafford
+D: Kyler Murray | Patrick Mahomes | Bo Nix | Tyler Shough
+E: Aaron Rodgers | Kirk Cousins | Deshaun Watson | Michael Penix Jr. | Baker Mayfield

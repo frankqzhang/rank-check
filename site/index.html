@@ -17,7 +17,7 @@
       <a class="mark" href="./"><i></i>Rank Check</a>
       <nav><a href="./" aria-current="page">Summary</a><a href="players.html" data-to="players.html">Every player</a><a href="breakouts.html" data-to="breakouts.html">Breakouts</a><a href="#method">How it's scored</a></nav>
       <div class="segs">
-      <div class="seg" role="group" aria-label="Position"><button data-p="WR" title="Wide receivers">WR</button><button data-p="RB" title="Running backs">RB</button></div>
+      <div class="seg" role="group" aria-label="Position"><button data-p="QB" title="Quarterbacks">QB</button><button data-p="RB" title="Running backs">RB</button><button data-p="WR" title="Wide receivers">WR</button></div>
       <div class="seg" role="group" aria-label="Headline score"><button data-m="balanced" title="Breakouts and busts weighted equally">Balanced</button><button data-m="breakouts" title="Breakout calls only">Breakouts</button></div>
       <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
     </div>
@@ -59,7 +59,7 @@
       <div class="cols">
         <div>
           <h3>Surprise calls</h3>
-          <p>Anyone can copy the consensus, so we score the weeks the consensus got wrong. A player's consensus rank is the average of his rank on the three boards. If he finishes more than <span class="spots">12</span> spots better than that, it's a breakout. More than <span class="spots">12</span> spots worse is a bust. Those are the surprises.</p>
+          <p>Anyone can copy the consensus, so we score the weeks the consensus got wrong. A player's consensus rank is the average of his rank on the boards. If he finishes more than <span class="spots">12</span> spots better than that, it's a breakout. More than <span class="spots">12</span> spots worse is a bust. Those are the surprises.</p>
           <p>On each surprise, a ranker who had the player on the right side of the consensus gets a hit: higher than the consensus before a breakout, lower before a bust. The wrong side is a miss. A ranker exactly on the consensus gets a push, which doesn't count. Picking sides at random lands near 50%.</p>
           <p>Busts are far more common than breakouts: a player can fall 40 spots in a bad week, but nobody can rise above 1st. So there are two scores. <b>Balanced</b> averages the breakout hit rate and the bust hit rate, so each kind counts equally. <b>Breakouts</b> counts only breakout calls: who saw a lower-ranked player's big week coming. Use the switch at the top to change between them.</p>
           <p>Boards run to different lengths, so each week every board is cut at the length of the shortest one. A player ranked past that point, or not at all, counts as ranked one spot past it. Finish is the player's rank in fantasy points among everyone at the position who played. Players who sat out are left out.</p>
@@ -68,14 +68,14 @@
             <li><b>Weeks won</b>: the best score that week (balanced or breakouts, whichever is selected). Ties count for both.</li>
             <li><b>Breakouts / busts</b>: hit rate on each kind of surprise, with right–wrong calls.</li>
             <li><b>All surprises</b>: every right call out of every call, breakouts and busts together.</li>
-            <li><b>Pair accuracy</b>: of every pair of players all three ranked, the share put in the right order (the higher-ranked one scored more). It was our headline score before surprise calls.</li>
+            <li><b>Pair accuracy</b>: of every pair of players every board ranked, the share put in the right order (the higher-ranked one scored more). It was our headline score before surprise calls.</li>
             <li><b>Top-12 hits</b>: of a ranker's top 12, how many finished top 12 among every player at that position who played.</li>
             <li><b>Top-12 points</b>: total points scored by a ranker's top 12, averaged per week.</li>
           </ul>
         </div>
         <div>
           <h3>Where the numbers come from</h3>
-          <p>Rankings are read from each channel's weekly position videos (wide receivers and running backs): the final on-screen board, in order, tier by tier. Where tiles are hidden behind a facecam or run off the edge of the board, we fill them from what the hosts say. A player added out loud after the last board shot goes at the end of the list or tier. Each week's notes say how that board was read.</p>
+          <p>Rankings are read from each channel's weekly position videos (quarterbacks, running backs and wide receivers): the final on-screen board, in order, tier by tier. Where tiles are hidden behind a facecam or run off the edge of the board, we fill them from what the hosts say. A player added out loud after the last board shot goes at the end of the list or tier. Each week's notes say how that board was read.</p>
           <p>Fantasy points come from Sleeper's public stats for every player who played. PPR gives a point per catch, half-PPR half a point.</p>
           <h3>Who we cover</h3>
           <p id="who"></p>
@@ -86,6 +86,6 @@
 </main>
 
 <footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
-<script src="app.js?v=8bf8fa8408"></script>
+<script src="app.js?v=cdf3f47ff5"></script>
 </body>
 </html>

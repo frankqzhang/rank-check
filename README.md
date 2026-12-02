@@ -1,6 +1,6 @@
 # Rank Check
 
-Grades public fantasy football rankings against what actually happened. Season 2026, wide receivers and running backs, three YouTube channels so far.
+Grades public fantasy football rankings against what actually happened. Season 2026, quarterbacks, running backs and wide receivers, three YouTube channels so far. Josh & Hayden publish no weekly quarterback rankings, so QB compares the other two channels; the site leaves a channel out of any position it has no boards for.
 
 ## Scoring
 
@@ -17,7 +17,7 @@ Pair accuracy (the old headline), top-12 hits and the rest are still computed an
 
 ## Weekly update
 
-Do this once per position (`WR`, `RB`; file names use the lower-case form, e.g. `-rb`).
+Do this once per position (`QB`, `RB`, `WR`; file names use the lower-case form, e.g. `-rb`). For QB, skip Josh & Hayden.
 
 1. Fetch the week's stats: `python scripts/fetch_results.py 2026 <week> <POS>`
 2. Add each creator's video to `data/videos.json` under `<creator>.videos.<POS>.<week>`.
@@ -32,7 +32,7 @@ Then, once for all positions:
 
 ## Hosting
 
-Live at https://frankqzhang.github.io/rank-check/. Three pages, with the WR/RB, score and PPR switches on each:
+Live at https://frankqzhang.github.io/rank-check/. Three pages, with the QB/RB/WR, score and PPR switches on each:
 
 - `index.html`: summary (headline, weekly chart, season standings, each week's ranker cards, how the scoring works)
 - `players.html`: every ranked player each week, next to his finish

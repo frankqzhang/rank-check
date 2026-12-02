@@ -1,0 +1,15 @@
+## ffr
+captured: final numbered tier board at 24:40 (16 QBs)
+S: Josh Allen
+A: Patrick Mahomes | Brock Purdy | Lamar Jackson | Tyler Shough | Jared Goff
+B: Joe Burrow | Jalen Hurts | Dak Prescott | Bryce Young
+C: Trevor Lawrence | Jordan Love | Matthew Stafford | Drake Maye | Justin Herbert | Kyler Murray
+
+## flock
+captured: final QB tier board at 8:18, just before the tight ends (18 QBs, tiles show last names; full names matched to that week's starters; the cursor covers part of #17, read as Nix from the Broncos tile)
+S: Josh Allen
+A: Lamar Jackson
+B: Brock Purdy | Patrick Mahomes | Dak Prescott | Jalen Hurts | Joe Burrow
+C: Jared Goff | Jordan Love | Matthew Stafford | Trevor Lawrence | Drake Maye
+D: Justin Herbert | Tyler Shough | Bryce Young | Kyler Murray
+E: Bo Nix | C.J. Stroud

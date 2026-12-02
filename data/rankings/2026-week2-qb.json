@@ -1,0 +1,202 @@
+{
+ "season": 2026,
+ "week": 2,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "2v9VVUKDg4M",
+   "video_url": "https://www.youtube.com/watch?v=2v9VVUKDg4M",
+   "title": "Week 2 Fantasy Football QB & TE Rankings (Top 15)",
+   "published": "2026-09-17",
+   "captured_from": "final numbered tier board at 22:07 (15 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Baker Mayfield"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "mQDfEysSL9c",
+   "video_url": "https://www.youtube.com/watch?v=mQDfEysSL9c",
+   "title": "Week 2 Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-09-17",
+   "captured_from": "final QB tier board at 9:34, just before the tight ends (19 QBs, tiles show last names; full names matched to that week's starters; the empty F row sits below the frame, and the placeholders at 8:35 add up to 19)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Bo Nix"
+    }
+   ]
+  }
+ ]
+}

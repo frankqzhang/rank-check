@@ -1,0 +1,386 @@
+{
+ "season": 2026,
+ "week": 11,
+ "position": "QB",
+ "scoring": "ppr",
+ "players_who_played": 32,
+ "shared_pool": [
+  "Dak Prescott",
+  "Patrick Mahomes",
+  "Justin Herbert",
+  "Cam Ward",
+  "Brock Purdy",
+  "C.J. Stroud",
+  "Jared Goff",
+  "Joe Burrow",
+  "Jayden Daniels",
+  "Bryce Young",
+  "Caleb Williams",
+  "Tyler Shough",
+  "Trevor Lawrence",
+  "Jacoby Brissett",
+  "Josh Allen",
+  "Bo Nix",
+  "Kirk Cousins"
+ ],
+ "surprise_spots": 12,
+ "surprise_depth": 17,
+ "surprises": [
+  {
+   "player": "Josh Allen",
+   "consensus": 1.5,
+   "finish": 20.0,
+   "points": 14.16,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "flock": 2
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 21,
+   "did_not_play": [],
+   "shared_pool_size": 17,
+   "pairwise_accuracy_shared": 0.6,
+   "pairwise_shared": [
+    81,
+    135
+   ],
+   "pairwise_accuracy_full_list": 0.5933,
+   "pairwise_full_list": [
+    124,
+    209
+   ],
+   "spearman_shared": 0.3029,
+   "mean_rank_error_shared": 4.76,
+   "top12_hits": 8,
+   "top24_hits": 21,
+   "top12_points": 240.8,
+   "biggest_misses_shared": [
+    {
+     "player": "Josh Allen",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 15.0,
+     "points": 14.16
+    },
+    {
+     "player": "Justin Herbert",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 3.0,
+     "points": 22.44
+    },
+    {
+     "player": "Cam Ward",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 4.0,
+     "points": 22.22
+    }
+   ],
+   "surprise_accuracy": 1.0,
+   "surprise_calls": [
+    1,
+    1
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    1,
+    0
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 1.0,
+   "balanced_accuracy": 1.0,
+   "best_call": {
+    "player": "Josh Allen",
+    "rank": 2,
+    "consensus": 1.5,
+    "finish": 20.0,
+    "points": 14.16,
+    "kind": "bust",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 18.5
+   },
+   "worst_call": null,
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 17,
+   "did_not_play": [],
+   "shared_pool_size": 17,
+   "pairwise_accuracy_shared": 0.5704,
+   "pairwise_shared": [
+    77,
+    135
+   ],
+   "pairwise_accuracy_full_list": 0.5704,
+   "pairwise_full_list": [
+    77,
+    135
+   ],
+   "spearman_shared": 0.2048,
+   "mean_rank_error_shared": 5.24,
+   "top12_hits": 8,
+   "top24_hits": 17,
+   "top12_points": 236.7,
+   "biggest_misses_shared": [
+    {
+     "player": "Josh Allen",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 15.0,
+     "points": 14.16
+    },
+    {
+     "player": "Justin Herbert",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 3.0,
+     "points": 22.44
+    },
+    {
+     "player": "Cam Ward",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 4.0,
+     "points": 22.22
+    }
+   ],
+   "surprise_accuracy": 0.0,
+   "surprise_calls": [
+    0,
+    1
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    0,
+    1
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "best_call": null,
+   "worst_call": {
+    "player": "Josh Allen",
+    "rank": 1,
+    "consensus": 1.5,
+    "finish": 20.0,
+    "points": 14.16,
+    "kind": "bust",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 18.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  }
+ ],
+ "players": [
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 35.9,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 3
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 24.96,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 6
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "points": 22.44,
+   "finish": 4.0,
+   "played": true,
+   "ffr": 15,
+   "flock": 14
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "points": 22.22,
+   "finish": 5.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 11
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 22.2,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 10
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 21.46,
+   "finish": 7.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 5
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 20.36,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 10,
+   "flock": 9
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 19.9,
+   "finish": 9.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 1
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "points": 19.44,
+   "finish": 10.0,
+   "played": true,
+   "ffr": null,
+   "flock": 21
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 19.08,
+   "finish": 11.0,
+   "played": true,
+   "ffr": null,
+   "flock": 17
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 17.06,
+   "finish": 12.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 7
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "points": 16.96,
+   "finish": 13.0,
+   "played": true,
+   "ffr": 14,
+   "flock": 13
+  },
+  {
+   "player": "Aaron Rodgers",
+   "team": "PIT",
+   "points": 15.98,
+   "finish": 14.0,
+   "played": true,
+   "ffr": null,
+   "flock": 20
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 15.34,
+   "finish": 15.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 4
+  },
+  {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "points": 15.28,
+   "finish": 16.0,
+   "played": true,
+   "ffr": 16,
+   "flock": 15
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 14.74,
+   "finish": 17.5,
+   "played": true,
+   "ffr": 8,
+   "flock": 8
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "BAL",
+   "points": 14.74,
+   "finish": 17.5,
+   "played": true,
+   "ffr": 17,
+   "flock": 18
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "points": 14.22,
+   "finish": 19.0,
+   "played": true,
+   "ffr": null,
+   "flock": 19
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 14.16,
+   "finish": 20.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 2
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "points": 12.5,
+   "finish": 21.0,
+   "played": true,
+   "ffr": 13,
+   "flock": 12
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "points": 8.4,
+   "finish": 23.0,
+   "played": true,
+   "ffr": 11,
+   "flock": 16
+  }
+ ]
+}

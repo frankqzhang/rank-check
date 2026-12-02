@@ -1,0 +1,237 @@
+{
+ "season": 2026,
+ "week": 1,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "5W37hkWBXms",
+   "video_url": "https://www.youtube.com/watch?v=5W37hkWBXms",
+   "title": "Week 1 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-09-09",
+   "captured_from": "final numbered tier board at 21:45 (17 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Joe Burrow"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "jSAKjv4wgLk",
+   "video_url": "https://www.youtube.com/watch?v=jSAKjv4wgLk",
+   "title": "Week 1 Fantasy Football Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-09-09",
+   "captured_from": "final QB tier board at 11:54, just before the tight ends (24 QBs, tiles show last names; full names matched to that week's starters, \"Jones\" is Daniel Jones vs BAL)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Malik Willis"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Daniel Jones"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "C.J. Stroud"
+    }
+   ]
+  }
+ ]
+}

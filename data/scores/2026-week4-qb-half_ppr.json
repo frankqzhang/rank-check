@@ -1,0 +1,497 @@
+{
+ "season": 2026,
+ "week": 4,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "players_who_played": 35,
+ "shared_pool": [
+  "Drake Maye",
+  "Joe Burrow",
+  "Bryce Young",
+  "Jared Goff",
+  "Brock Purdy",
+  "Josh Allen",
+  "Lamar Jackson",
+  "Dak Prescott",
+  "Patrick Mahomes",
+  "Tyler Shough",
+  "Jordan Love",
+  "Jalen Hurts",
+  "Jacoby Brissett",
+  "Trevor Lawrence",
+  "Matthew Stafford"
+ ],
+ "surprise_spots": 12,
+ "surprise_depth": 18,
+ "surprises": [
+  {
+   "player": "Trevor Lawrence",
+   "consensus": 4.0,
+   "finish": 23.0,
+   "points": 13.08,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 3,
+    "flock": 5
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Drake Maye",
+   "consensus": 17.5,
+   "finish": 1.0,
+   "points": 27.16,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 18,
+    "flock": 17
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Matthew Stafford",
+   "consensus": 12.0,
+   "finish": 26.0,
+   "points": 11.68,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 12,
+    "flock": 12
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Geno Smith",
+   "consensus": 17.5,
+   "finish": 31.0,
+   "points": 8.76,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 16,
+    "flock": null
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Tyler Shough",
+   "consensus": 2.5,
+   "finish": 15.0,
+   "points": 15.94,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "flock": 3
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 21,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.5429,
+   "pairwise_shared": [
+    57,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.6476,
+   "pairwise_full_list": [
+    136,
+    210
+   ],
+   "spearman_shared": 0.1714,
+   "mean_rank_error_shared": 4.53,
+   "top12_hits": 7,
+   "top24_hits": 16,
+   "top12_points": 215.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 1.0,
+     "points": 27.16
+    },
+    {
+     "player": "Trevor Lawrence",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 14.0,
+     "points": 13.08
+    },
+    {
+     "player": "Bryce Young",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 3.0,
+     "points": 21.46
+    }
+   ],
+   "surprise_accuracy": 1.0,
+   "surprise_calls": [
+    4,
+    4
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    3,
+    0
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 1.0,
+   "balanced_accuracy": 1.0,
+   "best_call": {
+    "player": "Geno Smith",
+    "rank": null,
+    "consensus": 17.5,
+    "finish": 31.0,
+    "points": 8.76,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.5,
+    "gap": 13.5
+   },
+   "worst_call": null,
+   "best_breakout_call": {
+    "player": "Drake Maye",
+    "rank": 17,
+    "consensus": 17.5,
+    "finish": 1.0,
+    "points": 27.16,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 16.5
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 18,
+   "did_not_play": [
+    "Jayden Daniels"
+   ],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.5333,
+   "pairwise_shared": [
+    56,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.5956,
+   "pairwise_full_list": [
+    81,
+    136
+   ],
+   "spearman_shared": 0.1107,
+   "mean_rank_error_shared": 4.4,
+   "top12_hits": 7,
+   "top24_hits": 15,
+   "top12_points": 214.9,
+   "biggest_misses_shared": [
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 1.0,
+     "points": 27.16
+    },
+    {
+     "player": "Trevor Lawrence",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 14.0,
+     "points": 13.08
+    },
+    {
+     "player": "Tyler Shough",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 10.0,
+     "points": 15.94
+    }
+   ],
+   "surprise_accuracy": 0.0,
+   "surprise_calls": [
+    0,
+    4
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    0,
+    3
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "best_call": null,
+   "worst_call": {
+    "player": "Geno Smith",
+    "rank": 16,
+    "consensus": 17.5,
+    "finish": 31.0,
+    "points": 8.76,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.5,
+    "gap": 13.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Drake Maye",
+    "rank": 18,
+    "consensus": 17.5,
+    "finish": 1.0,
+    "points": 27.16,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 16.5
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "points": 27.16,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 17,
+   "flock": 17
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 25.72,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 4
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 23.08,
+   "finish": 5.0,
+   "played": true,
+   "ffr": null,
+   "flock": 14
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "points": 21.46,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 10
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 20.48,
+   "finish": 7.0,
+   "played": true,
+   "ffr": 8,
+   "flock": 9
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 19.62,
+   "finish": 9.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 8
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 19.52,
+   "finish": 10.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 1
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 18.88,
+   "finish": 11.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 2
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 18.1,
+   "finish": 12.0,
+   "played": true,
+   "ffr": 10,
+   "flock": 7
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 17.0,
+   "finish": 13.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 6
+  },
+  {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "points": 15.94,
+   "finish": 15.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 3
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "points": 14.32,
+   "finish": 16.0,
+   "played": true,
+   "ffr": 14,
+   "flock": null
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 14.08,
+   "finish": 17.0,
+   "played": true,
+   "ffr": 15,
+   "flock": 15
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "points": 13.56,
+   "finish": 19.0,
+   "played": true,
+   "ffr": null,
+   "flock": 16
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 13.52,
+   "finish": 20.0,
+   "played": true,
+   "ffr": 13,
+   "flock": 11
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "ARI",
+   "points": 13.44,
+   "finish": 21.0,
+   "played": true,
+   "ffr": 11,
+   "flock": 20
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 13.08,
+   "finish": 23.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 5
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 11.68,
+   "finish": 26.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 12
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "points": 11.56,
+   "finish": 27.0,
+   "played": true,
+   "ffr": null,
+   "flock": 21
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "MIN",
+   "points": 11.48,
+   "finish": 28.0,
+   "played": true,
+   "ffr": null,
+   "flock": 13
+  },
+  {
+   "player": "Daniel Jones",
+   "team": "IND",
+   "points": 8.92,
+   "finish": 30.0,
+   "played": true,
+   "ffr": null,
+   "flock": 18
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "points": 8.76,
+   "finish": 31.0,
+   "played": true,
+   "ffr": 16,
+   "flock": null
+  },
+  {
+   "player": "Marcus Mariota",
+   "team": "WAS",
+   "points": 5.34,
+   "finish": 32.0,
+   "played": true,
+   "ffr": null,
+   "flock": 19
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 18,
+   "flock": null
+  }
+ ]
+}

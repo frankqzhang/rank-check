@@ -1,0 +1,222 @@
+{
+ "season": 2026,
+ "week": 11,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "a93ja6PzqQY",
+   "video_url": "https://www.youtube.com/watch?v=a93ja6PzqQY",
+   "title": "Week 11 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-11-19",
+   "captured_from": "final numbered tier board at 22:15 (17 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Cam Ward"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jacoby Brissett"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "K6L46BCTa0g",
+   "video_url": "https://www.youtube.com/watch?v=K6L46BCTa0g",
+   "title": "Week 11 QB, TE, DST Rankings & Tiers",
+   "published": "2026-11-19",
+   "captured_from": "final QB tier board at 9:42, just before the tight ends (21 QBs, tiles show last names; full names matched to that week's starters)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Cam Ward"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Aaron Rodgers"
+    },
+    {
+     "rank": 21,
+     "tier": "C",
+     "player": "Geno Smith"
+    }
+   ]
+  }
+ ]
+}

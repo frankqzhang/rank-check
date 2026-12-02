@@ -1,0 +1,222 @@
+{
+ "season": 2026,
+ "week": 7,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "f8gO_oOQ6lQ",
+   "video_url": "https://www.youtube.com/watch?v=f8gO_oOQ6lQ",
+   "title": "Week 7 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-10-22",
+   "captured_from": "final numbered tier board at 26:30 (18 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Aaron Rodgers"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Tyler Huntley"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Deshaun Watson"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "J.J. McCarthy"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "s51v3LGQv8Y",
+   "video_url": "https://www.youtube.com/watch?v=s51v3LGQv8Y",
+   "title": "Week 7 QB, TE, DST Rankings & Tiers",
+   "published": "2026-10-22",
+   "captured_from": "final QB tier board at 9:18, just before the tight ends (20 QBs, tiles show last names; full names matched to that week's starters)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Aaron Rodgers"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Deshaun Watson"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Michael Penix Jr."
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "Baker Mayfield"
+    }
+   ]
+  }
+ ]
+}

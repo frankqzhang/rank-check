@@ -1,0 +1,430 @@
+{
+ "season": 2026,
+ "week": 5,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "players_who_played": 38,
+ "shared_pool": [
+  "Drake Maye",
+  "Jayden Daniels",
+  "Josh Allen",
+  "Jared Goff",
+  "Matthew Stafford",
+  "Jacoby Brissett",
+  "Jordan Love",
+  "Joe Burrow",
+  "Trevor Lawrence",
+  "C.J. Stroud",
+  "Brock Purdy",
+  "Dak Prescott",
+  "Deshaun Watson",
+  "Sam Darnold",
+  "Bo Nix",
+  "Tyler Shough"
+ ],
+ "surprise_spots": 12,
+ "surprise_depth": 17,
+ "surprises": [
+  {
+   "player": "Bo Nix",
+   "consensus": 12.5,
+   "finish": 27.0,
+   "points": 7.92,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 14,
+    "flock": 11
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Dak Prescott",
+   "consensus": 2.5,
+   "finish": 17.0,
+   "points": 14.64,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 3,
+    "flock": 2
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Tyler Shough",
+   "consensus": 17.0,
+   "finish": 31.0,
+   "points": 1.84,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 16,
+    "flock": 18
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 17,
+   "did_not_play": [],
+   "shared_pool_size": 16,
+   "pairwise_accuracy_shared": 0.7083,
+   "pairwise_shared": [
+    85,
+    120
+   ],
+   "pairwise_accuracy_full_list": 0.7279,
+   "pairwise_full_list": [
+    99,
+    136
+   ],
+   "spearman_shared": 0.5706,
+   "mean_rank_error_shared": 3.38,
+   "top12_hits": 8,
+   "top24_hits": 14,
+   "top12_points": 299.1,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 12.0,
+     "points": 14.64
+    },
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 9,
+     "finished_in_pool": 1.0,
+     "points": 39.46
+    },
+    {
+     "player": "Jordan Love",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 7.0,
+     "points": 25.28
+    }
+   ],
+   "surprise_accuracy": 0.6667,
+   "surprise_calls": [
+    2,
+    3
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    2,
+    1
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.6667,
+   "balanced_accuracy": 0.6667,
+   "best_call": {
+    "player": "Bo Nix",
+    "rank": 14,
+    "consensus": 12.5,
+    "finish": 27.0,
+    "points": 7.92,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.5,
+    "gap": 14.5
+   },
+   "worst_call": {
+    "player": "Tyler Shough",
+    "rank": 16,
+    "consensus": 17.0,
+    "finish": 31.0,
+    "points": 1.84,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.0,
+    "gap": 14.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [],
+   "shared_pool_size": 16,
+   "pairwise_accuracy_shared": 0.7083,
+   "pairwise_shared": [
+    85,
+    120
+   ],
+   "pairwise_accuracy_full_list": 0.7193,
+   "pairwise_full_list": [
+    123,
+    171
+   ],
+   "spearman_shared": 0.5235,
+   "mean_rank_error_shared": 3.12,
+   "top12_hits": 8,
+   "top24_hits": 16,
+   "top12_points": 285.3,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 12.0,
+     "points": 14.64
+    },
+    {
+     "player": "Jordan Love",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 7.0,
+     "points": 25.28
+    },
+    {
+     "player": "Jayden Daniels",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 2.0,
+     "points": 32.26
+    }
+   ],
+   "surprise_accuracy": 0.3333,
+   "surprise_calls": [
+    1,
+    3
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    1,
+    2
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.3333,
+   "best_call": {
+    "player": "Tyler Shough",
+    "rank": 18,
+    "consensus": 17.0,
+    "finish": 31.0,
+    "points": 1.84,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 14.0
+   },
+   "worst_call": {
+    "player": "Bo Nix",
+    "rank": 11,
+    "consensus": 12.5,
+    "finish": 27.0,
+    "points": 7.92,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.5,
+    "gap": 14.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  }
+ ],
+ "players": [
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "points": 39.46,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 8
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 32.26,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 8,
+   "flock": 10
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 31.5,
+   "finish": 3.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 1
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 28.94,
+   "finish": 4.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 3
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 27.32,
+   "finish": 5.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 4
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "ARI",
+   "points": 25.78,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 5
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 25.28,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 15,
+   "flock": 17
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 24.6,
+   "finish": 9.0,
+   "played": true,
+   "ffr": 10,
+   "flock": 6
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 22.74,
+   "finish": 11.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 9
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 20.94,
+   "finish": 13.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 13
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "MIN",
+   "points": 18.26,
+   "finish": 15.0,
+   "played": true,
+   "ffr": null,
+   "flock": 14
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 17.16,
+   "finish": 16.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 7
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 14.64,
+   "finish": 17.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 2
+  },
+  {
+   "player": "Jalon Daniels",
+   "team": "TB",
+   "points": 13.86,
+   "finish": 19.0,
+   "played": true,
+   "ffr": null,
+   "flock": 19
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "LV",
+   "points": 13.72,
+   "finish": 20.0,
+   "played": true,
+   "ffr": 11,
+   "flock": null
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 13.0,
+   "finish": 21.0,
+   "played": true,
+   "ffr": null,
+   "flock": 12
+  },
+  {
+   "player": "Deshaun Watson",
+   "team": "CLE",
+   "points": 12.2,
+   "finish": 22.0,
+   "played": true,
+   "ffr": 17,
+   "flock": 15
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "points": 10.3,
+   "finish": 25.0,
+   "played": true,
+   "ffr": 13,
+   "flock": 16
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "points": 7.92,
+   "finish": 27.0,
+   "played": true,
+   "ffr": 14,
+   "flock": 11
+  },
+  {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "points": 1.84,
+   "finish": 31.0,
+   "played": true,
+   "ffr": 16,
+   "flock": 18
+  }
+ ]
+}

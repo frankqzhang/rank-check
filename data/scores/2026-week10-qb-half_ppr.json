@@ -1,0 +1,455 @@
+{
+ "season": 2026,
+ "week": 10,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "players_who_played": 37,
+ "shared_pool": [
+  "Patrick Mahomes",
+  "Dak Prescott",
+  "Joe Burrow",
+  "Brock Purdy",
+  "Trevor Lawrence",
+  "Josh Allen",
+  "Jayden Daniels",
+  "Jared Goff",
+  "C.J. Stroud",
+  "Kirk Cousins",
+  "Aaron Rodgers",
+  "Jordan Love",
+  "Tyler Shough",
+  "Bryce Young",
+  "Drake Maye"
+ ],
+ "surprise_spots": 12,
+ "surprise_depth": 17,
+ "surprises": [
+  {
+   "player": "Drake Maye",
+   "consensus": 3.5,
+   "finish": 29.0,
+   "points": 3.02,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "flock": 3
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Tyler Shough",
+   "consensus": 6.5,
+   "finish": 23.0,
+   "points": 10.98,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 7,
+    "flock": 6
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Bryce Young",
+   "consensus": 8.5,
+   "finish": 25.0,
+   "points": 8.1,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 11
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Jordan Love",
+   "consensus": 9.0,
+   "finish": 22.0,
+   "points": 11.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 5,
+    "flock": 13
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.6154,
+   "pairwise_shared": [
+    64,
+    104
+   ],
+   "pairwise_accuracy_full_list": 0.6471,
+   "pairwise_full_list": [
+    110,
+    170
+   ],
+   "spearman_shared": 0.361,
+   "mean_rank_error_shared": 3.87,
+   "top12_hits": 9,
+   "top24_hits": 16,
+   "top12_points": 275.5,
+   "biggest_misses_shared": [
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 15.0,
+     "points": 3.02
+    },
+    {
+     "player": "Patrick Mahomes",
+     "ranked_in_pool": 9,
+     "finished_in_pool": 1.5,
+     "points": 35.42
+    },
+    {
+     "player": "Tyler Shough",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 13.0,
+     "points": 10.98
+    }
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    2,
+    4
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    2,
+    2
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
+   "best_call": {
+    "player": "Jordan Love",
+    "rank": 13,
+    "consensus": 9.0,
+    "finish": 22.0,
+    "points": 11.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 13.0
+   },
+   "worst_call": {
+    "player": "Drake Maye",
+    "rank": 3,
+    "consensus": 3.5,
+    "finish": 29.0,
+    "points": 3.02,
+    "kind": "bust",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 25.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 17,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.5,
+   "pairwise_shared": [
+    52,
+    104
+   ],
+   "pairwise_accuracy_full_list": 0.5259,
+   "pairwise_full_list": [
+    71,
+    135
+   ],
+   "spearman_shared": 0.0071,
+   "mean_rank_error_shared": 5.2,
+   "top12_hits": 8,
+   "top24_hits": 15,
+   "top12_points": 264.9,
+   "biggest_misses_shared": [
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 15.0,
+     "points": 3.02
+    },
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 1.5,
+     "points": 35.42
+    },
+    {
+     "player": "Patrick Mahomes",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 1.5,
+     "points": 35.42
+    }
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    2,
+    4
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    2,
+    2
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
+   "best_call": {
+    "player": "Drake Maye",
+    "rank": 4,
+    "consensus": 3.5,
+    "finish": 29.0,
+    "points": 3.02,
+    "kind": "bust",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 25.5
+   },
+   "worst_call": {
+    "player": "Jordan Love",
+    "rank": 5,
+    "consensus": 9.0,
+    "finish": 22.0,
+    "points": 11.8,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 13.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  }
+ ],
+ "players": [
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 35.42,
+   "finish": 1.5,
+   "played": true,
+   "ffr": 12,
+   "flock": 5
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 35.42,
+   "finish": 1.5,
+   "played": true,
+   "ffr": 10,
+   "flock": 9
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 33.16,
+   "finish": 3.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 4
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 31.66,
+   "finish": 4.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 2
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 27.78,
+   "finish": 5.0,
+   "played": true,
+   "ffr": 8,
+   "flock": 7
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 23.34,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 1
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 22.76,
+   "finish": 7.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 10
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 22.42,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 13,
+   "flock": 8
+  },
+  {
+   "player": "Deshaun Watson",
+   "team": "CLE",
+   "points": 22.38,
+   "finish": 9.0,
+   "played": true,
+   "ffr": null,
+   "flock": 19
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 21.44,
+   "finish": 10.0,
+   "played": true,
+   "ffr": 11,
+   "flock": 12
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 20.76,
+   "finish": 11.0,
+   "played": true,
+   "ffr": 17,
+   "flock": null
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "points": 18.12,
+   "finish": 13.0,
+   "played": true,
+   "ffr": null,
+   "flock": 15
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "points": 16.38,
+   "finish": 14.0,
+   "played": true,
+   "ffr": 14,
+   "flock": 16
+  },
+  {
+   "player": "Aaron Rodgers",
+   "team": "PIT",
+   "points": 15.62,
+   "finish": 16.0,
+   "played": true,
+   "ffr": 16,
+   "flock": 14
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "points": 13.34,
+   "finish": 19.0,
+   "played": true,
+   "ffr": null,
+   "flock": 17
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "BAL",
+   "points": 12.8,
+   "finish": 20.0,
+   "played": true,
+   "ffr": 15,
+   "flock": null
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 11.8,
+   "finish": 22.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 13
+  },
+  {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "points": 10.98,
+   "finish": 23.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 6
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "points": 8.1,
+   "finish": 25.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 11
+  },
+  {
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "points": 5.92,
+   "finish": 28.0,
+   "played": true,
+   "ffr": null,
+   "flock": 18
+  },
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "points": 3.02,
+   "finish": 29.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 3
+  }
+ ]
+}

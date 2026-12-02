@@ -1,0 +1,213 @@
+{
+ "season": 2026,
+ "week": 5,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "CeKAsUPvTxg",
+   "video_url": "https://www.youtube.com/watch?v=CeKAsUPvTxg",
+   "title": "Week 5 Fantasy Football QB & TE Rankings (Top 17)",
+   "published": "2026-10-09",
+   "captured_from": "final numbered tier board at 25:14 (17 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Deshaun Watson"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "Ond5itPipEw",
+   "video_url": "https://www.youtube.com/watch?v=Ond5itPipEw",
+   "title": "Week 5 Rankings & Tiers (QB, TE, DST)",
+   "published": "2026-10-08",
+   "captured_from": "final QB tier board at 8:41, just before the tight ends (19 QBs, tiles show last names; full names matched to that week's starters, #19 \"Daniels\" is Jalon Daniels vs DAL)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Deshaun Watson"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Jalon Daniels",
+     "team": "TB"
+    }
+   ]
+  }
+ ]
+}

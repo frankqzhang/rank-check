@@ -1,0 +1,15 @@
+## ffr
+captured: final numbered tier board at 22:07 (15 QBs)
+S: Josh Allen | Lamar Jackson
+A: Jayden Daniels | Dak Prescott | Jared Goff | Jaxson Dart | Brock Purdy
+B: Jordan Love | Caleb Williams | Trevor Lawrence | Jalen Hurts | Patrick Mahomes
+C: Matthew Stafford | Drake Maye | Baker Mayfield
+
+## flock
+captured: final QB tier board at 9:34, just before the tight ends (19 QBs, tiles show last names; full names matched to that week's starters; the empty F row sits below the frame, and the placeholders at 8:35 add up to 19)
+S: Josh Allen | Lamar Jackson
+A: Caleb Williams
+B: Jayden Daniels | Dak Prescott | Jalen Hurts
+C: Brock Purdy | Justin Herbert | Joe Burrow | Drake Maye
+D: Jaxson Dart | Matthew Stafford | Jared Goff | Patrick Mahomes | Trevor Lawrence
+E: Baker Mayfield | Jordan Love | Tyler Shough | Bo Nix

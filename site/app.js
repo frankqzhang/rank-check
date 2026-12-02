@@ -14,9 +14,14 @@ try { fmt = localStorage.getItem('rc-fmt') || 'ppr'; pos = localStorage.getItem(
 try { week = +sessionStorage.getItem('rc-week') || null; } catch (e) {}  // the week follows you between pages for this visit
 if (!['balanced', 'breakouts'].includes(metric)) metric = 'balanced';
 if (![0, 4, 6, 8, 12].includes(bold)) bold = 0;
-const NOUN = {WR: ['wide receiver', 'receivers', 'receiver'], RB: ['running back', 'running backs', 'running back']};
+const NOUN = {WR: ['wide receiver', 'receivers', 'receiver'], RB: ['running back', 'running backs', 'running back'], QB: ['quarterback', 'quarterbacks', 'quarterback']};
 const N = () => NOUN[pos] || [pos, pos + 's', pos];
 const C = id => D.creators.find(c => c.id === id);
+// the rankers with boards at this position (not every channel ranks every position), in the site's fixed order
+const IDS = () => D.creators.map(c => c.id).filter(id => P.season_scores[fmt].some(r => r.id === id));
+const NC = () => IDS().length;
+const absent = () => { const m = D.creators.filter(c => !IDS().includes(c.id)).map(c => c.name);
+  return m.length ? ` No weekly ${N()[0]} rankings from ${m.join(' or ')}, so ${NC() === 2 ? 'two channels go' : NC() + ' channels go'} head to head here.` : ''; };
 const col = id => `var(--c${C(id).slot})`;
 const chip = id => `<span class="sw" style="background:${col(id)}"></span>`;
 const fi = () => D.formats.indexOf(fmt);
@@ -46,12 +51,12 @@ function header() {
   const [nb, nu] = kinds(P.weeks.flatMap(w => w.surprises[fmt]));
   if (PAGE === 'players') {
     $('#title').textContent = `Every ranked ${N()[0]}, week by week`;
-    $('#sub').textContent = `Each week's ${N()[0]} boards from ${D.creators.length} YouTube channels, side by side with how every player they ranked actually finished. Shading shows how far each ranker was from the finish.`;
+    $('#sub').textContent = `Each week's ${N()[0]} boards from ${NC()} YouTube channels, side by side with how every player they ranked actually finished. Shading shows how far each ranker was from the finish.${absent()}`;
   } else if (PAGE === 'breakouts') {
     $('#title').textContent = BAL() ? `${cap(N()[0])} breakouts and busts` : `${cap(N()[0])} breakouts`;
     $('#sub').textContent = BAL()
-      ? `A breakout is a ${N()[2]} who finishes more than ${P.surprise_spots} spots better than his consensus rank, his average rank across the ${D.creators.length} boards. A bust finishes more than ${P.surprise_spots} spots worse. ${plural(nb, 'breakout', 'breakouts')} and ${plural(nu, 'bust', 'busts')} in ${span()}. Pick a week to see which rankers had each one on the right side.`
-      : `A breakout is a ${N()[2]} who finishes more than ${P.surprise_spots} spots better than his consensus rank, his average rank across the ${D.creators.length} boards. ${plural(nb, 'breakout', 'breakouts')} in ${span()}. Pick a week to see which rankers had each one higher than the consensus.`;
+      ? `A breakout is a ${N()[2]} who finishes more than ${P.surprise_spots} spots better than his consensus rank, his average rank across the ${NC()} boards. A bust finishes more than ${P.surprise_spots} spots worse. ${plural(nb, 'breakout', 'breakouts')} and ${plural(nu, 'bust', 'busts')} in ${span()}. Pick a week to see which rankers had each one on the right side.${absent()}`
+      : `A breakout is a ${N()[2]} who finishes more than ${P.surprise_spots} spots better than his consensus rank, his average rank across the ${NC()} boards. ${plural(nb, 'breakout', 'breakouts')} in ${span()}. Pick a week to see which rankers had each one higher than the consensus.${absent()}`;
   }
 }
 
@@ -68,8 +73,8 @@ function hero() {
     : BAL() ? `${C(a.id).name} called ${D.season} ${pos} surprises best: ${rate(sc(a))}, breakouts and busts weighted equally`
             : `${C(a.id).name} called ${D.season} ${pos} breakouts best: right on ${num(a.breakout_calls[0])} of ${num(a.breakout_calls[0] + a.breakout_calls[1])}`;
   $('#sub').textContent = BAL()
-    ? `Every week we read the ${N()[0]} rankings ${D.creators.length} YouTube channels publish. When a player finishes more than ${P.surprise_spots} spots from his average rank across the boards, we check who saw it coming: who had him higher before a breakout, or lower before a bust. Busts are far more common, so this score weighs both kinds equally. ${plural(nb, 'breakout', 'breakouts')} and ${plural(nu, 'bust', 'busts')} in ${span()}.`
-    : `Every week we read the ${N()[0]} rankings ${D.creators.length} YouTube channels publish. When a player finishes more than ${P.surprise_spots} spots better than his average rank across the boards, that's a breakout. This score asks who saw it coming: who had him higher than the consensus. ${plural(nb, 'breakout', 'breakouts')} in ${span()}.`;
+    ? `Every week we read the ${N()[0]} rankings ${NC()} YouTube channels publish. When a player finishes more than ${P.surprise_spots} spots from his average rank across the boards, we check who saw it coming: who had him higher before a breakout, or lower before a bust. Busts are far more common, so this score weighs both kinds equally. ${plural(nb, 'breakout', 'breakouts')} and ${plural(nu, 'bust', 'busts')} in ${span()}.${absent()}`
+    : `Every week we read the ${N()[0]} rankings ${NC()} YouTube channels publish. When a player finishes more than ${P.surprise_spots} spots better than his average rank across the boards, that's a breakout. This score asks who saw it coming: who had him higher than the consensus. ${plural(nb, 'breakout', 'breakouts')} in ${span()}.${absent()}`;
   $('#chart-title').textContent = BAL() ? 'Balanced surprise score by week (breakouts and busts weighted equally)' : 'Share of breakouts called right, by week';
   $('#scoreboard').innerHTML = lb.map((r, i) => `<div class="sb${i ? '' : ' lead'}"><span class="pos">${i + 1}</span>
     <span class="who">${chip(r.id)}<a href="${esc(C(r.id).channel_url)}">${esc(C(r.id).name)}</a></span>
@@ -128,7 +133,7 @@ function drawChart() {
   g += `<text x="${m.l - 6}" y="${H - 14}" text-anchor="end">Best</text>`;
   wks.forEach(w => { const win = weekWinner(w), bw = Math.min(16, step - 4) / Math.max(1, win.length);
     win.forEach((id, k) => g += `<rect x="${x(w) - Math.min(16, step - 4) / 2 + k * bw}" y="${H - 26}" width="${bw - (win.length > 1 ? 1 : 0)}" height="16" rx="3" style="fill:${col(id)}"><title>Week ${w}: ${esc(C(id).name)}</title></rect>`); });
-  D.creators.forEach(c => { const r = lb.find(z => z.id === c.id); let d = '', pen = false;
+  IDS().forEach(id => { const c = C(id), r = lb.find(z => z.id === id); let d = '', pen = false;
     wks.forEach(w => { const v = acc(r, w); if (v == null) { pen = false; return; } d += `${pen ? 'L' : 'M'}${x(w)},${y(v)}`; pen = true; });
     g += `<path class="line" d="${d}" fill="none" style="stroke:${col(c.id)}" stroke-width="2" stroke-linejoin="round"/>`;
     g += wks.filter(w => acc(r, w) != null).map(w => `<circle cx="${x(w)}" cy="${y(acc(r, w))}" r="4" style="fill:${col(c.id)};stroke:var(--bg)" stroke-width="2"/>`).join(''); });
@@ -186,7 +191,7 @@ function summaryWeek() {
 
 // ---------- breakouts page ----------
 function surprisesView() {
-  const wk = W(week), s = wk.scores[fmt], ids = D.creators.map(c => c.id), sp = wk.surprises[fmt];
+  const wk = W(week), s = wk.scores[fmt], ids = IDS(), sp = wk.surprises[fmt];
   const team = Object.fromEntries(wk.players.map(p => [p.n, p.t])), depth = wk.surprise_depth;
   const base = BAL() ? sp : sp.filter(x => x.kind === 'breakout');
   // how far a ranker sat from the consensus, using the same cut-off ranks the consensus was built from
@@ -214,8 +219,9 @@ function surprisesView() {
 
 // ---------- every-player page ----------
 function playersView() {
-  const wk = W(week), i = fi(), ids = D.creators.map(c => c.id);
+  const wk = W(week), i = fi(), ids = IDS();
   $('#week-title').textContent = `Week ${week}: ${plural(wk.players.length, `ranked ${N()[2]}`, `ranked ${N()[1]}`)}`;
+  $('#pool-label').textContent = NC() === 2 ? 'Only players both boards ranked (the pair-accuracy pool)' : `Only players all ${NC() === 3 ? 'three' : NC()} boards ranked (the pair-accuracy pool)`;
   $('#week-lede').textContent = `Every player at least one board ranked. Finish is his rank in fantasy points among all ${wk.players_who_played} ${N()[1]} who played (${label()} scoring); players who sat out are at the bottom. Shading shows how far each ranker was from the finish.`;
   const tint = (rank, f) => { if (f == null) return ''; const d = f - rank, a = Math.max(0, Math.min(Math.abs(d), 30) - 4) / 26 * 45;
     return a ? `background:color-mix(in srgb,var(${d > 0 ? '--hi' : '--lo'}) ${a.toFixed(0)}%,var(--bg))` : ''; };
