@@ -208,6 +208,98 @@
      "team": "TB"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "0QUOkOPZKpU",
+   "video_url": "https://www.youtube.com/watch?v=0QUOkOPZKpU",
+   "title": "Week 5 TE + QB Rankings - 2026 Fantasy Football",
+   "published": "2026-10-08",
+   "captured_from": "final tier board at 23:22, after the tight ends, before the closing picks (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 9,
+     "tier": "D",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 10,
+     "tier": "D",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 12,
+     "tier": "E",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 13,
+     "tier": "E",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 15,
+     "tier": "F",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 16,
+     "tier": "F",
+     "player": "Kirk Cousins"
+    }
+   ]
   }
  ]
 }

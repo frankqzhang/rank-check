@@ -17,26 +17,46 @@
   "C.J. Stroud",
   "Brock Purdy",
   "Dak Prescott",
-  "Deshaun Watson",
   "Sam Darnold",
   "Bo Nix",
   "Tyler Shough"
  ],
  "surprise_spots": 8,
- "surprise_depth": 17,
+ "surprise_depth": 16,
  "surprises": [
   {
+   "player": "Tyler Shough",
+   "consensus": 14.7,
+   "finish": 31.0,
+   "points": 1.84,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 16,
+    "flock": 18,
+    "kiorkof": 11
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
    "player": "Bo Nix",
-   "consensus": 12.5,
+   "consensus": 12.7,
    "finish": 27.0,
    "points": 7.92,
    "kind": "bust",
    "ranks": {
     "ffr": 14,
-    "flock": 11
+    "flock": 11,
+    "kiorkof": 13
    },
    "right": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ],
    "wrong": [
     "flock"
@@ -44,50 +64,36 @@
   },
   {
    "player": "Dak Prescott",
-   "consensus": 2.5,
+   "consensus": 3.0,
    "finish": 17.0,
    "points": 14.64,
    "kind": "bust",
    "ranks": {
     "ffr": 3,
-    "flock": 2
+    "flock": 2,
+    "kiorkof": 4
    },
    "right": [
-    "ffr"
+    "kiorkof"
    ],
    "wrong": [
     "flock"
-   ]
-  },
-  {
-   "player": "Tyler Shough",
-   "consensus": 17.0,
-   "finish": 31.0,
-   "points": 1.84,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 16,
-    "flock": 18
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
    ]
   },
   {
    "player": "Sam Darnold",
-   "consensus": 14.5,
+   "consensus": 14.7,
    "finish": 25.0,
    "points": 10.3,
    "kind": "bust",
    "ranks": {
     "ffr": 13,
-    "flock": 16
+    "flock": 16,
+    "kiorkof": 15
    },
    "right": [
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -95,67 +101,69 @@
   },
   {
    "player": "Brock Purdy",
-   "consensus": 6.5,
+   "consensus": 7.7,
    "finish": 16.0,
    "points": 17.16,
    "kind": "bust",
    "ranks": {
     "ffr": 6,
-    "flock": 7
+    "flock": 7,
+    "kiorkof": 10
    },
    "right": [
-    "flock"
+    "kiorkof"
    ],
    "wrong": [
-    "ffr"
+    "ffr",
+    "flock"
    ]
   }
  ],
  "scores": [
   {
-   "id": "flock",
-   "creator": "Flock Fantasy",
-   "ranked": 19,
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
    "did_not_play": [],
-   "shared_pool_size": 16,
-   "pairwise_accuracy_shared": 0.7083,
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.7143,
    "pairwise_shared": [
-    85,
+    75,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.725,
+   "pairwise_full_list": [
+    87,
     120
    ],
-   "pairwise_accuracy_full_list": 0.7193,
-   "pairwise_full_list": [
-    123,
-    171
-   ],
-   "spearman_shared": 0.5235,
-   "mean_rank_error_shared": 3.12,
-   "top12_hits": 8,
-   "top24_hits": 16,
-   "top12_points": 285.8,
+   "spearman_shared": 0.5857,
+   "mean_rank_error_shared": 3.07,
+   "top12_hits": 9,
+   "top24_hits": 13,
+   "top12_points": 292.0,
    "biggest_misses_shared": [
     {
      "player": "Dak Prescott",
-     "ranked_in_pool": 2,
+     "ranked_in_pool": 4,
      "finished_in_pool": 12.0,
      "points": 14.64
     },
     {
-     "player": "Jordan Love",
-     "ranked_in_pool": 15,
-     "finished_in_pool": 7.0,
-     "points": 25.28
-    },
-    {
      "player": "Jayden Daniels",
-     "ranked_in_pool": 10,
+     "ranked_in_pool": 8,
      "finished_in_pool": 2.0,
      "points": 32.26
+    },
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 7,
+     "finished_in_pool": 1.0,
+     "points": 39.46
     }
    ],
-   "surprise_accuracy": 0.6,
+   "surprise_accuracy": 0.8,
    "surprise_calls": [
-    3,
+    4,
     5
    ],
    "surprise_pushes": 0,
@@ -164,33 +172,33 @@
     0
    ],
    "bust_calls": [
-    3,
-    2
+    4,
+    1
    ],
    "breakout_accuracy": null,
-   "bust_accuracy": 0.6,
-   "balanced_accuracy": 0.6,
+   "bust_accuracy": 0.8,
+   "balanced_accuracy": 0.8,
    "best_call": {
-    "player": "Sam Darnold",
-    "rank": 16,
-    "consensus": 14.5,
-    "finish": 25.0,
-    "points": 10.3,
+    "player": "Brock Purdy",
+    "rank": 10,
+    "consensus": 7.7,
+    "finish": 16.0,
+    "points": 17.16,
     "kind": "bust",
     "hit": true,
-    "lean": 1.5,
-    "gap": 10.5
+    "lean": 2.3,
+    "gap": 8.3
    },
    "worst_call": {
-    "player": "Bo Nix",
+    "player": "Tyler Shough",
     "rank": 11,
-    "consensus": 12.5,
-    "finish": 27.0,
-    "points": 7.92,
+    "consensus": 14.7,
+    "finish": 31.0,
+    "points": 1.84,
     "kind": "bust",
     "hit": false,
-    "lean": 1.5,
-    "gap": 14.5
+    "lean": 3.7,
+    "gap": 16.3
    },
    "best_breakout_call": null,
    "worst_breakout_call": null
@@ -200,19 +208,19 @@
    "creator": "Fantasy Football Roundup",
    "ranked": 17,
    "did_not_play": [],
-   "shared_pool_size": 16,
-   "pairwise_accuracy_shared": 0.7083,
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.6952,
    "pairwise_shared": [
-    85,
-    120
+    73,
+    105
    ],
    "pairwise_accuracy_full_list": 0.7279,
    "pairwise_full_list": [
     99,
     136
    ],
-   "spearman_shared": 0.5706,
-   "mean_rank_error_shared": 3.38,
+   "spearman_shared": 0.5071,
+   "mean_rank_error_shared": 3.2,
    "top12_hits": 8,
    "top24_hits": 14,
    "top12_points": 299.6,
@@ -228,6 +236,89 @@
      "ranked_in_pool": 9,
      "finished_in_pool": 1.0,
      "points": 39.46
+    },
+    {
+     "player": "Jordan Love",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 7.0,
+     "points": 25.28
+    }
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    2,
+    4
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    2,
+    2
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
+   "best_call": {
+    "player": "Tyler Shough",
+    "rank": 16,
+    "consensus": 14.7,
+    "finish": 31.0,
+    "points": 1.84,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.3,
+    "gap": 16.3
+   },
+   "worst_call": {
+    "player": "Sam Darnold",
+    "rank": 13,
+    "consensus": 14.7,
+    "finish": 25.0,
+    "points": 10.3,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.7,
+    "gap": 10.3
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.6857,
+   "pairwise_shared": [
+    72,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.7193,
+   "pairwise_full_list": [
+    123,
+    171
+   ],
+   "spearman_shared": 0.4607,
+   "mean_rank_error_shared": 3.2,
+   "top12_hits": 8,
+   "top24_hits": 16,
+   "top12_points": 285.8,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 12.0,
+     "points": 14.64
+    },
+    {
+     "player": "Jayden Daniels",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 2.0,
+     "points": 32.26
     },
     {
      "player": "Jordan Love",
@@ -254,26 +345,26 @@
    "bust_accuracy": 0.4,
    "balanced_accuracy": 0.4,
    "best_call": {
+    "player": "Tyler Shough",
+    "rank": 18,
+    "consensus": 14.7,
+    "finish": 31.0,
+    "points": 1.84,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.3,
+    "gap": 16.3
+   },
+   "worst_call": {
     "player": "Bo Nix",
-    "rank": 14,
-    "consensus": 12.5,
+    "rank": 11,
+    "consensus": 12.7,
     "finish": 27.0,
     "points": 7.92,
     "kind": "bust",
-    "hit": true,
-    "lean": 1.5,
-    "gap": 14.5
-   },
-   "worst_call": {
-    "player": "Sam Darnold",
-    "rank": 13,
-    "consensus": 14.5,
-    "finish": 25.0,
-    "points": 10.3,
-    "kind": "bust",
     "hit": false,
-    "lean": 1.5,
-    "gap": 10.5
+    "lean": 1.7,
+    "gap": 14.3
    },
    "best_breakout_call": null,
    "worst_breakout_call": null
@@ -287,7 +378,8 @@
    "finish": 1.0,
    "played": true,
    "ffr": 9,
-   "flock": 8
+   "flock": 8,
+   "kiorkof": 7
   },
   {
    "player": "Jayden Daniels",
@@ -296,7 +388,8 @@
    "finish": 2.0,
    "played": true,
    "ffr": 8,
-   "flock": 10
+   "flock": 10,
+   "kiorkof": 8
   },
   {
    "player": "Josh Allen",
@@ -305,7 +398,8 @@
    "finish": 3.0,
    "played": true,
    "ffr": 1,
-   "flock": 1
+   "flock": 1,
+   "kiorkof": 1
   },
   {
    "player": "Jared Goff",
@@ -314,7 +408,8 @@
    "finish": 4.0,
    "played": true,
    "ffr": 2,
-   "flock": 3
+   "flock": 3,
+   "kiorkof": 2
   },
   {
    "player": "Matthew Stafford",
@@ -323,7 +418,8 @@
    "finish": 5.0,
    "played": true,
    "ffr": 4,
-   "flock": 4
+   "flock": 4,
+   "kiorkof": 5
   },
   {
    "player": "Jacoby Brissett",
@@ -332,7 +428,8 @@
    "finish": 6.0,
    "played": true,
    "ffr": 5,
-   "flock": 5
+   "flock": 5,
+   "kiorkof": 6
   },
   {
    "player": "Jordan Love",
@@ -341,7 +438,8 @@
    "finish": 8.0,
    "played": true,
    "ffr": 15,
-   "flock": 17
+   "flock": 17,
+   "kiorkof": 12
   },
   {
    "player": "Joe Burrow",
@@ -350,7 +448,8 @@
    "finish": 9.0,
    "played": true,
    "ffr": 10,
-   "flock": 6
+   "flock": 6,
+   "kiorkof": 3
   },
   {
    "player": "Trevor Lawrence",
@@ -359,7 +458,8 @@
    "finish": 11.0,
    "played": true,
    "ffr": 7,
-   "flock": 9
+   "flock": 9,
+   "kiorkof": 9
   },
   {
    "player": "C.J. Stroud",
@@ -368,7 +468,8 @@
    "finish": 13.0,
    "played": true,
    "ffr": 12,
-   "flock": 13
+   "flock": 13,
+   "kiorkof": 14
   },
   {
    "player": "Kyler Murray",
@@ -377,7 +478,8 @@
    "finish": 15.0,
    "played": true,
    "ffr": null,
-   "flock": 14
+   "flock": 14,
+   "kiorkof": null
   },
   {
    "player": "Brock Purdy",
@@ -386,7 +488,8 @@
    "finish": 16.0,
    "played": true,
    "ffr": 6,
-   "flock": 7
+   "flock": 7,
+   "kiorkof": 10
   },
   {
    "player": "Dak Prescott",
@@ -395,7 +498,8 @@
    "finish": 17.0,
    "played": true,
    "ffr": 3,
-   "flock": 2
+   "flock": 2,
+   "kiorkof": 4
   },
   {
    "player": "Jalon Daniels",
@@ -404,7 +508,8 @@
    "finish": 19.0,
    "played": true,
    "ffr": null,
-   "flock": 19
+   "flock": 19,
+   "kiorkof": null
   },
   {
    "player": "Kirk Cousins",
@@ -413,7 +518,8 @@
    "finish": 20.0,
    "played": true,
    "ffr": 11,
-   "flock": null
+   "flock": null,
+   "kiorkof": 16
   },
   {
    "player": "Jalen Hurts",
@@ -422,7 +528,8 @@
    "finish": 21.0,
    "played": true,
    "ffr": null,
-   "flock": 12
+   "flock": 12,
+   "kiorkof": null
   },
   {
    "player": "Deshaun Watson",
@@ -431,7 +538,8 @@
    "finish": 22.0,
    "played": true,
    "ffr": 17,
-   "flock": 15
+   "flock": 15,
+   "kiorkof": null
   },
   {
    "player": "Sam Darnold",
@@ -440,7 +548,8 @@
    "finish": 25.0,
    "played": true,
    "ffr": 13,
-   "flock": 16
+   "flock": 16,
+   "kiorkof": 15
   },
   {
    "player": "Bo Nix",
@@ -449,7 +558,8 @@
    "finish": 27.0,
    "played": true,
    "ffr": 14,
-   "flock": 11
+   "flock": 11,
+   "kiorkof": 13
   },
   {
    "player": "Tyler Shough",
@@ -458,7 +568,8 @@
    "finish": 31.0,
    "played": true,
    "ffr": 16,
-   "flock": 18
+   "flock": 18,
+   "kiorkof": 11
   }
  ]
 }

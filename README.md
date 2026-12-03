@@ -1,6 +1,6 @@
 # Rank Check
 
-Grades public fantasy football rankings against what actually happened. Season 2026, quarterbacks, running backs, wide receivers and tight ends, three YouTube channels so far. Josh & Hayden publish no weekly quarterback or tight end rankings, so QB and TE compare the other two channels; the site leaves a channel out of any position it has no boards for.
+Grades public fantasy football rankings against what actually happened. Season 2026, quarterbacks, running backs, wide receivers and tight ends, four YouTube channels so far: Josh & Hayden (Yahoo), Flock Fantasy, Fantasy Football Roundup and Andrew Kiorkof. Josh & Hayden publish no weekly quarterback or tight end rankings, so QB and TE compare the other three channels; the site leaves a channel out of any position it has no boards for.
 
 ## Scoring
 
@@ -17,7 +17,7 @@ Pair accuracy (the old headline), top-12 hits and the rest are still computed an
 
 ## Weekly update
 
-Do this once per position (`QB`, `RB`, `WR`, `TE`; file names use the lower-case form, e.g. `-rb`). For QB and TE, skip Josh & Hayden.
+Do this once per position (`QB`, `RB`, `WR`, `TE`; file names use the lower-case form, e.g. `-rb`). For QB and TE, skip Josh & Hayden. Andrew Kiorkof ranks tight ends and quarterbacks in one video (tight ends first), so from week 2 his QB and TE entries share a video id; read each position's board from the end of its own section.
 
 1. Fetch the week's stats: `python scripts/fetch_results.py 2026 <week> <POS>`
 2. Add each creator's video to `data/videos.json` under `<creator>.videos.<POS>.<week>`.

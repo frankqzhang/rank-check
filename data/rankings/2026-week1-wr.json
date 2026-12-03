@@ -716,6 +716,198 @@
      "player": "Michael Pittman Jr."
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "na2spJxeHqI",
+   "video_url": "https://www.youtube.com/watch?v=na2spJxeHqI",
+   "title": "Week 1 Wide Receiver Rankings & Tiers - 2026 Fantasy Football",
+   "published": "2026-09-08",
+   "captured_from": "final tier board at 28:51 (36 WRs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Puka Nacua"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Drake London"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Davante Adams"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Luther Burden"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Parker Washington"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Mike Evans"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 30,
+     "tier": "G",
+     "player": "Carnell Tate"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Rome Odunze"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Marvin Harrison Jr."
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "Chris Godwin"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Quentin Johnston"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Alec Pierce"
+    }
+   ]
   }
  ]
 }

@@ -13,3 +13,12 @@ B: Dallas Goedert | Tucker Kraft | Isaiah Likely
 C: Juwan Johnson | George Kittle | Michael Mayer
 D: Travis Kelce | Mark Andrews | Harold Fannin Jr. | Dalton Schultz
 E: Kyle Pitts | T.J. Hockenson | Brenton Strange | Hunter Henry | Jake Ferguson
+
+## kiorkof
+captured: final tier board at 18:11, tight ends first, just before the QB section (17 TEs; tiles show full names)
+S: Trey McBride
+A: Dalton Kincaid | Colston Loveland | Isaiah Likely | Sam LaPorta
+B: Mark Andrews | Tyler Warren | Dallas Goedert
+C: Tucker Kraft | Travis Kelce | Juwan Johnson | George Kittle
+D: Harold Fannin Jr. | Jake Ferguson | Hunter Henry | Dalton Schultz
+E: Kyle Pitts

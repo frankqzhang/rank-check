@@ -579,6 +579,198 @@
      "player": "J.K. Dobbins"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "91XedQW9o-Y",
+   "video_url": "https://www.youtube.com/watch?v=91XedQW9o-Y",
+   "title": "Week 8 Running Back Rankings - 2026 Fantasy Football",
+   "published": "2026-10-27",
+   "captured_from": "final tier board at 31:03 (36 RBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Ollie Gordon II"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Jeremiyah Love"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Dameon Pierce"
+    },
+    {
+     "rank": 26,
+     "tier": "F",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Jonah Coleman"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Braelon Allen"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Emanuel Wilson"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Dylan Sampson"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Kyle Monangai"
+    }
+   ]
   }
  ]
 }

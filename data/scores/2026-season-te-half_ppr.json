@@ -16,163 +16,242 @@
   11
  ],
  "surprise_spots": 8,
- "surprises": 115,
+ "surprises": 119,
  "leaderboard": [
   {
    "id": "ffr",
    "creator": "Fantasy Football Roundup",
    "weeks_scored": 11,
-   "surprise_accuracy": 0.4757,
+   "surprise_accuracy": 0.469,
    "surprise_calls": [
-    49,
-    103
+    53,
+    113
    ],
-   "surprise_pushes": 12,
+   "surprise_pushes": 6,
    "breakout_calls": [
     7,
-    4
+    5
    ],
    "bust_calls": [
-    42,
-    50
+    46,
+    55
    ],
-   "breakout_accuracy": 0.6364,
-   "bust_accuracy": 0.4565,
-   "balanced_accuracy": 0.5464,
-   "weeks_won": 7,
+   "breakout_accuracy": 0.5833,
+   "bust_accuracy": 0.4554,
+   "balanced_accuracy": 0.5193,
+   "weeks_won": 5,
    "weeks_won_by": {
-    "balanced": 7,
-    "breakouts": 6
+    "balanced": 5,
+    "breakouts": 5
    },
    "weekly_by": {
     "balanced": {
-     "1": 0.6111,
-     "2": 0.5,
-     "3": 0.4545,
-     "4": 0.3,
-     "5": 0.1111,
-     "6": 0.3215,
-     "7": 0.5,
-     "8": 0.75,
-     "9": 0.6667,
-     "10": 0.8334,
-     "11": 0.7778
+     "1": 0.5834,
+     "2": 0.4166,
+     "3": 0.45,
+     "4": 0.4,
+     "5": 0.3,
+     "6": 0.3125,
+     "7": 0.4545,
+     "8": 0.7222,
+     "9": 0.7273,
+     "10": 0.7857,
+     "11": 0.5556
     },
     "breakouts": {
      "1": 0.6667,
-     "2": 0.5,
-     "3": null,
+     "2": 0.3333,
+     "3": 0.5,
      "4": null,
-     "5": 0.0,
+     "5": null,
      "6": 0.5,
      "7": null,
      "8": 1.0,
      "9": null,
      "10": 1.0,
-     "11": 1.0
+     "11": null
     }
    },
-   "pairwise_accuracy_shared": 0.5562,
+   "pairwise_accuracy_shared": 0.5641,
    "pairwise_shared": [
-    584,
-    1050
+    493,
+    874
    ],
-   "avg_weekly_accuracy": 0.5631,
-   "weeks_won_pairs": 4,
-   "avg_spearman": 0.2074,
+   "avg_weekly_accuracy": 0.5653,
+   "weeks_won_pairs": 3,
+   "avg_spearman": 0.2131,
    "top12_hit_rate": 0.3712,
    "top24_hit_rate": 0.428,
    "avg_top12_points": 105.0,
    "weekly_accuracy": {
-    "1": 0.5,
-    "2": 0.5556,
-    "3": 0.5143,
-    "4": 0.479,
+    "1": 0.4805,
+    "2": 0.5195,
+    "3": 0.4727,
+    "4": 0.5,
     "5": 0.5641,
     "6": 0.5584,
     "7": 0.5333,
-    "8": 0.581,
-    "9": 0.5882,
-    "10": 0.6111,
+    "8": 0.5897,
+    "9": 0.6286,
+    "10": 0.6623,
     "11": 0.7091
+   }
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "weeks_scored": 11,
+   "surprise_accuracy": 0.5575,
+   "surprise_calls": [
+    63,
+    113
+   ],
+   "surprise_pushes": 6,
+   "breakout_calls": [
+    5,
+    6
+   ],
+   "bust_calls": [
+    58,
+    44
+   ],
+   "breakout_accuracy": 0.4545,
+   "bust_accuracy": 0.5686,
+   "balanced_accuracy": 0.5115,
+   "weeks_won": 4,
+   "weeks_won_by": {
+    "balanced": 4,
+    "breakouts": 3
+   },
+   "weekly_by": {
+    "balanced": {
+     "1": 0.5166,
+     "2": 0.6667,
+     "3": 0.5228,
+     "4": 0.5,
+     "5": 0.5,
+     "6": 0.625,
+     "7": 0.6364,
+     "8": 0.5556,
+     "9": 0.5455,
+     "10": 0.1429,
+     "11": 0.5556
+    },
+    "breakouts": {
+     "1": 0.3333,
+     "2": 0.6667,
+     "3": 0.5,
+     "4": null,
+     "5": null,
+     "6": 0.5,
+     "7": null,
+     "8": null,
+     "9": null,
+     "10": 0.0,
+     "11": null
+    }
+   },
+   "pairwise_accuracy_shared": 0.5858,
+   "pairwise_shared": [
+    512,
+    874
+   ],
+   "avg_weekly_accuracy": 0.5838,
+   "weeks_won_pairs": 3,
+   "avg_spearman": 0.2451,
+   "top12_hit_rate": 0.4091,
+   "top24_hit_rate": 0.428,
+   "avg_top12_points": 108.2,
+   "weekly_accuracy": {
+    "1": 0.4935,
+    "2": 0.5195,
+    "3": 0.4727,
+    "4": 0.5444,
+    "5": 0.7308,
+    "6": 0.6883,
+    "7": 0.5714,
+    "8": 0.5,
+    "9": 0.6571,
+    "10": 0.5714,
+    "11": 0.6727
    }
   },
   {
    "id": "flock",
    "creator": "Flock Fantasy",
    "weeks_scored": 11,
-   "surprise_accuracy": 0.5243,
+   "surprise_accuracy": 0.5138,
    "surprise_calls": [
-    54,
-    103
+    56,
+    109
    ],
-   "surprise_pushes": 12,
+   "surprise_pushes": 10,
    "breakout_calls": [
     4,
-    7
+    8
    ],
    "bust_calls": [
-    50,
-    42
+    52,
+    45
    ],
-   "breakout_accuracy": 0.3636,
-   "bust_accuracy": 0.5435,
-   "balanced_accuracy": 0.4536,
-   "weeks_won": 6,
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.5361,
+   "balanced_accuracy": 0.4347,
+   "weeks_won": 3,
    "weeks_won_by": {
-    "balanced": 6,
-    "breakouts": 3
+    "balanced": 3,
+    "breakouts": 2
    },
    "weekly_by": {
     "balanced": {
-     "1": 0.3889,
-     "2": 0.5,
-     "3": 0.5455,
+     "1": 0.3333,
+     "2": 0.4166,
+     "3": 0.6,
      "4": 0.7,
-     "5": 0.8889,
-     "6": 0.6785,
-     "7": 0.5,
+     "5": 0.7778,
+     "6": 0.5357,
+     "7": 0.4545,
      "8": 0.25,
-     "9": 0.3333,
-     "10": 0.1666,
-     "11": 0.2222
+     "9": 0.4545,
+     "10": 0.1875,
+     "11": 0.5
     },
     "breakouts": {
      "1": 0.3333,
-     "2": 0.5,
-     "3": null,
+     "2": 0.3333,
+     "3": 0.5,
      "4": null,
-     "5": 1.0,
+     "5": null,
      "6": 0.5,
      "7": null,
      "8": 0.0,
      "9": null,
      "10": 0.0,
-     "11": 0.0
+     "11": null
     }
    },
-   "pairwise_accuracy_shared": 0.5914,
+   "pairwise_accuracy_shared": 0.5984,
    "pairwise_shared": [
-    621,
-    1050
+    523,
+    874
    ],
-   "avg_weekly_accuracy": 0.5942,
-   "weeks_won_pairs": 7,
-   "avg_spearman": 0.2875,
+   "avg_weekly_accuracy": 0.5934,
+   "weeks_won_pairs": 6,
+   "avg_spearman": 0.2792,
    "top12_hit_rate": 0.4242,
    "top24_hit_rate": 0.4848,
    "avg_top12_points": 110.0,
    "weekly_accuracy": {
-    "1": 0.4222,
-    "2": 0.5111,
-    "3": 0.5619,
-    "4": 0.563,
+    "1": 0.3896,
+    "2": 0.4805,
+    "3": 0.4909,
+    "4": 0.5889,
     "5": 0.7051,
     "6": 0.7013,
     "7": 0.5905,
-    "8": 0.6571,
-    "9": 0.6471,
-    "10": 0.5222,
+    "8": 0.6667,
+    "9": 0.7143,
+    "10": 0.5455,
     "11": 0.6545
    }
   }

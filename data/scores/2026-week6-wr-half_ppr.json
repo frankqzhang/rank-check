@@ -25,8 +25,8 @@
   "Parker Washington",
   "Christian Watson",
   "Garrett Wilson",
-  "Davante Adams",
   "Rome Odunze",
+  "Davante Adams",
   "Michael Wilson",
   "Terry McLaurin",
   "Ladd McConkey",
@@ -37,21 +37,23 @@
  "surprises": [
   {
    "player": "Denzel Boston",
-   "consensus": 23.3,
+   "consensus": 22.8,
    "finish": 83.5,
    "points": 2.0,
    "kind": "bust",
    "ranks": {
     "ffr": 29,
     "flock": 23,
-    "josh-hayden": 18
+    "josh-hayden": 18,
+    "kiorkof": 21
    },
    "right": [
-    "ffr"
+    "ffr",
+    "flock"
    ],
    "wrong": [
-    "flock",
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ]
   },
   {
@@ -63,7 +65,8 @@
    "ranks": {
     "ffr": 21,
     "flock": 29,
-    "josh-hayden": 28
+    "josh-hayden": 28,
+    "kiorkof": 26
    },
    "right": [
     "flock",
@@ -75,37 +78,41 @@
   },
   {
    "player": "Terry McLaurin",
-   "consensus": 23.3,
+   "consensus": 22.2,
    "finish": 70.5,
    "points": 3.2,
    "kind": "bust",
    "ranks": {
     "ffr": 24,
     "flock": 26,
-    "josh-hayden": 20
+    "josh-hayden": 20,
+    "kiorkof": 19
    },
    "right": [
     "ffr",
     "flock"
    ],
    "wrong": [
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ]
   },
   {
    "player": "Davante Adams",
-   "consensus": 9.3,
+   "consensus": 10.5,
    "finish": 54.5,
    "points": 5.4,
    "kind": "bust",
    "ranks": {
     "ffr": 6,
     "flock": 11,
-    "josh-hayden": 11
+    "josh-hayden": 11,
+    "kiorkof": 14
    },
    "right": [
     "flock",
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -120,7 +127,8 @@
    "ranks": {
     "ffr": 19,
     "flock": 14,
-    "josh-hayden": 15
+    "josh-hayden": 15,
+    "kiorkof": 16
    },
    "right": [
     "ffr"
@@ -132,37 +140,41 @@
   },
   {
    "player": "Christian Watson",
-   "consensus": 4.7,
+   "consensus": 4.5,
    "finish": 38.5,
    "points": 7.9,
    "kind": "bust",
    "ranks": {
     "ffr": 2,
     "flock": 8,
-    "josh-hayden": 4
+    "josh-hayden": 4,
+    "kiorkof": 4
    },
    "right": [
     "flock"
    ],
    "wrong": [
     "ffr",
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ]
   },
   {
    "player": "Garrett Wilson",
-   "consensus": 11.3,
+   "consensus": 11.8,
    "finish": 44.0,
    "points": 6.4,
    "kind": "bust",
    "ranks": {
     "ffr": 9,
     "flock": 12,
-    "josh-hayden": 13
+    "josh-hayden": 13,
+    "kiorkof": 13
    },
    "right": [
     "flock",
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -170,36 +182,61 @@
   },
   {
    "player": "Jaylen Waddle",
-   "consensus": 26.3,
+   "consensus": 25.8,
    "finish": 58.0,
    "points": 4.4,
    "kind": "bust",
    "ranks": {
     "ffr": 23,
     "flock": 24,
-    "josh-hayden": null
+    "josh-hayden": null,
+    "kiorkof": 24
    },
    "right": [
     "josh-hayden"
    ],
    "wrong": [
     "ffr",
-    "flock"
+    "flock",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Germie Bernard",
+   "consensus": 31.8,
+   "finish": 3.0,
+   "points": 20.2,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 35,
+    "josh-hayden": 32,
+    "kiorkof": 31
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock",
+    "josh-hayden"
    ]
   },
   {
    "player": "Rome Odunze",
-   "consensus": 26.0,
+   "consensus": 26.8,
    "finish": 54.5,
    "points": 5.4,
    "kind": "bust",
    "ranks": {
     "ffr": 22,
     "flock": 32,
-    "josh-hayden": 24
+    "josh-hayden": 24,
+    "kiorkof": 29
    },
    "right": [
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr",
@@ -208,93 +245,123 @@
   },
   {
    "player": "Nico Collins",
-   "consensus": 6.7,
+   "consensus": 7.2,
    "finish": 33.0,
    "points": 9.4,
    "kind": "bust",
    "ranks": {
     "ffr": 7,
     "flock": 6,
-    "josh-hayden": 7
+    "josh-hayden": 7,
+    "kiorkof": 9
    },
    "right": [
+    "kiorkof"
+   ],
+   "wrong": [
     "ffr",
-    "josh-hayden"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
-   "player": "Drake London",
-   "consensus": 5.3,
-   "finish": 31.0,
-   "points": 10.2,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 10,
-    "flock": 4,
-    "josh-hayden": 2
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
     "flock",
     "josh-hayden"
    ]
   },
   {
    "player": "Marvin Harrison Jr.",
-   "consensus": 31.7,
+   "consensus": 31.8,
    "finish": 57.0,
    "points": 4.9,
    "kind": "bust",
    "ranks": {
     "ffr": 31,
     "flock": 51,
-    "josh-hayden": null
+    "josh-hayden": null,
+    "kiorkof": null
    },
    "right": [
     "flock",
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
    ]
   },
   {
+   "player": "Drake London",
+   "consensus": 5.8,
+   "finish": 31.0,
+   "points": 10.2,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 10,
+    "flock": 4,
+    "josh-hayden": 2,
+    "kiorkof": 7
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden"
+   ]
+  },
+  {
    "player": "Parker Washington",
-   "consensus": 13.3,
+   "consensus": 12.8,
    "finish": 37.0,
    "points": 8.4,
    "kind": "bust",
    "ranks": {
     "ffr": 13,
     "flock": 13,
-    "josh-hayden": 14
+    "josh-hayden": 14,
+    "kiorkof": 11
    },
    "right": [
+    "ffr",
+    "flock",
     "josh-hayden"
    ],
    "wrong": [
-    "ffr",
-    "flock"
+    "kiorkof"
    ]
   },
   {
    "player": "Puka Nacua",
-   "consensus": 2.0,
+   "consensus": 1.8,
    "finish": 25.0,
    "points": 11.0,
    "kind": "bust",
    "ranks": {
     "ffr": 4,
     "flock": 1,
-    "josh-hayden": 1
+    "josh-hayden": 1,
+    "kiorkof": 1
    },
    "right": [
     "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Zay Flowers",
+   "consensus": 11.0,
+   "finish": 32.0,
+   "points": 9.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 11,
+    "flock": 10,
+    "josh-hayden": 8,
+    "kiorkof": 15
+   },
+   "right": [
+    "kiorkof"
    ],
    "wrong": [
     "flock",
@@ -302,38 +369,21 @@
    ]
   },
   {
-   "player": "Zay Flowers",
-   "consensus": 9.7,
-   "finish": 32.0,
-   "points": 9.7,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 11,
-    "flock": 10,
-    "josh-hayden": 8
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Devaughn Vele",
-   "consensus": 29.7,
+   "consensus": 30.2,
    "finish": 50.5,
    "points": 5.7,
    "kind": "bust",
    "ranks": {
     "ffr": null,
     "flock": 31,
-    "josh-hayden": 26
+    "josh-hayden": 26,
+    "kiorkof": 34
    },
    "right": [
     "ffr",
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "josh-hayden"
@@ -348,43 +398,131 @@
    "ranks": {
     "ffr": 3,
     "flock": 3,
-    "josh-hayden": 3
+    "josh-hayden": 3,
+    "kiorkof": 3
    },
    "right": [],
    "wrong": []
   },
   {
    "player": "George Pickens",
-   "consensus": 11.7,
+   "consensus": 11.2,
    "finish": 30.0,
    "points": 10.3,
    "kind": "bust",
    "ranks": {
     "ffr": 8,
     "flock": 15,
-    "josh-hayden": 12
+    "josh-hayden": 12,
+    "kiorkof": 10
    },
    "right": [
     "flock",
     "josh-hayden"
    ],
    "wrong": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ]
   },
   {
    "player": "Mike Evans",
-   "consensus": 9.3,
+   "consensus": 8.5,
    "finish": 26.0,
    "points": 10.9,
    "kind": "bust",
    "ranks": {
     "ffr": 16,
     "flock": 7,
-    "josh-hayden": 5
+    "josh-hayden": 5,
+    "kiorkof": 6
    },
    "right": [
     "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Emeka Egbuka",
+   "consensus": 28.8,
+   "finish": 13.0,
+   "points": 14.3,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 28,
+    "flock": 28,
+    "josh-hayden": 31,
+    "kiorkof": 28
+   },
+   "right": [
+    "ffr",
+    "flock",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Carnell Tate",
+   "consensus": 26.0,
+   "finish": 11.0,
+   "points": 16.0,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 25,
+    "flock": 22,
+    "josh-hayden": 27,
+    "kiorkof": 30
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Chris Olave",
+   "consensus": 6.0,
+   "finish": 20.0,
+   "points": 12.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 5,
+    "flock": 5,
+    "josh-hayden": 6,
+    "kiorkof": 8
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Josh Downs",
+   "consensus": 28.2,
+   "finish": 42.0,
+   "points": 6.7,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": 27,
+    "josh-hayden": 22,
+    "kiorkof": 33
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
    ],
    "wrong": [
     "flock",
@@ -392,97 +530,24 @@
    ]
   },
   {
-   "player": "Emeka Egbuka",
-   "consensus": 29.0,
-   "finish": 13.0,
-   "points": 14.3,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": 28,
-    "flock": 28,
-    "josh-hayden": 31
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
-   "player": "Josh Downs",
-   "consensus": 27.0,
-   "finish": 42.0,
-   "points": 6.7,
-   "kind": "bust",
-   "ranks": {
-    "ffr": null,
-    "flock": 27,
-    "josh-hayden": 22
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
-   "player": "Chris Olave",
-   "consensus": 5.3,
-   "finish": 20.0,
-   "points": 12.3,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 5,
-    "flock": 5,
-    "josh-hayden": 6
-   },
-   "right": [
-    "josh-hayden"
-   ],
-   "wrong": [
-    "ffr",
-    "flock"
-   ]
-  },
-  {
-   "player": "Carnell Tate",
-   "consensus": 24.7,
-   "finish": 11.0,
-   "points": 16.0,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": 25,
-    "flock": 22,
-    "josh-hayden": 27
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr",
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Stefon Diggs",
-   "consensus": 30.7,
+   "consensus": 31.0,
    "finish": 18.0,
    "points": 13.4,
    "kind": "breakout",
    "ranks": {
     "ffr": 30,
     "flock": 30,
-    "josh-hayden": null
+    "josh-hayden": null,
+    "kiorkof": null
    },
    "right": [
     "ffr",
     "flock"
    ],
    "wrong": [
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ]
   }
  ],
@@ -528,57 +593,67 @@
      "points": 14.8
     }
    ],
-   "surprise_accuracy": 0.5909,
+   "surprise_accuracy": 0.5833,
    "surprise_calls": [
-    13,
-    22
+    14,
+    24
    ],
-   "surprise_pushes": 2,
+   "surprise_pushes": 1,
    "breakout_calls": [
     3,
-    0
+    1
    ],
    "bust_calls": [
-    10,
+    11,
     9
    ],
-   "breakout_accuracy": 1.0,
-   "bust_accuracy": 0.5263,
-   "balanced_accuracy": 0.7631,
+   "breakout_accuracy": 0.75,
+   "bust_accuracy": 0.55,
+   "balanced_accuracy": 0.65,
    "best_call": {
     "player": "Rome Odunze",
     "rank": 32,
-    "consensus": 26.0,
+    "consensus": 26.8,
     "finish": 54.5,
     "points": 5.4,
     "kind": "bust",
     "hit": true,
-    "lean": 6.0,
-    "gap": 28.5
+    "lean": 5.2,
+    "gap": 27.8
    },
    "worst_call": {
-    "player": "Jaylen Waddle",
-    "rank": 24,
-    "consensus": 26.3,
-    "finish": 58.0,
-    "points": 4.4,
+    "player": "Michael Wilson",
+    "rank": 14,
+    "consensus": 16.0,
+    "finish": 56.0,
+    "points": 5.2,
     "kind": "bust",
     "hit": false,
-    "lean": 2.3,
-    "gap": 31.7
+    "lean": 2.0,
+    "gap": 40.0
    },
    "best_breakout_call": {
     "player": "Carnell Tate",
     "rank": 22,
-    "consensus": 24.7,
+    "consensus": 26.0,
     "finish": 11.0,
     "points": 16.0,
     "kind": "breakout",
     "hit": true,
-    "lean": 2.7,
-    "gap": 13.7
+    "lean": 4.0,
+    "gap": 15.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": {
+    "player": "Germie Bernard",
+    "rank": 35,
+    "consensus": 31.8,
+    "finish": 3.0,
+    "points": 20.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.2,
+    "gap": 28.8
+   }
   },
   {
    "id": "ffr",
@@ -628,28 +703,28 @@
     12,
     23
    ],
-   "surprise_pushes": 1,
+   "surprise_pushes": 2,
    "breakout_calls": [
-    2,
+    3,
     1
    ],
    "bust_calls": [
-    10,
+    9,
     10
    ],
-   "breakout_accuracy": 0.6667,
-   "bust_accuracy": 0.5,
-   "balanced_accuracy": 0.5834,
+   "breakout_accuracy": 0.75,
+   "bust_accuracy": 0.4737,
+   "balanced_accuracy": 0.6119,
    "best_call": {
     "player": "Mike Evans",
     "rank": 16,
-    "consensus": 9.3,
+    "consensus": 8.5,
     "finish": 26.0,
     "points": 10.9,
     "kind": "bust",
     "hit": true,
-    "lean": 6.7,
-    "gap": 16.7
+    "lean": 7.5,
+    "gap": 17.5
    },
    "worst_call": {
     "player": "Ladd McConkey",
@@ -663,26 +738,131 @@
     "gap": 55.0
    },
    "best_breakout_call": {
-    "player": "Emeka Egbuka",
-    "rank": 28,
-    "consensus": 29.0,
-    "finish": 13.0,
-    "points": 14.3,
+    "player": "Carnell Tate",
+    "rank": 25,
+    "consensus": 26.0,
+    "finish": 11.0,
+    "points": 16.0,
     "kind": "breakout",
     "hit": true,
     "lean": 1.0,
-    "gap": 16.0
+    "gap": 15.0
    },
    "worst_breakout_call": {
+    "player": "Germie Bernard",
+    "rank": null,
+    "consensus": 31.8,
+    "finish": 3.0,
+    "points": 20.2,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.2,
+    "gap": 28.8
+   }
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 36,
+   "did_not_play": [
+    "DJ Moore"
+   ],
+   "shared_pool_size": 26,
+   "pairwise_accuracy_shared": 0.5278,
+   "pairwise_shared": [
+    171,
+    324
+   ],
+   "pairwise_accuracy_full_list": 0.5743,
+   "pairwise_full_list": [
+    340,
+    592
+   ],
+   "spearman_shared": 0.027,
+   "mean_rank_error_shared": 9.12,
+   "top12_hits": 3,
+   "top24_hits": 9,
+   "top12_points": 153.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Carnell Tate",
+     "ranked_in_pool": 26,
+     "finished_in_pool": 4.0,
+     "points": 16.0
+    },
+    {
+     "player": "Emeka Egbuka",
+     "ranked_in_pool": 24,
+     "finished_in_pool": 6.0,
+     "points": 14.3
+    },
+    {
+     "player": "DK Metcalf",
+     "ranked_in_pool": 23,
+     "finished_in_pool": 5.0,
+     "points": 14.8
+    }
+   ],
+   "surprise_accuracy": 0.5455,
+   "surprise_calls": [
+    12,
+    22
+   ],
+   "surprise_pushes": 3,
+   "breakout_calls": [
+    2,
+    2
+   ],
+   "bust_calls": [
+    10,
+    8
+   ],
+   "breakout_accuracy": 0.5,
+   "bust_accuracy": 0.5556,
+   "balanced_accuracy": 0.5278,
+   "best_call": {
+    "player": "Zay Flowers",
+    "rank": 15,
+    "consensus": 11.0,
+    "finish": 32.0,
+    "points": 9.7,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 21.0
+   },
+   "worst_call": {
     "player": "Carnell Tate",
-    "rank": 25,
-    "consensus": 24.7,
+    "rank": 30,
+    "consensus": 26.0,
     "finish": 11.0,
     "points": 16.0,
     "kind": "breakout",
     "hit": false,
-    "lean": 0.3,
-    "gap": 13.7
+    "lean": 4.0,
+    "gap": 15.0
+   },
+   "best_breakout_call": {
+    "player": "Germie Bernard",
+    "rank": 31,
+    "consensus": 31.8,
+    "finish": 3.0,
+    "points": 20.2,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.8,
+    "gap": 28.8
+   },
+   "worst_breakout_call": {
+    "player": "Carnell Tate",
+    "rank": 30,
+    "consensus": 26.0,
+    "finish": 11.0,
+    "points": 16.0,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 15.0
    }
   },
   {
@@ -726,56 +906,56 @@
      "points": 13.5
     }
    ],
-   "surprise_accuracy": 0.3913,
+   "surprise_accuracy": 0.3043,
    "surprise_calls": [
-    9,
+    7,
     23
    ],
-   "surprise_pushes": 1,
+   "surprise_pushes": 2,
    "breakout_calls": [
     0,
-    3
+    4
    ],
    "bust_calls": [
-    9,
-    11
+    7,
+    12
    ],
    "breakout_accuracy": 0.0,
-   "bust_accuracy": 0.45,
-   "balanced_accuracy": 0.225,
+   "bust_accuracy": 0.3684,
+   "balanced_accuracy": 0.1842,
    "best_call": {
     "player": "Jaylen Waddle",
     "rank": null,
-    "consensus": 26.3,
+    "consensus": 25.8,
     "finish": 58.0,
     "points": 4.4,
     "kind": "bust",
     "hit": true,
-    "lean": 5.7,
-    "gap": 31.7
+    "lean": 6.2,
+    "gap": 32.2
    },
    "worst_call": {
-    "player": "Denzel Boston",
-    "rank": 18,
-    "consensus": 23.3,
-    "finish": 83.5,
-    "points": 2.0,
+    "player": "Josh Downs",
+    "rank": 22,
+    "consensus": 28.2,
+    "finish": 42.0,
+    "points": 6.7,
     "kind": "bust",
     "hit": false,
-    "lean": 5.3,
-    "gap": 60.2
+    "lean": 6.2,
+    "gap": 13.8
    },
    "best_breakout_call": null,
    "worst_breakout_call": {
-    "player": "Carnell Tate",
-    "rank": 27,
-    "consensus": 24.7,
-    "finish": 11.0,
-    "points": 16.0,
+    "player": "Emeka Egbuka",
+    "rank": 31,
+    "consensus": 28.8,
+    "finish": 13.0,
+    "points": 14.3,
     "kind": "breakout",
     "hit": false,
-    "lean": 2.3,
-    "gap": 13.7
+    "lean": 2.2,
+    "gap": 15.8
    }
   }
  ],
@@ -788,7 +968,8 @@
    "played": true,
    "ffr": null,
    "flock": 42,
-   "josh-hayden": 34
+   "josh-hayden": 34,
+   "kiorkof": null
   },
   {
    "player": "Malik Nabers",
@@ -798,7 +979,8 @@
    "played": true,
    "ffr": 14,
    "flock": 9,
-   "josh-hayden": 9
+   "josh-hayden": 9,
+   "kiorkof": 5
   },
   {
    "player": "Germie Bernard",
@@ -808,7 +990,8 @@
    "played": true,
    "ffr": null,
    "flock": 35,
-   "josh-hayden": 32
+   "josh-hayden": 32,
+   "kiorkof": 30
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -818,7 +1001,8 @@
    "played": true,
    "ffr": 1,
    "flock": 2,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": 2
   },
   {
    "player": "Matthew Golden",
@@ -828,7 +1012,8 @@
    "played": true,
    "ffr": 15,
    "flock": 16,
-   "josh-hayden": 10
+   "josh-hayden": 10,
+   "kiorkof": 12
   },
   {
    "player": "DeVonta Smith",
@@ -838,7 +1023,8 @@
    "played": true,
    "ffr": 12,
    "flock": 19,
-   "josh-hayden": 16
+   "josh-hayden": 16,
+   "kiorkof": 18
   },
   {
    "player": "Carnell Tate",
@@ -848,7 +1034,8 @@
    "played": true,
    "ffr": 24,
    "flock": 22,
-   "josh-hayden": 27
+   "josh-hayden": 27,
+   "kiorkof": 29
   },
   {
    "player": "DK Metcalf",
@@ -858,7 +1045,8 @@
    "played": true,
    "ffr": 26,
    "flock": 21,
-   "josh-hayden": 17
+   "josh-hayden": 17,
+   "kiorkof": 26
   },
   {
    "player": "Emeka Egbuka",
@@ -868,7 +1056,8 @@
    "played": true,
    "ffr": 27,
    "flock": 28,
-   "josh-hayden": 31
+   "josh-hayden": 31,
+   "kiorkof": 27
   },
   {
    "player": "Keon Coleman",
@@ -878,7 +1067,8 @@
    "played": true,
    "ffr": null,
    "flock": 38,
-   "josh-hayden": 38
+   "josh-hayden": 38,
+   "kiorkof": null
   },
   {
    "player": "Luther Burden III",
@@ -888,7 +1078,8 @@
    "played": true,
    "ffr": 25,
    "flock": 20,
-   "josh-hayden": 23
+   "josh-hayden": 23,
+   "kiorkof": 22
   },
   {
    "player": "Ryan Flournoy",
@@ -898,7 +1089,8 @@
    "played": true,
    "ffr": null,
    "flock": 46,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Stefon Diggs",
@@ -908,7 +1100,8 @@
    "played": true,
    "ffr": 29,
    "flock": 30,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Jalen Coker",
@@ -918,7 +1111,8 @@
    "played": true,
    "ffr": 17,
    "flock": 18,
-   "josh-hayden": 21
+   "josh-hayden": 21,
+   "kiorkof": 20
   },
   {
    "player": "Chris Olave",
@@ -928,7 +1122,8 @@
    "played": true,
    "ffr": 5,
    "flock": 5,
-   "josh-hayden": 6
+   "josh-hayden": 6,
+   "kiorkof": 8
   },
   {
    "player": "Keenan Allen",
@@ -938,7 +1133,8 @@
    "played": true,
    "ffr": null,
    "flock": 41,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Tetairoa McMillan",
@@ -948,7 +1144,8 @@
    "played": true,
    "ffr": 18,
    "flock": 17,
-   "josh-hayden": 19
+   "josh-hayden": 19,
+   "kiorkof": 17
   },
   {
    "player": "CeeDee Lamb",
@@ -958,7 +1155,8 @@
    "played": true,
    "ffr": 3,
    "flock": 3,
-   "josh-hayden": 3
+   "josh-hayden": 3,
+   "kiorkof": 3
   },
   {
    "player": "Khalil Shakir",
@@ -968,7 +1166,8 @@
    "played": true,
    "ffr": null,
    "flock": 34,
-   "josh-hayden": 30
+   "josh-hayden": 30,
+   "kiorkof": null
   },
   {
    "player": "Puka Nacua",
@@ -978,7 +1177,8 @@
    "played": true,
    "ffr": 4,
    "flock": 1,
-   "josh-hayden": 1
+   "josh-hayden": 1,
+   "kiorkof": 1
   },
   {
    "player": "Mike Evans",
@@ -988,17 +1188,8 @@
    "played": true,
    "ffr": 16,
    "flock": 7,
-   "josh-hayden": 5
-  },
-  {
-   "player": "Xavier Worthy",
-   "team": "KC",
-   "points": 10.8,
-   "finish": 27.5,
-   "played": true,
-   "ffr": null,
-   "flock": 25,
-   "josh-hayden": 29
+   "josh-hayden": 5,
+   "kiorkof": 6
   },
   {
    "player": "Jakobi Meyers",
@@ -1008,7 +1199,19 @@
    "played": true,
    "ffr": null,
    "flock": 36,
-   "josh-hayden": 35
+   "josh-hayden": 35,
+   "kiorkof": 34
+  },
+  {
+   "player": "Xavier Worthy",
+   "team": "KC",
+   "points": 10.8,
+   "finish": 27.5,
+   "played": true,
+   "ffr": null,
+   "flock": 25,
+   "josh-hayden": 29,
+   "kiorkof": 23
   },
   {
    "player": "Romeo Doubs",
@@ -1018,7 +1221,8 @@
    "played": true,
    "ffr": null,
    "flock": 33,
-   "josh-hayden": 25
+   "josh-hayden": 25,
+   "kiorkof": 31
   },
   {
    "player": "George Pickens",
@@ -1028,7 +1232,8 @@
    "played": true,
    "ffr": 8,
    "flock": 15,
-   "josh-hayden": 12
+   "josh-hayden": 12,
+   "kiorkof": 10
   },
   {
    "player": "Drake London",
@@ -1038,7 +1243,8 @@
    "played": true,
    "ffr": 10,
    "flock": 4,
-   "josh-hayden": 2
+   "josh-hayden": 2,
+   "kiorkof": 7
   },
   {
    "player": "Zay Flowers",
@@ -1048,7 +1254,8 @@
    "played": true,
    "ffr": 11,
    "flock": 10,
-   "josh-hayden": 8
+   "josh-hayden": 8,
+   "kiorkof": 15
   },
   {
    "player": "Nico Collins",
@@ -1058,7 +1265,8 @@
    "played": true,
    "ffr": 7,
    "flock": 6,
-   "josh-hayden": 7
+   "josh-hayden": 7,
+   "kiorkof": 9
   },
   {
    "player": "Parker Washington",
@@ -1068,7 +1276,8 @@
    "played": true,
    "ffr": 13,
    "flock": 13,
-   "josh-hayden": 14
+   "josh-hayden": 14,
+   "kiorkof": 11
   },
   {
    "player": "Christian Watson",
@@ -1078,7 +1287,8 @@
    "played": true,
    "ffr": 2,
    "flock": 8,
-   "josh-hayden": 4
+   "josh-hayden": 4,
+   "kiorkof": 4
   },
   {
    "player": "Kendrick Bourne",
@@ -1088,7 +1298,8 @@
    "played": true,
    "ffr": null,
    "flock": 39,
-   "josh-hayden": 33
+   "josh-hayden": 33,
+   "kiorkof": null
   },
   {
    "player": "Josh Downs",
@@ -1098,7 +1309,8 @@
    "played": true,
    "ffr": null,
    "flock": 27,
-   "josh-hayden": 22
+   "josh-hayden": 22,
+   "kiorkof": 32
   },
   {
    "player": "Antonio Williams",
@@ -1108,7 +1320,8 @@
    "played": true,
    "ffr": null,
    "flock": 48,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Garrett Wilson",
@@ -1118,7 +1331,8 @@
    "played": true,
    "ffr": 9,
    "flock": 12,
-   "josh-hayden": 13
+   "josh-hayden": 13,
+   "kiorkof": 13
   },
   {
    "player": "Quentin Johnston",
@@ -1128,17 +1342,8 @@
    "played": true,
    "ffr": null,
    "flock": 47,
-   "josh-hayden": null
-  },
-  {
-   "player": "Devaughn Vele",
-   "team": "NO",
-   "points": 5.7,
-   "finish": 50.5,
-   "played": true,
-   "ffr": null,
-   "flock": 31,
-   "josh-hayden": 26
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Chris Godwin Jr.",
@@ -1148,17 +1353,19 @@
    "played": true,
    "ffr": null,
    "flock": 45,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
-   "player": "Davante Adams",
-   "team": "LAR",
-   "points": 5.4,
-   "finish": 54.5,
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "points": 5.7,
+   "finish": 50.5,
    "played": true,
-   "ffr": 6,
-   "flock": 11,
-   "josh-hayden": 11
+   "ffr": null,
+   "flock": 31,
+   "josh-hayden": 26,
+   "kiorkof": 33
   },
   {
    "player": "Rome Odunze",
@@ -1168,7 +1375,19 @@
    "played": true,
    "ffr": 21,
    "flock": 32,
-   "josh-hayden": 24
+   "josh-hayden": 24,
+   "kiorkof": 28
+  },
+  {
+   "player": "Davante Adams",
+   "team": "LAR",
+   "points": 5.4,
+   "finish": 54.5,
+   "played": true,
+   "ffr": 6,
+   "flock": 11,
+   "josh-hayden": 11,
+   "kiorkof": 14
   },
   {
    "player": "Michael Wilson",
@@ -1178,7 +1397,8 @@
    "played": true,
    "ffr": 19,
    "flock": 14,
-   "josh-hayden": 15
+   "josh-hayden": 15,
+   "kiorkof": 16
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -1188,7 +1408,8 @@
    "played": true,
    "ffr": 30,
    "flock": 51,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Jaylen Waddle",
@@ -1198,7 +1419,8 @@
    "played": true,
    "ffr": 22,
    "flock": 24,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": 24
   },
   {
    "player": "Wan'Dale Robinson",
@@ -1208,17 +1430,8 @@
    "played": true,
    "ffr": null,
    "flock": 37,
-   "josh-hayden": 36
-  },
-  {
-   "player": "Dontayvion Wicks",
-   "team": "PHI",
-   "points": 3.4,
-   "finish": 67.5,
-   "played": true,
-   "ffr": null,
-   "flock": 43,
-   "josh-hayden": 37
+   "josh-hayden": 36,
+   "kiorkof": null
   },
   {
    "player": "Makai Lemon",
@@ -1228,7 +1441,19 @@
    "played": true,
    "ffr": null,
    "flock": 44,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Dontayvion Wicks",
+   "team": "PHI",
+   "points": 3.4,
+   "finish": 67.5,
+   "played": true,
+   "ffr": null,
+   "flock": 43,
+   "josh-hayden": 37,
+   "kiorkof": 35
   },
   {
    "player": "Terry McLaurin",
@@ -1238,7 +1463,8 @@
    "played": true,
    "ffr": 23,
    "flock": 26,
-   "josh-hayden": 20
+   "josh-hayden": 20,
+   "kiorkof": 19
   },
   {
    "player": "Courtland Sutton",
@@ -1248,7 +1474,8 @@
    "played": true,
    "ffr": null,
    "flock": 40,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Kalif Raymond",
@@ -1258,7 +1485,8 @@
    "played": true,
    "ffr": null,
    "flock": 49,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Ladd McConkey",
@@ -1268,7 +1496,8 @@
    "played": true,
    "ffr": 20,
    "flock": 29,
-   "josh-hayden": 28
+   "josh-hayden": 28,
+   "kiorkof": 25
   },
   {
    "player": "Denzel Boston",
@@ -1278,7 +1507,8 @@
    "played": true,
    "ffr": 28,
    "flock": 23,
-   "josh-hayden": 18
+   "josh-hayden": 18,
+   "kiorkof": 21
   },
   {
    "player": "Brandin Cooks",
@@ -1288,7 +1518,8 @@
    "played": true,
    "ffr": null,
    "flock": null,
-   "josh-hayden": 39
+   "josh-hayden": 39,
+   "kiorkof": null
   },
   {
    "player": "Brian Thomas Jr.",
@@ -1298,7 +1529,8 @@
    "played": true,
    "ffr": null,
    "flock": 50,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Rashee Rice",
@@ -1308,7 +1540,19 @@
    "played": false,
    "ffr": 31,
    "flock": null,
-   "josh-hayden": null
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "DJ Moore",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": null,
+   "kiorkof": 36
   }
  ]
 }

@@ -652,6 +652,198 @@
      "player": "Romeo Doubs"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "yAfjQ-9yt6E",
+   "video_url": "https://www.youtube.com/watch?v=yAfjQ-9yt6E",
+   "title": "Week 3 Wide Receiver Rankings - 2026 Fantasy Football",
+   "published": "2026-09-23",
+   "captured_from": "final tier board at 32:52 (36 WRs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Parker Washington"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Puka Nacua"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Mike Evans"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Davante Adams"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Jalen Coker"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 26,
+     "tier": "F",
+     "player": "Josh Downs"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 30,
+     "tier": "G",
+     "player": "Adonai Mitchell"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Denzel Boston"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "DeVaughn Vele"
+    },
+    {
+     "rank": 36,
+     "tier": "I",
+     "player": "Romeo Doubs"
+    }
+   ]
   }
  ]
 }

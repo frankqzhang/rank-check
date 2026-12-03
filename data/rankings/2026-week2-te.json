@@ -202,6 +202,103 @@
      "player": "Jake Ferguson"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "ZXdL1U_PaLs",
+   "video_url": "https://www.youtube.com/watch?v=ZXdL1U_PaLs",
+   "title": "Week 2 TE + QB Rankings & Tiers - 2026 Fantasy Football",
+   "published": "2026-09-17",
+   "captured_from": "final tier board at 18:11, tight ends first, just before the QB section (17 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Kyle Pitts"
+    }
+   ]
   }
  ]
 }

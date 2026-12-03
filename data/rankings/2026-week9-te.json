@@ -217,6 +217,103 @@
      "player": "Dalton Schultz"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "jdHsTbEXex0",
+   "video_url": "https://www.youtube.com/watch?v=jdHsTbEXex0",
+   "title": "Week 9 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-11-05",
+   "captured_from": "final tier board at 16:02, tight ends first, just before the QB section (17 TEs; tiles show full names); #17 Terrance Ferguson sits in tier E without a number label; he is the last player discussed, so he is 17th",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Mike Gesicki"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Terrance Ferguson"
+    }
+   ]
   }
  ]
 }

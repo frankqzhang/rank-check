@@ -12,3 +12,11 @@ S: Josh Allen
 A: Dak Prescott | Joe Burrow | Lamar Jackson | Trevor Lawrence | Drake Maye
 B: Jayden Daniels | Jacoby Brissett | Jordan Love | Matthew Stafford | Bryce Young | Jared Goff
 C: Kyler Murray | Caleb Williams | Patrick Mahomes | Sam Darnold | Kirk Cousins | Baker Mayfield
+
+## kiorkof
+captured: final tier board at 20:29, after the tight ends, before the closing picks (16 QBs; tiles show full names)
+S: Josh Allen | Joe Burrow | Drake Maye
+A: Dak Prescott | Lamar Jackson | Trevor Lawrence | Jayden Daniels
+B: Jordan Love | Jacoby Brissett | Matthew Stafford | Jared Goff
+C: Bryce Young | Caleb Williams | Patrick Mahomes
+D: Kirk Cousins | Geno Smith

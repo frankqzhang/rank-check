@@ -197,6 +197,98 @@
      "player": "Malik Willis"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "jdHsTbEXex0",
+   "video_url": "https://www.youtube.com/watch?v=jdHsTbEXex0",
+   "title": "Week 9 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-11-05",
+   "captured_from": "final tier board at 22:09, after the tight ends, before the Patreon slide (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Malik Willis"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Kirk Cousins"
+    }
+   ]
   }
  ]
 }

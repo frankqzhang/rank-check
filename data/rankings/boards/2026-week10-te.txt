@@ -12,3 +12,11 @@ S: Trey McBride | George Kittle | Brock Bowers
 A: Tyler Warren | Isaiah Likely | Travis Kelce | Sam LaPorta
 B: T.J. Hockenson | Tucker Kraft | Dalton Kincaid | Harold Fannin Jr. | Kyle Pitts
 C: Hunter Henry | Tyler Higbee | Brenton Strange | Chig Okonkwo | Colby Parkinson | Dalton Schultz | Greg Dulcich
+
+## kiorkof
+captured: final tier board at 12:47, tight ends first, just before the QB section (17 TEs; tiles show full names)
+S: George Kittle | Brock Bowers | Trey McBride
+A: Tyler Warren | Isaiah Likely
+B: Travis Kelce | Dalton Kincaid | Sam LaPorta | Harold Fannin Jr.
+C: Hunter Henry | Tucker Kraft | T.J. Hockenson | Kyle Pitts
+D: Mike Gesicki | Colby Parkinson | Darren Waller | Chig Okonkwo

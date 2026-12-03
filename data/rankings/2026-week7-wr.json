@@ -652,6 +652,198 @@
      "player": "Wan'Dale Robinson"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "KlPRzZythoE",
+   "video_url": "https://www.youtube.com/watch?v=KlPRzZythoE",
+   "title": "Week 7 Wide Receiver Rankings - 2026 Fantasy Football",
+   "published": "2026-10-21",
+   "captured_from": "final tier board at 30:03 (36 WRs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Puka Nacua"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Jalen Coker"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Luther Burden"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Germie Bernard"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Carnell Tate"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Michael Wilson"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Xavier Worthy"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Denzel Boston"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "Omar Cooper Jr."
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Keenan Allen"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Malik Washington"
+    },
+    {
+     "rank": 34,
+     "tier": "G",
+     "player": "Demario Douglas"
+    },
+    {
+     "rank": 35,
+     "tier": "G",
+     "player": "Jaylin Noel"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Josh Downs"
+    }
+   ]
   }
  ]
 }

@@ -202,6 +202,98 @@
      "player": "Mike Gesicki"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "cFEgOk7xqfA",
+   "video_url": "https://www.youtube.com/watch?v=cFEgOk7xqfA",
+   "title": "Week 11 TE + QB - 2026 Fantasy Football",
+   "published": "2026-11-19",
+   "captured_from": "final tier board at 11:58, tight ends first, just before the QB section (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Chig Okonkwo"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Mike Gesicki"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    }
+   ]
   }
  ]
 }

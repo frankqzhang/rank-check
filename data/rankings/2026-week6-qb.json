@@ -207,6 +207,98 @@
      "player": "Michael Penix Jr."
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "t1isGhfkd5c",
+   "video_url": "https://www.youtube.com/watch?v=t1isGhfkd5c",
+   "title": "Week 6 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-10-15",
+   "captured_from": "final tier board at 22:21, after the tight ends, before the closing picks (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Jameis Winston"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Kirk Cousins"
+    }
+   ]
   }
  ]
 }

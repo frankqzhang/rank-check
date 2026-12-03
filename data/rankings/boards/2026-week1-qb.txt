@@ -13,3 +13,12 @@ B: Jaxson Dart | Caleb Williams | Dak Prescott | Drake Maye
 C: Trevor Lawrence | Jared Goff | Kyler Murray | Jayden Daniels | Matthew Stafford | Brock Purdy
 D: Tyler Shough | Baker Mayfield | Jordan Love | Patrick Mahomes | Bo Nix
 E: Malik Willis | Daniel Jones | Sam Darnold | C.J. Stroud
+
+## kiorkof
+captured: final tier board at 16:51 (18 QBs; tiles show full names)
+S: Justin Herbert | Jalen Hurts | Lamar Jackson | Josh Allen
+A: Joe Burrow | Dak Prescott | Jaxson Dart
+B: Caleb Williams | Matthew Stafford | Trevor Lawrence
+C: Jared Goff | Brock Purdy | Jayden Daniels
+D: Baker Mayfield | Tyler Shough | Kyler Murray
+E: Jordan Love | Patrick Mahomes

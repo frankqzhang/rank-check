@@ -12,3 +12,11 @@ A: Tyler Warren | Travis Kelce | T.J. Hockenson | Chig Okonkwo
 B: Sam LaPorta | Mark Andrews
 C: Dalton Schultz | Brenton Strange | Dallas Goedert | Dalton Kincaid | Cade Otton | Gunnar Helm | Michael Mayer | Mike Gesicki
 note: #19 sits past the usual right edge, half behind the host camera; it reads "...SICKI" @ WAS, which is Cincinnati's game, so it is Mike Gesicki. Helm is Gunnar Helm (TEN)
+
+## kiorkof
+captured: final tier board at 11:58, tight ends first, just before the QB section (16 TEs; tiles show full names)
+S: George Kittle | Isaiah Likely | Colston Loveland | Trey McBride
+A: T.J. Hockenson | Tyler Warren | Travis Kelce
+B: Mark Andrews | Sam LaPorta | Michael Mayer | Dalton Kincaid
+C: Chig Okonkwo | Dallas Goedert
+D: Mike Gesicki | Brenton Strange | Pat Freiermuth

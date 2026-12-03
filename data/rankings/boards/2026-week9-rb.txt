@@ -26,3 +26,15 @@ C: Bucky Irving | Josh Jacobs | Derrick Henry | Ollie Gordon II | Chase Brown | 
 D: Jonah Coleman | Saquon Barkley | Breece Hall | Quinshon Judkins | Blake Corum
 E: Rhamondre Stevenson | Cam Skattebo | Braelon Allen | Rachaad White
 F: Woody Marks | Jadarian Price | Aaron Jones Sr. | Zach Charbonnet | Alvin Kamara | Kendre Miller
+
+## kiorkof
+captured: final tier board at 32:47 (40 RBs; tiles show full names)
+S: Jahmyr Gibbs | Kenneth Walker III | Bijan Robinson | Christian McCaffrey
+A: Javonte Williams | James Cook | Chuba Hubbard | Kyren Williams | Jonathan Taylor
+B: D'Andre Swift | Jonah Coleman | Bucky Irving | Bhayshul Tuten | Josh Jacobs
+C: Chase Brown | Rhamondre Stevenson | Blake Corum | Cam Skattebo | Ollie Gordon II
+D: Derrick Henry | Saquon Barkley | Quinshon Judkins | Rachaad White | Ashton Jeanty
+E: Tyler Allgeier | Braelon Allen | Jadarian Price | Travis Etienne | Woody Marks
+F: Kenny Gainwell | Mike Washington Jr. | Breece Hall | Aaron Jones
+G: Zach Charbonnet | Jordan Mason | Chris Rodriguez Jr. | Omarion Hampton | David Montgomery
+H: Dylan Sampson | Seth McGowan

@@ -641,6 +641,198 @@
      "team": "JAX"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "xnIx4G5-GsQ",
+   "video_url": "https://www.youtube.com/watch?v=xnIx4G5-GsQ",
+   "title": "Week 5 Wide Receiver Rankings - 2026 Fantasy Football",
+   "published": "2026-10-07",
+   "captured_from": "final tier board at 30:47 (36 WRs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Puka Nacua"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Michael Wilson"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Davante Adams"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Parker Washington"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 22,
+     "tier": "F",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 23,
+     "tier": "F",
+     "player": "Mike Evans"
+    },
+    {
+     "rank": 24,
+     "tier": "F",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 25,
+     "tier": "F",
+     "player": "Carnell Tate"
+    },
+    {
+     "rank": 26,
+     "tier": "G",
+     "player": "Luther Burden"
+    },
+    {
+     "rank": 27,
+     "tier": "G",
+     "player": "Romeo Doubs"
+    },
+    {
+     "rank": 28,
+     "tier": "G",
+     "player": "Rome Odunze"
+    },
+    {
+     "rank": 29,
+     "tier": "G",
+     "player": "Josh Downs"
+    },
+    {
+     "rank": 30,
+     "tier": "H",
+     "player": "DeVaughn Vele"
+    },
+    {
+     "rank": 31,
+     "tier": "H",
+     "player": "Keon Coleman"
+    },
+    {
+     "rank": 32,
+     "tier": "H",
+     "player": "Denzel Boston"
+    },
+    {
+     "rank": 33,
+     "tier": "I",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 34,
+     "tier": "I",
+     "player": "Dontayvion Wicks"
+    },
+    {
+     "rank": 35,
+     "tier": "I",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 36,
+     "tier": "I",
+     "player": "Tre' Harris"
+    }
+   ]
   }
  ]
 }

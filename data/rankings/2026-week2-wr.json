@@ -660,6 +660,218 @@
      "player": "Marvin Harrison Jr."
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "nGsONEPUw3o",
+   "video_url": "https://www.youtube.com/watch?v=nGsONEPUw3o",
+   "title": "Week 2 Wide Receiver Rankings & Tiers - 2026 Fantasy Football",
+   "published": "2026-09-16",
+   "captured_from": "final tier board at 37:39 (40 WRs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Puka Nacua"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Parker Washington"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Mike Evans"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Luther Burden"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Drake London"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Davante Adams"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Jalen Coker"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 32,
+     "tier": "F",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 33,
+     "tier": "F",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 34,
+     "tier": "G",
+     "player": "Rome Odunze"
+    },
+    {
+     "rank": 35,
+     "tier": "G",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 36,
+     "tier": "G",
+     "player": "DeVaughn Vele"
+    },
+    {
+     "rank": 37,
+     "tier": "G",
+     "player": "Quentin Johnston"
+    },
+    {
+     "rank": 38,
+     "tier": "H",
+     "player": "Chris Godwin"
+    },
+    {
+     "rank": 39,
+     "tier": "H",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 40,
+     "tier": "H",
+     "player": "Wan'Dale Robinson"
+    }
+   ]
   }
  ]
 }

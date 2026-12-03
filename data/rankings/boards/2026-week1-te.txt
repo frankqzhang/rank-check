@@ -15,3 +15,13 @@ B: Sam LaPorta | Kyle Pitts | Tucker Kraft
 C: Juwan Johnson | Harold Fannin Jr. | George Kittle | Travis Kelce
 D: Mark Andrews | Dalton Kincaid | Dallas Goedert
 E: Isaiah Likely | Michael Mayer | Hunter Henry | Dalton Schultz | Jake Ferguson
+
+## kiorkof
+captured: final tier board at 18:18 (18 TEs; tiles show full names)
+S: Brock Bowers | Trey McBride
+A: Colston Loveland | Tyler Warren
+B: Kyle Pitts | Travis Kelce
+C: Tucker Kraft | Dallas Goedert | Sam LaPorta
+D: Juwan Johnson | Harold Fannin Jr. | Isaiah Likely | Mark Andrews
+E: Jake Ferguson | Dalton Kincaid
+F: George Kittle | Brenton Strange | Hunter Henry

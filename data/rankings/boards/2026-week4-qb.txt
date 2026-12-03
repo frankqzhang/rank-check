@@ -13,3 +13,12 @@ B: Tyler Shough | Joe Burrow | Trevor Lawrence | Patrick Mahomes | Dak Prescott
 C: Brock Purdy | Jared Goff | Bryce Young | Jalen Hurts
 D: Matthew Stafford | Kyler Murray | C.J. Stroud | Jordan Love
 E: Bo Nix | Drake Maye | Daniel Jones | Marcus Mariota | Jacoby Brissett | Justin Herbert
+
+## kiorkof
+captured: final tier board at 27:32, after the tight ends (16 QBs; tiles show full names)
+S: Josh Allen
+A: Lamar Jackson | Tyler Shough | Trevor Lawrence | Joe Burrow
+B: Patrick Mahomes | Jared Goff | Brock Purdy | Matthew Stafford
+C: Dak Prescott | Jordan Love
+D: Bryce Young | Jalen Hurts | Bo Nix
+E: Marcus Mariota | Kyler Murray

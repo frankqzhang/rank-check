@@ -594,6 +594,198 @@
      "player": "Tyler Allgeier"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "SI1McTl7ATQ",
+   "video_url": "https://www.youtube.com/watch?v=SI1McTl7ATQ",
+   "title": "Week 10 Running Back Rankings - 2026 Fantasy Football",
+   "published": "2026-11-10",
+   "captured_from": "final tier board at 28:49 (36 RBs; tiles show full names); #36 is labelled \"Bam Knight\", Zonovan Knight's nickname. The I row also holds Travis Etienne and David Montgomery with no numbers (ruled out; neither played), so they are left off",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Ollie Gordon II"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Corey Kiner"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Audric Estime"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Jadarian Price"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Dylan Sampson"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Braelon Allen"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Kaleb Johnson"
+    },
+    {
+     "rank": 34,
+     "tier": "G",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Zonovan Knight"
+    }
+   ]
   }
  ]
 }

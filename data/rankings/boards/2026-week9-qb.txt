@@ -11,3 +11,11 @@ S: Josh Allen | Joe Burrow
 A: Caleb Williams | Brock Purdy | Patrick Mahomes | Dak Prescott | Drake Maye
 B: Jared Goff | Jayden Daniels | Trevor Lawrence
 C: Matthew Stafford | C.J. Stroud | Tyler Shough | Jordan Love | Kirk Cousins | Malik Willis
+
+## kiorkof
+captured: final tier board at 22:09, after the tight ends, before the Patreon slide (16 QBs; tiles show full names)
+S: Josh Allen | Joe Burrow | Brock Purdy
+A: Dak Prescott | Caleb Williams | Patrick Mahomes | Drake Maye
+B: Jared Goff | Trevor Lawrence | Jordan Love
+C: Tyler Shough | Matthew Stafford | Jayden Daniels | C.J. Stroud
+D: Malik Willis | Kirk Cousins

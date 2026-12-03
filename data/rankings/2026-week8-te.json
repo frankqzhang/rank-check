@@ -217,6 +217,98 @@
      "player": "Mike Gesicki"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "fZUXvAFRmUI",
+   "video_url": "https://www.youtube.com/watch?v=fZUXvAFRmUI",
+   "title": "Week 8 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-10-29",
+   "captured_from": "final tier board at 14:03, tight ends first, just before the QB section (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Chig Okonkwo"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Mark Andrews"
+    }
+   ]
   }
  ]
 }

@@ -202,6 +202,108 @@
      "player": "Jake Ferguson"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "tyoub9XkVcI",
+   "video_url": "https://www.youtube.com/watch?v=tyoub9XkVcI",
+   "title": "Week 1 Tight End Rankings - 2026 Fantasy Football",
+   "published": "2026-09-09",
+   "captured_from": "final tier board at 18:18 (18 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 10,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 16,
+     "tier": "F",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 17,
+     "tier": "F",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 18,
+     "tier": "F",
+     "player": "Hunter Henry"
+    }
+   ]
   }
  ]
 }

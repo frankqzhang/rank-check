@@ -197,6 +197,98 @@
      "player": "Bo Nix"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "ZXdL1U_PaLs",
+   "video_url": "https://www.youtube.com/watch?v=ZXdL1U_PaLs",
+   "title": "Week 2 TE + QB Rankings & Tiers - 2026 Fantasy Football",
+   "published": "2026-09-17",
+   "captured_from": "final tier board at 30:19, after the tight ends (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Matthew Stafford"
+    }
+   ]
   }
  ]
 }

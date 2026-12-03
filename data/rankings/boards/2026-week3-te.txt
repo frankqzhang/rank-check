@@ -14,3 +14,12 @@ C: Tucker Kraft | Isaiah Likely
 D: Colston Loveland | Juwan Johnson | Jake Ferguson | Terrance Ferguson | Harold Fannin Jr.
 E: Kyle Pitts | Hunter Henry | T.J. Hockenson | Brenton Strange | Pat Freiermuth
 note: two "Ferguson" tiles: #14 (vs BAL) is Jake Ferguson of Dallas, #15 (Rams colours, @ DEN) is Terrance Ferguson of the Rams
+
+## kiorkof
+captured: final tier board at 18:09, tight ends first, just before the QB section (16 TEs; tiles show full names)
+S: Trey McBride | Brock Bowers
+A: Dalton Kincaid | Dalton Schultz | Travis Kelce
+B: Sam LaPorta | Tucker Kraft | George Kittle
+C: Isaiah Likely | Terrance Ferguson | Tyler Warren | Oronde Gadsden
+D: Mark Andrews | Juwan Johnson | Jake Ferguson
+E: Kenyon Sadiq

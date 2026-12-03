@@ -26,3 +26,15 @@ A: Christian Watson | Matthew Golden | Drake London | Justin Jefferson | Zay Flo
 B: Tetairoa McMillan | Jalen Coker | Tee Higgins | George Pickens | Garrett Wilson | DK Metcalf | Emeka Egbuka | Michael Wilson | Jameson Williams @DET
 C: Jaylen Waddle | Germie Bernard | Carnell Tate | Xavier Worthy | Denzel Boston | Devaughn Vele | Omar Cooper Jr. | Tre Tucker | Chris Godwin | Malik Washington @MIA
 D: Jordan Addison | Keenan Allen | KC Concepcion | Ja'Kobi Lane @BAL | Josh Downs | Christian Kirk | Wan'Dale Robinson
+
+## kiorkof
+captured: final tier board at 30:03 (36 WRs; tiles show full names)
+S: Puka Nacua | Ja'Marr Chase | Jaxon Smith-Njigba
+A: Amon-Ra St. Brown | Drake London | CeeDee Lamb | A.J. Brown
+B: Justin Jefferson | Christian Watson | Chris Olave | Malik Nabers | Matthew Golden
+C: Garrett Wilson | Tee Higgins | Nico Collins | DeVonta Smith | George Pickens
+D: Tetairoa McMillan | DK Metcalf | Jalen Coker | Zay Flowers | Luther Burden
+E: Emeka Egbuka | Germie Bernard | Carnell Tate | Michael Wilson
+F: Xavier Worthy | Jaylen Waddle | Jameson Williams | Denzel Boston | Omar Cooper Jr.
+G: Keenan Allen | Malik Washington | Demario Douglas | Jaylin Noel
+H: Josh Downs

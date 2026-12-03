@@ -13,3 +13,12 @@ B: Jordan Love | Jared Goff | Brock Purdy | Joe Burrow | C.J. Stroud
 C: Dak Prescott | Bryce Young | Matthew Stafford
 D: Kyler Murray | Patrick Mahomes | Bo Nix | Tyler Shough
 E: Aaron Rodgers | Kirk Cousins | Deshaun Watson | Michael Penix Jr. | Baker Mayfield
+
+## kiorkof
+captured: final tier board at 20:38, after the tight ends, before the QB strength-of-schedule table (16 QBs; tiles show full names)
+S: Drake Maye | Caleb Williams | Joe Burrow
+A: Jordan Love | Matthew Stafford | Jared Goff | Brock Purdy
+B: C.J. Stroud | Dak Prescott
+C: Kyler Murray | Bryce Young | Patrick Mahomes
+D: Tyler Shough | Aaron Rodgers
+E: Michael Penix Jr. | Geno Smith

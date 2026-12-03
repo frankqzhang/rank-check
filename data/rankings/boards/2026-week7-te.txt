@@ -13,3 +13,12 @@ B: Tucker Kraft | Travis Kelce
 C: Colston Loveland | Dallas Goedert | Tyler Higbee
 D: Hunter Henry | Harold Fannin Jr. | T.J. Hockenson
 E: Cade Otton | Mark Andrews | Juwan Johnson | Kyle Pitts | Pat Freiermuth
+
+## kiorkof
+captured: final tier board at 13:55, tight ends first, before the TE strength-of-schedule table (16 TEs; tiles show full names)
+S: George Kittle | Brock Bowers | Trey McBride
+A: Isaiah Likely | Sam LaPorta
+B: Colston Loveland | Tucker Kraft
+C: Travis Kelce | Tyler Higbee | Dallas Goedert | Hunter Henry | T.J. Hockenson
+D: Pat Freiermuth | Juwan Johnson
+E: Harold Fannin Jr. | Kyle Pitts

@@ -22,91 +22,120 @@
   "Jameis Winston"
  ],
  "surprise_spots": 8,
- "surprise_depth": 18,
+ "surprise_depth": 16,
  "surprises": [
   {
    "player": "Patrick Mahomes",
-   "consensus": 8.5,
+   "consensus": 8.0,
    "finish": 23.0,
    "points": 11.48,
    "kind": "bust",
    "ranks": {
     "ffr": 7,
-    "flock": 10
+    "flock": 10,
+    "kiorkof": 7
    },
    "right": [
     "flock"
    ],
    "wrong": [
-    "ffr"
-   ]
-  },
-  {
-   "player": "C.J. Stroud",
-   "consensus": 16.5,
-   "finish": 3.0,
-   "points": 23.98,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": 18,
-    "flock": 15
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
-   "player": "Michael Penix Jr.",
-   "consensus": 18.5,
-   "finish": 5.0,
-   "points": 23.1,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": null,
-    "flock": 18
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ]
   },
   {
    "player": "Dak Prescott",
-   "consensus": 5.5,
+   "consensus": 5.3,
    "finish": 18.5,
    "points": 13.02,
    "kind": "bust",
    "ranks": {
     "ffr": 5,
-    "flock": 6
+    "flock": 6,
+    "kiorkof": 5
    },
    "right": [
     "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Bo Nix",
+   "consensus": 16.7,
+   "finish": 29.0,
+   "points": 4.48,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 16,
+    "flock": null,
+    "kiorkof": null
+   },
+   "right": [
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
    ]
   },
   {
-   "player": "Bo Nix",
-   "consensus": 17.5,
-   "finish": 29.0,
-   "points": 4.48,
+   "player": "Jameis Winston",
+   "consensus": 14.3,
+   "finish": 26.0,
+   "points": 8.48,
    "kind": "bust",
    "ranks": {
-    "ffr": 16,
-    "flock": null
+    "ffr": 13,
+    "flock": 17,
+    "kiorkof": 13
    },
    "right": [
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "C.J. Stroud",
+   "consensus": 14.7,
+   "finish": 3.0,
+   "points": 23.98,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 18,
+    "flock": 15,
+    "kiorkof": 12
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Jacoby Brissett",
+   "consensus": 16.0,
+   "finish": 27.0,
+   "points": 7.92,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "flock": null,
+    "kiorkof": 14
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -117,41 +146,8 @@
    "kind": "bust",
    "ranks": {
     "ffr": 4,
-    "flock": 2
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
-   "player": "Jameis Winston",
-   "consensus": 15.0,
-   "finish": 26.0,
-   "points": 8.48,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 13,
-    "flock": 17
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
-   "player": "Trevor Lawrence",
-   "consensus": 10.0,
-   "finish": 1.0,
-   "points": 28.34,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": 8,
-    "flock": 12
+    "flock": 2,
+    "kiorkof": 3
    },
    "right": [
     "ffr"
@@ -168,152 +164,71 @@
    "kind": "bust",
    "ranks": {
     "ffr": 1,
-    "flock": 1
+    "flock": 1,
+    "kiorkof": 1
    },
    "right": [],
    "wrong": []
   },
   {
    "player": "Brock Purdy",
-   "consensus": 2.5,
+   "consensus": 2.3,
    "finish": 11.0,
    "points": 17.36,
    "kind": "bust",
    "ranks": {
     "ffr": 2,
-    "flock": 3
+    "flock": 3,
+    "kiorkof": 2
    },
    "right": [
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Trevor Lawrence",
+   "consensus": 9.7,
+   "finish": 1.0,
+   "points": 28.34,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 8,
+    "flock": 12,
+    "kiorkof": 9
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
    ]
   },
   {
    "player": "Tyler Shough",
-   "consensus": 10.5,
+   "consensus": 10.7,
    "finish": 2.0,
    "points": 26.96,
    "kind": "breakout",
    "ranks": {
     "ffr": 10,
-    "flock": 11
+    "flock": 11,
+    "kiorkof": 11
    },
    "right": [
     "ffr"
    ],
    "wrong": [
-    "flock"
+    "flock",
+    "kiorkof"
    ]
   }
  ],
  "scores": [
-  {
-   "id": "flock",
-   "creator": "Flock Fantasy",
-   "ranked": 18,
-   "did_not_play": [
-    "Lamar Jackson"
-   ],
-   "shared_pool_size": 15,
-   "pairwise_accuracy_shared": 0.4667,
-   "pairwise_shared": [
-    49,
-    105
-   ],
-   "pairwise_accuracy_full_list": 0.4706,
-   "pairwise_full_list": [
-    64,
-    136
-   ],
-   "spearman_shared": -0.1464,
-   "mean_rank_error_shared": 5.6,
-   "top12_hits": 8,
-   "top24_hits": 16,
-   "top12_points": 234.4,
-   "biggest_misses_shared": [
-    {
-     "player": "C.J. Stroud",
-     "ranked_in_pool": 13,
-     "finished_in_pool": 3.0,
-     "points": 23.98
-    },
-    {
-     "player": "Trevor Lawrence",
-     "ranked_in_pool": 11,
-     "finished_in_pool": 1.0,
-     "points": 28.34
-    },
-    {
-     "player": "Matthew Stafford",
-     "ranked_in_pool": 2,
-     "finished_in_pool": 11.0,
-     "points": 16.88
-    }
-   ],
-   "surprise_accuracy": 0.7,
-   "surprise_calls": [
-    7,
-    10
-   ],
-   "surprise_pushes": 1,
-   "breakout_calls": [
-    2,
-    2
-   ],
-   "bust_calls": [
-    5,
-    1
-   ],
-   "breakout_accuracy": 0.5,
-   "bust_accuracy": 0.8333,
-   "balanced_accuracy": 0.6666,
-   "best_call": {
-    "player": "Jameis Winston",
-    "rank": 17,
-    "consensus": 15.0,
-    "finish": 26.0,
-    "points": 8.48,
-    "kind": "bust",
-    "hit": true,
-    "lean": 2.0,
-    "gap": 11.0
-   },
-   "worst_call": {
-    "player": "Trevor Lawrence",
-    "rank": 12,
-    "consensus": 10.0,
-    "finish": 1.0,
-    "points": 28.34,
-    "kind": "breakout",
-    "hit": false,
-    "lean": 2.0,
-    "gap": 9.0
-   },
-   "best_breakout_call": {
-    "player": "C.J. Stroud",
-    "rank": 15,
-    "consensus": 16.5,
-    "finish": 3.0,
-    "points": 23.98,
-    "kind": "breakout",
-    "hit": true,
-    "lean": 1.5,
-    "gap": 13.5
-   },
-   "worst_breakout_call": {
-    "player": "Trevor Lawrence",
-    "rank": 12,
-    "consensus": 10.0,
-    "finish": 1.0,
-    "points": 28.34,
-    "kind": "breakout",
-    "hit": false,
-    "lean": 2.0,
-    "gap": 9.0
-   }
-  },
   {
    "id": "ffr",
    "creator": "Fantasy Football Roundup",
@@ -357,66 +272,264 @@
      "points": 13.02
     }
    ],
-   "surprise_accuracy": 0.3,
+   "surprise_accuracy": 0.4,
    "surprise_calls": [
-    3,
+    4,
     10
    ],
    "surprise_pushes": 1,
    "breakout_calls": [
     2,
-    2
+    1
+   ],
+   "bust_calls": [
+    2,
+    5
+   ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.2857,
+   "balanced_accuracy": 0.4762,
+   "best_call": {
+    "player": "Trevor Lawrence",
+    "rank": 8,
+    "consensus": 9.7,
+    "finish": 1.0,
+    "points": 28.34,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.7,
+    "gap": 8.7
+   },
+   "worst_call": {
+    "player": "C.J. Stroud",
+    "rank": 18,
+    "consensus": 14.7,
+    "finish": 3.0,
+    "points": 23.98,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 11.7
+   },
+   "best_breakout_call": {
+    "player": "Trevor Lawrence",
+    "rank": 8,
+    "consensus": 9.7,
+    "finish": 1.0,
+    "points": 28.34,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.7,
+    "gap": 8.7
+   },
+   "worst_breakout_call": {
+    "player": "C.J. Stroud",
+    "rank": 18,
+    "consensus": 14.7,
+    "finish": 3.0,
+    "points": 23.98,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 11.7
+   }
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 18,
+   "did_not_play": [
+    "Lamar Jackson"
+   ],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.4667,
+   "pairwise_shared": [
+    49,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.4706,
+   "pairwise_full_list": [
+    64,
+    136
+   ],
+   "spearman_shared": -0.1464,
+   "mean_rank_error_shared": 5.6,
+   "top12_hits": 8,
+   "top24_hits": 16,
+   "top12_points": 234.4,
+   "biggest_misses_shared": [
+    {
+     "player": "C.J. Stroud",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 3.0,
+     "points": 23.98
+    },
+    {
+     "player": "Trevor Lawrence",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 1.0,
+     "points": 28.34
+    },
+    {
+     "player": "Matthew Stafford",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 11.0,
+     "points": 16.88
+    }
+   ],
+   "surprise_accuracy": 0.6,
+   "surprise_calls": [
+    6,
+    10
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    3
+   ],
+   "bust_calls": [
+    6,
+    1
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.8571,
+   "balanced_accuracy": 0.4285,
+   "best_call": {
+    "player": "Jameis Winston",
+    "rank": 17,
+    "consensus": 14.3,
+    "finish": 26.0,
+    "points": 8.48,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 11.7
+   },
+   "worst_call": {
+    "player": "Trevor Lawrence",
+    "rank": 12,
+    "consensus": 9.7,
+    "finish": 1.0,
+    "points": 28.34,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 8.7
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Trevor Lawrence",
+    "rank": 12,
+    "consensus": 9.7,
+    "finish": 1.0,
+    "points": 28.34,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 8.7
+   }
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.4857,
+   "pairwise_shared": [
+    51,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.5333,
+   "pairwise_full_list": [
+    64,
+    120
+   ],
+   "spearman_shared": -0.1464,
+   "mean_rank_error_shared": 5.73,
+   "top12_hits": 8,
+   "top24_hits": 14,
+   "top12_points": 238.9,
+   "biggest_misses_shared": [
+    {
+     "player": "C.J. Stroud",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 3.0,
+     "points": 23.98
+    },
+    {
+     "player": "Tyler Shough",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 2.0,
+     "points": 26.96
+    },
+    {
+     "player": "Trevor Lawrence",
+     "ranked_in_pool": 9,
+     "finished_in_pool": 1.0,
+     "points": 28.34
+    }
+   ],
+   "surprise_accuracy": 0.3333,
+   "surprise_calls": [
+    3,
+    9
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    2,
+    1
    ],
    "bust_calls": [
     1,
     5
    ],
-   "breakout_accuracy": 0.5,
+   "breakout_accuracy": 0.6667,
    "bust_accuracy": 0.1667,
-   "balanced_accuracy": 0.3333,
+   "balanced_accuracy": 0.4167,
    "best_call": {
-    "player": "Trevor Lawrence",
-    "rank": 8,
-    "consensus": 10.0,
-    "finish": 1.0,
-    "points": 28.34,
+    "player": "C.J. Stroud",
+    "rank": 12,
+    "consensus": 14.7,
+    "finish": 3.0,
+    "points": 23.98,
     "kind": "breakout",
     "hit": true,
-    "lean": 2.0,
-    "gap": 9.0
+    "lean": 2.7,
+    "gap": 11.7
    },
    "worst_call": {
-    "player": "Jameis Winston",
-    "rank": 13,
-    "consensus": 15.0,
-    "finish": 26.0,
-    "points": 8.48,
+    "player": "Jacoby Brissett",
+    "rank": 14,
+    "consensus": 16.0,
+    "finish": 27.0,
+    "points": 7.92,
     "kind": "bust",
     "hit": false,
     "lean": 2.0,
     "gap": 11.0
    },
    "best_breakout_call": {
-    "player": "Trevor Lawrence",
-    "rank": 8,
-    "consensus": 10.0,
-    "finish": 1.0,
-    "points": 28.34,
-    "kind": "breakout",
-    "hit": true,
-    "lean": 2.0,
-    "gap": 9.0
-   },
-   "worst_breakout_call": {
     "player": "C.J. Stroud",
-    "rank": 18,
-    "consensus": 16.5,
+    "rank": 12,
+    "consensus": 14.7,
     "finish": 3.0,
     "points": 23.98,
     "kind": "breakout",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 11.7
+   },
+   "worst_breakout_call": {
+    "player": "Tyler Shough",
+    "rank": 11,
+    "consensus": 10.7,
+    "finish": 2.0,
+    "points": 26.96,
+    "kind": "breakout",
     "hit": false,
-    "lean": 1.5,
-    "gap": 13.5
+    "lean": 0.3,
+    "gap": 8.7
    }
   }
  ],
@@ -428,7 +541,8 @@
    "finish": 1.0,
    "played": true,
    "ffr": 8,
-   "flock": 11
+   "flock": 11,
+   "kiorkof": 9
   },
   {
    "player": "Tyler Shough",
@@ -437,7 +551,8 @@
    "finish": 2.0,
    "played": true,
    "ffr": 10,
-   "flock": 10
+   "flock": 10,
+   "kiorkof": 11
   },
   {
    "player": "C.J. Stroud",
@@ -446,7 +561,8 @@
    "finish": 3.0,
    "played": true,
    "ffr": 17,
-   "flock": 14
+   "flock": 14,
+   "kiorkof": 12
   },
   {
    "player": "Drake Maye",
@@ -455,7 +571,8 @@
    "finish": 4.0,
    "played": true,
    "ffr": 3,
-   "flock": 4
+   "flock": 4,
+   "kiorkof": 4
   },
   {
    "player": "Michael Penix Jr.",
@@ -464,7 +581,8 @@
    "finish": 5.0,
    "played": true,
    "ffr": null,
-   "flock": 17
+   "flock": 17,
+   "kiorkof": null
   },
   {
    "player": "Jordan Love",
@@ -473,7 +591,8 @@
    "finish": 6.0,
    "played": true,
    "ffr": 6,
-   "flock": 6
+   "flock": 6,
+   "kiorkof": 6
   },
   {
    "player": "Jayden Daniels",
@@ -482,7 +601,8 @@
    "finish": 7.0,
    "played": true,
    "ffr": 12,
-   "flock": 8
+   "flock": 8,
+   "kiorkof": 8
   },
   {
    "player": "Bryce Young",
@@ -491,7 +611,8 @@
    "finish": 8.0,
    "played": true,
    "ffr": 9,
-   "flock": 15
+   "flock": 15,
+   "kiorkof": 15
   },
   {
    "player": "Kirk Cousins",
@@ -500,7 +621,8 @@
    "finish": 9.0,
    "played": true,
    "ffr": 14,
-   "flock": 12
+   "flock": 12,
+   "kiorkof": 16
   },
   {
    "player": "Josh Allen",
@@ -509,7 +631,8 @@
    "finish": 10.0,
    "played": true,
    "ffr": 1,
-   "flock": 1
+   "flock": 1,
+   "kiorkof": 1
   },
   {
    "player": "Brock Purdy",
@@ -518,7 +641,8 @@
    "finish": 11.0,
    "played": true,
    "ffr": 2,
-   "flock": 3
+   "flock": 3,
+   "kiorkof": 2
   },
   {
    "player": "Matthew Stafford",
@@ -527,7 +651,8 @@
    "finish": 14.0,
    "played": true,
    "ffr": 4,
-   "flock": 2
+   "flock": 2,
+   "kiorkof": 3
   },
   {
    "player": "Caleb Williams",
@@ -536,7 +661,8 @@
    "finish": 15.0,
    "played": true,
    "ffr": 11,
-   "flock": 7
+   "flock": 7,
+   "kiorkof": 10
   },
   {
    "player": "Daniel Jones",
@@ -545,7 +671,8 @@
    "finish": 16.0,
    "played": true,
    "ffr": null,
-   "flock": 13
+   "flock": 13,
+   "kiorkof": null
   },
   {
    "player": "Dak Prescott",
@@ -554,7 +681,8 @@
    "finish": 18.5,
    "played": true,
    "ffr": 5,
-   "flock": 5
+   "flock": 5,
+   "kiorkof": 5
   },
   {
    "player": "Sam Darnold",
@@ -563,7 +691,8 @@
    "finish": 18.5,
    "played": true,
    "ffr": 15,
-   "flock": null
+   "flock": null,
+   "kiorkof": null
   },
   {
    "player": "Patrick Mahomes",
@@ -572,7 +701,8 @@
    "finish": 23.0,
    "played": true,
    "ffr": 7,
-   "flock": 9
+   "flock": 9,
+   "kiorkof": 7
   },
   {
    "player": "Jameis Winston",
@@ -581,7 +711,18 @@
    "finish": 26.0,
    "played": true,
    "ffr": 13,
-   "flock": 16
+   "flock": 16,
+   "kiorkof": 13
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "ARI",
+   "points": 7.92,
+   "finish": 27.0,
+   "played": true,
+   "ffr": null,
+   "flock": null,
+   "kiorkof": 14
   },
   {
    "player": "Bo Nix",
@@ -590,7 +731,8 @@
    "finish": 29.0,
    "played": true,
    "ffr": 16,
-   "flock": null
+   "flock": null,
+   "kiorkof": null
   },
   {
    "player": "Lamar Jackson",
@@ -599,7 +741,8 @@
    "finish": null,
    "played": false,
    "ffr": 18,
-   "flock": 18
+   "flock": 18,
+   "kiorkof": null
   }
  ]
 }

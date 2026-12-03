@@ -41,17 +41,19 @@
  "surprises": [
   {
    "player": "De'Von Achane",
-   "consensus": 12.3,
+   "consensus": 13.5,
    "finish": 65.0,
    "points": 1.7,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 15,
     "flock": 11,
-    "ffr": 11
+    "ffr": 11,
+    "kiorkof": 17
    },
    "right": [
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ],
    "wrong": [
     "flock",
@@ -60,36 +62,39 @@
   },
   {
    "player": "Jadarian Price",
-   "consensus": 24.3,
+   "consensus": 25.8,
    "finish": 71.0,
    "points": 1.2,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 26,
     "flock": 22,
-    "ffr": 25
+    "ffr": 25,
+    "kiorkof": 30
    },
    "right": [
     "josh-hayden",
-    "ffr"
+    "kiorkof"
    ],
    "wrong": [
-    "flock"
+    "flock",
+    "ffr"
    ]
   },
   {
    "player": "Omarion Hampton",
-   "consensus": 12.3,
+   "consensus": 14.0,
    "finish": 40.0,
    "points": 5.6,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 11,
     "flock": 14,
-    "ffr": 12
+    "ffr": 12,
+    "kiorkof": 19
    },
    "right": [
-    "flock"
+    "kiorkof"
    ],
    "wrong": [
     "josh-hayden",
@@ -98,18 +103,20 @@
   },
   {
    "player": "Chase Brown",
-   "consensus": 8.7,
+   "consensus": 8.8,
    "finish": 33.0,
    "points": 8.9,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 9,
     "flock": 9,
-    "ffr": 8
+    "ffr": 8,
+    "kiorkof": 9
    },
    "right": [
     "josh-hayden",
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -117,92 +124,165 @@
   },
   {
    "player": "TreVeyon Henderson",
-   "consensus": 25.3,
+   "consensus": 26.0,
    "finish": 47.5,
    "points": 3.9,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 29,
     "flock": 27,
-    "ffr": 20
+    "ffr": 20,
+    "kiorkof": 28
    },
    "right": [
     "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
-   "player": "Breece Hall",
-   "consensus": 12.3,
-   "finish": 34.0,
-   "points": 8.5,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 10,
-    "flock": 13,
-    "ffr": 14
-   },
-   "right": [
     "flock",
-    "ffr"
+    "kiorkof"
    ],
    "wrong": [
-    "josh-hayden"
+    "ffr"
    ]
   },
   {
    "player": "Jonathan Taylor",
-   "consensus": 6.3,
+   "consensus": 6.0,
    "finish": 27.0,
    "points": 9.2,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 8,
     "flock": 6,
-    "ffr": 5
+    "ffr": 5,
+    "kiorkof": 5
    },
    "right": [
     "josh-hayden"
    ],
    "wrong": [
-    "flock",
-    "ffr"
+    "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Breece Hall",
+   "consensus": 13.2,
+   "finish": 34.0,
+   "points": 8.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 10,
+    "flock": 13,
+    "ffr": 14,
+    "kiorkof": 16
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
    ]
   },
   {
    "player": "Blake Corum",
-   "consensus": 31.0,
+   "consensus": 31.2,
    "finish": 51.0,
    "points": 3.5,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 31,
     "flock": 30,
-    "ffr": null
+    "ffr": null,
+    "kiorkof": 34
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
+   ]
+  },
+  {
+   "player": "David Montgomery",
+   "consensus": 17.8,
+   "finish": 36.5,
+   "points": 6.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 20,
+    "flock": 18,
+    "ffr": 22,
+    "kiorkof": 11
+   },
+   "right": [
+    "josh-hayden",
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Jeremiyah Love",
+   "consensus": 22.2,
+   "finish": 3.5,
+   "points": 21.9,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 24,
+    "flock": 21,
+    "ffr": 18,
+    "kiorkof": 26
+   },
+   "right": [
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Saquon Barkley",
+   "consensus": 12.8,
+   "finish": 31.0,
+   "points": 9.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 12,
+    "flock": 10,
+    "ffr": 19,
+    "kiorkof": 10
    },
    "right": [
     "ffr"
    ],
    "wrong": [
-    "flock"
+    "josh-hayden",
+    "flock",
+    "kiorkof"
    ]
   },
   {
    "player": "Jaylen Warren",
-   "consensus": 26.3,
+   "consensus": 25.5,
    "finish": 8.0,
    "points": 20.6,
    "kind": "breakout",
    "ranks": {
     "josh-hayden": 21,
     "flock": 29,
-    "ffr": 29
+    "ffr": 29,
+    "kiorkof": 23
    },
    "right": [
-    "josh-hayden"
+    "josh-hayden",
+    "kiorkof"
    ],
    "wrong": [
     "flock",
@@ -210,115 +290,66 @@
    ]
   },
   {
-   "player": "Jeremiyah Love",
-   "consensus": 21.0,
-   "finish": 3.5,
-   "points": 21.9,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 24,
-    "flock": 21,
-    "ffr": 18
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
-   "player": "Saquon Barkley",
-   "consensus": 13.7,
-   "finish": 31.0,
-   "points": 9.0,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 12,
-    "flock": 10,
-    "ffr": 19
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "flock"
-   ]
-  },
-  {
-   "player": "MarShawn Lloyd",
-   "consensus": 31.7,
-   "finish": 49.0,
-   "points": 3.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 40,
-    "flock": 31,
-    "ffr": null
-   },
-   "right": [
-    "josh-hayden",
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
-   "player": "David Montgomery",
-   "consensus": 20.0,
-   "finish": 36.5,
-   "points": 6.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 20,
-    "flock": 18,
-    "ffr": 22
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "Bucky Irving",
-   "consensus": 18.7,
+   "consensus": 17.8,
    "finish": 35.0,
    "points": 7.8,
    "kind": "bust",
    "ranks": {
     "josh-hayden": 18,
     "flock": 15,
-    "ffr": 23
+    "ffr": 23,
+    "kiorkof": 15
    },
    "right": [
+    "josh-hayden",
     "ffr"
    ],
    "wrong": [
+    "flock",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "MarShawn Lloyd",
+   "consensus": 31.8,
+   "finish": 49.0,
+   "points": 3.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 40,
+    "flock": 31,
+    "ffr": null,
+    "kiorkof": null
+   },
+   "right": [
     "josh-hayden",
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
     "flock"
    ]
   },
   {
    "player": "Tony Pollard",
-   "consensus": 28.3,
+   "consensus": 29.0,
    "finish": 16.0,
    "points": 13.6,
    "kind": "breakout",
    "ranks": {
     "josh-hayden": 27,
     "flock": 35,
-    "ffr": 26
+    "ffr": 26,
+    "kiorkof": 31
    },
    "right": [
     "josh-hayden",
     "ffr"
    ],
    "wrong": [
-    "flock"
+    "flock",
+    "kiorkof"
    ]
   }
  ],
@@ -366,66 +397,66 @@
      "points": 1.7
     }
    ],
-   "surprise_accuracy": 0.6154,
+   "surprise_accuracy": 0.6667,
    "surprise_calls": [
-    8,
-    13
+    10,
+    15
    ],
-   "surprise_pushes": 2,
+   "surprise_pushes": 0,
    "breakout_calls": [
     2,
     1
    ],
    "bust_calls": [
-    6,
+    8,
     4
    ],
    "breakout_accuracy": 0.6667,
-   "bust_accuracy": 0.6,
-   "balanced_accuracy": 0.6333,
+   "bust_accuracy": 0.6667,
+   "balanced_accuracy": 0.6667,
    "best_call": {
     "player": "Jaylen Warren",
     "rank": 21,
-    "consensus": 26.3,
+    "consensus": 25.5,
     "finish": 8.0,
     "points": 20.6,
     "kind": "breakout",
     "hit": true,
-    "lean": 5.3,
-    "gap": 18.3
+    "lean": 4.5,
+    "gap": 17.5
    },
    "worst_call": {
-    "player": "Jeremiyah Love",
-    "rank": 24,
-    "consensus": 21.0,
-    "finish": 3.5,
-    "points": 21.9,
-    "kind": "breakout",
+    "player": "Breece Hall",
+    "rank": 10,
+    "consensus": 13.2,
+    "finish": 34.0,
+    "points": 8.5,
+    "kind": "bust",
     "hit": false,
-    "lean": 3.0,
-    "gap": 17.5
+    "lean": 3.2,
+    "gap": 20.8
    },
    "best_breakout_call": {
     "player": "Jaylen Warren",
     "rank": 21,
-    "consensus": 26.3,
+    "consensus": 25.5,
     "finish": 8.0,
     "points": 20.6,
     "kind": "breakout",
     "hit": true,
-    "lean": 5.3,
-    "gap": 18.3
+    "lean": 4.5,
+    "gap": 17.5
    },
    "worst_breakout_call": {
     "player": "Jeremiyah Love",
     "rank": 24,
-    "consensus": 21.0,
+    "consensus": 22.2,
     "finish": 3.5,
     "points": 21.9,
     "kind": "breakout",
     "hit": false,
-    "lean": 3.0,
-    "gap": 17.5
+    "lean": 1.8,
+    "gap": 18.8
    }
   },
   {
@@ -471,9 +502,9 @@
      "points": 5.6
     }
    ],
-   "surprise_accuracy": 0.6,
+   "surprise_accuracy": 0.5333,
    "surprise_calls": [
-    9,
+    8,
     15
    ],
    "surprise_pushes": 0,
@@ -482,55 +513,160 @@
     1
    ],
    "bust_calls": [
-    7,
-    5
+    6,
+    6
    ],
    "breakout_accuracy": 0.6667,
-   "bust_accuracy": 0.5833,
-   "balanced_accuracy": 0.625,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5834,
    "best_call": {
     "player": "Saquon Barkley",
     "rank": 19,
-    "consensus": 13.7,
+    "consensus": 12.8,
     "finish": 31.0,
     "points": 9.0,
     "kind": "bust",
     "hit": true,
-    "lean": 5.3,
-    "gap": 17.3
+    "lean": 6.2,
+    "gap": 18.2
    },
    "worst_call": {
     "player": "TreVeyon Henderson",
     "rank": 20,
-    "consensus": 25.3,
+    "consensus": 26.0,
     "finish": 47.5,
     "points": 3.9,
     "kind": "bust",
     "hit": false,
-    "lean": 5.3,
-    "gap": 22.2
+    "lean": 6.0,
+    "gap": 21.5
    },
    "best_breakout_call": {
     "player": "Jeremiyah Love",
     "rank": 18,
-    "consensus": 21.0,
+    "consensus": 22.2,
     "finish": 3.5,
     "points": 21.9,
     "kind": "breakout",
     "hit": true,
-    "lean": 3.0,
-    "gap": 17.5
+    "lean": 4.2,
+    "gap": 18.8
    },
    "worst_breakout_call": {
     "player": "Jaylen Warren",
     "rank": 29,
-    "consensus": 26.3,
+    "consensus": 25.5,
     "finish": 8.0,
     "points": 20.6,
     "kind": "breakout",
     "hit": false,
-    "lean": 2.7,
-    "gap": 18.3
+    "lean": 3.5,
+    "gap": 17.5
+   }
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 36,
+   "did_not_play": [
+    "Jonah Coleman"
+   ],
+   "shared_pool_size": 30,
+   "pairwise_accuracy_shared": 0.6597,
+   "pairwise_shared": [
+    285,
+    432
+   ],
+   "pairwise_accuracy_full_list": 0.7078,
+   "pairwise_full_list": [
+    419,
+    592
+   ],
+   "spearman_shared": 0.4271,
+   "mean_rank_error_shared": 7.33,
+   "top12_hits": 7,
+   "top24_hits": 15,
+   "top12_points": 225.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Jeremiyah Love",
+     "ranked_in_pool": 26,
+     "finished_in_pool": 3.5,
+     "points": 21.9
+    },
+    {
+     "player": "Tony Pollard",
+     "ranked_in_pool": 30,
+     "finished_in_pool": 14.0,
+     "points": 13.6
+    },
+    {
+     "player": "Jaylen Warren",
+     "ranked_in_pool": 23,
+     "finished_in_pool": 8.0,
+     "points": 20.6
+    }
+   ],
+   "surprise_accuracy": 0.6,
+   "surprise_calls": [
+    9,
+    15
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    1,
+    2
+   ],
+   "bust_calls": [
+    8,
+    4
+   ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.6667,
+   "balanced_accuracy": 0.5,
+   "best_call": {
+    "player": "Omarion Hampton",
+    "rank": 19,
+    "consensus": 14.0,
+    "finish": 40.0,
+    "points": 5.6,
+    "kind": "bust",
+    "hit": true,
+    "lean": 5.0,
+    "gap": 26.0
+   },
+   "worst_call": {
+    "player": "David Montgomery",
+    "rank": 11,
+    "consensus": 17.8,
+    "finish": 36.5,
+    "points": 6.8,
+    "kind": "bust",
+    "hit": false,
+    "lean": 6.8,
+    "gap": 18.8
+   },
+   "best_breakout_call": {
+    "player": "Jaylen Warren",
+    "rank": 23,
+    "consensus": 25.5,
+    "finish": 8.0,
+    "points": 20.6,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.5,
+    "gap": 17.5
+   },
+   "worst_breakout_call": {
+    "player": "Jeremiyah Love",
+    "rank": 26,
+    "consensus": 22.2,
+    "finish": 3.5,
+    "points": 21.9,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.8,
+    "gap": 18.8
    }
   },
   {
@@ -574,56 +710,66 @@
      "points": 21.9
     }
    ],
-   "surprise_accuracy": 0.2857,
+   "surprise_accuracy": 0.3077,
    "surprise_calls": [
     4,
-    14
+    13
    ],
-   "surprise_pushes": 1,
+   "surprise_pushes": 2,
    "breakout_calls": [
-    0,
+    1,
     2
    ],
    "bust_calls": [
-    4,
-    8
+    3,
+    7
    ],
-   "breakout_accuracy": 0.0,
-   "bust_accuracy": 0.3333,
-   "balanced_accuracy": 0.1666,
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.3,
+   "balanced_accuracy": 0.3166,
    "best_call": {
-    "player": "Omarion Hampton",
-    "rank": 14,
-    "consensus": 12.3,
-    "finish": 40.0,
-    "points": 5.6,
-    "kind": "bust",
+    "player": "Jeremiyah Love",
+    "rank": 21,
+    "consensus": 22.2,
+    "finish": 3.5,
+    "points": 21.9,
+    "kind": "breakout",
     "hit": true,
-    "lean": 1.7,
-    "gap": 27.7
+    "lean": 1.2,
+    "gap": 18.8
    },
    "worst_call": {
-    "player": "Saquon Barkley",
-    "rank": 10,
-    "consensus": 13.7,
-    "finish": 31.0,
-    "points": 9.0,
+    "player": "Jadarian Price",
+    "rank": 22,
+    "consensus": 25.8,
+    "finish": 71.0,
+    "points": 1.2,
     "kind": "bust",
     "hit": false,
-    "lean": 3.7,
-    "gap": 17.3
+    "lean": 3.8,
+    "gap": 45.2
    },
-   "best_breakout_call": null,
+   "best_breakout_call": {
+    "player": "Jeremiyah Love",
+    "rank": 21,
+    "consensus": 22.2,
+    "finish": 3.5,
+    "points": 21.9,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 1.2,
+    "gap": 18.8
+   },
    "worst_breakout_call": {
-    "player": "Tony Pollard",
-    "rank": 35,
-    "consensus": 28.3,
-    "finish": 16.0,
-    "points": 13.6,
+    "player": "Jaylen Warren",
+    "rank": 29,
+    "consensus": 25.5,
+    "finish": 8.0,
+    "points": 20.6,
     "kind": "breakout",
     "hit": false,
-    "lean": 3.7,
-    "gap": 12.3
+    "lean": 3.5,
+    "gap": 17.5
    }
   }
  ],
@@ -636,7 +782,8 @@
    "played": true,
    "josh-hayden": 1,
    "flock": 1,
-   "ffr": 1
+   "ffr": 1,
+   "kiorkof": 1
   },
   {
    "player": "Bijan Robinson",
@@ -646,7 +793,8 @@
    "played": true,
    "josh-hayden": 3,
    "flock": 3,
-   "ffr": 2
+   "ffr": 2,
+   "kiorkof": 3
   },
   {
    "player": "Jeremiyah Love",
@@ -656,7 +804,8 @@
    "played": true,
    "josh-hayden": 24,
    "flock": 21,
-   "ffr": 18
+   "ffr": 18,
+   "kiorkof": 26
   },
   {
    "player": "Derrick Henry",
@@ -666,7 +815,8 @@
    "played": true,
    "josh-hayden": 5,
    "flock": 5,
-   "ffr": 4
+   "ffr": 4,
+   "kiorkof": 6
   },
   {
    "player": "Kyren Williams",
@@ -676,7 +826,8 @@
    "played": true,
    "josh-hayden": 14,
    "flock": 16,
-   "ffr": 10
+   "ffr": 10,
+   "kiorkof": 14
   },
   {
    "player": "Christian McCaffrey",
@@ -686,7 +837,8 @@
    "played": true,
    "josh-hayden": 4,
    "flock": 4,
-   "ffr": 7
+   "ffr": 7,
+   "kiorkof": 4
   },
   {
    "player": "Kenneth Walker III",
@@ -696,7 +848,8 @@
    "played": true,
    "josh-hayden": 2,
    "flock": 2,
-   "ffr": 3
+   "ffr": 3,
+   "kiorkof": 2
   },
   {
    "player": "Jaylen Warren",
@@ -706,7 +859,8 @@
    "played": true,
    "josh-hayden": 21,
    "flock": 29,
-   "ffr": 29
+   "ffr": 29,
+   "kiorkof": 23
   },
   {
    "player": "James Cook III",
@@ -716,7 +870,8 @@
    "played": true,
    "josh-hayden": 7,
    "flock": 7,
-   "ffr": 6
+   "ffr": 6,
+   "kiorkof": 8
   },
   {
    "player": "Javonte Williams",
@@ -726,7 +881,8 @@
    "played": true,
    "josh-hayden": 16,
    "flock": 12,
-   "ffr": 15
+   "ffr": 15,
+   "kiorkof": 12
   },
   {
    "player": "Bhayshul Tuten",
@@ -736,7 +892,8 @@
    "played": true,
    "josh-hayden": 23,
    "flock": 19,
-   "ffr": 21
+   "ffr": 21,
+   "kiorkof": 24
   },
   {
    "player": "Chuba Hubbard",
@@ -746,7 +903,8 @@
    "played": true,
    "josh-hayden": 13,
    "flock": 17,
-   "ffr": 13
+   "ffr": 13,
+   "kiorkof": 18
   },
   {
    "player": "Aaron Jones Sr.",
@@ -756,7 +914,8 @@
    "played": true,
    "josh-hayden": 19,
    "flock": 26,
-   "ffr": 24
+   "ffr": 24,
+   "kiorkof": 20
   },
   {
    "player": "Tony Pollard",
@@ -766,7 +925,8 @@
    "played": true,
    "josh-hayden": 27,
    "flock": 35,
-   "ffr": 26
+   "ffr": 26,
+   "kiorkof": 30
   },
   {
    "player": "Cam Skattebo",
@@ -776,7 +936,8 @@
    "played": true,
    "josh-hayden": 22,
    "flock": 20,
-   "ffr": 17
+   "ffr": 17,
+   "kiorkof": 21
   },
   {
    "player": "Ashton Jeanty",
@@ -786,7 +947,8 @@
    "played": true,
    "josh-hayden": 6,
    "flock": 8,
-   "ffr": 9
+   "ffr": 9,
+   "kiorkof": 7
   },
   {
    "player": "Rachaad White",
@@ -796,7 +958,8 @@
    "played": true,
    "josh-hayden": 37,
    "flock": 34,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": 34
   },
   {
    "player": "D'Andre Swift",
@@ -806,7 +969,8 @@
    "played": true,
    "josh-hayden": 17,
    "flock": 24,
-   "ffr": 16
+   "ffr": 16,
+   "kiorkof": 13
   },
   {
    "player": "RJ Harvey",
@@ -816,7 +980,8 @@
    "played": true,
    "josh-hayden": null,
    "flock": 32,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Quinshon Judkins",
@@ -826,7 +991,8 @@
    "played": true,
    "josh-hayden": 25,
    "flock": 23,
-   "ffr": 27
+   "ffr": 27,
+   "kiorkof": 25
   },
   {
    "player": "Jonathan Taylor",
@@ -836,7 +1002,8 @@
    "played": true,
    "josh-hayden": 8,
    "flock": 6,
-   "ffr": 5
+   "ffr": 5,
+   "kiorkof": 5
   },
   {
    "player": "Woody Marks",
@@ -846,7 +1013,8 @@
    "played": true,
    "josh-hayden": 36,
    "flock": null,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Saquon Barkley",
@@ -856,7 +1024,8 @@
    "played": true,
    "josh-hayden": 12,
    "flock": 10,
-   "ffr": 19
+   "ffr": 19,
+   "kiorkof": 10
   },
   {
    "player": "Travis Etienne Jr.",
@@ -866,7 +1035,8 @@
    "played": true,
    "josh-hayden": 28,
    "flock": 25,
-   "ffr": 28
+   "ffr": 28,
+   "kiorkof": 22
   },
   {
    "player": "Chase Brown",
@@ -876,7 +1046,8 @@
    "played": true,
    "josh-hayden": 9,
    "flock": 9,
-   "ffr": 8
+   "ffr": 8,
+   "kiorkof": 9
   },
   {
    "player": "Breece Hall",
@@ -886,7 +1057,8 @@
    "played": true,
    "josh-hayden": 10,
    "flock": 13,
-   "ffr": 14
+   "ffr": 14,
+   "kiorkof": 16
   },
   {
    "player": "Bucky Irving",
@@ -896,7 +1068,8 @@
    "played": true,
    "josh-hayden": 18,
    "flock": 15,
-   "ffr": 23
+   "ffr": 23,
+   "kiorkof": 15
   },
   {
    "player": "Rhamondre Stevenson",
@@ -906,7 +1079,8 @@
    "played": true,
    "josh-hayden": 30,
    "flock": 28,
-   "ffr": 30
+   "ffr": 30,
+   "kiorkof": 27
   },
   {
    "player": "David Montgomery",
@@ -916,7 +1090,8 @@
    "played": true,
    "josh-hayden": 20,
    "flock": 18,
-   "ffr": 22
+   "ffr": 22,
+   "kiorkof": 11
   },
   {
    "player": "J.K. Dobbins",
@@ -926,7 +1101,8 @@
    "played": true,
    "josh-hayden": 32,
    "flock": null,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Omarion Hampton",
@@ -936,7 +1112,8 @@
    "played": true,
    "josh-hayden": 11,
    "flock": 14,
-   "ffr": 12
+   "ffr": 12,
+   "kiorkof": 19
   },
   {
    "player": "Jacory Croskey-Merritt",
@@ -946,7 +1123,8 @@
    "played": true,
    "josh-hayden": 34,
    "flock": 33,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": 32
   },
   {
    "player": "Braelon Allen",
@@ -956,7 +1134,8 @@
    "played": true,
    "josh-hayden": 40,
    "flock": null,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "TreVeyon Henderson",
@@ -966,7 +1145,8 @@
    "played": true,
    "josh-hayden": 29,
    "flock": 27,
-   "ffr": 20
+   "ffr": 20,
+   "kiorkof": 28
   },
   {
    "player": "MarShawn Lloyd",
@@ -976,7 +1156,8 @@
    "played": true,
    "josh-hayden": 39,
    "flock": 31,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Blake Corum",
@@ -986,7 +1167,8 @@
    "played": true,
    "josh-hayden": 31,
    "flock": 30,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": 33
   },
   {
    "player": "Kyle Monangai",
@@ -996,7 +1178,8 @@
    "played": true,
    "josh-hayden": 33,
    "flock": null,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": 31
   },
   {
    "player": "Kaleb Johnson",
@@ -1006,17 +1189,8 @@
    "played": true,
    "josh-hayden": 35,
    "flock": null,
-   "ffr": null
-  },
-  {
-   "player": "Kaelon Black",
-   "team": "SF",
-   "points": 1.7,
-   "finish": 65.0,
-   "played": true,
-   "josh-hayden": 38,
-   "flock": null,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Emmett Johnson",
@@ -1026,7 +1200,19 @@
    "played": true,
    "josh-hayden": 41,
    "flock": null,
-   "ffr": null
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Kaelon Black",
+   "team": "SF",
+   "points": 1.7,
+   "finish": 65.0,
+   "played": true,
+   "josh-hayden": 38,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "De'Von Achane",
@@ -1036,7 +1222,8 @@
    "played": true,
    "josh-hayden": 15,
    "flock": 11,
-   "ffr": 11
+   "ffr": 11,
+   "kiorkof": 17
   },
   {
    "player": "Jadarian Price",
@@ -1046,7 +1233,19 @@
    "played": true,
    "josh-hayden": 26,
    "flock": 22,
-   "ffr": 25
+   "ffr": 25,
+   "kiorkof": 29
+  },
+  {
+   "player": "Tyjae Spears",
+   "team": "TEN",
+   "points": 0.5,
+   "finish": 72.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": 35
   },
   {
    "player": "Jonah Coleman",
@@ -1056,7 +1255,8 @@
    "played": false,
    "josh-hayden": 42,
    "flock": null,
-   "ffr": 31
+   "ffr": 31,
+   "kiorkof": 36
   }
  ]
 }

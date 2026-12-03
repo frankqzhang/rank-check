@@ -11,3 +11,13 @@ S: Joe Burrow | Josh Allen | Dak Prescott
 A: Caleb Williams | C.J. Stroud | Patrick Mahomes | Jayden Daniels
 B: Trevor Lawrence | Jared Goff | Brock Purdy | Cam Ward | Bo Nix | Bryce Young | Justin Herbert
 C: Tyler Shough | Kirk Cousins | Baker Mayfield | Jacoby Brissett | J.J. McCarthy | Aaron Rodgers | Geno Smith
+
+## kiorkof
+captured: final tier board at 18:28, after the tight ends, before the play of the day (16 QBs; tiles show full names)
+S: Josh Allen | Joe Burrow
+A: Dak Prescott | Caleb Williams | Patrick Mahomes
+B: Jayden Daniels | C.J. Stroud | Trevor Lawrence
+C: Jared Goff | Brock Purdy
+D: Bo Nix | Cam Ward | Kirk Cousins
+E: Tyler Shough | J.J. McCarthy
+F: Bryce Young

@@ -26,3 +26,16 @@ C: Ollie Gordon II | Ashton Jeanty | Cam Skattebo | Chase Brown
 D: Tony Pollard | Breece Hall | Blake Corum | Quinshon Judkins | Rachaad White | Woody Marks
 E: Audric Estime | Jadarian Price | Corey Kiner | Zach Charbonnet | Braelon Allen
 F: Aaron Jones Sr. | Jordan Mason | Omarion Hampton | Zonovan Knight | Tyler Allgeier
+
+## kiorkof
+captured: final tier board at 28:49 (36 RBs; tiles show full names)
+S: Jahmyr Gibbs | Kenneth Walker III | Christian McCaffrey | Bijan Robinson
+A: James Cook | Chuba Hubbard | Jonathan Taylor | Jaylen Warren
+B: Javonte Williams | Derrick Henry | Bhayshul Tuten | Kyren Williams | Cam Skattebo
+C: Breece Hall | Blake Corum | Zach Charbonnet | Woody Marks
+D: Ollie Gordon II | Chase Brown | Corey Kiner | Audric Estime
+E: Quinshon Judkins | Tony Pollard | Ashton Jeanty | Jordan Mason | Rachaad White
+F: Rico Dowdle | Jadarian Price | Dylan Sampson | Aaron Jones | Tyler Allgeier
+G: Braelon Allen | Kaleb Johnson | Omarion Hampton
+H: Chris Rodriguez Jr. | Zonovan Knight
+note: #36 is labelled "Bam Knight", Zonovan Knight's nickname. The I row also holds Travis Etienne and David Montgomery with no numbers (ruled out; neither played), so they are left off

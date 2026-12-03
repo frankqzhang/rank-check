@@ -222,6 +222,98 @@
      "player": "Justin Herbert"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "7fEG3qvbcaQ",
+   "video_url": "https://www.youtube.com/watch?v=7fEG3qvbcaQ",
+   "title": "Week 4 TE + QB Rankings - 2026 Fantasy Football",
+   "published": "2026-10-01",
+   "captured_from": "final tier board at 27:32, after the tight ends (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Marcus Mariota"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Kyler Murray"
+    }
+   ]
   }
  ]
 }

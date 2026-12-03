@@ -13,3 +13,12 @@ B: Tyler Warren | Travis Kelce | Isaiah Likely
 C: Tucker Kraft | Dalton Kincaid
 D: Juwan Johnson | Harold Fannin Jr. | Hunter Henry | Dallas Goedert
 E: Colston Loveland | Brenton Strange | Pat Freiermuth | Tyler Higbee
+
+## kiorkof
+captured: final tier board at 15:58, tight ends first, before the Patreon slide and the QB section (16 TEs; tiles show full names)
+S: Brock Bowers | George Kittle | Trey McBride | Isaiah Likely
+A: Tyler Warren | Travis Kelce
+B: Tucker Kraft | Juwan Johnson | Pat Freiermuth
+C: Dalton Kincaid | Colston Loveland | Dallas Goedert
+D: Harold Fannin Jr. | Tyler Higbee | Brenton Strange
+E: Hunter Henry

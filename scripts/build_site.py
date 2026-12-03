@@ -20,7 +20,7 @@ import score  # noqa: E402
 ROOT = score.ROOT
 FORMATS = ["ppr", "half_ppr"]
 SHORT = {"josh-hayden": "Josh & Hayden"}
-ABBR = {"josh-hayden": "J&H", "flock": "Flock", "ffr": "FFR"}
+ABBR = {"josh-hayden": "J&H", "flock": "Flock", "ffr": "FFR", "kiorkof": "Kiorkof"}
 WEEK_FIELDS = ["pairwise_accuracy_shared", "pairwise_shared", "spearman_shared", "mean_rank_error_shared",
                "top12_hits", "top24_hits", "top12_points", "ranked", "did_not_play", "shared_pool_size",
                "biggest_misses_shared", "surprise_accuracy", "surprise_calls", "surprise_pushes", "breakout_calls",

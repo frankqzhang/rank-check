@@ -12,3 +12,12 @@ A: Sam LaPorta | George Kittle | Tyler Warren
 B: Dalton Kincaid | Tucker Kraft
 C: Isaiah Likely | Juwan Johnson | Harold Fannin Jr.
 D: Hunter Henry | Colston Loveland | Dalton Schultz | T.J. Hockenson | Tyler Higbee | Mike Gesicki
+
+## kiorkof
+captured: final tier board at 18:40, tight ends first, just before the QB section (17 TEs; tiles show full names)
+S: Trey McBride | Brock Bowers | George Kittle
+A: Sam LaPorta | Isaiah Likely | Juwan Johnson
+B: Tucker Kraft | Tyler Warren | Dalton Kincaid | Colston Loveland
+C: Harold Fannin Jr. | T.J. Hockenson | Mike Gesicki
+D: Tyler Higbee | Mark Andrews | Kenyon Sadiq
+E: Dallas Goedert

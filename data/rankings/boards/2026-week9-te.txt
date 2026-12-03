@@ -15,3 +15,13 @@ D: Harold Fannin Jr. | Dalton Kincaid | Kyle Pitts
 E: Dallas Goedert | Brenton Strange | Greg Dulcich
 F: Eli Raridon | Michael Mayer | Chig Okonkwo | Tyler Higbee | Dalton Schultz
 note: the F row runs off the bottom of the final frame; #17-20 were read at 18:04, and #21 is Dalton Schultz, whose player card the host opened just before placing him (its 9.3 PPR average matches his weeks 1-8)
+
+## kiorkof
+captured: final tier board at 16:02, tight ends first, just before the QB section (17 TEs; tiles show full names)
+S: Brock Bowers | Trey McBride | George Kittle
+A: Colston Loveland | Sam LaPorta | Harold Fannin Jr.
+B: Tyler Warren | Tucker Kraft | Isaiah Likely
+C: Travis Kelce | Kyle Pitts | Dalton Kincaid | T.J. Hockenson | Mike Gesicki
+D: Brenton Strange | Dallas Goedert
+E: Terrance Ferguson
+note: #17 Terrance Ferguson sits in tier E without a number label; he is the last player discussed, so he is 17th

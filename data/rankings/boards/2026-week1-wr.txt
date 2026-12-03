@@ -26,3 +26,15 @@ captured: numbered board (rows of eight) at 58:42 for ranks 9-48 and 13:02 for r
 25-32: Davante Adams | Rome Odunze | Luther Burden III | Mike Evans | DK Metcalf | Terry McLaurin | DJ Moore | Quentin Johnston
 33-40: Marvin Harrison Jr. | Brian Thomas Jr. | Matthew Golden | Jordan Addison | Michael Wilson | Alec Pierce | Wan'Dale Robinson | Chris Godwin
 41-48: Courtland Sutton | Jayden Reed | Josh Downs | Carnell Tate | Jalen Coker | Tre Tucker | Romeo Doubs | Michael Pittman Jr.
+
+## kiorkof
+captured: final tier board at 28:51 (36 WRs; tiles show full names)
+S: Ja'Marr Chase | Puka Nacua | Amon-Ra St. Brown | Jaxon Smith-Njigba
+A: CeeDee Lamb | Justin Jefferson | George Pickens | Chris Olave
+B: DeVonta Smith | Nico Collins | Drake London | Tee Higgins | Zay Flowers
+C: A.J. Brown | Rashee Rice | Tetairoa McMillan | Malik Nabers | Garrett Wilson
+D: Jameson Williams | Davante Adams | Luther Burden | Emeka Egbuka
+E: Ladd McConkey | Parker Washington | Christian Watson | Jaylen Waddle
+F: Terry McLaurin | Mike Evans | DK Metcalf
+G: Carnell Tate | DJ Moore | Rome Odunze | Marvin Harrison Jr.
+H: Chris Godwin | Quentin Johnston | Alec Pierce

@@ -5,7 +5,6 @@
  "scoring": "ppr",
  "players_who_played": 35,
  "shared_pool": [
-  "Drake Maye",
   "Joe Burrow",
   "Bryce Young",
   "Jared Goff",
@@ -17,12 +16,11 @@
   "Tyler Shough",
   "Jordan Love",
   "Jalen Hurts",
-  "Jacoby Brissett",
   "Trevor Lawrence",
   "Matthew Stafford"
  ],
  "surprise_spots": 8,
- "surprise_depth": 18,
+ "surprise_depth": 16,
  "surprises": [
   {
    "player": "Trevor Lawrence",
@@ -32,7 +30,8 @@
    "kind": "bust",
    "ranks": {
     "ffr": 3,
-    "flock": 5
+    "flock": 5,
+    "kiorkof": 4
    },
    "right": [
     "flock"
@@ -42,64 +41,57 @@
    ]
   },
   {
-   "player": "Drake Maye",
-   "consensus": 17.5,
-   "finish": 1.0,
-   "points": 27.16,
-   "kind": "breakout",
+   "player": "Marcus Mariota",
+   "consensus": 16.3,
+   "finish": 32.0,
+   "points": 5.34,
+   "kind": "bust",
    "ranks": {
-    "ffr": 18,
-    "flock": 17
+    "ffr": null,
+    "flock": 19,
+    "kiorkof": 15
    },
    "right": [
+    "ffr",
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "kiorkof"
    ]
   },
   {
    "player": "Matthew Stafford",
-   "consensus": 12.0,
+   "consensus": 11.0,
    "finish": 26.0,
    "points": 11.68,
    "kind": "bust",
    "ranks": {
     "ffr": 12,
-    "flock": 12
+    "flock": 12,
+    "kiorkof": 9
    },
-   "right": [],
-   "wrong": []
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
   },
   {
    "player": "Geno Smith",
-   "consensus": 17.5,
+   "consensus": 16.7,
    "finish": 31.0,
    "points": 8.76,
    "kind": "bust",
    "ranks": {
     "ffr": 16,
-    "flock": null
+    "flock": null,
+    "kiorkof": null
    },
    "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
-   "player": "Tyler Shough",
-   "consensus": 2.5,
-   "finish": 15.0,
-   "points": 15.94,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 2,
-    "flock": 3
-   },
-   "right": [
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -107,53 +99,59 @@
   },
   {
    "player": "Kyler Murray",
-   "consensus": 16.0,
+   "consensus": 15.3,
    "finish": 28.0,
    "points": 11.48,
    "kind": "bust",
    "ranks": {
     "ffr": null,
-    "flock": 13
+    "flock": 13,
+    "kiorkof": 16
    },
    "right": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ],
    "wrong": [
     "flock"
    ]
   },
   {
+   "player": "Tyler Shough",
+   "consensus": 2.7,
+   "finish": 15.0,
+   "points": 15.94,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "flock": 3,
+    "kiorkof": 3
+   },
+   "right": [
+    "flock",
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
    "player": "C.J. Stroud",
-   "consensus": 16.5,
+   "consensus": 16.0,
    "finish": 5.0,
    "points": 23.08,
    "kind": "breakout",
    "ranks": {
     "ffr": null,
-    "flock": 14
+    "flock": 14,
+    "kiorkof": null
    },
    "right": [
     "flock"
    ],
    "wrong": [
-    "ffr"
-   ]
-  },
-  {
-   "player": "Daniel Jones",
-   "consensus": 18.5,
-   "finish": 30.0,
-   "points": 8.92,
-   "kind": "bust",
-   "ranks": {
-    "ffr": null,
-    "flock": 18
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
+    "ffr",
+    "kiorkof"
    ]
   },
   {
@@ -164,7 +162,8 @@
    "kind": "bust",
    "ranks": {
     "ffr": 1,
-    "flock": 1
+    "flock": 1,
+    "kiorkof": 1
    },
    "right": [],
    "wrong": []
@@ -176,93 +175,186 @@
    "creator": "Flock Fantasy",
    "ranked": 21,
    "did_not_play": [],
-   "shared_pool_size": 15,
-   "pairwise_accuracy_shared": 0.5429,
+   "shared_pool_size": 13,
+   "pairwise_accuracy_shared": 0.5769,
    "pairwise_shared": [
-    57,
-    105
+    45,
+    78
    ],
    "pairwise_accuracy_full_list": 0.6476,
    "pairwise_full_list": [
     136,
     210
    ],
-   "spearman_shared": 0.1714,
-   "mean_rank_error_shared": 4.53,
+   "spearman_shared": 0.2967,
+   "mean_rank_error_shared": 3.69,
    "top12_hits": 7,
    "top24_hits": 16,
    "top12_points": 215.0,
    "biggest_misses_shared": [
     {
-     "player": "Drake Maye",
-     "ranked_in_pool": 14,
-     "finished_in_pool": 1.0,
-     "points": 27.16
+     "player": "Bryce Young",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 2.0,
+     "points": 21.46
     },
     {
      "player": "Trevor Lawrence",
      "ranked_in_pool": 5,
-     "finished_in_pool": 14.0,
+     "finished_in_pool": 12.0,
      "points": 13.08
     },
     {
-     "player": "Bryce Young",
-     "ranked_in_pool": 10,
+     "player": "Jared Goff",
+     "ranked_in_pool": 9,
      "finished_in_pool": 3.0,
-     "points": 21.46
+     "points": 20.48
     }
    ],
-   "surprise_accuracy": 0.7143,
+   "surprise_accuracy": 0.8571,
    "surprise_calls": [
-    5,
+    6,
     7
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    5,
+    1
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.8333,
+   "balanced_accuracy": 0.9166,
+   "best_call": {
+    "player": "C.J. Stroud",
+    "rank": 14,
+    "consensus": 16.0,
+    "finish": 5.0,
+    "points": 23.08,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.0,
+    "gap": 11.0
+   },
+   "worst_call": {
+    "player": "Kyler Murray",
+    "rank": 13,
+    "consensus": 15.3,
+    "finish": 28.0,
+    "points": 11.48,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 12.7
+   },
+   "best_breakout_call": {
+    "player": "C.J. Stroud",
+    "rank": 14,
+    "consensus": 16.0,
+    "finish": 5.0,
+    "points": 23.08,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.0,
+    "gap": 11.0
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 13,
+   "pairwise_accuracy_shared": 0.5641,
+   "pairwise_shared": [
+    44,
+    78
+   ],
+   "pairwise_accuracy_full_list": 0.6833,
+   "pairwise_full_list": [
+    82,
+    120
+   ],
+   "spearman_shared": 0.1374,
+   "mean_rank_error_shared": 4.31,
+   "top12_hits": 7,
+   "top24_hits": 13,
+   "top12_points": 215.6,
+   "biggest_misses_shared": [
+    {
+     "player": "Bryce Young",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 2.0,
+     "points": 21.46
+    },
+    {
+     "player": "Trevor Lawrence",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 12.0,
+     "points": 13.08
+    },
+    {
+     "player": "Tyler Shough",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 9.0,
+     "points": 15.94
+    }
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    3,
+    6
    ],
    "surprise_pushes": 2,
    "breakout_calls": [
-    2,
-    0
+    0,
+    1
    ],
    "bust_calls": [
     3,
     2
    ],
-   "breakout_accuracy": 1.0,
+   "breakout_accuracy": 0.0,
    "bust_accuracy": 0.6,
-   "balanced_accuracy": 0.8,
+   "balanced_accuracy": 0.3,
    "best_call": {
-    "player": "C.J. Stroud",
-    "rank": 14,
-    "consensus": 16.5,
-    "finish": 5.0,
-    "points": 23.08,
-    "kind": "breakout",
-    "hit": true,
-    "lean": 2.5,
-    "gap": 11.5
-   },
-   "worst_call": {
     "player": "Kyler Murray",
-    "rank": 13,
-    "consensus": 16.0,
+    "rank": 16,
+    "consensus": 15.3,
     "finish": 28.0,
     "points": 11.48,
     "kind": "bust",
-    "hit": false,
-    "lean": 3.0,
-    "gap": 12.0
+    "hit": true,
+    "lean": 0.7,
+    "gap": 12.7
    },
-   "best_breakout_call": {
+   "worst_call": {
+    "player": "Matthew Stafford",
+    "rank": 9,
+    "consensus": 11.0,
+    "finish": 26.0,
+    "points": 11.68,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 15.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
     "player": "C.J. Stroud",
-    "rank": 14,
-    "consensus": 16.5,
+    "rank": null,
+    "consensus": 16.0,
     "finish": 5.0,
     "points": 23.08,
     "kind": "breakout",
-    "hit": true,
-    "lean": 2.5,
-    "gap": 11.5
-   },
-   "worst_breakout_call": null
+    "hit": false,
+    "lean": 1.0,
+    "gap": 11.0
+   }
   },
   {
    "id": "ffr",
@@ -271,92 +363,92 @@
    "did_not_play": [
     "Jayden Daniels"
    ],
-   "shared_pool_size": 15,
-   "pairwise_accuracy_shared": 0.5333,
+   "shared_pool_size": 13,
+   "pairwise_accuracy_shared": 0.5897,
    "pairwise_shared": [
-    56,
-    105
+    46,
+    78
    ],
    "pairwise_accuracy_full_list": 0.5956,
    "pairwise_full_list": [
     81,
     136
    ],
-   "spearman_shared": 0.1107,
-   "mean_rank_error_shared": 4.4,
+   "spearman_shared": 0.2912,
+   "mean_rank_error_shared": 3.69,
    "top12_hits": 7,
    "top24_hits": 15,
    "top12_points": 214.9,
    "biggest_misses_shared": [
     {
-     "player": "Drake Maye",
-     "ranked_in_pool": 15,
-     "finished_in_pool": 1.0,
-     "points": 27.16
-    },
-    {
      "player": "Trevor Lawrence",
      "ranked_in_pool": 3,
-     "finished_in_pool": 14.0,
+     "finished_in_pool": 12.0,
      "points": 13.08
+    },
+    {
+     "player": "Bryce Young",
+     "ranked_in_pool": 9,
+     "finished_in_pool": 2.0,
+     "points": 21.46
     },
     {
      "player": "Tyler Shough",
      "ranked_in_pool": 2,
-     "finished_in_pool": 10.0,
+     "finished_in_pool": 9.0,
      "points": 15.94
     }
    ],
-   "surprise_accuracy": 0.2857,
+   "surprise_accuracy": 0.4286,
    "surprise_calls": [
-    2,
+    3,
     7
    ],
-   "surprise_pushes": 2,
+   "surprise_pushes": 1,
    "breakout_calls": [
     0,
-    2
+    1
    ],
    "bust_calls": [
-    2,
+    3,
     3
    ],
    "breakout_accuracy": 0.0,
-   "bust_accuracy": 0.4,
-   "balanced_accuracy": 0.2,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.25,
    "best_call": {
     "player": "Kyler Murray",
     "rank": null,
-    "consensus": 16.0,
+    "consensus": 15.3,
     "finish": 28.0,
     "points": 11.48,
     "kind": "bust",
     "hit": true,
-    "lean": 3.0,
-    "gap": 12.0
+    "lean": 1.7,
+    "gap": 12.7
    },
    "worst_call": {
-    "player": "C.J. Stroud",
-    "rank": null,
-    "consensus": 16.5,
-    "finish": 5.0,
-    "points": 23.08,
-    "kind": "breakout",
+    "player": "Trevor Lawrence",
+    "rank": 3,
+    "consensus": 4.0,
+    "finish": 23.0,
+    "points": 13.08,
+    "kind": "bust",
     "hit": false,
-    "lean": 2.5,
-    "gap": 11.5
+    "lean": 1.0,
+    "gap": 19.0
    },
    "best_breakout_call": null,
    "worst_breakout_call": {
     "player": "C.J. Stroud",
     "rank": null,
-    "consensus": 16.5,
+    "consensus": 16.0,
     "finish": 5.0,
     "points": 23.08,
     "kind": "breakout",
     "hit": false,
-    "lean": 2.5,
-    "gap": 11.5
+    "lean": 1.0,
+    "gap": 11.0
    }
   }
  ],
@@ -368,7 +460,8 @@
    "finish": 1.0,
    "played": true,
    "ffr": 17,
-   "flock": 17
+   "flock": 17,
+   "kiorkof": null
   },
   {
    "player": "Joe Burrow",
@@ -377,7 +470,8 @@
    "finish": 2.0,
    "played": true,
    "ffr": 4,
-   "flock": 4
+   "flock": 4,
+   "kiorkof": 5
   },
   {
    "player": "C.J. Stroud",
@@ -386,7 +480,8 @@
    "finish": 5.0,
    "played": true,
    "ffr": null,
-   "flock": 14
+   "flock": 14,
+   "kiorkof": null
   },
   {
    "player": "Bryce Young",
@@ -395,7 +490,8 @@
    "finish": 6.0,
    "played": true,
    "ffr": 9,
-   "flock": 10
+   "flock": 10,
+   "kiorkof": 12
   },
   {
    "player": "Jared Goff",
@@ -404,7 +500,8 @@
    "finish": 7.0,
    "played": true,
    "ffr": 8,
-   "flock": 9
+   "flock": 9,
+   "kiorkof": 7
   },
   {
    "player": "Brock Purdy",
@@ -413,7 +510,8 @@
    "finish": 9.0,
    "played": true,
    "ffr": 6,
-   "flock": 8
+   "flock": 8,
+   "kiorkof": 8
   },
   {
    "player": "Josh Allen",
@@ -422,7 +520,8 @@
    "finish": 10.0,
    "played": true,
    "ffr": 1,
-   "flock": 1
+   "flock": 1,
+   "kiorkof": 1
   },
   {
    "player": "Lamar Jackson",
@@ -431,7 +530,8 @@
    "finish": 11.0,
    "played": true,
    "ffr": 5,
-   "flock": 2
+   "flock": 2,
+   "kiorkof": 2
   },
   {
    "player": "Dak Prescott",
@@ -440,7 +540,8 @@
    "finish": 12.0,
    "played": true,
    "ffr": 10,
-   "flock": 7
+   "flock": 7,
+   "kiorkof": 10
   },
   {
    "player": "Patrick Mahomes",
@@ -449,7 +550,8 @@
    "finish": 13.0,
    "played": true,
    "ffr": 7,
-   "flock": 6
+   "flock": 6,
+   "kiorkof": 6
   },
   {
    "player": "Tyler Shough",
@@ -458,7 +560,8 @@
    "finish": 15.0,
    "played": true,
    "ffr": 2,
-   "flock": 3
+   "flock": 3,
+   "kiorkof": 3
   },
   {
    "player": "Sam Darnold",
@@ -467,7 +570,8 @@
    "finish": 16.0,
    "played": true,
    "ffr": 14,
-   "flock": null
+   "flock": null,
+   "kiorkof": null
   },
   {
    "player": "Jordan Love",
@@ -476,7 +580,8 @@
    "finish": 17.0,
    "played": true,
    "ffr": 15,
-   "flock": 15
+   "flock": 15,
+   "kiorkof": 11
   },
   {
    "player": "Bo Nix",
@@ -485,7 +590,8 @@
    "finish": 19.0,
    "played": true,
    "ffr": null,
-   "flock": 16
+   "flock": 16,
+   "kiorkof": 14
   },
   {
    "player": "Jalen Hurts",
@@ -494,7 +600,8 @@
    "finish": 20.0,
    "played": true,
    "ffr": 13,
-   "flock": 11
+   "flock": 11,
+   "kiorkof": 13
   },
   {
    "player": "Jacoby Brissett",
@@ -503,7 +610,8 @@
    "finish": 21.0,
    "played": true,
    "ffr": 11,
-   "flock": 20
+   "flock": 20,
+   "kiorkof": null
   },
   {
    "player": "Trevor Lawrence",
@@ -512,7 +620,8 @@
    "finish": 23.0,
    "played": true,
    "ffr": 3,
-   "flock": 5
+   "flock": 5,
+   "kiorkof": 4
   },
   {
    "player": "Matthew Stafford",
@@ -521,7 +630,8 @@
    "finish": 26.0,
    "played": true,
    "ffr": 12,
-   "flock": 12
+   "flock": 12,
+   "kiorkof": 9
   },
   {
    "player": "Justin Herbert",
@@ -530,7 +640,8 @@
    "finish": 27.0,
    "played": true,
    "ffr": null,
-   "flock": 21
+   "flock": 21,
+   "kiorkof": null
   },
   {
    "player": "Kyler Murray",
@@ -539,7 +650,8 @@
    "finish": 28.0,
    "played": true,
    "ffr": null,
-   "flock": 13
+   "flock": 13,
+   "kiorkof": 16
   },
   {
    "player": "Daniel Jones",
@@ -548,7 +660,8 @@
    "finish": 30.0,
    "played": true,
    "ffr": null,
-   "flock": 18
+   "flock": 18,
+   "kiorkof": null
   },
   {
    "player": "Geno Smith",
@@ -557,7 +670,8 @@
    "finish": 31.0,
    "played": true,
    "ffr": 16,
-   "flock": null
+   "flock": null,
+   "kiorkof": null
   },
   {
    "player": "Marcus Mariota",
@@ -566,7 +680,8 @@
    "finish": 32.0,
    "played": true,
    "ffr": null,
-   "flock": 19
+   "flock": 19,
+   "kiorkof": 15
   },
   {
    "player": "Jayden Daniels",
@@ -575,7 +690,8 @@
    "finish": null,
    "played": false,
    "ffr": 18,
-   "flock": null
+   "flock": null,
+   "kiorkof": null
   }
  ]
 }

@@ -26,3 +26,16 @@ A: Parker Washington @JAX | Garrett Wilson | George Pickens | DeVonta Smith | Ja
 B: Malik Nabers | Ladd McConkey | Jameson Williams @DET | Rashee Rice | DJ Moore | Jalen Coker | Josh Downs | Deebo Samuel | Emeka Egbuka | Rashod Bateman
 C: Devaughn Vele | Adonai Mitchell | Khalil Shakir | DK Metcalf | Michael Wilson | Denzel Boston | Stefon Diggs | Jordan Addison | Dontayvion Wicks | Tre Tucker
 D: Malik Washington @MIA | Carnell Tate | Xavier Worthy | Romeo Doubs
+
+## kiorkof
+captured: final tier board at 32:52 (36 WRs; tiles show full names)
+S: Jaxon Smith-Njigba | Amon-Ra St. Brown | Ja'Marr Chase | CeeDee Lamb
+A: Chris Olave | Justin Jefferson | DeVonta Smith | Drake London
+B: Parker Washington | Christian Watson | Puka Nacua | Garrett Wilson | Zay Flowers
+C: Mike Evans | George Pickens | Tetairoa McMillan | Jaylen Waddle | Malik Nabers
+D: Davante Adams | Jalen Coker | Tee Higgins
+E: Ladd McConkey | Matthew Golden | Emeka Egbuka | Deebo Samuel
+F: Josh Downs | Rashee Rice | Jameson Williams | DJ Moore
+G: Adonai Mitchell | DK Metcalf | Denzel Boston | Stefon Diggs
+H: Terry McLaurin | DeVaughn Vele
+I: Romeo Doubs

@@ -1,10 +1,10 @@
 /* VOICE work: a weekly scorecard for rankers, read like a stat page
    IDEA the game-day stat sheet: turf band up top, then box-score tables
    PICTURE week-by-week surprise-call score for each ranker, with a coin-flip line and each week's winner
-   COLOUR white ground, turf green band, creator colours blue / orange / aqua, red-blue for misses
+   COLOUR white ground, turf green band, creator colours blue / orange / aqua / magenta, red-blue for misses
    TYPE Saira Condensed (scoreboard numerals) + Source Sans 3
    LAYOUT three pages share this sheet: summary (chart + scoreboard), every player, breakouts */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121512);--ink:light-dark(#141a16,#edf1ee);--mute:light-dark(#536059,#9ca8a0);--rule:light-dark(#dce3de,#2a322d);--soft:light-dark(#f1f5f2,#1a201c);--turf:light-dark(#0f4a2b,#0b2c1b);--chalk:#f4f8f2;--chalk2:#bcd6c5;--flag:#ffd23f;--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--hi:light-dark(#e0393b,#eb6263);--lo:light-dark(#257de0,#338ced)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121512);--ink:light-dark(#141a16,#edf1ee);--mute:light-dark(#536059,#9ca8a0);--rule:light-dark(#dce3de,#2a322d);--soft:light-dark(#f1f5f2,#1a201c);--turf:light-dark(#0f4a2b,#0b2c1b);--chalk:#f4f8f2;--chalk2:#bcd6c5;--flag:#ffd23f;--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#c2399a,#b8338f);--hi:light-dark(#e0393b,#eb6263);--lo:light-dark(#257de0,#338ced)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -102,6 +102,7 @@ footer{color:var(--mute);font-size:14px}
 #status{color:var(--chalk2)}
 @media(max-width:700px){.hide-s{display:none}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mute)}.stack td:first-child{font-weight:700}}
+@media(max-width:600px){th .sw{display:block;margin:0 0 3px auto}}  /* chip above the name, so four ranker columns fit a phone */
 @media(prefers-reduced-motion:no-preference){.line{transition:opacity .2s}}
 /* multi-page additions */
 .top nav a[aria-current=page]{color:var(--chalk);text-decoration:underline;text-decoration-color:var(--flag);text-decoration-thickness:3px;text-underline-offset:7px}

@@ -26,3 +26,15 @@ A: Justin Jefferson | Chris Olave | Christian Watson | Drake London | Parker Was
 B: Nico Collins | Jameson Williams @DET | Garrett Wilson | Rashee Rice | A.J. Brown @NE | Jalen Coker | Germie Bernard | DK Metcalf
 C: Deebo Samuel | Denzel Boston | KC Concepcion | Wan'Dale Robinson | DeMario Douglas | Jakobi Meyers @JAX | Keenan Allen
 D: Ladd McConkey | Jordyn Tyson | Khalil Shakir | Jordan Addison | Caleb Douglas | Malik Washington @MIA | Konata Mumpfield | Omar Cooper Jr. | Adonai Mitchell | Xavier Hutchinson | Tank Dell
+
+## kiorkof
+captured: final tier board at 30:31 (40 WRs; tiles show full names)
+S: Jaxon Smith-Njigba | CeeDee Lamb | Ja'Marr Chase | Amon-Ra St. Brown | Tee Higgins
+A: Matthew Golden | Christian Watson | Chris Olave | Malik Nabers | Justin Jefferson
+B: Zay Flowers | Parker Washington | Drake London | Tetairoa McMillan
+C: Nico Collins | Garrett Wilson | George Pickens | Jameson Williams | DJ Moore
+D: Rashee Rice | Denzel Boston | KC Concepcion | Demario Douglas
+E: Deebo Samuel | Stefon Diggs | DK Metcalf | Tank Dell | Jalen Coker
+F: Carnell Tate | Jakobi Meyers | Jordyn Tyson | Caleb Douglas
+G: Adonai Mitchell | Omar Cooper Jr. | Germie Bernard | Mack Hollins | Ryan Flournoy
+H: Antonio Williams | Jordan Addison | Konata Mumpfield

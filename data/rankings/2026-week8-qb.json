@@ -212,6 +212,98 @@
      "player": "Baker Mayfield"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "fZUXvAFRmUI",
+   "video_url": "https://www.youtube.com/watch?v=fZUXvAFRmUI",
+   "title": "Week 8 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-10-29",
+   "captured_from": "final tier board at 20:29, after the tight ends, before the closing picks (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Geno Smith"
+    }
+   ]
   }
  ]
 }

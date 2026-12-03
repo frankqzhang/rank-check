@@ -217,6 +217,98 @@
      "player": "Baker Mayfield"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "IAIDdaOYowc",
+   "video_url": "https://www.youtube.com/watch?v=IAIDdaOYowc",
+   "title": "Week 7 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-10-22",
+   "captured_from": "final tier board at 20:38, after the tight ends, before the QB strength-of-schedule table (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Aaron Rodgers"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Michael Penix Jr."
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Geno Smith"
+    }
+   ]
   }
  ]
 }

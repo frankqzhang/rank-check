@@ -574,6 +574,198 @@
      "player": "Rico Dowdle"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "vEnKzIzGkE4",
+   "video_url": "https://www.youtube.com/watch?v=vEnKzIzGkE4",
+   "title": "Week 11 Running Back Rankings - 2026 Fantasy Football",
+   "published": "2026-11-17",
+   "captured_from": "final tier board at 29:58 (36 RBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Emmett Johnson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jonah Coleman"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Ollie Gordon II"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 24,
+     "tier": "F",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 25,
+     "tier": "F",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 26,
+     "tier": "F",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 28,
+     "tier": "G",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 29,
+     "tier": "G",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 30,
+     "tier": "G",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "Seth McGowan"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Kaelon Black"
+    },
+    {
+     "rank": 33,
+     "tier": "H",
+     "player": "Braelon Allen"
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "Justice Hill"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Austin Ekeler"
+    }
+   ]
   }
  ]
 }

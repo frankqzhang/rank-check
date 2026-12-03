@@ -202,6 +202,98 @@
      "player": "Pat Freiermuth"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "IAIDdaOYowc",
+   "video_url": "https://www.youtube.com/watch?v=IAIDdaOYowc",
+   "title": "Week 7 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-10-22",
+   "captured_from": "final tier board at 13:55, tight ends first, before the TE strength-of-schedule table (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Kyle Pitts"
+    }
+   ]
   }
  ]
 }

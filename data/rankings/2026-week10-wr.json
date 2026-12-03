@@ -668,6 +668,218 @@
      "player": "Tank Dell"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "bHGB1Sml1ek",
+   "video_url": "https://www.youtube.com/watch?v=bHGB1Sml1ek",
+   "title": "Week 10 Wide Receiver Rankings - 2026 Fantasy Football",
+   "published": "2026-11-11",
+   "captured_from": "final tier board at 30:31 (40 WRs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Parker Washington"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Drake London"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Nico Collins"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Denzel Boston"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "KC Concepcion"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Demario Douglas"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Tank Dell"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Jalen Coker"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Carnell Tate"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Jakobi Meyers"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "Jordyn Tyson"
+    },
+    {
+     "rank": 32,
+     "tier": "F",
+     "player": "Caleb Douglas"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Adonai Mitchell"
+    },
+    {
+     "rank": 34,
+     "tier": "G",
+     "player": "Omar Cooper Jr."
+    },
+    {
+     "rank": 35,
+     "tier": "G",
+     "player": "Germie Bernard"
+    },
+    {
+     "rank": 36,
+     "tier": "G",
+     "player": "Mack Hollins"
+    },
+    {
+     "rank": 37,
+     "tier": "G",
+     "player": "Ryan Flournoy"
+    },
+    {
+     "rank": 38,
+     "tier": "H",
+     "player": "Antonio Williams"
+    },
+    {
+     "rank": 39,
+     "tier": "H",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 40,
+     "tier": "H",
+     "player": "Konata Mumpfield"
+    }
+   ]
   }
  ]
 }

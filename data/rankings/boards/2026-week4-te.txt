@@ -14,3 +14,12 @@ C: Dalton Schultz | Juwan Johnson | Mark Andrews | Harold Fannin Jr. | Tucker Kr
 D: Colston Loveland | Kenyon Sadiq | Isaiah Likely | Jake Ferguson | Darren Waller
 E: Tyler Higbee | Hunter Henry | T.J. Hockenson | Brenton Strange | Pat Freiermuth
 note: the Ferguson tile is @ HOU, which is Dallas's game that week, so it is Jake Ferguson
+
+## kiorkof
+captured: final tier board at 16:34, tight ends first, before the Thursday-night line and the QB section (16 TEs; tiles show full names)
+S: Brock Bowers | Trey McBride | George Kittle
+A: Tyler Warren | Dalton Kincaid
+B: Travis Kelce | Juwan Johnson | Darren Waller
+C: Kenyon Sadiq | Sam LaPorta | Harold Fannin Jr. | Tucker Kraft
+D: Isaiah Likely | Dalton Schultz
+E: Tyler Higbee | AJ Barner

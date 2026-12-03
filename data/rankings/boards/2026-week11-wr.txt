@@ -1,0 +1,40 @@
+## josh-hayden
+captured: final tier board at 1:06:30; board numbers 6, 33 and 36 were never placed, Downs and Lane were moved up on air
+S: Ja'Marr Chase | CeeDee Lamb | Justin Jefferson | Amon-Ra St. Brown | Tee Higgins | George Pickens
+A: Zay Flowers | Parker Washington @JAX | Malik Nabers | Luther Burden III | Carnell Tate | DJ Moore | Garrett Wilson | Chris Olave | Jordyn Tyson
+B: Tetairoa McMillan | Rashee Rice | Stefon Diggs | Jaylen Waddle | Emeka Egbuka | Rome Odunze | Jalen Coker | Jameson Williams @DET
+C: DeVonta Smith | DK Metcalf | Ladd McConkey | Adonai Mitchell | Keenan Allen | Jakobi Meyers @JAX | Ryan Flournoy | Josh Downs | Caleb Douglas
+D: Deebo Samuel | Tre Harris | Ja'Kobi Lane | Antonio Williams @WAS | Tre Tucker | Germie Bernard | Meyers @CIN | Khalil Shakir | Elic Ayomanor
+
+## flock
+captured: numbered tier board at 21:10; ranks 49-50 are hidden behind the facecam and come from the narration
+S: Ja'Marr Chase | CeeDee Lamb
+A: Amon-Ra St. Brown | Justin Jefferson | Tee Higgins
+B: George Pickens | Nico Collins | Zay Flowers | Malik Nabers
+C: Garrett Wilson | Chris Olave | Parker Washington @JAX | Luther Burden III | Rashee Rice | Tetairoa McMillan | Carnell Tate | Jordyn Tyson
+D: Stefon Diggs | Jameson Williams @DET | DJ Moore | Rome Odunze | Jaylen Waddle | Mike Evans | Emeka Egbuka
+E: Caleb Douglas | DK Metcalf | DeVonta Smith | Ryan Flournoy | Elic Ayomanor | Jakobi Meyers @JAX | Jalen Coker
+F: Adonai Mitchell | Deebo Samuel | Josh Downs | Malik Washington @MIA | Antonio Williams @WAS | Keenan Allen | Courtland Sutton | Ladd McConkey
+G: Tre Harris | Chris Godwin | Hutchinson @HOU | Tre Tucker | Khalil Shakir | Germie Bernard | Ja'Kobi Lane | Tank Dell | Lemon @PHI | Keon Coleman | Treylon Burks
+
+## ffr
+captured: numbered tier board at 22:15; ranks also read aloud
+S: Ja'Marr Chase | CeeDee Lamb
+A: Amon-Ra St. Brown | Nico Collins | Luther Burden III | Tee Higgins | Chris Olave | Justin Jefferson
+B: Parker Washington @JAX | Zay Flowers | Tetairoa McMillan | Malik Nabers | George Pickens
+C: Garrett Wilson | DJ Moore | Jordyn Tyson | Stefon Diggs
+D: DeVonta Smith | Jameson Williams @DET | Mike Evans | Rashee Rice | Rome Odunze | Deebo Samuel
+E: Emeka Egbuka | Jalen Coker | Carnell Tate | Jaylen Waddle | DK Metcalf
+F: Adonai Mitchell | Josh Downs | Keenan Allen | Caleb Douglas
+
+## kiorkof
+captured: final tier board at 30:57 (36 WRs; tiles show full names)
+S: Ja'Marr Chase | CeeDee Lamb | Amon-Ra St. Brown | Justin Jefferson
+A: Parker Washington | Tee Higgins | George Pickens | Nico Collins | Luther Burden
+B: Malik Nabers | Zay Flowers | Chris Olave | Garrett Wilson
+C: Carnell Tate | DJ Moore | Stefon Diggs | Tetairoa McMillan
+D: Jordyn Tyson | Emeka Egbuka | Rome Odunze | Deebo Samuel | Rashee Rice
+E: Jameson Williams | Mike Evans | DeVonta Smith | Adonai Mitchell
+F: Ryan Flournoy | DK Metcalf | Jaylen Waddle
+G: Caleb Douglas | Xavier Hutchinson | Josh Downs | Elic Ayomanor
+H: Antonio Williams | Tank Dell | Keenan Allen

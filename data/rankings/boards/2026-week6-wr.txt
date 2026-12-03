@@ -27,3 +27,15 @@ A: Drake London | CeeDee Lamb | Christian Watson | Mike Evans | Chris Olave | Ni
 B: Garrett Wilson | Parker Washington @JAX | Michael Wilson | DeVonta Smith | DK Metcalf | Denzel Boston | Tetairoa McMillan | Terry McLaurin | Jalen Coker
 C: Josh Downs | Luther Burden III | Rome Odunze | Romeo Doubs | Devaughn Vele | Carnell Tate | Ladd McConkey | Xavier Worthy
 D: Khalil Shakir | Emeka Egbuka | Germie Bernard | Kendrick Bourne | Tre Tucker | Jakobi Meyers @JAX | Wan'Dale Robinson | Dontayvion Wicks | Keon Coleman | Brandin Cooks
+
+## kiorkof
+captured: final tier board at 31:13 (36 WRs; tiles show full names)
+S: Puka Nacua | Jaxon Smith-Njigba | CeeDee Lamb | Christian Watson
+A: Malik Nabers | Mike Evans | Drake London | Chris Olave | Nico Collins
+B: George Pickens | Parker Washington | Matthew Golden | Garrett Wilson
+C: Davante Adams | Zay Flowers | Michael Wilson | Tetairoa McMillan | DeVonta Smith
+D: Terry McLaurin | Jalen Coker | Denzel Boston | Luther Burden | Xavier Worthy
+E: Jaylen Waddle | DJ Moore | Ladd McConkey | DK Metcalf | Emeka Egbuka
+F: Rome Odunze | Carnell Tate | Germie Bernard | Romeo Doubs
+G: Josh Downs | DeVaughn Vele | Jakobi Meyers
+H: Dontayvion Wicks

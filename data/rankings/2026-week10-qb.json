@@ -207,6 +207,98 @@
      "player": "Deshaun Watson"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "UiUCl-eJF0I",
+   "video_url": "https://www.youtube.com/watch?v=UiUCl-eJF0I",
+   "title": "Week 10 Tight End & Quarterback Rankings - 2026 Fantasy Football",
+   "published": "2026-11-12",
+   "captured_from": "final tier board at 20:25, after the tight ends, before the Patreon slide (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Aaron Rodgers"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Kirk Cousins"
+    }
+   ]
   }
  ]
 }

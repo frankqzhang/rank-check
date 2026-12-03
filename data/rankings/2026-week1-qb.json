@@ -232,6 +232,108 @@
      "player": "C.J. Stroud"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "lWFwEiXg_MQ",
+   "video_url": "https://www.youtube.com/watch?v=lWFwEiXg_MQ",
+   "title": "Week 1 Quarterback Rankings & Tiers - 2026 Fantasy Football",
+   "published": "2026-09-10",
+   "captured_from": "final tier board at 16:51 (18 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Patrick Mahomes"
+    }
+   ]
   }
  ]
 }

@@ -212,6 +212,98 @@
      "player": "Pat Freiermuth"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "ZIZNeuAw0Jw",
+   "video_url": "https://www.youtube.com/watch?v=ZIZNeuAw0Jw",
+   "title": "Week 3 TE + QB Rankings - 2026 Fantasy Football",
+   "published": "2026-09-24",
+   "captured_from": "final tier board at 18:09, tight ends first, just before the QB section (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Terrance Ferguson"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Kenyon Sadiq"
+    }
+   ]
   }
  ]
 }

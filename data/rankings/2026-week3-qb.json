@@ -197,6 +197,98 @@
      "player": "C.J. Stroud"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "ZIZNeuAw0Jw",
+   "video_url": "https://www.youtube.com/watch?v=ZIZNeuAw0Jw",
+   "title": "Week 3 TE + QB Rankings - 2026 Fantasy Football",
+   "published": "2026-09-24",
+   "captured_from": "final tier board at 30:06, after the tight ends, before the play of the day (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Justin Herbert"
+    }
+   ]
   }
  ]
 }

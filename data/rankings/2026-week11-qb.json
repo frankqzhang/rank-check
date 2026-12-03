@@ -217,6 +217,98 @@
      "player": "Geno Smith"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "cFEgOk7xqfA",
+   "video_url": "https://www.youtube.com/watch?v=cFEgOk7xqfA",
+   "title": "Week 11 TE + QB - 2026 Fantasy Football",
+   "published": "2026-11-19",
+   "captured_from": "final tier board at 18:28, after the tight ends, before the play of the day (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Cam Ward"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "rank": 16,
+     "tier": "F",
+     "player": "Bryce Young"
+    }
+   ]
   }
  ]
 }

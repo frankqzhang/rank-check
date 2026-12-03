@@ -13,3 +13,12 @@ A: Sam LaPorta | Tucker Kraft | Travis Kelce | Colston Loveland
 B: Dalton Kincaid | T.J. Hockenson | Tyler Warren | Hunter Henry
 C: Brenton Strange | Dallas Goedert | Kyle Pitts | Mark Andrews | Chig Okonkwo | Harold Fannin Jr. | Tyler Higbee
 D: Pat Freiermuth | Cade Otton | Michael Mayer | Colby Parkinson | Mike Gesicki
+
+## kiorkof
+captured: final tier board at 14:03, tight ends first, just before the QB section (16 TEs; tiles show full names)
+S: Trey McBride | Brock Bowers
+A: Colston Loveland | T.J. Hockenson | Hunter Henry | Dallas Goedert
+B: Kyle Pitts | Tucker Kraft | Sam LaPorta | Tyler Warren
+C: Travis Kelce | Brenton Strange
+D: Harold Fannin Jr. | Dalton Kincaid
+E: Chig Okonkwo | Mark Andrews

@@ -27,3 +27,16 @@ A: Drake London | Garrett Wilson | Nico Collins | CeeDee Lamb | Parker Washingto
 B: Tee Higgins | George Pickens | Davante Adams | Jaylen Waddle | Jordan Addison | Matthew Golden | Michael Wilson | Josh Downs | Deebo Samuel | Rashee Rice
 C: Luther Burden III | DJ Moore | Stefon Diggs | Malik Nabers | Dontayvion Wicks | Jameson Williams @DET | Terry McLaurin | Devaughn Vele | Keenan Allen
 D: Ladd McConkey | Jakobi Meyers @JAX | Emeka Egbuka | Makai Lemon | Malik Washington @MIA | Kalif Raymond | Courtland Sutton | Rome Odunze | Tre Tucker | Romeo Doubs | Marvin Harrison Jr.
+
+## kiorkof
+captured: final tier board at 37:16 (37 WRs; tiles show full names)
+S: Jaxon Smith-Njigba | Amon-Ra St. Brown | Ja'Marr Chase | Chris Olave | Puka Nacua
+A: Drake London | CeeDee Lamb | Zay Flowers | Garrett Wilson | Christian Watson
+B: Nico Collins | Tetairoa McMillan | George Pickens | Parker Washington | Tee Higgins
+C: Michael Wilson | Matthew Golden | DeVonta Smith | Rashee Rice
+D: Davante Adams | Deebo Samuel | Malik Nabers | Jaylen Waddle
+E: Jordan Addison | Luther Burden | Josh Downs | Terry McLaurin
+F: DJ Moore | Ladd McConkey | Jameson Williams
+G: Jakobi Meyers | Stefon Diggs | DK Metcalf | Keenan Allen
+H: DeVaughn Vele | Wan'Dale Robinson | Emeka Egbuka
+note: the I row holds Justin Jefferson, Mike Evans and Jalen Coker with no numbers (ruled out), so they are left off

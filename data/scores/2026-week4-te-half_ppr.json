@@ -11,11 +11,9 @@
   "Tucker Kraft",
   "Harold Fannin Jr.",
   "Isaiah Likely",
-  "Pat Freiermuth",
   "Juwan Johnson",
-  "Colston Loveland",
-  "Trey McBride",
   "Tyler Warren",
+  "Trey McBride",
   "Darren Waller",
   "Travis Kelce",
   "Dalton Schultz",
@@ -23,37 +21,41 @@
   "Kenyon Sadiq"
  ],
  "surprise_spots": 8,
- "surprise_depth": 18,
+ "surprise_depth": 16,
  "surprises": [
   {
    "player": "Kenyon Sadiq",
-   "consensus": 11.5,
+   "consensus": 10.7,
    "finish": 82.5,
    "points": 0,
    "kind": "bust",
    "ranks": {
     "ffr": 9,
-    "flock": 14
+    "flock": 14,
+    "kiorkof": 9
    },
    "right": [
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ]
   },
   {
    "player": "Dalton Kincaid",
-   "consensus": 4.0,
+   "consensus": 4.3,
    "finish": 52.0,
    "points": 1.2,
    "kind": "bust",
    "ranks": {
     "ffr": 3,
-    "flock": 5
+    "flock": 5,
+    "kiorkof": 5
    },
    "right": [
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -61,16 +63,18 @@
   },
   {
    "player": "Dalton Schultz",
-   "consensus": 10.0,
+   "consensus": 11.3,
    "finish": 41.0,
    "points": 1.9,
    "kind": "bust",
    "ranks": {
     "ffr": 12,
-    "flock": 8
+    "flock": 8,
+    "kiorkof": 14
    },
    "right": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ],
    "wrong": [
     "flock"
@@ -78,16 +82,18 @@
   },
   {
    "player": "Travis Kelce",
-   "consensus": 5.5,
+   "consensus": 5.7,
    "finish": 33.5,
    "points": 2.5,
    "kind": "bust",
    "ranks": {
     "ffr": 4,
-    "flock": 7
+    "flock": 7,
+    "kiorkof": 6
    },
    "right": [
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -95,33 +101,37 @@
   },
   {
    "player": "AJ Barner",
-   "consensus": 17.5,
+   "consensus": 16.3,
    "finish": 43.5,
    "points": 1.7,
    "kind": "bust",
    "ranks": {
     "ffr": 16,
-    "flock": null
+    "flock": null,
+    "kiorkof": 16
    },
    "right": [
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ]
   },
   {
    "player": "Trey McBride",
-   "consensus": 1.5,
+   "consensus": 1.7,
    "finish": 21.5,
    "points": 6.6,
    "kind": "bust",
    "ranks": {
     "ffr": 1,
-    "flock": 2
+    "flock": 2,
+    "kiorkof": 2
    },
    "right": [
-    "flock"
+    "flock",
+    "kiorkof"
    ],
    "wrong": [
     "ffr"
@@ -129,33 +139,37 @@
   },
   {
    "player": "Tyler Warren",
-   "consensus": 5.5,
+   "consensus": 5.0,
    "finish": 21.5,
    "points": 6.6,
    "kind": "bust",
    "ranks": {
     "ffr": 7,
-    "flock": 4
+    "flock": 4,
+    "kiorkof": 4
    },
    "right": [
     "ffr"
    ],
    "wrong": [
-    "flock"
+    "flock",
+    "kiorkof"
    ]
   },
   {
    "player": "Jake Ferguson",
-   "consensus": 17.5,
+   "consensus": 16.7,
    "finish": 32.0,
    "points": 2.6,
    "kind": "bust",
    "ranks": {
     "ffr": null,
-    "flock": 16
+    "flock": 16,
+    "kiorkof": null
    },
    "right": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ],
    "wrong": [
     "flock"
@@ -163,36 +177,40 @@
   },
   {
    "player": "Darren Waller",
-   "consensus": 15.5,
+   "consensus": 13.0,
    "finish": 26.0,
    "points": 5.1,
    "kind": "bust",
    "ranks": {
     "ffr": 14,
-    "flock": 17
+    "flock": 17,
+    "kiorkof": 8
    },
    "right": [
+    "ffr",
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "kiorkof"
    ]
   },
   {
    "player": "Juwan Johnson",
-   "consensus": 7.5,
+   "consensus": 7.3,
    "finish": 16.5,
    "points": 8.9,
    "kind": "bust",
    "ranks": {
     "ffr": 6,
-    "flock": 9
+    "flock": 9,
+    "kiorkof": 7
    },
    "right": [
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "ffr",
+    "kiorkof"
    ]
   }
  ],
@@ -202,19 +220,19 @@
    "creator": "Flock Fantasy",
    "ranked": 22,
    "did_not_play": [],
-   "shared_pool_size": 16,
-   "pairwise_accuracy_shared": 0.563,
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5889,
    "pairwise_shared": [
-    67,
-    119
+    53,
+    90
    ],
    "pairwise_accuracy_full_list": 0.4846,
    "pairwise_full_list": [
     110,
     227
    ],
-   "spearman_shared": 0.1766,
-   "mean_rank_error_shared": 5.12,
+   "spearman_shared": 0.2706,
+   "mean_rank_error_shared": 4.29,
    "top12_hits": 6,
    "top24_hits": 16,
    "top12_points": 113.6,
@@ -222,20 +240,20 @@
     {
      "player": "Dalton Kincaid",
      "ranked_in_pool": 5,
-     "finished_in_pool": 15.0,
+     "finished_in_pool": 13.0,
      "points": 1.2
     },
     {
-     "player": "Pat Freiermuth",
-     "ranked_in_pool": 16,
-     "finished_in_pool": 7.0,
-     "points": 9.2
+     "player": "Isaiah Likely",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 6.0,
+     "points": 10.1
     },
     {
-     "player": "Trey McBride",
-     "ranked_in_pool": 2,
-     "finished_in_pool": 10.5,
-     "points": 6.6
+     "player": "Tucker Kraft",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 4.0,
+     "points": 13.5
     }
    ],
    "surprise_accuracy": 0.7,
@@ -256,26 +274,109 @@
    "bust_accuracy": 0.7,
    "balanced_accuracy": 0.7,
    "best_call": {
-    "player": "Kenyon Sadiq",
-    "rank": 14,
-    "consensus": 11.5,
-    "finish": 82.5,
-    "points": 0,
+    "player": "Darren Waller",
+    "rank": 17,
+    "consensus": 13.0,
+    "finish": 26.0,
+    "points": 5.1,
     "kind": "bust",
     "hit": true,
-    "lean": 2.5,
-    "gap": 71.0
+    "lean": 4.0,
+    "gap": 13.0
    },
    "worst_call": {
     "player": "Dalton Schultz",
     "rank": 8,
-    "consensus": 10.0,
+    "consensus": 11.3,
     "finish": 41.0,
     "points": 1.9,
     "kind": "bust",
     "hit": false,
-    "lean": 2.0,
-    "gap": 31.0
+    "lean": 3.3,
+    "gap": 29.7
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5444,
+   "pairwise_shared": [
+    49,
+    90
+   ],
+   "pairwise_accuracy_full_list": 0.5714,
+   "pairwise_full_list": [
+    68,
+    119
+   ],
+   "spearman_shared": 0.0858,
+   "mean_rank_error_shared": 4.57,
+   "top12_hits": 5,
+   "top24_hits": 10,
+   "top12_points": 105.6,
+   "biggest_misses_shared": [
+    {
+     "player": "Sam LaPorta",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 1.0,
+     "points": 18.4
+    },
+    {
+     "player": "Tucker Kraft",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 4.0,
+     "points": 13.5
+    },
+    {
+     "player": "Dalton Kincaid",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 13.0,
+     "points": 1.2
+    }
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    5,
+    10
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    5,
+    5
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.5,
+   "best_call": {
+    "player": "Dalton Schultz",
+    "rank": 14,
+    "consensus": 11.3,
+    "finish": 41.0,
+    "points": 1.9,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 29.7
+   },
+   "worst_call": {
+    "player": "Darren Waller",
+    "rank": 8,
+    "consensus": 13.0,
+    "finish": 26.0,
+    "points": 5.1,
+    "kind": "bust",
+    "hit": false,
+    "lean": 5.0,
+    "gap": 13.0
    },
    "best_breakout_call": null,
    "worst_breakout_call": null
@@ -285,19 +386,19 @@
    "creator": "Fantasy Football Roundup",
    "ranked": 18,
    "did_not_play": [],
-   "shared_pool_size": 16,
-   "pairwise_accuracy_shared": 0.479,
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5,
    "pairwise_shared": [
-    57,
-    119
+    45,
+    90
    ],
    "pairwise_accuracy_full_list": 0.5197,
    "pairwise_full_list": [
     79,
     152
    ],
-   "spearman_shared": -0.0471,
-   "mean_rank_error_shared": 5.62,
+   "spearman_shared": 0.011,
+   "mean_rank_error_shared": 4.57,
    "top12_hits": 5,
    "top24_hits": 12,
    "top12_points": 102.4,
@@ -305,25 +406,25 @@
     {
      "player": "Dalton Kincaid",
      "ranked_in_pool": 3,
-     "finished_in_pool": 15.0,
+     "finished_in_pool": 13.0,
      "points": 1.2
     },
     {
-     "player": "Isaiah Likely",
-     "ranked_in_pool": 16,
-     "finished_in_pool": 6.0,
-     "points": 10.1
+     "player": "Sam LaPorta",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 1.0,
+     "points": 18.4
     },
     {
-     "player": "Trey McBride",
-     "ranked_in_pool": 1,
-     "finished_in_pool": 10.5,
-     "points": 6.6
+     "player": "Isaiah Likely",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 6.0,
+     "points": 10.1
     }
    ],
-   "surprise_accuracy": 0.3,
+   "surprise_accuracy": 0.4,
    "surprise_calls": [
-    3,
+    4,
     10
    ],
    "surprise_pushes": 0,
@@ -332,33 +433,33 @@
     0
    ],
    "bust_calls": [
-    3,
-    7
+    4,
+    6
    ],
    "breakout_accuracy": null,
-   "bust_accuracy": 0.3,
-   "balanced_accuracy": 0.3,
+   "bust_accuracy": 0.4,
+   "balanced_accuracy": 0.4,
    "best_call": {
-    "player": "Dalton Schultz",
-    "rank": 12,
-    "consensus": 10.0,
-    "finish": 41.0,
-    "points": 1.9,
+    "player": "Tyler Warren",
+    "rank": 7,
+    "consensus": 5.0,
+    "finish": 21.5,
+    "points": 6.6,
     "kind": "bust",
     "hit": true,
     "lean": 2.0,
-    "gap": 31.0
+    "gap": 16.5
    },
    "worst_call": {
     "player": "Kenyon Sadiq",
     "rank": 9,
-    "consensus": 11.5,
+    "consensus": 10.7,
     "finish": 82.5,
     "points": 0,
     "kind": "bust",
     "hit": false,
-    "lean": 2.5,
-    "gap": 71.0
+    "lean": 1.7,
+    "gap": 71.8
    },
    "best_breakout_call": null,
    "worst_breakout_call": null
@@ -372,7 +473,8 @@
    "finish": 1.5,
    "played": true,
    "ffr": null,
-   "flock": 20
+   "flock": 20,
+   "kiorkof": null
   },
   {
    "player": "Sam LaPorta",
@@ -381,7 +483,8 @@
    "finish": 1.5,
    "played": true,
    "ffr": 10,
-   "flock": 6
+   "flock": 6,
+   "kiorkof": 10
   },
   {
    "player": "Brock Bowers",
@@ -390,7 +493,8 @@
    "finish": 3.0,
    "played": true,
    "ffr": 2,
-   "flock": 1
+   "flock": 1,
+   "kiorkof": 1
   },
   {
    "player": "George Kittle",
@@ -399,7 +503,8 @@
    "finish": 4.0,
    "played": true,
    "ffr": 5,
-   "flock": 3
+   "flock": 3,
+   "kiorkof": 3
   },
   {
    "player": "Tucker Kraft",
@@ -408,7 +513,8 @@
    "finish": 5.0,
    "played": true,
    "ffr": 11,
-   "flock": 12
+   "flock": 12,
+   "kiorkof": 12
   },
   {
    "player": "Brenton Strange",
@@ -417,7 +523,8 @@
    "finish": 6.0,
    "played": true,
    "ffr": null,
-   "flock": 21
+   "flock": 21,
+   "kiorkof": null
   },
   {
    "player": "Mark Andrews",
@@ -426,7 +533,8 @@
    "finish": 9.0,
    "played": true,
    "ffr": null,
-   "flock": 10
+   "flock": 10,
+   "kiorkof": null
   },
   {
    "player": "Harold Fannin Jr.",
@@ -435,7 +543,8 @@
    "finish": 11.0,
    "played": true,
    "ffr": 8,
-   "flock": 11
+   "flock": 11,
+   "kiorkof": 11
   },
   {
    "player": "Isaiah Likely",
@@ -444,7 +553,8 @@
    "finish": 13.0,
    "played": true,
    "ffr": 18,
-   "flock": 15
+   "flock": 15,
+   "kiorkof": 13
   },
   {
    "player": "Pat Freiermuth",
@@ -453,7 +563,8 @@
    "finish": 14.5,
    "played": true,
    "ffr": 17,
-   "flock": 22
+   "flock": 22,
+   "kiorkof": null
   },
   {
    "player": "Tyler Higbee",
@@ -462,7 +573,8 @@
    "finish": 14.5,
    "played": true,
    "ffr": null,
-   "flock": 18
+   "flock": 18,
+   "kiorkof": 15
   },
   {
    "player": "Juwan Johnson",
@@ -471,16 +583,8 @@
    "finish": 16.5,
    "played": true,
    "ffr": 6,
-   "flock": 9
-  },
-  {
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "points": 8.7,
-   "finish": 18.5,
-   "played": true,
-   "ffr": 13,
-   "flock": 13
+   "flock": 9,
+   "kiorkof": 7
   },
   {
    "player": "Hunter Henry",
@@ -489,7 +593,18 @@
    "finish": 18.5,
    "played": true,
    "ffr": null,
-   "flock": 19
+   "flock": 19,
+   "kiorkof": null
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "points": 8.7,
+   "finish": 18.5,
+   "played": true,
+   "ffr": 13,
+   "flock": 13,
+   "kiorkof": null
   },
   {
    "player": "Trey McBride",
@@ -498,7 +613,8 @@
    "finish": 21.5,
    "played": true,
    "ffr": 1,
-   "flock": 2
+   "flock": 2,
+   "kiorkof": 2
   },
   {
    "player": "Tyler Warren",
@@ -507,7 +623,8 @@
    "finish": 21.5,
    "played": true,
    "ffr": 7,
-   "flock": 4
+   "flock": 4,
+   "kiorkof": 4
   },
   {
    "player": "Kyle Pitts Sr.",
@@ -516,7 +633,8 @@
    "finish": 24.0,
    "played": true,
    "ffr": 15,
-   "flock": null
+   "flock": null,
+   "kiorkof": null
   },
   {
    "player": "Darren Waller",
@@ -525,7 +643,8 @@
    "finish": 26.0,
    "played": true,
    "ffr": 14,
-   "flock": 17
+   "flock": 17,
+   "kiorkof": 8
   },
   {
    "player": "Jake Ferguson",
@@ -534,7 +653,8 @@
    "finish": 32.0,
    "played": true,
    "ffr": null,
-   "flock": 16
+   "flock": 16,
+   "kiorkof": null
   },
   {
    "player": "Travis Kelce",
@@ -543,7 +663,8 @@
    "finish": 33.5,
    "played": true,
    "ffr": 4,
-   "flock": 7
+   "flock": 7,
+   "kiorkof": 6
   },
   {
    "player": "Dalton Schultz",
@@ -552,7 +673,8 @@
    "finish": 41.0,
    "played": true,
    "ffr": 12,
-   "flock": 8
+   "flock": 8,
+   "kiorkof": 14
   },
   {
    "player": "AJ Barner",
@@ -561,7 +683,8 @@
    "finish": 43.5,
    "played": true,
    "ffr": 16,
-   "flock": null
+   "flock": null,
+   "kiorkof": 16
   },
   {
    "player": "Dalton Kincaid",
@@ -570,7 +693,8 @@
    "finish": 52.0,
    "played": true,
    "ffr": 3,
-   "flock": 5
+   "flock": 5,
+   "kiorkof": 5
   },
   {
    "player": "Kenyon Sadiq",
@@ -579,7 +703,8 @@
    "finish": 82.5,
    "played": true,
    "ffr": 9,
-   "flock": 14
+   "flock": 14,
+   "kiorkof": 9
   }
  ]
 }

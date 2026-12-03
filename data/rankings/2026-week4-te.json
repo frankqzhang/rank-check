@@ -227,6 +227,98 @@
      "player": "Pat Freiermuth"
     }
    ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "7fEG3qvbcaQ",
+   "video_url": "https://www.youtube.com/watch?v=7fEG3qvbcaQ",
+   "title": "Week 4 TE + QB Rankings - 2026 Fantasy Football",
+   "published": "2026-10-01",
+   "captured_from": "final tier board at 16:34, tight ends first, before the Thursday-night line and the QB section (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Kenyon Sadiq"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Tyler Higbee"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "AJ Barner"
+    }
+   ]
   }
  ]
 }
