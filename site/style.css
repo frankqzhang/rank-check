@@ -3,7 +3,7 @@
    PICTURE week-by-week surprise-call score for each ranker, with a coin-flip line and each week's winner
    COLOUR white ground, turf green band, creator colours blue / orange / aqua / magenta, red-blue for misses
    TYPE Saira Condensed (scoreboard numerals) + Source Sans 3
-   LAYOUT three pages share this sheet: summary (chart + scoreboard), every player, breakouts */
+   LAYOUT three pages share this sheet: summary (chart + scoreboard), every player, breakouts; numbers only, the scoring notes fold away */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121512);--ink:light-dark(#141a16,#edf1ee);--mute:light-dark(#536059,#9ca8a0);--rule:light-dark(#dce3de,#2a322d);--soft:light-dark(#f1f5f2,#1a201c);--turf:light-dark(#0f4a2b,#0b2c1b);--chalk:#f4f8f2;--chalk2:#bcd6c5;--flag:#ffd23f;--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#c2399a,#b8338f);--hi:light-dark(#e0393b,#eb6263);--lo:light-dark(#257de0,#338ced)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -26,8 +26,7 @@ a{color:inherit}
 .seg button{font:600 15px "Source Sans 3",sans-serif;background:transparent;color:var(--chalk);border:0;padding:8px 14px;min-height:40px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--flag);color:#1b1a10}
 .seg button:focus-visible,.chips button:focus-visible{outline:2px solid var(--flag);outline-offset:2px}
-h1{font-size:clamp(32px,4.4vw,52px);margin:0 0 12px;max-width:22ch}
-.sub{color:var(--chalk2);max-width:66ch;margin:0 0 26px;font-size:17px}
+h1{font-size:clamp(32px,4.4vw,52px);margin:0 0 24px;max-width:22ch}
 .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 @media(min-width:900px){.hero{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
 .panel{background:var(--bg);color:var(--ink);border-radius:8px;padding:16px 16px 8px}
@@ -75,9 +74,6 @@ td strong{font-weight:700}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;font-size:15px;margin:0}
 .facts dt{color:var(--mute)}
 .facts dd{margin:0 0 6px;font-weight:600}
-.miss{font-size:15px;margin:0}
-.card details{font-size:14px;color:var(--mute)}
-.card summary{cursor:pointer}
 .card .vid{font-size:15px;margin-top:auto}
 .tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-bottom:12px;font-size:15px}
 .tools label{display:flex;align-items:center;gap:8px;cursor:pointer}
@@ -106,7 +102,9 @@ footer{color:var(--mute);font-size:14px}
 @media(prefers-reduced-motion:no-preference){.line{transition:opacity .2s}}
 /* multi-page additions */
 .top nav a[aria-current=page]{color:var(--chalk);text-decoration:underline;text-decoration-color:var(--flag);text-decoration-thickness:3px;text-underline-offset:7px}
-.turf.slim .sub{margin-bottom:0}
+.turf.slim h1{margin-bottom:0}
+#method summary{font-size:clamp(22px,2.4vw,28px);cursor:pointer;width:fit-content}
+#method details[open] summary{margin-bottom:16px}
 .more{display:flex;flex-wrap:wrap;gap:10px 32px;margin:0;font-weight:600}
 .more a{text-decoration-color:var(--mute);text-underline-offset:3px}
 .more a:hover{text-decoration-color:var(--ink)}

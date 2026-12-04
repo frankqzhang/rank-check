@@ -8,7 +8,7 @@
 <meta name="description" content="Weekly fantasy football rankings from YouTube creators, graded against what actually happened.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=53079b650b">
+<link rel="stylesheet" href="style.css?v=ed2601c5e5">
 </head>
 <body data-page="summary">
 <header class="turf band" style="padding-bottom:clamp(28px,4vw,48px)">
@@ -21,8 +21,7 @@
       <div class="seg" role="group" aria-label="Headline score"><button data-m="balanced" title="Breakouts and busts weighted equally">Balanced</button><button data-m="breakouts" title="Breakout calls only">Breakouts</button></div>
       <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
     </div>
-    <h1 id="title">Who ranks fantasy football players best?</h1>
-    <p class="sub" id="sub">Every week we read the position rankings four YouTube channels publish. When a player finishes far from where the boards ranked him, we check who saw it coming.</p>
+    <h1 id="title">Rank Check</h1>
     <div class="hero">
       <div class="panel">
         <h3 id="chart-title">Share of surprises called right, by week</h3>
@@ -38,7 +37,6 @@
   <section class="band" id="season">
     <div class="wrap">
       <h2 id="season-title">Season standings</h2>
-      <p class="lede" id="season-lede"></p>
       <div class="scroll"><table class="stack" id="standings"></table></div>
     </div>
   </section>
@@ -47,15 +45,14 @@
     <div class="wrap">
       <div class="chips" id="chips" role="group" aria-label="Week"></div>
       <h2 id="week-title">Week</h2>
-      <p class="lede" id="week-lede"></p>
       <div class="cards" id="cards"></div>
       <p class="more"><a id="to-breakouts" href="breakouts.html" data-to="breakouts.html">This week's breakouts and who called each →</a><a id="to-players" href="players.html" data-to="players.html">Every ranked player this week →</a></p>
     </div>
   </section>
 
   <section class="band" id="method">
-    <div class="wrap">
-      <h2>How the scoring works</h2>
+    <div class="wrap"><details>
+      <summary class="disp">How it's scored</summary>
       <div class="cols">
         <div>
           <h3>Surprise calls</h3>
@@ -81,11 +78,11 @@
           <p id="who"></p>
         </div>
       </div>
-    </div>
+    </details></div>
   </section>
 </main>
 
 <footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
-<script src="app.js?v=2b6cb2f1c3"></script>
+<script src="app.js?v=101f1dd118"></script>
 </body>
 </html>

@@ -34,7 +34,7 @@ Then, once for all positions:
 
 Live at https://frankqzhang.github.io/rank-check/. Three pages, with the QB/RB/WR/TE, score and PPR switches on each:
 
-- `index.html`: summary (headline, weekly chart, season standings, each week's ranker cards, how the scoring works)
+- `index.html`: summary (weekly chart, season standings, each week's ranker cards; the scoring notes are folded at the bottom)
 - `players.html`: every ranked player each week, next to his finish
 - `breakouts.html`: each week's breakouts (and busts, under Balanced), who called them, and the bold-call filter
 
