@@ -8,19 +8,21 @@
 <meta name="description" content="Every player the YouTube fantasy football boards ranked each week, next to how he actually finished.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=ed2601c5e5">
+<link rel="stylesheet" href="style.css?v=2dc33f5abb">
 </head>
 <body data-page="players">
 <header class="turf band slim" style="padding-bottom:clamp(28px,4vw,48px)">
   <div class="wrap">
     <div class="top">
-      <a class="mark" href="./"><i></i>Rank Check</a>
-      <nav><a href="./">Summary</a><a href="players.html" data-to="players.html" aria-current="page">Every player</a><a href="breakouts.html" data-to="breakouts.html">Breakouts</a><a href="./#method">How it's scored</a></nav>
+      <a class="mark" href="./" data-home="./"><i></i>Rank Check</a>
+      <nav><a href="./" data-home="./">Summary</a><a href="players.html" data-to="players.html" aria-current="page">Every player</a><a href="breakouts.html" data-to="breakouts.html">Breakouts</a><a href="./#method" data-home="./#method">How it's scored</a></nav>
       <div class="segs">
+      <div class="seg" role="group" aria-label="Season"><button data-s="2026">2026</button><button data-s="2025">2025</button></div>
       <div class="seg" role="group" aria-label="Position"><button data-p="QB" title="Quarterbacks">QB</button><button data-p="RB" title="Running backs">RB</button><button data-p="WR" title="Wide receivers">WR</button><button data-p="TE" title="Tight ends">TE</button></div>
       <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
     </div>
     <h1 id="title">Every ranked player</h1>
+    <p class="note" id="season-note" hidden></p>
     <p id="status">Loading…</p>
   </div>
 </header>
@@ -41,6 +43,6 @@
 </main>
 
 <footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
-<script src="app.js?v=101f1dd118"></script>
+<script src="app.js?v=3f792528a5"></script>
 </body>
 </html>

@@ -1,0 +1,41 @@
+## josh-hayden
+captured: final tier board at 53:28, read left to right, top to bottom (rows 1-8 to 33-39); tiles show short names (BAM is Arizona's Zonovan Knight, RICO is Carolina's Rico Dowdle, WOODY is Houston's Woody Marks, BILL is Washington's Jacory Croskey-Merritt, BRASHARD is Kansas City's Brashard Smith)
+A: Jonathan Taylor | Christian McCaffrey | Derrick Henry | Josh Jacobs | Javonte Williams | Jahmyr Gibbs | De'Von Achane | James Cook
+B: Bijan Robinson | Kimani Vidal | Kyren Williams | D'Andre Swift | Ashton Jeanty | Travis Etienne | Tyrone Tracy | Kareem Hunt
+C: Zonovan Knight | Jaylen Warren | Chase Brown | Rhamondre Stevenson | J.K. Dobbins | Zach Charbonnet | Kenneth Walker III | David Montgomery
+D: Rico Dowdle | Woody Marks | Jacory Croskey-Merritt | Brashard Smith | Aaron Jones | Kyle Monangai | Jordan Mason | Alvin Kamara
+E: Nick Chubb | Tyjae Spears | Tony Pollard | RJ Harvey | Blake Corum | Chuba Hubbard | TreVeyon Henderson
+
+
+## kiorkof
+captured: final tier board at 31:50, numbered 1-37; tiles show full names (BAM KNIGHT is Zonovan Knight)
+S: Jonathan Taylor | Christian McCaffrey | Jahmyr Gibbs
+A: Derrick Henry | De'Von Achane | Bijan Robinson | Josh Jacobs | James Cook
+B: Kimani Vidal | D'Andre Swift | Javonte Williams | Travis Etienne
+C: Kyren Williams | Ashton Jeanty | Tyrone Tracy
+D: Jaylen Warren | Chase Brown | Zonovan Knight | Woody Marks | J.K. Dobbins
+E: Rhamondre Stevenson | Rico Dowdle | Zach Charbonnet | David Montgomery
+F: Kenneth Walker III | Alvin Kamara | Chuba Hubbard | Isiah Pacheco | Kareem Hunt
+G: Aaron Jones | Tony Pollard | Tyjae Spears
+H: Kyle Monangai | TreVeyon Henderson | RJ Harvey | Jordan Mason
+I: Jacory Croskey-Merritt
+
+## ffr
+captured: final board at 22:01, numbered 1-30 with full names and matchups (BAM KNIGHT is Zonovan Knight)
+S: Jonathan Taylor | Christian McCaffrey
+A: Derrick Henry | Bijan Robinson | Jahmyr Gibbs | Josh Jacobs | James Cook | De'Von Achane | Javonte Williams
+B: Kyren Williams | D'Andre Swift | Kimani Vidal | Ashton Jeanty | Travis Etienne
+C: Rico Dowdle | J.K. Dobbins | Jaylen Warren | Tyrone Tracy | Chase Brown
+D: David Montgomery | Zonovan Knight | Woody Marks | Brashard Smith
+E: Alvin Kamara | Zach Charbonnet | Aaron Jones | Kenneth Walker III
+F: Rhamondre Stevenson | RJ Harvey | Jacory Croskey-Merritt
+
+## flock
+captured: final tier board at 16:11-16:35 (read across two frames around a stats table and promo overlays), numbered 1-40; the board shows last names with the matchup, full names read from the matchup (WILLIAMS #8 vs NO is Kyren, #10 vs ARI is Javonte); the board skips numbers 36-37 (the F tier starts at 38); SWIFT and STEVENSON were ranked but did not play
+S: Jonathan Taylor | Christian McCaffrey | Bijan Robinson
+A: Jahmyr Gibbs | De'Von Achane | Derrick Henry | Josh Jacobs | Kyren Williams | James Cook | Javonte Williams
+B: D'Andre Swift | Chase Brown | Ashton Jeanty | Kimani Vidal | Travis Etienne | Jaylen Warren | Tyrone Tracy
+C: J.K. Dobbins | Woody Marks | David Montgomery | Rico Dowdle
+D: Kenneth Walker III | Rhamondre Stevenson | Kareem Hunt | Alvin Kamara | Aaron Jones | Jordan Mason | Chuba Hubbard | Zach Charbonnet | Jacory Croskey-Merritt
+E: Zonovan Knight | Tony Pollard | Tyjae Spears | Tyler Allgeier | RJ Harvey
+F: TreVeyon Henderson | Brashard Smith | Nick Chubb

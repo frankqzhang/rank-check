@@ -1,0 +1,23 @@
+## flock
+captured: final tier board at 15:10, after the QBs, before the defenses; surname tiles with matchup logos (18 TEs)
+S: Jake Ferguson | Trey McBride | Tyler Warren
+A: Tucker Kraft
+B: Travis Kelce | Sam LaPorta | Hunter Henry | Dalton Kincaid
+C: Kyle Pitts | Darren Waller | Dallas Goedert
+D: David Njoku | Zach Ertz | Harold Fannin Jr.
+E: Juwan Johnson | Mason Taylor | Theo Johnson | Mark Andrews
+
+## kiorkof
+captured: final tier board at 13:42, tight ends first, before the QBs (16 TEs; tiles show full names)
+S: Jake Ferguson | Trey McBride | Tyler Warren | Tucker Kraft
+A: Travis Kelce | Hunter Henry | Darren Waller | David Njoku
+B: Dalton Kincaid | Sam LaPorta | Mason Taylor | Dallas Goedert
+C: Zach Ertz | Kyle Pitts | Theo Johnson
+D: Juwan Johnson
+
+## josh-hayden
+captured: final TE tier board at 45:34, after the QBs, read left to right, top to bottom (rows 1-6 to 19-20; 20 TEs, tiles show short names; TAYLOR is Mason Taylor, JUWAN is Juwan Johnson; two tiles have no name label and are named from the hosts' read-through of the board: Jake Tonges, 12th, and AJ Barner, 17th)
+A: Trey McBride | Jake Ferguson | Tyler Warren | Darren Waller | Travis Kelce | Tucker Kraft
+B: Mason Taylor | Hunter Henry | Dalton Kincaid | Sam LaPorta | Evan Engram | Jake Tonges
+C: Kyle Pitts | David Njoku | Zach Ertz | Harold Fannin Jr. | AJ Barner | Juwan Johnson
+D: Colston Loveland | Mark Andrews

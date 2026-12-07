@@ -1,0 +1,588 @@
+{
+ "season": 2025,
+ "week": 1,
+ "position": "QB",
+ "scoring": "ppr",
+ "players_who_played": 34,
+ "shared_pool": [
+  "Josh Allen",
+  "Justin Fields",
+  "Lamar Jackson",
+  "Justin Herbert",
+  "Patrick Mahomes",
+  "Jalen Hurts",
+  "Caleb Williams",
+  "J.J. McCarthy",
+  "Baker Mayfield",
+  "Jayden Daniels",
+  "Brock Purdy",
+  "Kyler Murray",
+  "Drake Maye",
+  "Jordan Love",
+  "Trevor Lawrence",
+  "Bryce Young",
+  "Bo Nix",
+  "Joe Burrow"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 18,
+ "surprises": [
+  {
+   "player": "Joe Burrow",
+   "consensus": 5.0,
+   "finish": 28.0,
+   "points": 8.82,
+   "kind": "bust",
+   "ranks": {
+    "flock": 5,
+    "kiorkof": 5
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Bo Nix",
+   "consensus": 6.5,
+   "finish": 27.0,
+   "points": 8.84,
+   "kind": "bust",
+   "ranks": {
+    "flock": 6,
+    "kiorkof": 7
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Justin Fields",
+   "consensus": 16.5,
+   "finish": 2.0,
+   "points": 29.52,
+   "kind": "breakout",
+   "ranks": {
+    "flock": 17,
+    "kiorkof": 16
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Trevor Lawrence",
+   "consensus": 9.5,
+   "finish": 23.0,
+   "points": 11.32,
+   "kind": "bust",
+   "ranks": {
+    "flock": 10,
+    "kiorkof": 9
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Justin Herbert",
+   "consensus": 18.5,
+   "finish": 5.0,
+   "points": 27.92,
+   "kind": "breakout",
+   "ranks": {
+    "flock": 20,
+    "kiorkof": 18
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Dak Prescott",
+   "consensus": 17.5,
+   "finish": 29.0,
+   "points": 7.82,
+   "kind": "bust",
+   "ranks": {
+    "flock": 16,
+    "kiorkof": null
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jayden Daniels",
+   "consensus": 3.5,
+   "finish": 13.0,
+   "points": 20.12,
+   "kind": "bust",
+   "ranks": {
+    "flock": 3,
+    "kiorkof": 4
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 18,
+   "did_not_play": [],
+   "shared_pool_size": 18,
+   "pairwise_accuracy_shared": 0.5294,
+   "pairwise_shared": [
+    81,
+    153
+   ],
+   "pairwise_accuracy_full_list": 0.5294,
+   "pairwise_full_list": [
+    81,
+    153
+   ],
+   "spearman_shared": 0.0836,
+   "mean_rank_error_shared": 5.44,
+   "top12_hits": 5,
+   "top24_hits": 15,
+   "top12_points": 244.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Justin Herbert",
+     "ranked_in_pool": 18,
+     "finished_in_pool": 4.0,
+     "points": 27.92
+    },
+    {
+     "player": "Justin Fields",
+     "ranked_in_pool": 16,
+     "finished_in_pool": 2.0,
+     "points": 29.52
+    },
+    {
+     "player": "Joe Burrow",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 18.0,
+     "points": 8.82
+    }
+   ],
+   "surprise_accuracy": 0.8333,
+   "surprise_calls": [
+    5,
+    6
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    2,
+    0
+   ],
+   "bust_calls": [
+    3,
+    1
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.75,
+   "balanced_accuracy": 0.875,
+   "best_call": {
+    "player": "Dak Prescott",
+    "rank": null,
+    "consensus": 17.5,
+    "finish": 29.0,
+    "points": 7.82,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.5,
+    "gap": 11.5
+   },
+   "worst_call": {
+    "player": "Trevor Lawrence",
+    "rank": 9,
+    "consensus": 9.5,
+    "finish": 23.0,
+    "points": 11.32,
+    "kind": "bust",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 13.5
+   },
+   "best_breakout_call": {
+    "player": "Justin Fields",
+    "rank": 16,
+    "consensus": 16.5,
+    "finish": 2.0,
+    "points": 29.52,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 14.5
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 28,
+   "did_not_play": [],
+   "shared_pool_size": 18,
+   "pairwise_accuracy_shared": 0.5556,
+   "pairwise_shared": [
+    85,
+    153
+   ],
+   "pairwise_accuracy_full_list": 0.6243,
+   "pairwise_full_list": [
+    236,
+    378
+   ],
+   "spearman_shared": 0.1579,
+   "mean_rank_error_shared": 5.0,
+   "top12_hits": 6,
+   "top24_hits": 18,
+   "top12_points": 251.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Justin Herbert",
+     "ranked_in_pool": 17,
+     "finished_in_pool": 4.0,
+     "points": 27.92
+    },
+    {
+     "player": "Justin Fields",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 2.0,
+     "points": 29.52
+    },
+    {
+     "player": "Joe Burrow",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 18.0,
+     "points": 8.82
+    }
+   ],
+   "surprise_accuracy": 0.1667,
+   "surprise_calls": [
+    1,
+    6
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    2
+   ],
+   "bust_calls": [
+    1,
+    3
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.25,
+   "balanced_accuracy": 0.125,
+   "best_call": {
+    "player": "Trevor Lawrence",
+    "rank": 10,
+    "consensus": 9.5,
+    "finish": 23.0,
+    "points": 11.32,
+    "kind": "bust",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 13.5
+   },
+   "worst_call": {
+    "player": "Dak Prescott",
+    "rank": 16,
+    "consensus": 17.5,
+    "finish": 29.0,
+    "points": 7.82,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.5,
+    "gap": 11.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Justin Fields",
+    "rank": 17,
+    "consensus": 16.5,
+    "finish": 2.0,
+    "points": 29.52,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 14.5
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 38.76,
+   "finish": 1.0,
+   "played": true,
+   "flock": 1,
+   "kiorkof": 3
+  },
+  {
+   "player": "Justin Fields",
+   "team": "NYJ",
+   "points": 29.52,
+   "finish": 2.0,
+   "played": true,
+   "flock": 17,
+   "kiorkof": 16
+  },
+  {
+   "player": "Daniel Jones",
+   "team": "IND",
+   "points": 29.48,
+   "finish": 3.0,
+   "played": true,
+   "flock": 19,
+   "kiorkof": null
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 29.36,
+   "finish": 4.0,
+   "played": true,
+   "flock": 2,
+   "kiorkof": 1
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "points": 27.92,
+   "finish": 5.0,
+   "played": true,
+   "flock": 20,
+   "kiorkof": 18
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 26.02,
+   "finish": 6.0,
+   "played": true,
+   "flock": 8,
+   "kiorkof": 10
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 24.28,
+   "finish": 8.0,
+   "played": true,
+   "flock": 4,
+   "kiorkof": 2
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 24.2,
+   "finish": 9.0,
+   "played": true,
+   "flock": 11,
+   "kiorkof": 13
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "points": 24.02,
+   "finish": 10.0,
+   "played": true,
+   "flock": 21,
+   "kiorkof": null
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "MIN",
+   "points": 23.22,
+   "finish": 11.0,
+   "played": true,
+   "flock": 18,
+   "kiorkof": 15
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 22.58,
+   "finish": 12.0,
+   "played": true,
+   "flock": 7,
+   "kiorkof": 6
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 20.12,
+   "finish": 13.0,
+   "played": true,
+   "flock": 3,
+   "kiorkof": 4
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 18.78,
+   "finish": 14.0,
+   "played": true,
+   "flock": 12,
+   "kiorkof": 8
+  },
+  {
+   "player": "Geno Smith",
+   "team": "LV",
+   "points": 18.48,
+   "finish": 15.0,
+   "played": true,
+   "flock": 27,
+   "kiorkof": null
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "ARI",
+   "points": 18.32,
+   "finish": 16.0,
+   "played": true,
+   "flock": 9,
+   "kiorkof": 11
+  },
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "points": 16.78,
+   "finish": 17.0,
+   "played": true,
+   "flock": 15,
+   "kiorkof": 12
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 15.92,
+   "finish": 18.0,
+   "played": true,
+   "flock": 13,
+   "kiorkof": 14
+  },
+  {
+   "player": "Joe Flacco",
+   "team": "CLE",
+   "points": 14.2,
+   "finish": 19.0,
+   "played": true,
+   "flock": 26,
+   "kiorkof": null
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 13.6,
+   "finish": 20.0,
+   "played": true,
+   "flock": 25,
+   "kiorkof": null
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 11.9,
+   "finish": 21.0,
+   "played": true,
+   "flock": 14,
+   "kiorkof": null
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 11.32,
+   "finish": 23.0,
+   "played": true,
+   "flock": 10,
+   "kiorkof": 9
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "points": 10.16,
+   "finish": 25.0,
+   "played": true,
+   "flock": 24,
+   "kiorkof": 17
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 9.72,
+   "finish": 26.0,
+   "played": true,
+   "flock": 22,
+   "kiorkof": null
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "points": 8.84,
+   "finish": 27.0,
+   "played": true,
+   "flock": 6,
+   "kiorkof": 7
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 8.82,
+   "finish": 28.0,
+   "played": true,
+   "flock": 5,
+   "kiorkof": 5
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 7.82,
+   "finish": 29.0,
+   "played": true,
+   "flock": 16,
+   "kiorkof": null
+  },
+  {
+   "player": "Tua Tagovailoa",
+   "team": "MIA",
+   "points": 7.26,
+   "finish": 30.0,
+   "played": true,
+   "flock": 23,
+   "kiorkof": null
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "points": 5.4,
+   "finish": 31.0,
+   "played": true,
+   "flock": 28,
+   "kiorkof": null
+  }
+ ]
+}

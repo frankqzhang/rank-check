@@ -1,0 +1,41 @@
+## josh-hayden
+captured: final tier board at 56:29, read left to right, top to bottom (rows 1-8 to 33-40); tiles show short names (BILL is Washington's Jacory Croskey-Merritt)
+A: Bijan Robinson | Christian McCaffrey | Jonathan Taylor | Derrick Henry | James Cook | De'Von Achane | Saquon Barkley | Jahmyr Gibbs
+B: Josh Jacobs | Bucky Irving | Javonte Williams | Jordan Mason | Travis Etienne | Alvin Kamara | Ashton Jeanty | D'Andre Swift
+C: Tony Pollard | Kenneth Walker III | Breece Hall | Chuba Hubbard | James Conner | J.K. Dobbins | Jaylen Warren | Chase Brown
+D: Kyren Williams | Cam Skattebo | David Montgomery | Omarion Hampton | Jacory Croskey-Merritt | Rhamondre Stevenson | Nick Chubb | Quinshon Judkins
+E: Tyler Allgeier | Najee Harris | Zach Charbonnet | Bhayshul Tuten | TreVeyon Henderson | Isiah Pacheco | Tyrone Tracy | Dylan Sampson
+
+## kiorkof
+captured: final tier board at 34:37, numbered 1-37; tiles show full names
+S: Saquon Barkley | Bijan Robinson | Jonathan Taylor | Christian McCaffrey
+A: De'Von Achane | James Cook | Josh Jacobs | Jahmyr Gibbs | Derrick Henry
+B: Bucky Irving | Javonte Williams | Chase Brown | Jordan Mason
+C: Chuba Hubbard | Kenneth Walker III | Travis Etienne | Kyren Williams | Alvin Kamara
+D: James Conner | Ashton Jeanty | D'Andre Swift | Tony Pollard
+E: Jaylen Warren | J.K. Dobbins | Breece Hall
+F: Rhamondre Stevenson | Omarion Hampton | Jacory Croskey-Merritt
+G: David Montgomery | Nick Chubb | Cam Skattebo | Zach Charbonnet
+H: Rachaad White | Isiah Pacheco | Tyler Allgeier
+I: TreVeyon Henderson | Quinshon Judkins
+
+
+## ffr
+captured: final board at 23:13, numbered 1-30 with full names and matchups
+S: Bijan Robinson | Christian McCaffrey | Derrick Henry
+A: Jonathan Taylor | James Cook | Josh Jacobs | Jahmyr Gibbs
+B: Bucky Irving | Alvin Kamara | Chuba Hubbard | De'Von Achane | Kyren Williams
+C: Ashton Jeanty | Travis Etienne | Chase Brown | Tony Pollard | Jordan Mason | D'Andre Swift
+D: Kenneth Walker III | Javonte Williams | Breece Hall | Jacory Croskey-Merritt | Rhamondre Stevenson
+E: James Conner | Nick Chubb | J.K. Dobbins | Jaylen Warren | Omarion Hampton
+F: Quinshon Judkins | TreVeyon Henderson
+
+## flock
+captured: final tier board at 24:18, numbered 1-41 with full names
+S: Christian McCaffrey | Bijan Robinson | Saquon Barkley | Jahmyr Gibbs
+A: Jonathan Taylor | Derrick Henry | James Cook | Bucky Irving | De'Von Achane | Josh Jacobs
+B: Alvin Kamara | Chase Brown | Ashton Jeanty | Javonte Williams | Kyren Williams | Jordan Mason
+C: Travis Etienne | Breece Hall | Chuba Hubbard | Tony Pollard | D'Andre Swift | Kenneth Walker III | James Conner
+D: Jaylen Warren | Omarion Hampton | Jacory Croskey-Merritt | J.K. Dobbins | Rhamondre Stevenson
+E: Quinshon Judkins | David Montgomery | Nick Chubb | Isiah Pacheco | Cam Skattebo | TreVeyon Henderson | RJ Harvey | Zach Charbonnet
+F: Tyrone Tracy | Trey Benson | Rachaad White | Kareem Hunt | Bhayshul Tuten

@@ -1,0 +1,20 @@
+## ffr
+captured: final numbered tier board at 11:00, tight ends first, before the QBs (16 TEs)
+S: Trey McBride | Brock Bowers | George Kittle
+A: Oronde Gadsden | Cade Otton | Jake Ferguson | Dallas Goedert
+B: Sam LaPorta | Travis Kelce | Mark Andrews | Theo Johnson
+C: David Njoku | Harold Fannin Jr. | Dalton Schultz | Kyle Pitts | Colston Loveland
+
+## kiorkof
+captured: final tier board at 16:17, tight ends first, before the QBs (16 TEs; tiles show full names)
+S: Trey McBride | Brock Bowers | George Kittle
+A: Oronde Gadsden | Sam LaPorta | Jake Ferguson | Travis Kelce
+B: Theo Johnson | Dalton Schultz | Mark Andrews | Dallas Goedert
+C: Cade Otton | Pat Freiermuth
+D: Kyle Pitts | Zach Ertz | Colston Loveland
+
+## josh-hayden
+captured: final TE tier board at 53:51, after the QBs, read left to right, top to bottom (rows 1-6 to 13-16; 15 TEs, tiles show short names; posted after Thursday night, so the Jets and Patriots TEs are absent; the 3rd tile (suit photo, no name) is Oronde Gadsden II per the chapter list)
+A: Trey McBride | Brock Bowers | Oronde Gadsden II | George Kittle | Cade Otton | Jake Ferguson
+B: Travis Kelce | Kyle Pitts | Dalton Schultz | Mark Andrews | Dallas Goedert | Zach Ertz
+C: Theo Johnson | Luke Musgrave | Colston Loveland

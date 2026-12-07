@@ -1,0 +1,22 @@
+## ffr
+captured: final numbered tier board at 22:14 (16 QBs)
+S: Patrick Mahomes | Lamar Jackson | Josh Allen
+A: Drake Maye | Dak Prescott | Daniel Jones | Jayden Daniels
+B: Caleb Williams | Jaxson Dart | Jordan Love | Justin Herbert | Matthew Stafford
+C: Kyler Murray | Bo Nix | Joe Flacco | Aaron Rodgers
+
+## kiorkof
+captured: final tier board at 20:33 (16 QBs; tiles show full names)
+S: Josh Allen | Patrick Mahomes
+A: Drake Maye | Dak Prescott | Justin Herbert
+B: Jayden Daniels | Daniel Jones | Jaxson Dart
+C: Kyler Murray | Jordan Love | Matthew Stafford
+D: Joe Flacco | Caleb Williams
+E: Jared Goff | Trevor Lawrence | Sam Darnold
+
+## josh-hayden
+captured: QB tier board at 60:02 with the first 23 placed, completed at 64:41 just before the tight ends (the final view is scrolled sideways, so its hidden first column is read from 60:02), read left to right, top to bottom (rows 1-6, 7-12, 13-18, 19-26; 26 QBs, tiles show short names; posted after Thursday night, so the Ravens and Dolphins QBs are absent)
+A: Patrick Mahomes | Josh Allen | Justin Herbert | Drake Maye | Kyler Murray | Matthew Stafford
+B: Dak Prescott | Daniel Jones | Jayden Daniels | Jaxson Dart | Caleb Williams | Jordan Love
+C: Brock Purdy | Jared Goff | Sam Darnold | Joe Flacco | Trevor Lawrence | Bo Nix
+D: Aaron Rodgers | C.J. Stroud | J.J. McCarthy | Geno Smith | Michael Penix Jr. | Bryce Young | Cam Ward | Tyler Shough

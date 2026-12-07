@@ -1,0 +1,22 @@
+## ffr
+captured: final numbered tier board at 11:17, tight ends first, before the QBs (16 TEs)
+S: Tyler Warren | Jake Ferguson
+A: George Kittle | Tucker Kraft | Dalton Kincaid
+B: Mark Andrews | Dallas Goedert | Oronde Gadsden
+C: Dalton Schultz | Cade Otton | Kyle Pitts | Evan Engram | Colston Loveland | T.J. Hockenson
+D: David Njoku | Harold Fannin Jr.
+
+## kiorkof
+captured: final tier board at 16:03, tight ends first, before the QBs (16 TEs; tiles show full names)
+S: Tyler Warren | Jake Ferguson | Tucker Kraft
+A: George Kittle | Oronde Gadsden | Dallas Goedert
+B: Travis Kelce | Cade Otton | Mason Taylor
+C: Dalton Kincaid | Mark Andrews
+D: T.J. Hockenson | Kyle Pitts | Dalton Schultz
+E: Hunter Henry | Harold Fannin Jr.
+
+## josh-hayden
+captured: final TE tier board at 49:48, after the QBs, read left to right, top to bottom (rows 1-6 to 13-18; 16 TEs placed, the rest left in the unranked image pool; tiles show short names; TAYLOR is Mason Taylor)
+A: Tyler Warren | George Kittle | Jake Ferguson | Tucker Kraft | Travis Kelce | Dallas Goedert
+B: Cade Otton | Kyle Pitts | Harold Fannin Jr. | Dalton Kincaid | Dalton Schultz | Evan Engram
+C: Colston Loveland | Mason Taylor | Mark Andrews | Hunter Henry

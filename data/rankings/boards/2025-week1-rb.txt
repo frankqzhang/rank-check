@@ -1,0 +1,42 @@
+## josh-hayden
+captured: final tier board at 1:05:26, read left to right, top to bottom (rows 1-8 to 33-40, then a 41-Beyond row of 5); tiles show short names, full names read from jersey and team (GORDON in a Dolphins jersey, BILL is Washington's Jacory Croskey-Merritt)
+A: Christian McCaffrey | Saquon Barkley | Bijan Robinson | De'Von Achane | Derrick Henry | Josh Jacobs | Jahmyr Gibbs | Bucky Irving
+B: Jonathan Taylor | Chase Brown | James Conner | Ashton Jeanty | Alvin Kamara | Kenneth Walker III | Kyren Williams | Chuba Hubbard
+C: Tony Pollard | James Cook | Breece Hall | Omarion Hampton | TreVeyon Henderson | Isiah Pacheco | Aaron Jones | J.K. Dobbins
+D: Jaylen Warren | D'Andre Swift | Travis Etienne | Rhamondre Stevenson | David Montgomery | Tyrone Tracy | RJ Harvey | Austin Ekeler
+E: Javonte Williams | Nick Chubb | Dylan Sampson | Jordan Mason | Tank Bigsby | Jerome Ford | Kaleb Johnson | Zach Charbonnet
+F: Braelon Allen | Cam Skattebo | Ollie Gordon | Rachaad White | Jacory Croskey-Merritt
+
+## kiorkof
+captured: final tier board at 33:02, numbered 1-36; two more tiles sit unnumbered after #36 in the I row (Jacory Croskey-Merritt, Rhamondre Stevenson) and are kept at the end; tiles show full names
+S: Saquon Barkley | Bijan Robinson | Christian McCaffrey | Derrick Henry | Jahmyr Gibbs
+A: Jonathan Taylor | Josh Jacobs | Ashton Jeanty
+B: De'Von Achane | Bucky Irving | Chase Brown | James Conner
+C: Kyren Williams | Alvin Kamara | Kenneth Walker III | Chuba Hubbard
+D: James Cook | Omarion Hampton | Tony Pollard | Tyrone Tracy | D'Andre Swift
+E: Aaron Jones | Breece Hall | Isiah Pacheco | TreVeyon Henderson
+F: Jaylen Warren | RJ Harvey | David Montgomery
+G: Jerome Ford | Austin Ekeler | Travis Etienne
+H: J.K. Dobbins | Nick Chubb | Jordan Mason | Tank Bigsby
+I: Kaleb Johnson | Jacory Croskey-Merritt | Rhamondre Stevenson
+
+
+## ffr
+captured: final board at 22:26, numbered 1-30 with full names and matchups; #28 is labelled "Jaylen Warren (@ CHI)" but shows a Vikings player playing at Chicago, read as Jordan Mason (Warren is #29 @ NYJ)
+S: Saquon Barkley | Bijan Robinson | Christian McCaffrey | Jahmyr Gibbs
+A: Jonathan Taylor | Derrick Henry | Josh Jacobs | De'Von Achane | Bucky Irving | Alvin Kamara
+B: Chase Brown | Kyren Williams | Ashton Jeanty | Omarion Hampton | Chuba Hubbard | James Conner
+C: James Cook | Kenneth Walker III | TreVeyon Henderson | Isiah Pacheco | D'Andre Swift | Tyrone Tracy
+D: Breece Hall | Jerome Ford | Tony Pollard | Nick Chubb
+E: Aaron Jones | Jordan Mason | Jaylen Warren | Travis Etienne
+
+## flock
+captured: final tier board at 25:16, numbered 1-41 with full names; tier G (eight players) unnumbered, read left to right; a further row below G never comes into frame
+S: Saquon Barkley | Christian McCaffrey | Bijan Robinson | Jahmyr Gibbs
+A: Chase Brown | Bucky Irving | Jonathan Taylor | Josh Jacobs | Derrick Henry | Ashton Jeanty
+B: Kyren Williams | De'Von Achane | James Conner | Alvin Kamara | James Cook | Chuba Hubbard
+C: Kenneth Walker III | Omarion Hampton | Breece Hall | Tony Pollard | D'Andre Swift | TreVeyon Henderson | Isiah Pacheco
+D: J.K. Dobbins | Aaron Jones | Tyrone Tracy | Jaylen Warren | David Montgomery
+E: RJ Harvey | Austin Ekeler | Travis Etienne | Javonte Williams | Jerome Ford | Nick Chubb | Tank Bigsby | Rhamondre Stevenson
+F: Jordan Mason | Dylan Sampson | Jacory Croskey-Merritt | Kaleb Johnson | Zach Charbonnet
+G: Ollie Gordon | Trey Benson | Braelon Allen | Chris Rodriguez Jr. | Rachaad White | Rico Dowdle | Cam Skattebo | Miles Sanders

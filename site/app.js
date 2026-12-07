@@ -14,6 +14,12 @@ try { fmt = localStorage.getItem('rc-fmt') || 'ppr'; pos = localStorage.getItem(
 try { week = +sessionStorage.getItem('rc-week') || null; } catch (e) {}  // the week follows you between pages for this visit
 if (!['balanced', 'breakouts'].includes(metric)) metric = 'balanced';
 if (![0, 4, 6, 8, 12].includes(bold)) bold = 0;
+// seasons come from the switch build_site.py stamps into each page, newest first; ?season=2025 picks an older one
+const SEASONS = [...document.querySelectorAll('.seg button[data-s]')].map(b => +b.dataset.s);
+let season = +new URLSearchParams(location.search).get('season');
+if (!SEASONS.includes(season)) season = SEASONS[0];
+const seasonQ = () => season === SEASONS[0] ? '' : '?season=' + season;
+const WORD = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
 const NOUN = {WR: ['wide receiver', 'receivers', 'receiver'], RB: ['running back', 'running backs', 'running back'], QB: ['quarterback', 'quarterbacks', 'quarterback'], TE: ['tight end', 'tight ends', 'tight end']};
 const N = () => NOUN[pos] || [pos, pos + 's', pos];
 const C = id => D.creators.find(c => c.id === id);
@@ -40,11 +46,18 @@ const weekCounts = sp => { const [nb, nu] = kinds(sp); return BAL() ? `${plural(
 
 // ---------- shared header: switches, nav links that carry the week ----------
 function header() {
-  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f ? b.dataset.f === fmt : b.dataset.m ? b.dataset.m === metric : b.dataset.p === pos));
+  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.s ? +b.dataset.s === season : b.dataset.f ? b.dataset.f === fmt : b.dataset.m ? b.dataset.m === metric : b.dataset.p === pos));
   document.querySelectorAll('.spots').forEach(e => { e.textContent = P.surprise_spots; });
-  document.querySelectorAll('a[data-to]').forEach(a => { a.href = a.dataset.to + (week ? '#' + hashFor(week) : ''); });
-  if (PAGE === 'players') $('#title').textContent = `Every ranked ${N()[0]}`;
-  else if (PAGE === 'breakouts') $('#title').textContent = BAL() ? `${cap(N()[0])} breakouts and busts` : `${cap(N()[0])} breakouts`;
+  document.querySelectorAll('a[data-to]').forEach(a => { a.href = a.dataset.to + seasonQ() + (week ? '#' + hashFor(week) : ''); });
+  document.querySelectorAll('a[data-home]').forEach(a => { const [path, h] = a.dataset.home.split('#'); a.href = path + seasonQ() + (h ? '#' + h : ''); });
+  if (PAGE === 'players') $('#title').textContent = `${D.season}: every ranked ${N()[0]}`;
+  else if (PAGE === 'breakouts') $('#title').textContent = `${D.season} ${N()[0]} ${BAL() ? 'breakouts and busts' : 'breakouts'}`;
+  // a channel with no boards this season is left out; say so
+  const on = D.creators.filter(c => c.active !== false), off = D.creators.filter(c => c.active === false);
+  const note = $('#season-note');
+  if (note) { note.textContent = off.length ? `${off.map(c => c.name).join(' and ')} posted no weekly rankings in ${D.season}, so ${D.season} covers ${WORD[on.length] || on.length} channels.` : ''; note.hidden = !off.length; }
+  if ($('#who')) $('#who').textContent = `${D.season}: ` + on.map(c => c.full_name).join(', ') + '.' + (off.length ? ` ${off.map(c => c.full_name).join(' and ')} posted no weekly rankings that season.` : '') + ' More channels are on the way.';
+  $('#foot').textContent = `Rank Check. Updated ${D.updated}. Fantasy points from Sleeper's public stats. Rankings belong to their creators; every week links to the video we graded.`;
 }
 
 function chips() {
@@ -230,6 +243,11 @@ function route() {
   if (PAGE === 'summary') $('#weeks').scrollIntoView();
 }
 
+document.querySelectorAll('.seg button[data-s]').forEach(b => b.addEventListener('click', () => {
+  const s = +b.dataset.s; if (!D || s === season) return;
+  season = s; history.replaceState(null, '', location.pathname + seasonQ() + location.hash);
+  load().then(all).catch(e => { const n = $('#season-note'); n.textContent = `Could not load the ${s} scores (${e.message}).`; n.hidden = false; });
+}));
 document.querySelectorAll('.seg button[data-f]').forEach(b => b.addEventListener('click', () => { fmt = b.dataset.f; store('rc-fmt', fmt); if (D) all(); }));
 document.querySelectorAll('.seg button[data-m]').forEach(b => b.addEventListener('click', () => { metric = b.dataset.m; store('rc-score', metric); if (D) all(); }));
 document.querySelectorAll('.seg button[data-p]').forEach(b => b.addEventListener('click', () => {
@@ -247,13 +265,17 @@ openMethod();
 window.addEventListener('hashchange', () => { openMethod(); route(); });
 if ($('#chart')) new ResizeObserver(() => drawChart()).observe($('#chart'));
 
-fetch('data.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
-  D = d; if (!D.formats.includes(fmt)) fmt = 'ppr';
-  document.querySelectorAll('.seg button[data-p]').forEach(b => { b.hidden = !D.positions[b.dataset.p]; });
-  setPos(D.positions[pos] ? pos : Object.keys(D.positions)[0]);
+// load the selected season's scores; keeps the position and week when that season has them
+function load() {
+  return fetch(`data-${season}.json`, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
+    D = d; if (!D.formats.includes(fmt)) fmt = 'ppr';
+    document.querySelectorAll('.seg button[data-p]').forEach(b => { b.hidden = !D.positions[b.dataset.p]; });
+    setPos(D.positions[pos] ? pos : Object.keys(D.positions)[0]);
+  });
+}
+
+load().then(() => {
   const hashed = fromHash();
-  if ($('#who')) $('#who').textContent = D.creators.map(c => c.full_name).join(', ') + '. More channels and positions are on the way.';
-  $('#foot').textContent = `Rank Check. Updated ${D.updated}. Fantasy points from Sleeper's public stats. Rankings belong to their creators; every week links to the video we graded.`;
   $('#status')?.remove();
   all();
   if (hashed && PAGE === 'summary') $('#weeks').scrollIntoView();

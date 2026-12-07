@@ -1,0 +1,23 @@
+## ffr
+captured: final numbered tier board at 23:40 (16 QBs)
+S: Josh Allen | Joe Burrow
+A: Lamar Jackson | Jaxson Dart | Matthew Stafford | Drake Maye | Jalen Hurts
+B: Brock Purdy | Patrick Mahomes | Dak Prescott | Baker Mayfield | Jared Goff
+C: Trevor Lawrence | Sam Darnold | Justin Herbert | Jordan Love
+
+## kiorkof
+captured: final tier board at 21:13, after the TEs (16 QBs; tiles show full names)
+S: Josh Allen
+A: Matthew Stafford | Dak Prescott | Lamar Jackson | Joe Burrow
+B: Jaxson Dart | Drake Maye | Patrick Mahomes
+C: Jalen Hurts | Brock Purdy | Trevor Lawrence
+D: Jared Goff | C.J. Stroud | Marcus Mariota
+E: Jordan Love | Sam Darnold
+
+## josh-hayden
+captured: final QB tier board at 55:12, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-30; 30 QBs, tiles show short names; posted after Thursday night, so the Falcons and Buccaneers QBs are absent; the Brissett tile carries no name and the last three tiles' names sit below the board edge, so they are identified by photo, jersey and the chapter list as Kenny Pickett, Philip Rivers and Brady Cook)
+A: Josh Allen | Matthew Stafford | Lamar Jackson | Drake Maye | Dak Prescott | Jalen Hurts
+B: Joe Burrow | Brock Purdy | Jaxson Dart | Patrick Mahomes | Trevor Lawrence | Jared Goff
+C: C.J. Stroud | Marcus Mariota | Sam Darnold | Jordan Love | Caleb Williams | Bo Nix
+D: Justin Herbert | Tyler Shough | Jacoby Brissett | Bryce Young | Aaron Rodgers | J.J. McCarthy
+E: Tua Tagovailoa | Cam Ward | Shedeur Sanders | Kenny Pickett | Philip Rivers | Brady Cook

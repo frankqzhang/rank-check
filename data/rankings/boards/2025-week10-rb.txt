@@ -1,0 +1,42 @@
+## josh-hayden
+captured: final tier board at 55:31, read left to right, top to bottom (rows 1-8 to 33-38); #30 and #34 carry no label, named by the video's chapters and on air as Devin Singletary and Emari Demercado ("ranking ahead of Bam Knight"); RICO is Carolina's Rico Dowdle, WOODY is Houston's Woody Marks, BILL is Washington's Jacory Croskey-Merritt, BAM is Arizona's Zonovan Knight
+A: Jonathan Taylor | Christian McCaffrey | Bijan Robinson | Kyle Monangai | Rico Dowdle | De'Von Achane | Derrick Henry | James Cook
+B: Josh Jacobs | Jahmyr Gibbs | Saquon Barkley | Kyren Williams | Quinshon Judkins | Rachaad White | Jaylen Warren | Kimani Vidal
+C: Ashton Jeanty | Travis Etienne | Breece Hall | J.K. Dobbins | David Montgomery | TreVeyon Henderson | Kenneth Walker III | Aaron Jones
+D: Zach Charbonnet | Woody Marks | Jacory Croskey-Merritt | Blake Corum | Tyrone Tracy | Devin Singletary | RJ Harvey | Jordan Mason
+E: Nick Chubb | Emari Demercado | Zonovan Knight | Tyler Allgeier | Bhayshul Tuten | Alvin Kamara
+
+
+## kiorkof
+captured: final tier board at 34:03, numbered 1-36 (empty I row); tiles show full names
+S: Christian McCaffrey | Jonathan Taylor
+A: Bijan Robinson | James Cook | Josh Jacobs | Jahmyr Gibbs | Rico Dowdle
+B: Kyren Williams | Derrick Henry | Saquon Barkley | Quinshon Judkins | De'Von Achane
+C: J.K. Dobbins | Jaylen Warren | Breece Hall | Ashton Jeanty | D'Andre Swift
+D: Bucky Irving | Travis Etienne | Kenneth Walker III | David Montgomery
+E: Kyle Monangai | Kimani Vidal | RJ Harvey | Zach Charbonnet
+F: Aaron Jones | Woody Marks | Tyrone Tracy | Rhamondre Stevenson
+G: Rachaad White | TreVeyon Henderson | Jordan Mason
+H: Alvin Kamara | Jacory Croskey-Merritt | Trey Benson | Nick Chubb
+
+## ffr
+captured: final board at 22:28, numbered 1-30 with full names and matchups; #29 is labelled "Woody Marks" again (Marks is #22) and shows a second Texans back, read as Nick Chubb; #28 "Kenneth ..." in a Seahawks jersey is Kenneth Walker III
+S: Jonathan Taylor | Christian McCaffrey
+A: Bijan Robinson | James Cook | Rico Dowdle | Jahmyr Gibbs
+B: Josh Jacobs | Saquon Barkley | Derrick Henry | Quinshon Judkins | De'Von Achane | Kyren Williams
+C: Ashton Jeanty | J.K. Dobbins | Kyle Monangai
+D: Kimani Vidal | TreVeyon Henderson | Rachaad White | D'Andre Swift
+E: Jaylen Warren | Travis Etienne | Woody Marks | David Montgomery | Breece Hall
+F: RJ Harvey | Terrell Jennings | Aaron Jones
+G: Kenneth Walker III | Nick Chubb | Zach Charbonnet
+
+## flock
+captured: final tier board at 18:32, numbered 1-40; the board shows last names with the matchup, full names read from the matchup
+S: Christian McCaffrey | Jonathan Taylor | Bijan Robinson
+A: Jahmyr Gibbs | James Cook | De'Von Achane | Kyren Williams | Rico Dowdle | Derrick Henry
+B: Josh Jacobs | Quinshon Judkins | Saquon Barkley | Kyle Monangai | Jaylen Warren | Ashton Jeanty
+C: J.K. Dobbins | Jordan Mason | Breece Hall | Travis Etienne | Rachaad White
+D: David Montgomery | Kenneth Walker III | Kimani Vidal | TreVeyon Henderson | Tyrone Tracy
+E: Woody Marks | Zach Charbonnet | Alvin Kamara | Emari Demercado | Jacory Croskey-Merritt
+F: RJ Harvey | Nick Chubb | Devin Singletary | Tyler Allgeier | Kenny Gainwell
+G: Zonovan Knight | Chuba Hubbard | Blake Corum | Emanuel Wilson | Bhayshul Tuten

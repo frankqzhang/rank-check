@@ -1,0 +1,294 @@
+{
+ "season": 2025,
+ "week": 15,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "zBZOd4o6xZA",
+   "video_url": "https://www.youtube.com/watch?v=zBZOd4o6xZA",
+   "title": "Week 15 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2025-12-11",
+   "captured_from": "final numbered tier board at 11:47, tight ends first, before the QBs (16 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Tyler Warren"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "qH79Ejb6Exw",
+   "video_url": "https://www.youtube.com/watch?v=qH79Ejb6Exw",
+   "title": "Week 15 Tight End & Quarterback Rankings - 2025 Fantasy Football",
+   "published": "2025-12-12",
+   "captured_from": "final tier board at 11:57, tight ends first, before the QBs (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Theo Johnson"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Mike Gesicki"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "G4fY9dAtKY0",
+   "video_url": "https://www.youtube.com/watch?v=G4fY9dAtKY0",
+   "title": "Week 15 Fantasy Football QB & TE Rankings (Top 26)",
+   "published": "2025-12-13",
+   "captured_from": "final TE tier board at 60:26, after the QBs, read left to right, top to bottom (rows 1-6 to 13-18; 18 TEs, tiles show short names; posted after Thursday night, so the Falcons and Buccaneers TEs are absent; the Bengals, Seahawks and Rams tiles carry no name and are Mike Gesicki, AJ Barner and Colby Parkinson per the captions; THEO is Theo Johnson, JUWAN is Juwan Johnson)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Mike Gesicki"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Theo Johnson"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    }
+   ]
+  }
+ ]
+}

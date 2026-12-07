@@ -1,0 +1,30 @@
+## josh-hayden
+captured: final WR tier board at 42:28 (the QB board follows in the same video), read left to right, top to bottom (rows 1-8 to 33-40; #30, #31, #33, #37 and #38 carry no label, named by the video's chapters as Tre Tucker, Alec Pierce, Mack Hollins, Parker Washington and Troy Franklin; HIGGINS at #10 is Tee in a Bengals jersey; WILSON at #18 wears a Cardinals jersey)
+A: Puka Nacua | Ja'Marr Chase | Jaxon Smith-Njigba | George Pickens | CeeDee Lamb | Amon-Ra St. Brown | Chris Olave | Jameson Williams
+B: Courtland Sutton | Tee Higgins | Nico Collins | Mike Evans | Drake London | A.J. Brown | Jauan Jennings | DJ Moore
+C: Jakobi Meyers | Michael Wilson | Stefon Diggs | Tetairoa McMillan | Brian Thomas Jr. | Wan'Dale Robinson | Terry McLaurin | Christian Watson
+D: Justin Jefferson | Jaylen Waddle | DeVonta Smith | Zay Flowers | Ladd McConkey | Tre Tucker | Alec Pierce | Michael Pittman Jr.
+E: Mack Hollins | Marvin Harrison Jr. | Deebo Samuel | Adonai Mitchell | Parker Washington @JAX | Troy Franklin | Chris Godwin | Kyle Williams
+
+## ffr
+captured: final board at 18:24, numbered 1-30 with full names and matchups (empty G and H rows below)
+S: Puka Nacua | Jaxon Smith-Njigba | Ja'Marr Chase
+A: CeeDee Lamb | George Pickens | Tee Higgins | Amon-Ra St. Brown | Jameson Williams
+B: Chris Olave | Drake London | Mike Evans | AJ Brown
+C: Nico Collins | Jauan Jennings | DJ Moore | Jakobi Meyers | Stefon Diggs | DeVonta Smith
+D: Christian Watson | Courtland Sutton | Michael Wilson
+E: Tetairoa McMillan | Jaylen Waddle | Brian Thomas Jr.
+F: Ladd McConkey | Troy Franklin | Olamide Zaccheaus | Marvin Harrison Jr. | Adam Thielen | Jayden Reed
+## kiorkof
+captured: final tier board at 22:22, numbered 1-40; tiles show full names
+S: Puka Nacua | Jaxon Smith-Njigba | Ja'Marr Chase
+A: Amon-Ra St. Brown | CeeDee Lamb | George Pickens | Chris Olave | Jameson Williams
+B: Nico Collins | Courtland Sutton | Drake London | Jauan Jennings
+C: A.J. Brown | Mike Evans | Tee Higgins | DJ Moore | Tetairoa McMillan
+D: Jakobi Meyers | Terry McLaurin | Zay Flowers | Stefon Diggs | Brian Thomas Jr.
+E: Ladd McConkey | Justin Jefferson | Michael Wilson | Jaylen Waddle | DeVonta Smith
+F: Alec Pierce | Deebo Samuel | Wan'Dale Robinson
+G: Troy Franklin | Marvin Harrison Jr. | Chris Godwin | Mack Hollins | Parker Washington
+H: Emeka Egbuka | Christian Watson | Michael Pittman Jr.
+I: Chimere Dike | Josh Downs
+

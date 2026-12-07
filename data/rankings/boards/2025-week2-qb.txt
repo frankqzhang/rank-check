@@ -1,0 +1,15 @@
+## kiorkof
+captured: final tier board at 14:58, quarterbacks first, before the TEs (17 QBs; tiles show full names)
+S: Josh Allen | Lamar Jackson | Jalen Hurts
+A: Jayden Daniels | Justin Fields | Joe Burrow
+B: Justin Herbert | Kyler Murray | Patrick Mahomes
+C: Caleb Williams | Bo Nix | J.J. McCarthy | Trevor Lawrence
+D: Drake Maye | Baker Mayfield | Jordan Love | Dak Prescott
+
+## josh-hayden
+captured: final QB tier board at 20:16, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-30; 30 QBs, tiles show short names; MAC is the 49ers' Mac Jones, RUSS is Russell Wilson)
+A: Lamar Jackson | Josh Allen | Jalen Hurts | Joe Burrow | Justin Herbert | Justin Fields
+B: Kyler Murray | Patrick Mahomes | Dak Prescott | Bo Nix | Jared Goff | Caleb Williams
+C: Matthew Stafford | Drake Maye | Trevor Lawrence | Michael Penix Jr. | J.J. McCarthy | Daniel Jones
+D: Geno Smith | Baker Mayfield | Tua Tagovailoa | C.J. Stroud | Bryce Young | Aaron Rodgers
+E: Mac Jones | Joe Flacco | Cam Ward | Sam Darnold | Spencer Rattler | Russell Wilson

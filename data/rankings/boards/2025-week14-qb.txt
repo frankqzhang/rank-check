@@ -1,0 +1,24 @@
+## ffr
+captured: final numbered tier board at 23:40 (16 QBs)
+S: Josh Allen
+A: Joe Burrow | Matthew Stafford | Dak Prescott | Jared Goff
+B: Jordan Love | Jacoby Brissett | Caleb Williams | Jalen Hurts
+C: Patrick Mahomes | Bo Nix | Sam Darnold | Trevor Lawrence
+D: Justin Herbert | Lamar Jackson | Marcus Mariota
+
+## kiorkof
+captured: final tier board at 25:02, after the TEs (17 QBs; tiles show full names; Justin Herbert sits last in E without a number, so he is ranked 17th)
+S: Josh Allen | Dak Prescott
+A: Patrick Mahomes | Matthew Stafford | Joe Burrow
+B: Jacoby Brissett | Lamar Jackson | Jalen Hurts
+C: Jared Goff | Trevor Lawrence
+D: Bo Nix | Baker Mayfield | Daniel Jones | Jordan Love
+E: Tyrod Taylor | Marcus Mariota | Justin Herbert
+
+## josh-hayden
+captured: final QB tier board at 50:58, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-26; 26 QBs, tiles show short names; posted after Thursday night, so the Cowboys and Lions QBs are absent; the Brissett, Tyrod Taylor and Cousins tiles carry no name and are identified by photo, jersey and the chapter list)
+A: Josh Allen | Matthew Stafford | Patrick Mahomes | Jalen Hurts | Lamar Jackson | Jayden Daniels
+B: Jacoby Brissett | Joe Burrow | Baker Mayfield | Bo Nix | Jordan Love | Daniel Jones
+C: Trevor Lawrence | Sam Darnold | Caleb Williams | Justin Herbert | Tyrod Taylor | C.J. Stroud
+D: Tyler Shough | Tua Tagovailoa | J.J. McCarthy | Aaron Rodgers | Kirk Cousins | Geno Smith
+E: Shedeur Sanders | Cam Ward

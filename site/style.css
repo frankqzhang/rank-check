@@ -27,6 +27,7 @@ a{color:inherit}
 .seg button[aria-pressed=true]{background:var(--flag);color:#1b1a10}
 .seg button:focus-visible,.chips button:focus-visible{outline:2px solid var(--flag);outline-offset:2px}
 h1{font-size:clamp(32px,4.4vw,52px);margin:0 0 24px;max-width:22ch}
+.note{color:var(--chalk2);margin:-14px 0 22px;font-size:15px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 @media(min-width:900px){.hero{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
 .panel{background:var(--bg);color:var(--ink);border-radius:8px;padding:16px 16px 8px}

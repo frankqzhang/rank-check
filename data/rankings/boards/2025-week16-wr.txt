@@ -1,0 +1,29 @@
+## josh-hayden
+captured: final WR tier board at 42:48 (the QB/TE boards follow in the same video), read left to right, top to bottom (rows 1-8 to 33-39; #33 and #39 carry no label, named by the video's chapters as Jalen Coker and Darius Slayton; WILSON at #12 wears a Cardinals jersey; HIGGINS at #32 is Jayden, per the chapter)
+A: Amon-Ra St. Brown | Ja'Marr Chase | Nico Collins | A.J. Brown | CeeDee Lamb | George Pickens | Chris Olave | Jameson Williams
+B: DK Metcalf | Courtland Sutton | DeVonta Smith | Michael Wilson | Mike Evans | Jauan Jennings | Jakobi Meyers | Tetairoa McMillan
+C: Zay Flowers | DJ Moore | Wan'Dale Robinson | Ladd McConkey | Marvin Harrison Jr. | Jayden Reed | Terry McLaurin | Justin Jefferson
+D: Emeka Egbuka | Jaylen Waddle | Adonai Mitchell | Xavier Worthy | Deebo Samuel | Brian Thomas Jr. | Keenan Allen | Jayden Higgins
+E: Jalen Coker | Michael Pittman Jr. | Jordan Addison | Pat Bryant | Khalil Shakir | Stefon Diggs | Darius Slayton
+
+## ffr
+captured: final board at 21:41, numbered 1-30 with full names and matchups (empty G and H rows below)
+S: Puka Nacua | Amon-Ra St. Brown | Ja'Marr Chase | Jaxon Smith-Njigba
+A: CeeDee Lamb | Jameson Williams | Tee Higgins | Drake London | Michael Wilson
+B: Nico Collins | Mike Evans | Rashee Rice | George Pickens
+C: Chris Olave | Tetairoa McMillan | Ladd McConkey | Jaylen Waddle | AJ Brown
+D: Jakobi Meyers | DeVonta Smith | Courtland Sutton
+E: Terry McLaurin | DK Metcalf | Jauan Jennings | Zay Flowers | Luther Burden III
+F: Wan'Dale Robinson | Emeka Egbuka | Quentin Johnston | Troy Franklin
+## kiorkof
+captured: final tier board at 25:58, numbered 1-40 (empty I row); tiles show full names
+S: Puka Nacua | Jaxon Smith-Njigba | Ja'Marr Chase | Amon-Ra St. Brown
+A: Nico Collins | Jameson Williams | CeeDee Lamb | A.J. Brown | Chris Olave
+B: Mike Evans | Courtland Sutton | Michael Wilson | George Pickens | Jauan Jennings
+C: Tee Higgins | Rashee Rice | DK Metcalf | Drake London | Terry McLaurin
+D: Zay Flowers | Marvin Harrison Jr. | Jakobi Meyers | Christian Watson
+E: Ladd McConkey | Justin Jefferson | Tetairoa McMillan | DJ Moore
+F: Wan'Dale Robinson | DeVonta Smith | Jaylen Waddle | Chris Godwin | Emeka Egbuka
+G: Adonai Mitchell | Brian Thomas Jr. | Troy Franklin
+H: Jayden Reed | Khalil Shakir | Darius Slayton | Stefon Diggs | Keenan Allen
+

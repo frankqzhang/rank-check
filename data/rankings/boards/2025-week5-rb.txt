@@ -1,0 +1,43 @@
+## josh-hayden
+captured: final tier board at 49:29, read left to right, top to bottom (rows 1-8 to 33-34); tiles show short names (WOODY is Houston's Woody Marks, M. CARTER is Arizona's Michael Carter, BILL is Washington's Jacory Croskey-Merritt)
+A: Jonathan Taylor | Jahmyr Gibbs | Christian McCaffrey | De'Von Achane | James Cook | Saquon Barkley | Omarion Hampton | Javonte Williams
+B: Cam Skattebo | Kyren Williams | Breece Hall | Ashton Jeanty | Quinshon Judkins | David Montgomery | Kenneth Walker III | Travis Etienne
+C: Rachaad White | Chuba Hubbard | Derrick Henry | Jordan Mason | Alvin Kamara | J.K. Dobbins | Woody Marks | Tony Pollard
+D: Chase Brown | Blake Corum | Zach Charbonnet | Michael Carter | TreVeyon Henderson | Rhamondre Stevenson | Isiah Pacheco | Kareem Hunt
+E: RJ Harvey | Jacory Croskey-Merritt
+
+## kiorkof
+captured: final tier board at 30:30, numbered 1-36; tiles show full names
+S: Christian McCaffrey | James Cook | Jahmyr Gibbs | Jonathan Taylor
+A: De'Von Achane | Omarion Hampton | Quinshon Judkins | Ashton Jeanty
+B: Kyren Williams | Javonte Williams | Saquon Barkley | Bucky Irving
+C: Travis Etienne | Derrick Henry | Trey Benson | Breece Hall | Cam Skattebo
+D: Alvin Kamara | Jordan Mason | Chuba Hubbard
+E: Kenneth Walker III | J.K. Dobbins | David Montgomery | Woody Marks
+F: Tony Pollard | Chase Brown | TreVeyon Henderson
+G: RJ Harvey | Zach Charbonnet | Tyjae Spears
+H: Jacory Croskey-Merritt | Nick Chubb | Rhamondre Stevenson | Isiah Pacheco | Kareem Hunt
+I: Rachaad White
+
+
+## ffr
+captured: final board at 24:12, numbered 1-30 with full names and matchups (Charbonnet is labelled 27 by mistake; he sits in the 26th slot)
+S: Jonathan Taylor | Christian McCaffrey | Jahmyr Gibbs
+A: De'Von Achane | James Cook
+B: Javonte Williams | Kyren Williams | Saquon Barkley | Omarion Hampton | Ashton Jeanty
+C: Derrick Henry | Quinshon Judkins | Cam Skattebo | Travis Etienne | Chuba Hubbard | Trey Benson
+D: J.K. Dobbins | Jordan Mason | Kenneth Walker III | Alvin Kamara | Breece Hall | David Montgomery
+E: Rachaad White | Tony Pollard | Woody Marks | Zach Charbonnet | RJ Harvey
+F: Jacory Croskey-Merritt | Nick Chubb | TreVeyon Henderson
+
+## flock
+captured: final tier board at 21:20 (tier H read at 20:45 under the end-card overlay), numbered 1-41; the board shows last names with the matchup, full names read from the matchup (WILLIAMS #8 vs SF is Kyren, #9 @ NYJ is Javonte; HUBBARD was ranked but did not play)
+S: Jahmyr Gibbs | Christian McCaffrey | Jonathan Taylor | James Cook
+A: De'Von Achane | Saquon Barkley | Omarion Hampton
+B: Kyren Williams | Javonte Williams | Jordan Mason | Derrick Henry | Ashton Jeanty | Breece Hall
+C: Rachaad White | Kenneth Walker III | Chuba Hubbard | Cam Skattebo | Alvin Kamara
+D: Travis Etienne | Quinshon Judkins | Chase Brown | J.K. Dobbins
+E: Tony Pollard | Woody Marks | David Montgomery
+F: Zach Charbonnet | TreVeyon Henderson | Nick Chubb | Rhamondre Stevenson | Jacory Croskey-Merritt | Isiah Pacheco
+G: Michael Carter | Emari Demercado | RJ Harvey | Bhayshul Tuten | Kareem Hunt
+H: Sean Tucker | Blake Corum | Justice Hill | Kendre Miller | Devin Singletary

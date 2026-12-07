@@ -1,0 +1,23 @@
+## ffr
+captured: final numbered tier board at 20:45 (16 QBs; the D row is read at 20:12, before a stats table covers it)
+S: Josh Allen | Patrick Mahomes | Drake Maye | Bo Nix
+A: Jalen Hurts | Baker Mayfield | Dak Prescott | Lamar Jackson | Caleb Williams
+B: Daniel Jones | Justin Herbert
+C: Jaxson Dart | Aaron Rodgers | Jordan Love
+D: Joe Flacco | Marcus Mariota
+
+## kiorkof
+captured: final tier board at 28:17, after the TEs (16 QBs; tiles show full names)
+S: Patrick Mahomes | Josh Allen | Lamar Jackson
+A: Jalen Hurts | Bo Nix | Justin Herbert | Drake Maye
+B: Jaxson Dart | Daniel Jones
+C: Dak Prescott | Baker Mayfield
+D: Jordan Love | Joe Flacco
+E: Caleb Williams | Marcus Mariota | Aaron Rodgers
+
+## josh-hayden
+captured: final QB tier board at 44:35, before the tight ends, read left to right, top to bottom (rows 1-6 to 19-24; 24 QBs, tiles show short names; posted after Thursday night, so the Vikings and Chargers QBs are absent; MAC is the 49ers' Mac Jones, TYROD is Tyrod Taylor; the fifth tile of the last row has no name label and is Dillon Gabriel by photo, jersey and the video's chapter list)
+A: Patrick Mahomes | Lamar Jackson | Josh Allen | Jalen Hurts | Bo Nix | Daniel Jones
+B: Baker Mayfield | Drake Maye | Dak Prescott | Caleb Williams | Joe Flacco | Jordan Love
+C: Jaxson Dart | Marcus Mariota | Aaron Rodgers | Spencer Rattler | C.J. Stroud | Mac Jones
+D: Michael Penix Jr. | Andy Dalton | Tua Tagovailoa | Tyrod Taylor | Dillon Gabriel | Cam Ward

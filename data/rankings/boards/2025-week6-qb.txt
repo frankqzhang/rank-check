@@ -1,0 +1,24 @@
+## flock
+captured: final tier board at 9:28, quarterbacks first, before the TEs; surname tiles with matchup logos (19 QBs)
+S: Josh Allen
+A: Jayden Daniels | Jalen Hurts
+B: Patrick Mahomes | Jordan Love | Justin Fields | Baker Mayfield | Drake Maye
+C: Daniel Jones | Justin Herbert | Dak Prescott | Caleb Williams | Jared Goff | Bo Nix
+D: Matthew Stafford | Trevor Lawrence | Sam Darnold | Michael Penix Jr. | Jaxson Dart
+
+## kiorkof
+captured: final tier board at 24:53, after the TEs (16 QBs; tiles show full names)
+S: Josh Allen | Patrick Mahomes
+A: Jayden Daniels | Jalen Hurts | Justin Herbert | Dak Prescott
+B: Baker Mayfield | Justin Fields | Drake Maye
+C: Matthew Stafford | Bo Nix | Jordan Love
+D: Daniel Jones | Caleb Williams | Jared Goff
+E: Trevor Lawrence
+
+## josh-hayden
+captured: final QB tier board at 42:46, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-30; 28 QBs, tiles show short names; posted after Thursday night, so the Eagles and Giants QBs are absent; MAC is the 49ers' Mac Jones; the board's bottom edge hides three name labels in the last row, identified by photo and jersey as Jacoby Brissett (Cardinals), Dillon Gabriel (Browns) and Cooper Rush (Ravens), matching the video's chapter list)
+A: Josh Allen | Jayden Daniels | Patrick Mahomes | Daniel Jones | Baker Mayfield | Drake Maye
+B: Jordan Love | Caleb Williams | Dak Prescott | Matthew Stafford | Justin Herbert | Bo Nix
+C: Jared Goff | Justin Fields | Sam Darnold | Trevor Lawrence | Mac Jones | Tua Tagovailoa
+D: Bryce Young | Geno Smith | Spencer Rattler | Michael Penix Jr. | Cam Ward | Aaron Rodgers
+E: Jacoby Brissett | Dillon Gabriel | Cooper Rush | Joe Flacco

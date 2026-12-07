@@ -1,0 +1,685 @@
+{
+ "season": 2025,
+ "week": 2,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "players_who_played": 42,
+ "shared_pool": [
+  "Drake Maye",
+  "Lamar Jackson",
+  "Dak Prescott",
+  "Patrick Mahomes",
+  "Trevor Lawrence",
+  "Bo Nix",
+  "Baker Mayfield",
+  "Justin Herbert",
+  "Caleb Williams",
+  "Kyler Murray",
+  "Josh Allen",
+  "Jalen Hurts",
+  "Joe Burrow",
+  "J.J. McCarthy",
+  "Justin Fields"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 17,
+ "surprises": [
+  {
+   "player": "Justin Fields",
+   "consensus": 5.5,
+   "finish": 35.0,
+   "points": 3.98,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 5,
+    "josh-hayden": 6
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Joe Burrow",
+   "consensus": 5.0,
+   "finish": 30.0,
+   "points": 7.04,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 6,
+    "josh-hayden": 4
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Josh Allen",
+   "consensus": 1.5,
+   "finish": 25.0,
+   "points": 11.82,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 1,
+    "josh-hayden": 2
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Jalen Hurts",
+   "consensus": 3.0,
+   "finish": 26.0,
+   "points": 11.54,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 3,
+    "josh-hayden": 3
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "J.J. McCarthy",
+   "consensus": 14.5,
+   "finish": 33.0,
+   "points": 4.82,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 12,
+    "josh-hayden": 17
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "consensus": 17.0,
+   "finish": 32.0,
+   "points": 5.3,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "josh-hayden": 16
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Kyler Murray",
+   "consensus": 7.5,
+   "finish": 22.0,
+   "points": 15.0,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 8,
+    "josh-hayden": 7
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Jared Goff",
+   "consensus": 14.5,
+   "finish": 1.0,
+   "points": 33.96,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": null,
+    "josh-hayden": 11
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Justin Herbert",
+   "consensus": 6.0,
+   "finish": 18.0,
+   "points": 18.78,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 7,
+    "josh-hayden": 5
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Drake Maye",
+   "consensus": 14.0,
+   "finish": 3.5,
+   "points": 26.3,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 14,
+    "josh-hayden": 14
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Caleb Williams",
+   "consensus": 11.0,
+   "finish": 20.0,
+   "points": 17.98,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 10,
+    "josh-hayden": 12
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 30,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.4466,
+   "pairwise_shared": [
+    46,
+    103
+   ],
+   "pairwise_accuracy_full_list": 0.485,
+   "pairwise_full_list": [
+    210,
+    433
+   ],
+   "spearman_shared": -0.161,
+   "mean_rank_error_shared": 5.67,
+   "top12_hits": 5,
+   "top24_hits": 17,
+   "top12_points": 213.9,
+   "biggest_misses_shared": [
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 1.5,
+     "points": 26.3
+    },
+    {
+     "player": "Justin Fields",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 15.0,
+     "points": 3.98
+    },
+    {
+     "player": "Joe Burrow",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 13.0,
+     "points": 7.04
+    }
+   ],
+   "surprise_accuracy": 0.5556,
+   "surprise_calls": [
+    5,
+    9
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    4,
+    4
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.75,
+   "best_call": {
+    "player": "Jared Goff",
+    "rank": 11,
+    "consensus": 14.5,
+    "finish": 1.0,
+    "points": 33.96,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.5,
+    "gap": 13.5
+   },
+   "worst_call": {
+    "player": "Joe Burrow",
+    "rank": 4,
+    "consensus": 5.0,
+    "finish": 30.0,
+    "points": 7.04,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.0,
+    "gap": 25.0
+   },
+   "best_breakout_call": {
+    "player": "Jared Goff",
+    "rank": 11,
+    "consensus": 14.5,
+    "finish": 1.0,
+    "points": 33.96,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.5,
+    "gap": 13.5
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 17,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.3398,
+   "pairwise_shared": [
+    35,
+    103
+   ],
+   "pairwise_accuracy_full_list": 0.3507,
+   "pairwise_full_list": [
+    47,
+    134
+   ],
+   "spearman_shared": -0.4168,
+   "mean_rank_error_shared": 6.13,
+   "top12_hits": 3,
+   "top24_hits": 12,
+   "top12_points": 181.3,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 3.0,
+     "points": 23.14
+    },
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 1.5,
+     "points": 26.3
+    },
+    {
+     "player": "Justin Fields",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 15.0,
+     "points": 3.98
+    }
+   ],
+   "surprise_accuracy": 0.4444,
+   "surprise_calls": [
+    4,
+    9
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    4,
+    4
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5,
+   "balanced_accuracy": 0.25,
+   "best_call": {
+    "player": "Joe Burrow",
+    "rank": 6,
+    "consensus": 5.0,
+    "finish": 30.0,
+    "points": 7.04,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.0,
+    "gap": 25.0
+   },
+   "worst_call": {
+    "player": "Jared Goff",
+    "rank": null,
+    "consensus": 14.5,
+    "finish": 1.0,
+    "points": 33.96,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.5,
+    "gap": 13.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Jared Goff",
+    "rank": null,
+    "consensus": 14.5,
+    "finish": 1.0,
+    "points": 33.96,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.5,
+    "gap": 13.5
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 33.96,
+   "finish": 1.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 11
+  },
+  {
+   "player": "Russell Wilson",
+   "team": "NYG",
+   "points": 31.3,
+   "finish": 2.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 30
+  },
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "points": 26.3,
+   "finish": 3.5,
+   "played": true,
+   "kiorkof": 14,
+   "josh-hayden": 14
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 26.3,
+   "finish": 3.5,
+   "played": true,
+   "kiorkof": 2,
+   "josh-hayden": 1
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 23.14,
+   "finish": 5.0,
+   "played": true,
+   "kiorkof": 17,
+   "josh-hayden": 9
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 23.08,
+   "finish": 6.0,
+   "played": true,
+   "kiorkof": 9,
+   "josh-hayden": 8
+  },
+  {
+   "player": "Daniel Jones",
+   "team": "IND",
+   "points": 22.84,
+   "finish": 7.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 18
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "points": 22.32,
+   "finish": 8.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 23
+  },
+  {
+   "player": "Mac Jones",
+   "team": "SF",
+   "points": 21.76,
+   "finish": 9.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 25
+  },
+  {
+   "player": "Spencer Rattler",
+   "team": "NO",
+   "points": 21.68,
+   "finish": 10.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 29
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 21.24,
+   "finish": 11.5,
+   "played": true,
+   "kiorkof": 13,
+   "josh-hayden": 15
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "points": 21.24,
+   "finish": 11.5,
+   "played": true,
+   "kiorkof": 11,
+   "josh-hayden": 10
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 20.88,
+   "finish": 13.0,
+   "played": true,
+   "kiorkof": 16,
+   "josh-hayden": null
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 19.9,
+   "finish": 15.0,
+   "played": true,
+   "kiorkof": 15,
+   "josh-hayden": 20
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 19.7,
+   "finish": 16.0,
+   "played": true,
+   "kiorkof": 4,
+   "josh-hayden": null
+  },
+  {
+   "player": "Tua Tagovailoa",
+   "team": "MIA",
+   "points": 19.6,
+   "finish": 17.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 21
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "points": 18.78,
+   "finish": 18.0,
+   "played": true,
+   "kiorkof": 7,
+   "josh-hayden": 5
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 18.32,
+   "finish": 19.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 13
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 17.98,
+   "finish": 20.0,
+   "played": true,
+   "kiorkof": 10,
+   "josh-hayden": 12
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "points": 17.8,
+   "finish": 21.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 28
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "ARI",
+   "points": 15.0,
+   "finish": 22.0,
+   "played": true,
+   "kiorkof": 8,
+   "josh-hayden": 7
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 14.98,
+   "finish": 23.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 22
+  },
+  {
+   "player": "Aaron Rodgers",
+   "team": "PIT",
+   "points": 12.42,
+   "finish": 24.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 24
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 11.82,
+   "finish": 25.0,
+   "played": true,
+   "kiorkof": 1,
+   "josh-hayden": 2
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 11.54,
+   "finish": 26.0,
+   "played": true,
+   "kiorkof": 3,
+   "josh-hayden": 3
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "points": 9.8,
+   "finish": 27.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 27
+  },
+  {
+   "player": "Joe Flacco",
+   "team": "CLE",
+   "points": 9.76,
+   "finish": 28.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 26
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 7.04,
+   "finish": 30.0,
+   "played": true,
+   "kiorkof": 6,
+   "josh-hayden": 4
+  },
+  {
+   "player": "Geno Smith",
+   "team": "LV",
+   "points": 6.2,
+   "finish": 31.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 19
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "points": 5.3,
+   "finish": 32.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 16
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "MIN",
+   "points": 4.82,
+   "finish": 33.0,
+   "played": true,
+   "kiorkof": 12,
+   "josh-hayden": 17
+  },
+  {
+   "player": "Justin Fields",
+   "team": "NYJ",
+   "points": 3.98,
+   "finish": 35.0,
+   "played": true,
+   "kiorkof": 5,
+   "josh-hayden": 6
+  }
+ ]
+}

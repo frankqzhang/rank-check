@@ -1,0 +1,26 @@
+## flock
+captured: final tier board at 15:45, after the QBs, before the defenses (24 TEs)
+S: Trey McBride | Brock Bowers
+A: Tyler Warren
+B: Tucker Kraft | Sam LaPorta
+C: Travis Kelce | Jake Ferguson
+D: Kyle Pitts | Juwan Johnson | Zach Ertz | Dallas Goedert | Dalton Kincaid
+E: Harold Fannin Jr. | David Njoku | T.J. Hockenson
+F: Hunter Henry | Jonnu Smith | Brenton Strange | Chig Okonkwo | Ja'Tavion Sanders | Mark Andrews | Evan Engram
+G: Dalton Schultz | Colston Loveland
+
+## kiorkof
+captured: final tier board at 12:55, tight ends first, before the QBs (16 TEs; tiles show full names)
+S: Trey McBride | Brock Bowers | Tyler Warren
+A: Tucker Kraft | Travis Kelce | Juwan Johnson
+B: Jake Ferguson | Sam LaPorta | Zach Ertz
+C: Kyle Pitts | Harold Fannin Jr.
+D: T.J. Hockenson | Dallas Goedert | David Njoku
+E: Hunter Henry | Dalton Kincaid
+
+## josh-hayden
+captured: final TE tier board at 48:24, after the QBs, read left to right, top to bottom (rows 1-6 to 19-20; 20 TEs, tiles show short names; JUWAN is Juwan Johnson, HOCK is T.J. Hockenson, JONNU is Jonnu Smith, JA'TAVION is Ja'Tavion Sanders)
+A: Trey McBride | Tyler Warren | Travis Kelce | Brock Bowers | Tucker Kraft | Jake Ferguson
+B: Juwan Johnson | Sam LaPorta | Mark Andrews | T.J. Hockenson | Kyle Pitts | Brenton Strange
+C: Harold Fannin Jr. | Hunter Henry | Zach Ertz | Jonnu Smith | David Njoku | Ja'Tavion Sanders
+D: Chig Okonkwo | Cade Otton

@@ -1,0 +1,354 @@
+{
+ "season": 2025,
+ "week": 15,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "zBZOd4o6xZA",
+   "video_url": "https://www.youtube.com/watch?v=zBZOd4o6xZA",
+   "title": "Week 15 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2025-12-11",
+   "captured_from": "final numbered tier board at 23:40 (16 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Jordan Love"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "qH79Ejb6Exw",
+   "video_url": "https://www.youtube.com/watch?v=qH79Ejb6Exw",
+   "title": "Week 15 Tight End & Quarterback Rankings - 2025 Fantasy Football",
+   "published": "2025-12-12",
+   "captured_from": "final tier board at 21:13, after the TEs (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Marcus Mariota"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Sam Darnold"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "G4fY9dAtKY0",
+   "video_url": "https://www.youtube.com/watch?v=G4fY9dAtKY0",
+   "title": "Week 15 Fantasy Football QB & TE Rankings (Top 26)",
+   "published": "2025-12-13",
+   "captured_from": "final QB tier board at 55:12, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-30; 30 QBs, tiles show short names; posted after Thursday night, so the Falcons and Buccaneers QBs are absent; the Brissett tile carries no name and the last three tiles' names sit below the board edge, so they are identified by photo, jersey and the chapter list as Kenny Pickett, Philip Rivers and Brady Cook)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jaxson Dart"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Marcus Mariota"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Tyler Shough"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Aaron Rodgers"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Cam Ward"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Shedeur Sanders"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Kenny Pickett"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Philip Rivers"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "Brady Cook"
+    }
+   ]
+  }
+ ]
+}

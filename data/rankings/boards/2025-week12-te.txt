@@ -1,0 +1,22 @@
+## ffr
+captured: final numbered tier board at 10:06, tight ends first, before the QBs (18 TEs)
+S: Trey McBride | George Kittle
+A: Tyler Warren | Brock Bowers | Travis Kelce | Mark Andrews | Dallas Goedert
+B: Dalton Schultz | Hunter Henry | Noah Fant | Cade Otton | Jake Ferguson
+C: Harold Fannin Jr. | David Njoku | Juwan Johnson
+D: Theo Johnson | AJ Barner | Colston Loveland
+
+## kiorkof
+captured: final tier board at 21:36 (16 TEs; tiles show full names)
+S: Trey McBride | George Kittle
+A: Brock Bowers | Travis Kelce | Tyler Warren
+B: Mark Andrews | Dallas Goedert | Hunter Henry
+C: Jake Ferguson | Theo Johnson | Juwan Johnson | Kyle Pitts
+D: Cade Otton | AJ Barner
+E: Dalton Schultz | Harold Fannin Jr.
+
+## josh-hayden
+captured: final TE tier board at 59:00, after the QBs, read left to right, top to bottom (rows 1-6 to 13-16; 15 TEs, tiles show short names; posted after Thursday night, so the Bills and Texans TEs are absent; JUWAN is Juwan Johnson, TAYLOR is Mason Taylor, THEO is Theo Johnson)
+A: Trey McBride | George Kittle | Brock Bowers | Travis Kelce | Tyler Warren | Kyle Pitts
+B: Hunter Henry | Mark Andrews | Dallas Goedert | Juwan Johnson | Mason Taylor | Theo Johnson
+C: Jake Ferguson | Cade Otton | Colston Loveland

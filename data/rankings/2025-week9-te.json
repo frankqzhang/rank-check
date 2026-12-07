@@ -1,0 +1,289 @@
+{
+ "season": 2025,
+ "week": 9,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "5eNdel_8hyM",
+   "video_url": "https://www.youtube.com/watch?v=5eNdel_8hyM",
+   "title": "Week 9 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2025-10-30",
+   "captured_from": "final numbered tier board at 12:01, tight ends first, before the QBs (16 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 6,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 11,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "AJ Barner"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "W-O5iqC5lpE",
+   "video_url": "https://www.youtube.com/watch?v=W-O5iqC5lpE",
+   "title": "Week 9 Tight End Rankings & Tiers - 2025 Fantasy Football",
+   "published": "2025-10-30",
+   "captured_from": "final tier board at 21:08 (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "T.J. Hockenson"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "Dl6Z1e3AOWw",
+   "video_url": "https://www.youtube.com/watch?v=Dl6Z1e3AOWw",
+   "title": "Week 9 Fantasy Football QB & TE Rankings (Top 26)",
+   "published": "2025-10-31",
+   "captured_from": "final TE tier board at 68:43, after the QBs, read left to right, top to bottom (rows labeled 1-6, 7-12 and 13-16, the last holding five tiles; 17 TEs, tiles show short names; THEO is Theo Johnson; two tiles have no name label and are named from the hosts' read-through of the board: Oronde Gadsden II, 7th, and AJ Barner, 17th)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Oronde Gadsden II"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Theo Johnson"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "AJ Barner"
+    }
+   ]
+  }
+ ]
+}

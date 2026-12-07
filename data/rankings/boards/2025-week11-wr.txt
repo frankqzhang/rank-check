@@ -1,0 +1,40 @@
+## josh-hayden
+captured: final tier board at 54:38, read left to right, top to bottom (rows 1-8 to 33-40; #23 carries no label, named on air as Tez Johnson; WILSON at #32 wears a Cardinals jersey)
+A: Ja'Marr Chase | Jaxon Smith-Njigba | CeeDee Lamb | Puka Nacua | Jaylen Waddle | Drake London | Amon-Ra St. Brown | Justin Jefferson
+B: Davante Adams | Rashee Rice | Emeka Egbuka | Ladd McConkey | Nico Collins | George Pickens | Tee Higgins | Rome Odunze
+C: A.J. Brown | DeVonta Smith | DK Metcalf | Zay Flowers | Romeo Doubs | Khalil Shakir | Tez Johnson | Deebo Samuel
+D: Tetairoa McMillan | Wan'Dale Robinson | Parker Washington @JAX | Jordan Addison | Quentin Johnston | Jameson Williams | Tre Tucker | Michael Wilson
+E: Xavier Worthy | Courtland Sutton | Troy Franklin | Jauan Jennings | Ricky Pearsall | DJ Moore | Christian Watson | Keenan Allen
+
+## flock
+captured: final tier board at 27:22, numbered 1-58; the board shows last names with the matchup, full names read from matchup and jersey (WASHINGTON at #34 plays for Jacksonville, at #50 for Miami)
+S: Jaxon Smith-Njigba | Ja'Marr Chase | Puka Nacua
+A: CeeDee Lamb | Rashee Rice | Drake London | Amon-Ra St. Brown | Justin Jefferson | Emeka Egbuka
+B: Jaylen Waddle | Davante Adams | George Pickens | Ladd McConkey | Nico Collins | Zay Flowers | Rome Odunze
+C: Stefon Diggs | Deebo Samuel | DeVonta Smith | Tee Higgins | DK Metcalf
+D: Wan'Dale Robinson | A.J. Brown | Tetairoa McMillan | Courtland Sutton | Romeo Doubs | Quentin Johnston | Xavier Worthy | Khalil Shakir | Jordan Addison | Jameson Williams | Keenan Allen
+E: Troy Franklin | Parker Washington @JAX | Jauan Jennings | Tre Tucker | Tez Johnson | DJ Moore | Christian Watson | Jerry Jeudy | Jakobi Meyers
+F: Matthew Golden | Darius Slayton | Keon Coleman | Rashid Shaheed | Calvin Austin III | Elic Ayomanor | Luther Burden III | Cooper Kupp | Malik Washington @MIA
+G: DeMario Douglas | Chimere Dike | Kendrick Bourne | Christian Kirk | Olamide Zaccheaus | Xavier Legette | Rashod Bateman | Darnell Mooney
+
+## ffr
+captured: final board at 21:47, numbered 1-30 with full names and matchups
+S: Ja'Marr Chase | Jaxon Smith-Njigba | Puka Nacua
+A: Rashee Rice | Emeka Egbuka | Amon-Ra St. Brown | Drake London | CeeDee Lamb | Davante Adams
+B: Nico Collins | Ladd McConkey | Justin Jefferson | George Pickens | Rome Odunze
+C: Marvin Harrison Jr. | Jaylen Waddle | DeVonta Smith
+D: Tetairoa McMillan | Christian Watson | Tee Higgins | Quentin Johnston | DK Metcalf | Khalil Shakir
+E: Troy Franklin | Zay Flowers | Jameson Williams | AJ Brown
+F: Kayshon Boutte | Stefon Diggs | Courtland Sutton
+
+## kiorkof
+captured: final tier board at 32:38, numbered 1-36 (empty I row); tiles show full names
+S: Ja'Marr Chase | Jaxon Smith-Njigba | Puka Nacua | Drake London
+A: Amon-Ra St. Brown | CeeDee Lamb | Rashee Rice | Justin Jefferson | Emeka Egbuka
+B: Davante Adams | Jaylen Waddle | Ladd McConkey | Nico Collins
+C: Tee Higgins | DeVonta Smith | Rome Odunze
+D: George Pickens | Stefon Diggs | Jauan Jennings | A.J. Brown | Jameson Williams
+E: Quentin Johnston | Wan'Dale Robinson | Tez Johnson | Parker Washington | Troy Franklin
+F: Zay Flowers | Romeo Doubs | Darius Slayton | Khalil Shakir
+G: Courtland Sutton | Jordan Addison | Deebo Samuel | DK Metcalf | Tetairoa McMillan
+H: Keenan Allen

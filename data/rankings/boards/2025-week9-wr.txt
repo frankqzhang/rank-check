@@ -1,0 +1,40 @@
+## josh-hayden
+captured: final tier board at 1:05:50, read left to right, top to bottom (rows 1-8 to 33-40; #40 carries no label, named on air as Kayshon Boutte; ranks 41+ were only read out loud, not placed)
+A: Puka Nacua | Ja'Marr Chase | Jaxon Smith-Njigba | CeeDee Lamb | Rashee Rice | Amon-Ra St. Brown | Davante Adams | George Pickens
+B: Justin Jefferson | Zay Flowers | Ladd McConkey | DK Metcalf | Drake London | Jaylen Waddle | Nico Collins | Michael Pittman Jr.
+C: Rome Odunze | Tee Higgins | Marvin Harrison Jr. | Deebo Samuel | Tetairoa McMillan | Courtland Sutton | Stefon Diggs | Xavier Worthy
+D: Brian Thomas Jr. | Travis Hunter | Jordan Addison | Romeo Doubs | Chris Olave | Quentin Johnston | Keenan Allen | Khalil Shakir
+E: Wan'Dale Robinson | Jauan Jennings | Troy Franklin | Alec Pierce | Jameson Williams | Darius Slayton | Jakobi Meyers | Kayshon Boutte
+
+## flock
+captured: final tier board at 25:00, numbered 1-51; the board shows last names with the matchup, full names read from matchup and jersey
+S: Puka Nacua | Ja'Marr Chase | Jaxon Smith-Njigba
+A: CeeDee Lamb | Amon-Ra St. Brown | Rashee Rice
+B: Justin Jefferson | Rome Odunze | Zay Flowers | George Pickens | Davante Adams | Ladd McConkey | Nico Collins
+C: Michael Pittman Jr. | Jaylen Waddle | Chris Olave | DK Metcalf | Marvin Harrison Jr. | Courtland Sutton | Tee Higgins
+D: Deebo Samuel | Brian Thomas Jr. | Tetairoa McMillan | Keenan Allen | Wan'Dale Robinson | Stefon Diggs | Xavier Worthy
+E: Romeo Doubs | Khalil Shakir | Jordan Addison | Travis Hunter | Quentin Johnston | DJ Moore | Rashid Shaheed | Jameson Williams
+F: Keon Coleman | Alec Pierce | Tre Tucker | Josh Downs | Kayshon Boutte | Troy Franklin | Jauan Jennings | Matthew Golden | Chimere Dike | Darnell Mooney
+G: Kendrick Bourne | Cooper Kupp | Christian Watson | Elic Ayomanor | Calvin Austin III | Rashod Bateman
+
+## ffr
+captured: final board at 22:33, numbered 1-30 with full names and matchups
+S: Ja'Marr Chase | Puka Nacua | Rashee Rice | Amon-Ra St. Brown | Jaxon Smith-Njigba
+A: CeeDee Lamb | George Pickens | Michael Pittman Jr.
+B: Drake London | Jaylen Waddle | Justin Jefferson | Rome Odunze | Ladd McConkey | Nico Collins
+C: Courtland Sutton | DK Metcalf | Davante Adams | Zay Flowers
+D: Brian Thomas Jr. | Tetairoa McMillan | Chris Olave | Deebo Samuel | Wan'Dale Robinson
+E: Keenan Allen | Travis Hunter | Romeo Doubs | Quentin Johnston | Jameson Williams
+F: Rashod Bateman | Khalil Shakir
+
+## kiorkof
+captured: final tier board at 34:40, numbered 1-40 (the first tile is labelled 45, read as 1; empty I row); tiles show full names
+S: Puka Nacua | Ja'Marr Chase | Jaxon Smith-Njigba | Rashee Rice
+A: Amon-Ra St. Brown | CeeDee Lamb | Justin Jefferson | Ladd McConkey | Michael Pittman Jr.
+B: Jaylen Waddle | Davante Adams | Rome Odunze | Nico Collins
+C: Drake London | Marvin Harrison Jr. | DK Metcalf | George Pickens
+D: Zay Flowers | Deebo Samuel | Wan'Dale Robinson | Tee Higgins | Brian Thomas Jr.
+E: Courtland Sutton | Tetairoa McMillan | Chris Olave | Jordan Addison
+F: Stefon Diggs | Rashid Shaheed | Travis Hunter | Khalil Shakir | Keenan Allen
+G: Xavier Worthy | Romeo Doubs | Quentin Johnston | Kayshon Boutte | Troy Franklin
+H: Chimere Dike | Jameson Williams | Tre Tucker | Jauan Jennings

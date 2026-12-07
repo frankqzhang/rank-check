@@ -1,0 +1,609 @@
+{
+ "season": 2025,
+ "week": 12,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "players_who_played": 32,
+ "shared_pool": [
+  "Jalen Hurts",
+  "Dak Prescott",
+  "Matthew Stafford",
+  "Caleb Williams",
+  "Jacoby Brissett",
+  "Jared Goff",
+  "Patrick Mahomes",
+  "Sam Darnold",
+  "Drake Maye",
+  "Daniel Jones",
+  "Joe Flacco",
+  "Brock Purdy",
+  "Lamar Jackson",
+  "Baker Mayfield"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Lamar Jackson",
+   "consensus": 1.5,
+   "finish": 25.0,
+   "points": 7.22,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "josh-hayden": 1
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Brock Purdy",
+   "consensus": 5.0,
+   "finish": 20.0,
+   "points": 10.32,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "josh-hayden": 6
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Baker Mayfield",
+   "consensus": 13.5,
+   "finish": 27.0,
+   "points": 5.54,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 12,
+    "josh-hayden": 15
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Drake Maye",
+   "consensus": 1.5,
+   "finish": 12.0,
+   "points": 16.96,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "josh-hayden": 2
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Dak Prescott",
+   "consensus": 13.0,
+   "finish": 3.0,
+   "points": 28.06,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 15,
+    "josh-hayden": 11
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Josh Allen",
+   "consensus": 12.0,
+   "finish": 22.0,
+   "points": 10.12,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 7,
+    "josh-hayden": null
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Jordan Love",
+   "consensus": 16.5,
+   "finish": 26.0,
+   "points": 7.06,
+   "kind": "bust",
+   "ranks": {
+    "ffr": null,
+    "josh-hayden": 16
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Trevor Lawrence",
+   "consensus": 15.5,
+   "finish": 7.0,
+   "points": 20.14,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "josh-hayden": 14
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 26,
+   "did_not_play": [
+    "Aaron Rodgers"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5495,
+   "pairwise_shared": [
+    50,
+    91
+   ],
+   "pairwise_accuracy_full_list": 0.58,
+   "pairwise_full_list": [
+    174,
+    300
+   ],
+   "spearman_shared": 0.1429,
+   "mean_rank_error_shared": 4.14,
+   "top12_hits": 9,
+   "top24_hits": 20,
+   "top12_points": 227.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Lamar Jackson",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 13.0,
+     "points": 7.22
+    },
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 2.0,
+     "points": 28.06
+    },
+    {
+     "player": "Drake Maye",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 9.0,
+     "points": 16.96
+    }
+   ],
+   "surprise_accuracy": 0.75,
+   "surprise_calls": [
+    6,
+    8
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    0
+   ],
+   "bust_calls": [
+    4,
+    2
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.6667,
+   "balanced_accuracy": 0.8334,
+   "best_call": {
+    "player": "Josh Allen",
+    "rank": null,
+    "consensus": 12.0,
+    "finish": 22.0,
+    "points": 10.12,
+    "kind": "bust",
+    "hit": true,
+    "lean": 5.0,
+    "gap": 10.0
+   },
+   "worst_call": {
+    "player": "Lamar Jackson",
+    "rank": 1,
+    "consensus": 1.5,
+    "finish": 25.0,
+    "points": 7.22,
+    "kind": "bust",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 23.5
+   },
+   "best_breakout_call": {
+    "player": "Dak Prescott",
+    "rank": 11,
+    "consensus": 13.0,
+    "finish": 3.0,
+    "points": 28.06,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.0,
+    "gap": 10.0
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 16,
+   "did_not_play": [
+    "Jaxson Dart"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.4835,
+   "pairwise_shared": [
+    44,
+    91
+   ],
+   "pairwise_accuracy_full_list": 0.4762,
+   "pairwise_full_list": [
+    50,
+    105
+   ],
+   "spearman_shared": -0.0462,
+   "mean_rank_error_shared": 4.57,
+   "top12_hits": 7,
+   "top24_hits": 13,
+   "top12_points": 191.1,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 2.0,
+     "points": 28.06
+    },
+    {
+     "player": "Lamar Jackson",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 13.0,
+     "points": 7.22
+    },
+    {
+     "player": "Brock Purdy",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 12.0,
+     "points": 10.32
+    }
+   ],
+   "surprise_accuracy": 0.25,
+   "surprise_calls": [
+    2,
+    8
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    2
+   ],
+   "bust_calls": [
+    2,
+    4
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.1666,
+   "best_call": {
+    "player": "Lamar Jackson",
+    "rank": 2,
+    "consensus": 1.5,
+    "finish": 25.0,
+    "points": 7.22,
+    "kind": "bust",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 23.5
+   },
+   "worst_call": {
+    "player": "Josh Allen",
+    "rank": 7,
+    "consensus": 12.0,
+    "finish": 22.0,
+    "points": 10.12,
+    "kind": "bust",
+    "hit": false,
+    "lean": 5.0,
+    "gap": 10.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Dak Prescott",
+    "rank": 15,
+    "consensus": 13.0,
+    "finish": 3.0,
+    "points": 28.06,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 10.0
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Jameis Winston",
+   "team": "NYG",
+   "points": 32.74,
+   "finish": 1.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 19
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 30.86,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 8,
+   "josh-hayden": 4
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 28.06,
+   "finish": 3.0,
+   "played": true,
+   "ffr": 14,
+   "josh-hayden": 11
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "points": 23.94,
+   "finish": 4.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 24
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 22.92,
+   "finish": 5.0,
+   "played": true,
+   "ffr": 3,
+   "josh-hayden": 5
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 21.66,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 5,
+   "josh-hayden": 8
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 20.14,
+   "finish": 7.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 14
+  },
+  {
+   "player": "Jacoby Brissett",
+   "team": "ARI",
+   "points": 18.68,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 10,
+   "josh-hayden": 10
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 18.16,
+   "finish": 9.0,
+   "played": true,
+   "ffr": 9,
+   "josh-hayden": 7
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 18.08,
+   "finish": 10.0,
+   "played": true,
+   "ffr": 6,
+   "josh-hayden": 3
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "points": 17.66,
+   "finish": 11.0,
+   "played": true,
+   "ffr": 13,
+   "josh-hayden": 9
+  },
+  {
+   "player": "Drake Maye",
+   "team": "NE",
+   "points": 16.96,
+   "finish": 12.0,
+   "played": true,
+   "ffr": 1,
+   "josh-hayden": 2
+  },
+  {
+   "player": "Daniel Jones",
+   "team": "IND",
+   "points": 16.84,
+   "finish": 13.0,
+   "played": true,
+   "ffr": 15,
+   "josh-hayden": 12
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "ATL",
+   "points": 15.46,
+   "finish": 14.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 21
+  },
+  {
+   "player": "Geno Smith",
+   "team": "LV",
+   "points": 14.2,
+   "finish": 16.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 20
+  },
+  {
+   "player": "Tyrod Taylor",
+   "team": "NYJ",
+   "points": 13.78,
+   "finish": 17.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 23
+  },
+  {
+   "player": "Shedeur Sanders",
+   "team": "CLE",
+   "points": 11.26,
+   "finish": 18.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 25
+  },
+  {
+   "player": "Joe Flacco",
+   "team": "CIN",
+   "points": 10.62,
+   "finish": 19.0,
+   "played": true,
+   "ffr": 12,
+   "josh-hayden": 13
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 10.32,
+   "finish": 20.0,
+   "played": true,
+   "ffr": 4,
+   "josh-hayden": 6
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "points": 10.26,
+   "finish": 21.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 17
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 10.12,
+   "finish": 22.0,
+   "played": true,
+   "ffr": 7,
+   "josh-hayden": null
+  },
+  {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "points": 8.92,
+   "finish": 23.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 18
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 7.22,
+   "finish": 25.0,
+   "played": true,
+   "ffr": 2,
+   "josh-hayden": 1
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 7.06,
+   "finish": 26.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 16
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 5.54,
+   "finish": 27.0,
+   "played": true,
+   "ffr": 11,
+   "josh-hayden": 15
+  },
+  {
+   "player": "J.J. McCarthy",
+   "team": "MIN",
+   "points": 2.48,
+   "finish": 29.0,
+   "played": true,
+   "ffr": null,
+   "josh-hayden": 22
+  },
+  {
+   "player": "Aaron Rodgers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "josh-hayden": 26
+  },
+  {
+   "player": "Jaxson Dart",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 16,
+   "josh-hayden": null
+  }
+ ]
+}

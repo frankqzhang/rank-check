@@ -1,0 +1,262 @@
+{
+ "season": 2025,
+ "week": 1,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "p98pFuZEzRo",
+   "video_url": "https://www.youtube.com/watch?v=p98pFuZEzRo",
+   "title": "Week 1 Fantasy Football Rankings (QB/TE/DST)",
+   "published": "2025-09-04",
+   "captured_from": "final tier board at 12:20, quarterbacks first, before the TEs (28 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 6,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Daniel Jones"
+    },
+    {
+     "rank": 20,
+     "tier": "F",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 21,
+     "tier": "F",
+     "player": "Michael Penix Jr."
+    },
+    {
+     "rank": 22,
+     "tier": "F",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 23,
+     "tier": "F",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 24,
+     "tier": "F",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 25,
+     "tier": "F",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 26,
+     "tier": "F",
+     "player": "Joe Flacco"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Sam Darnold"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "ZZZyeNA3SAU",
+   "video_url": "https://www.youtube.com/watch?v=ZZZyeNA3SAU",
+   "title": "Week 1 QB & TE Rankings + Tiers - 2025 Fantasy Football",
+   "published": "2025-09-03",
+   "captured_from": "final tier board at 16:51, quarterbacks first, before the TEs (18 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Justin Herbert"
+    }
+   ]
+  }
+ ]
+}

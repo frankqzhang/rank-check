@@ -1,0 +1,25 @@
+## flock
+captured: final tier board at 8:10, quarterbacks first, before the TEs (21 QBs)
+S: Josh Allen | Lamar Jackson
+A: Jalen Hurts | Jayden Daniels
+B: Justin Herbert | Bo Nix | Patrick Mahomes
+C: Drake Maye | Caleb Williams | Daniel Jones | Kyler Murray | Jared Goff
+D: Justin Fields | Brock Purdy | Jordan Love | Baker Mayfield | Dak Prescott
+E: Jaxson Dart | Michael Penix Jr. | Trevor Lawrence | C.J. Stroud
+
+## kiorkof
+captured: final tier board at 15:46, quarterbacks first, before the TEs (17 QBs; tiles show full names)
+S: Josh Allen | Lamar Jackson
+A: Jalen Hurts | Jayden Daniels
+B: Caleb Williams | Justin Herbert | Drake Maye
+C: Justin Fields | Daniel Jones | Patrick Mahomes | Bo Nix
+D: Jordan Love | Baker Mayfield | Kyler Murray
+E: Geno Smith | Jared Goff | Brock Purdy
+
+## josh-hayden
+captured: final QB tier board at 42:36, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-30; 30 QBs, tiles show short names; posted after Thursday night, so the Seahawks and Cardinals QBs are absent; the Bengals tile still reads BURROW, who was on injured reserve, so it is counted as Jake Browning, the Bengals' starter)
+A: Josh Allen | Lamar Jackson | Jalen Hurts | Justin Herbert | Patrick Mahomes | Caleb Williams
+B: Bo Nix | Jordan Love | Drake Maye | Justin Fields | Daniel Jones | Marcus Mariota
+C: Matthew Stafford | Geno Smith | Jared Goff | Tua Tagovailoa | Brock Purdy | C.J. Stroud
+D: Baker Mayfield | Jaxson Dart | Trevor Lawrence | Dak Prescott | Bryce Young | Carson Wentz
+E: Michael Penix Jr. | Joe Flacco | Aaron Rodgers | Jake Browning | Cam Ward | Spencer Rattler

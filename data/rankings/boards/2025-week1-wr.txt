@@ -1,0 +1,43 @@
+## josh-hayden
+captured: final tier board at 1:04:52, read left to right, top to bottom (rows 1-8 to 41-50; 49 tiles, the 50th slot was never filled)
+A: Ja'Marr Chase | CeeDee Lamb | Justin Jefferson | Nico Collins | Malik Nabers | Brian Thomas Jr. | Puka Nacua | Drake London
+B: Tyreek Hill | A.J. Brown | Tee Higgins | Mike Evans | Amon-Ra St. Brown | Ladd McConkey | Xavier Worthy | Courtland Sutton
+C: Terry McLaurin | Tetairoa McMillan | DJ Moore | Emeka Egbuka | Jerry Jeudy | Jaxon Smith-Njigba | Davante Adams | Zay Flowers
+D: DeVonta Smith | Jaylen Waddle | Travis Hunter | Garrett Wilson | Marvin Harrison Jr. | George Pickens | Jakobi Meyers | DK Metcalf
+E: Calvin Ridley | Matthew Golden | Jauan Jennings | Jameson Williams | Stefon Diggs | Deebo Samuel | Chris Olave | Josh Downs
+F: Ricky Pearsall | Rome Odunze | Darnell Mooney | Michael Pittman Jr. | Christian Kirk | Romeo Doubs | Khalil Shakir | Marquise Brown | Rashid Shaheed
+
+
+## flock
+captured: final tier board at 25:40, numbered 1-44 with tier G (six players) unnumbered, read left to right
+S: Ja'Marr Chase | Justin Jefferson | CeeDee Lamb
+A: Brian Thomas Jr. | Nico Collins | Malik Nabers | Puka Nacua | Mike Evans | Drake London
+B: A.J. Brown | Amon-Ra St. Brown | Ladd McConkey
+C: Tee Higgins | Tyreek Hill | Jaxon Smith-Njigba | Xavier Worthy | Tetairoa McMillan | Davante Adams | Marvin Harrison Jr. | Courtland Sutton | Terry McLaurin
+D: DJ Moore | Zay Flowers | Garrett Wilson | Jameson Williams | DeVonta Smith | DK Metcalf | Jerry Jeudy | Jaylen Waddle | George Pickens | Emeka Egbuka
+E: Ricky Pearsall | Chris Olave | Rome Odunze | Calvin Ridley | Travis Hunter | Deebo Samuel | Matthew Golden | Michael Pittman Jr.
+F: Stefon Diggs | Khalil Shakir | Jakobi Meyers | Keon Coleman | Josh Downs
+G: Jayden Reed | Jauan Jennings | Cooper Kupp | Rashid Shaheed | Rashod Bateman | Christian Kirk
+
+## ffr
+captured: final board at 22:29, numbered 1-30 with full names and matchups
+S: CeeDee Lamb | Ja'Marr Chase | Justin Jefferson | Brian Thomas Jr.
+A: AJ Brown | Amon-Ra St. Brown | Nico Collins
+B: Puka Nacua | Malik Nabers | Mike Evans | Drake London | Xavier Worthy | Ladd McConkey
+C: Tetairoa McMillan | Marvin Harrison Jr. | Courtland Sutton | Jaxon Smith-Njigba | Travis Hunter
+D: Jaylen Waddle | DeVonta Smith | Davante Adams | Terry McLaurin | Deebo Samuel | Emeka Egbuka
+E: Zay Flowers | Tyreek Hill | Jerry Jeudy
+F: Garrett Wilson | DJ Moore | George Pickens
+
+## kiorkof
+captured: final tier board at 34:40, numbered 1-40 plus Jauan Jennings unnumbered at the end of tier I; tiles show full names
+S: Ja'Marr Chase | Justin Jefferson | Puka Nacua | Malik Nabers | CeeDee Lamb
+A: Mike Evans | Drake London | A.J. Brown | Brian Thomas Jr. | Nico Collins
+B: Amon-Ra St. Brown | Tee Higgins | Tyreek Hill
+C: Ladd McConkey | Tetairoa McMillan | Jaxon Smith-Njigba | Terry McLaurin
+D: DJ Moore | Courtland Sutton | Davante Adams | Marvin Harrison Jr. | Xavier Worthy
+E: Ricky Pearsall | DeVonta Smith | Emeka Egbuka | Zay Flowers
+F: DK Metcalf | Jerry Jeudy | Calvin Ridley | Garrett Wilson
+G: Travis Hunter | Jaylen Waddle | Rome Odunze | Matthew Golden
+H: Jameson Williams | Deebo Samuel | Stefon Diggs | George Pickens
+I: Khalil Shakir | Chris Olave | Jauan Jennings

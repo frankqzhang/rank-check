@@ -266,9 +266,11 @@ def score_week(season, week, pos, fmt, roster, quiet=False):
 
 def score_season(season, pos, fmt):
     roster = load_roster(season, pos)
+    # a week counts only when at least two creators ranked it: with one board there is nobody to compare against
     weeks = sorted(int(re.search(r"week(\d+)", p.name).group(1))
                    for p in (ROOT / "data" / "rankings").glob(f"{season}-week*-{pos.lower()}.json")
-                   if (ROOT / "data" / "results" / p.name).exists())
+                   if (ROOT / "data" / "results" / p.name).exists()
+                   and len(json.loads(p.read_text(encoding="utf-8"))["sources"]) >= 2)
     tally, surprises = {}, 0
     for w in weeks:
         wk = score_week(season, w, pos, fmt, roster, quiet=True)

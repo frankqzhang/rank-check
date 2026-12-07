@@ -1,0 +1,284 @@
+{
+ "season": 2025,
+ "week": 10,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "BX4FTfE5lhU",
+   "video_url": "https://www.youtube.com/watch?v=BX4FTfE5lhU",
+   "title": "Week 10 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2025-11-06",
+   "captured_from": "final numbered tier board at 10:49, tight ends first, before the QBs (16 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Kyle Pitts"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "eO3WFp38tYo",
+   "video_url": "https://www.youtube.com/watch?v=eO3WFp38tYo",
+   "title": "Week 10 QB & TE Rankings + Tiers - 2025 Fantasy Football",
+   "published": "2025-11-06",
+   "captured_from": "final tier board at 16:16, tight ends first, before the QBs (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Theo Johnson"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Hunter Henry"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "tRjXJMUyKFU",
+   "video_url": "https://www.youtube.com/watch?v=tRjXJMUyKFU",
+   "title": "Week 10 Fantasy Football QB & TE Rankings (Top 26)",
+   "published": "2025-11-08",
+   "captured_from": "final TE tier board at 53:14, after the QBs, read left to right, top to bottom (rows 1-6 to 13-16; 16 TEs, tiles show short names; posted after Thursday night, so the Raiders and Broncos TEs are absent; the 2nd tile (suit photo, no name) is Oronde Gadsden II and the Packers tile with no name is Luke Musgrave, both per the chapter list)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Oronde Gadsden II"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Luke Musgrave"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Theo Johnson"
+    }
+   ]
+  }
+ ]
+}

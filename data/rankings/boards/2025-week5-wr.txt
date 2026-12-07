@@ -1,0 +1,42 @@
+## josh-hayden
+captured: final tier board at 50:55, read left to right, top to bottom
+A: Amon-Ra St. Brown | Nico Collins | Jaxon Smith-Njigba | George Pickens | Justin Jefferson | Garrett Wilson | Ja'Marr Chase | Xavier Worthy
+B: Emeka Egbuka | Jaylen Waddle | Quentin Johnston | Tetairoa McMillan | Brian Thomas Jr. | Ladd McConkey | Jakobi Meyers | Deebo Samuel
+C: Marvin Harrison Jr. | Chris Olave | Keenan Allen | Courtland Sutton | Stefon Diggs | Jameson Williams | DeVonta Smith | A.J. Brown
+D: Michael Pittman Jr. | Wan'Dale Robinson | Rashid Shaheed | Jerry Jeudy | Zay Flowers | Tee Higgins | Chris Godwin | Elic Ayomanor
+E: Khalil Shakir | Jordan Addison | Marquise Brown | Tre Tucker | Keon Coleman | Troy Franklin | Darius Slayton
+
+
+## flock
+captured: final tier board at 22:52, numbered 1-50; the board shows last names with the matchup, full names read from matchup and jersey
+S: Puka Nacua | Amon-Ra St. Brown
+A: Jaxon Smith-Njigba | Justin Jefferson | Nico Collins | George Pickens | Garrett Wilson
+B: Ja'Marr Chase | Emeka Egbuka | Courtland Sutton | Davante Adams
+C: Tetairoa McMillan | Deebo Samuel | Jakobi Meyers | Xavier Worthy | Jaylen Waddle | A.J. Brown | Quentin Johnston | Chris Olave | Michael Pittman Jr.
+D: Ladd McConkey | Marvin Harrison Jr. | Brian Thomas Jr. | Keenan Allen | Jauan Jennings | Jameson Williams | Zay Flowers | DeVonta Smith
+E: Jordan Addison | Chris Godwin | Ricky Pearsall | Wan'Dale Robinson | Tee Higgins | Jerry Jeudy | Khalil Shakir | Stefon Diggs
+F: Elic Ayomanor | Keon Coleman | Darius Slayton | Josh Downs | Travis Hunter | Cooper Kupp | Tre Tucker
+G: Marquise Brown | Rashid Shaheed | Calvin Ridley | Troy Franklin | Marvin Mims Jr. | Christian Kirk | Tyquan Thornton
+
+## ffr
+captured: final board at 24:31, numbered 1-30 with full names and matchups
+S: Puka Nacua | Amon-Ra St. Brown | George Pickens
+A: Nico Collins | Jaxon Smith-Njigba
+B: Garrett Wilson | Quentin Johnston | Xavier Worthy | Emeka Egbuka | Justin Jefferson | Davante Adams
+C: Deebo Samuel | Michael Pittman Jr. | Keenan Allen
+D: Courtland Sutton | Ja'Marr Chase | Tetairoa McMillan | Chris Olave | Chris Godwin | Ladd McConkey | Jakobi Meyers
+E: Brian Thomas Jr. | Marvin Harrison Jr. | Zay Flowers | Jameson Williams
+F: Jaylen Waddle | DeVonta Smith | Tyquan Thornton | Kendrick Bourne | Elic Ayomanor
+
+## kiorkof
+captured: final tier board at 30:34, numbered 1-36; tiles show full names
+S: Puka Nacua | Amon-Ra St. Brown
+A: Jaxon Smith-Njigba | Justin Jefferson | Garrett Wilson | George Pickens
+B: Nico Collins | Quentin Johnston | Emeka Egbuka | Davante Adams | Deebo Samuel
+C: Ja'Marr Chase | Michael Pittman Jr. | Xavier Worthy | Marvin Harrison Jr.
+D: Courtland Sutton | Jaylen Waddle | A.J. Brown
+E: Keenan Allen | Chris Olave | Jakobi Meyers | Tetairoa McMillan | Chris Godwin
+F: Zay Flowers | Jameson Williams | Stefon Diggs | Jordan Addison
+G: Brian Thomas Jr. | Ladd McConkey | Jerry Jeudy
+H: Wan'Dale Robinson | Khalil Shakir | Darius Slayton | Tee Higgins
+I: DeVonta Smith | Terry McLaurin

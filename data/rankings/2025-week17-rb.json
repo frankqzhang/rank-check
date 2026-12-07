@@ -1,0 +1,412 @@
+{
+ "season": 2025,
+ "week": 17,
+ "position": "RB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "ATw-Tr4eDeY",
+   "video_url": "https://www.youtube.com/watch?v=ATw-Tr4eDeY",
+   "title": "Week 17 Fantasy Football RB & TE Rankings (Top 40)",
+   "published": "2025-12-23",
+   "captured_from": "final RB tier board at 43:59 (the TE board follows in the same video), read left to right, top to bottom (rows 1-8 to 33-40); #21, #27, #28, #30, #31, #33, #36 and #38 carry no label, named by the video's chapters as Kenny Gainwell, Kyle Monangai, Rico Dowdle, Chris Rodriguez, Jawhar Jordan, Michael Carter, Audric Estime and Raheim \"Rocket\" Sanders",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "TreVeyon Henderson"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 21,
+     "tier": "C",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 22,
+     "tier": "C",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 23,
+     "tier": "C",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 24,
+     "tier": "C",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 26,
+     "tier": "D",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 27,
+     "tier": "D",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 28,
+     "tier": "D",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 29,
+     "tier": "D",
+     "player": "Tyrone Tracy"
+    },
+    {
+     "rank": 30,
+     "tier": "D",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 31,
+     "tier": "D",
+     "player": "Jawhar Jordan"
+    },
+    {
+     "rank": 32,
+     "tier": "D",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 33,
+     "tier": "E",
+     "player": "Michael Carter"
+    },
+    {
+     "rank": 34,
+     "tier": "E",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 35,
+     "tier": "E",
+     "player": "Tyjae Spears"
+    },
+    {
+     "rank": 36,
+     "tier": "E",
+     "player": "Audric Estime"
+    },
+    {
+     "rank": 37,
+     "tier": "E",
+     "player": "Isiah Pacheco"
+    },
+    {
+     "rank": 38,
+     "tier": "E",
+     "player": "Raheim Sanders"
+    },
+    {
+     "rank": 39,
+     "tier": "E",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 40,
+     "tier": "E",
+     "player": "Tyler Allgeier"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "m6U9IC6spfU",
+   "video_url": "https://www.youtube.com/watch?v=m6U9IC6spfU",
+   "title": "Week 17 Running Back Rankings - 2025 Fantasy Football",
+   "published": "2025-12-23",
+   "captured_from": "final tier board at 22:30, before the waiver-wire segment; numbered 1-36 (empty I row); tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "James Cook"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Tyrone Tracy"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "Michael Carter"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Dylan Sampson"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Isiah Pacheco"
+    }
+   ]
+  }
+ ]
+}

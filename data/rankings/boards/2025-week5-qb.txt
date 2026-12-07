@@ -1,0 +1,26 @@
+## flock
+captured: final tier board at 7:13, quarterbacks first, before the TEs; surname tiles with matchup logos (27 QBs)
+S: Josh Allen
+A: Jalen Hurts | Jayden Daniels
+B: Justin Fields | Justin Herbert | Patrick Mahomes | Drake Maye
+C: Daniel Jones | Jared Goff | Kyler Murray | Bo Nix | Dak Prescott
+D: Baker Mayfield | Matthew Stafford | Jaxson Dart | Trevor Lawrence | C.J. Stroud | Sam Darnold
+E: Tua Tagovailoa | Geno Smith | Carson Wentz | Bryce Young
+F: Spencer Rattler | Jake Browning | Cam Ward | Dillon Gabriel | Mac Jones
+
+## kiorkof
+captured: final tier board at 27:26, after the TEs (16 QBs; tiles show full names)
+S: Josh Allen | Justin Fields | Jalen Hurts
+A: Jayden Daniels | Patrick Mahomes | Justin Herbert
+B: Kyler Murray | Daniel Jones | Drake Maye
+C: Dak Prescott | Matthew Stafford | Jared Goff | Baker Mayfield
+D: Bo Nix | Jaxson Dart
+E: C.J. Stroud
+
+## josh-hayden
+captured: final QB tier board at 24:50, just before the tight ends, read left to right, top to bottom (tiers S to D; 26 QBs, tiles show short names; posted after Thursday night, so the 49ers and Rams QBs are absent; RUSH is Cooper Rush)
+S: Josh Allen | Justin Fields | Patrick Mahomes
+A: Justin Herbert | Jalen Hurts | Jayden Daniels | Daniel Jones | Kyler Murray | Drake Maye
+B: Jared Goff | Dak Prescott | Baker Mayfield | Sam Darnold | Jaxson Dart | Bryce Young
+C: Bo Nix | Tua Tagovailoa | C.J. Stroud | Trevor Lawrence | Geno Smith
+D: Spencer Rattler | Jake Browning | Carson Wentz | Cam Ward | Cooper Rush | Dillon Gabriel

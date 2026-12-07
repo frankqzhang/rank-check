@@ -1,0 +1,22 @@
+## ffr
+captured: final numbered tier board at 20:59 (16 QBs)
+S: Lamar Jackson | Josh Allen
+A: Drake Maye | Caleb Williams | Jaxson Dart | Jalen Hurts
+B: Justin Herbert | Matthew Stafford | Bo Nix | Jared Goff | Baker Mayfield
+C: Jordan Love | Sam Darnold | Mac Jones
+D: Daniel Jones | Aaron Rodgers
+
+## kiorkof
+captured: final tier board at 29:20, after the TEs (16 QBs; tiles show full names)
+S: Josh Allen | Lamar Jackson
+A: Justin Herbert | Drake Maye | Jaxson Dart | Jalen Hurts
+B: Daniel Jones | Jared Goff | Matthew Stafford | Caleb Williams
+C: Bo Nix | Baker Mayfield | Sam Darnold | Mac Jones
+D: Jacoby Brissett | Jordan Love
+
+## josh-hayden
+captured: final QB tier board at 42:15, just before the tight ends, read left to right, top to bottom (rows 1-6 to 19-26; 26 QBs, tiles show short names; the final view is scrolled sideways, so the first column is read from the unscrolled board at 34:12; posted after Thursday night, so the Raiders and Broncos QBs are absent; the Brissett, Mills and Gabriel tiles carry no name and are identified by photo, jersey and the chapter list)
+A: Josh Allen | Lamar Jackson | Drake Maye | Jalen Hurts | Matthew Stafford | Jaxson Dart
+B: Justin Herbert | Caleb Williams | Baker Mayfield | Sam Darnold | Daniel Jones | Jared Goff
+C: Marcus Mariota | J.J. McCarthy | Jordan Love | Aaron Rodgers | Mac Jones | Justin Fields
+D: Jacoby Brissett | Tua Tagovailoa | Michael Penix Jr. | Trevor Lawrence | Bryce Young | Davis Mills | Tyler Shough | Dillon Gabriel

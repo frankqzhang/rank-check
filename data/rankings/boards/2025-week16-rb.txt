@@ -1,0 +1,30 @@
+## josh-hayden
+captured: final tier board at 48:20, read left to right, top to bottom (rows 1-8 to 33-39); #25, #34, #35 and #37 carry no label, named by the video's chapters and on air as Michael Carter, Audric Estime (a Saints tile placed "ahead of Chris Rodriguez" at the end), Chris Rodriguez and Devin Singletary; RICO is Carolina's Rico Dowdle, WOODY is Houston's Woody Marks
+A: Jahmyr Gibbs | Bijan Robinson | Christian McCaffrey | James Cook | De'Von Achane | Jonathan Taylor | Derrick Henry | Josh Jacobs
+B: Saquon Barkley | Travis Etienne | Chase Brown | RJ Harvey | Javonte Williams | TreVeyon Henderson | D'Andre Swift | Woody Marks
+C: Bucky Irving | Kyren Williams | Tyrone Tracy | Omarion Hampton | Kenny Gainwell | Breece Hall | Aaron Jones | Rico Dowdle
+D: Michael Carter | Tony Pollard | Kyle Monangai | Jaylen Warren | David Montgomery | Quinshon Judkins | Kenneth Walker III | Blake Corum
+E: Ashton Jeanty | Audric Estime | Chris Rodriguez Jr. | Chuba Hubbard | Devin Singletary | Kareem Hunt | Rhamondre Stevenson
+
+
+## kiorkof
+captured: final tier board at 24:14, numbered 1-36 (empty I row); tiles show full names
+S: Bijan Robinson | Jahmyr Gibbs | De'Von Achane | Christian McCaffrey
+A: James Cook | Saquon Barkley | Josh Jacobs | Travis Etienne
+B: Jonathan Taylor | Derrick Henry | Javonte Williams | TreVeyon Henderson
+C: Chase Brown | Kyren Williams | RJ Harvey | Rico Dowdle | Bucky Irving
+D: Woody Marks | Tyrone Tracy | D'Andre Swift | Tony Pollard
+E: Breece Hall | Aaron Jones | Kenny Gainwell | Michael Carter
+F: Omarion Hampton | Kenneth Walker III | Ashton Jeanty | Quinshon Judkins | Jaylen Warren
+G: Alvin Kamara | Blake Corum | David Montgomery | Kyle Monangai
+H: Kareem Hunt | Isiah Pacheco
+
+## flock
+captured: final tier board at 18:53, numbered 1-40; the board shows last names with the matchup, full names read from the matchup (WILLIAMS #11 vs LAC is Javonte, #16 @ SEA is Kyren; MARKS was ranked but did not play)
+S: Christian McCaffrey | Jahmyr Gibbs | De'Von Achane | Bijan Robinson
+A: James Cook | Jonathan Taylor | Saquon Barkley | Bucky Irving | Josh Jacobs
+B: Derrick Henry | Javonte Williams | Chase Brown | Travis Etienne | TreVeyon Henderson
+C: Omarion Hampton | Kyren Williams | RJ Harvey
+D: Woody Marks | Breece Hall | Tyrone Tracy | Rico Dowdle | D'Andre Swift | Quinshon Judkins
+E: Devin Neal | Ashton Jeanty | Kenny Gainwell | Aaron Jones | Kenneth Walker III | Tony Pollard | Jaylen Warren | Michael Carter | Kyle Monangai | David Montgomery
+F: Chuba Hubbard | Blake Corum | Kimani Vidal | Zach Charbonnet | Rhamondre Stevenson | Chris Rodriguez Jr. | Tyler Allgeier

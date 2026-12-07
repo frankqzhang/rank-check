@@ -1,0 +1,766 @@
+{
+ "season": 2025,
+ "week": 14,
+ "position": "RB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "j6Efigbt-BQ",
+   "video_url": "https://www.youtube.com/watch?v=j6Efigbt-BQ",
+   "title": "Week 14 Fantasy Football RB Rankings (Top 36)",
+   "published": "2025-12-03",
+   "captured_from": "final tier board at 42:14, read left to right, top to bottom (rows 1-8 to 33-36); #28, #31, #35 and #36 carry no label, named by the video's chapters and on air as Chris Rodriguez, Devin Neal, Kenny Gainwell and Samaje Perine; WOODY is Houston's Woody Marks, BAM is Arizona's Zonovan Knight",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 21,
+     "tier": "C",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 22,
+     "tier": "C",
+     "player": "Kareem Hunt"
+    },
+    {
+     "rank": 23,
+     "tier": "C",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 24,
+     "tier": "C",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 26,
+     "tier": "D",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 27,
+     "tier": "D",
+     "player": "Zonovan Knight"
+    },
+    {
+     "rank": 28,
+     "tier": "D",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 29,
+     "tier": "D",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 30,
+     "tier": "D",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 31,
+     "tier": "D",
+     "player": "Devin Neal"
+    },
+    {
+     "rank": 32,
+     "tier": "D",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 33,
+     "tier": "E",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 34,
+     "tier": "E",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 35,
+     "tier": "E",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 36,
+     "tier": "E",
+     "player": "Samaje Perine"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "3UhdhXX-N8Q",
+   "video_url": "https://www.youtube.com/watch?v=3UhdhXX-N8Q",
+   "title": "Week 14 Running Back Rankings - 2025 Fantasy Football",
+   "published": "2025-12-02",
+   "captured_from": "final tier board at 26:09, numbered 1-36 (empty I row); tiles show full names (BAM KNIGHT is Zonovan Knight)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Zonovan Knight"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Kareem Hunt"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 26,
+     "tier": "F",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Devin Neal"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 30,
+     "tier": "G",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "Michael Carter"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Kimani Vidal"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Jordan Mason"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "GMQert2cAfg",
+   "video_url": "https://www.youtube.com/watch?v=GMQert2cAfg",
+   "title": "Top 30 Running Back Rankings For Week 14 Fantasy Football",
+   "published": "2025-12-03",
+   "captured_from": "final board at 20:37, numbered 1-30 with full names and matchups (BAM KNIGHT is Zonovan Knight)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Zonovan Knight"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Kareem Hunt"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Devin Neal"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Jordan Mason"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "uBxQ6-jN4rE",
+   "video_url": "https://www.youtube.com/watch?v=uBxQ6-jN4rE",
+   "title": "Top 40 Running Back Rankings & Tiers - Week 14 Fantasy Football",
+   "published": "2025-12-03",
+   "captured_from": "final tier board at 18:22, numbered 1-40; the board shows last names with the matchup, full names read from the matchup (WILLIAMS #9 @ ARI is Kyren, #11 @ DET is Javonte)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Bucky Irving"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Omarion Hampton"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Trey Benson"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Kyle Monangai"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Devin Neal"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Kareem Hunt"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "Chris Rodriguez Jr."
+    },
+    {
+     "rank": 32,
+     "tier": "F",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 33,
+     "tier": "F",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 34,
+     "tier": "F",
+     "player": "Kimani Vidal"
+    },
+    {
+     "rank": 35,
+     "tier": "F",
+     "player": "Bhayshul Tuten"
+    },
+    {
+     "rank": 36,
+     "tier": "F",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 37,
+     "tier": "G",
+     "player": "Tyjae Spears"
+    },
+    {
+     "rank": 38,
+     "tier": "G",
+     "player": "Zonovan Knight"
+    },
+    {
+     "rank": 39,
+     "tier": "G",
+     "player": "Emanuel Wilson"
+    },
+    {
+     "rank": 40,
+     "tier": "G",
+     "player": "Rachaad White"
+    }
+   ]
+  }
+ ]
+}

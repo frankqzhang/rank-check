@@ -1,0 +1,14 @@
+## kiorkof
+captured: final tier board at 16:01, tight ends first, before the QBs (16 TEs; tiles show full names)
+S: Trey McBride | Tyler Warren | Jake Ferguson
+A: Sam LaPorta | Dallas Goedert | Tucker Kraft | George Kittle
+B: Harold Fannin Jr. | Travis Kelce | Zach Ertz | Darren Waller
+C: Michael Mayer | Mason Taylor
+D: AJ Barner | Kyle Pitts | Hunter Henry
+
+## josh-hayden
+captured: final TE tier board at 61:26, after the QBs, read left to right, top to bottom (rows 1-6 to 19-20; 20 TEs, tiles show short names; TAYLOR is Mason Taylor, HOCK is T.J. Hockenson, THEO is Theo Johnson, TAYSOM is Taysom Hill; two tiles have no name label and are named from the hosts' read-through of the board: Darren Waller, 12th, and Michael Mayer, 13th)
+A: Trey McBride | Jake Ferguson | Tyler Warren | George Kittle | Harold Fannin Jr. | Tucker Kraft
+B: Sam LaPorta | Travis Kelce | Hunter Henry | Mason Taylor | Dallas Goedert | Darren Waller
+C: Michael Mayer | Cade Otton | Zach Ertz | Evan Engram | T.J. Hockenson | Kyle Pitts
+D: Theo Johnson | Taysom Hill

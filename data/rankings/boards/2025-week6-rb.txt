@@ -1,0 +1,42 @@
+## josh-hayden
+captured: final tier board at 54:34, read left to right, top to bottom (rows 1-8 to 33-38); tiles show short names (RICO is Carolina's Rico Dowdle, M. CARTER is Arizona's Michael Carter, BILL is Washington's Jacory Croskey-Merritt, KENDRE is New Orleans' Kendre Miller)
+A: Jonathan Taylor | Christian McCaffrey | Josh Jacobs | Bijan Robinson | Jahmyr Gibbs | Javonte Williams | James Cook | De'Von Achane
+B: Saquon Barkley | Ashton Jeanty | Kyren Williams | Rico Dowdle | Rachaad White | Quinshon Judkins | Breece Hall | Jacory Croskey-Merritt
+C: J.K. Dobbins | Travis Etienne | Cam Skattebo | Derrick Henry | Kenneth Walker III | Michael Carter | D'Andre Swift | David Montgomery
+D: Rhamondre Stevenson | Tony Pollard | Chase Brown | Jaylen Warren | Alvin Kamara | Zach Charbonnet | Kareem Hunt | Isiah Pacheco
+E: Kenny Gainwell | RJ Harvey | TreVeyon Henderson | Hassan Haskins | Kimani Vidal | Kendre Miller
+
+## kiorkof
+captured: final tier board at 31:15, numbered 1-36; tiles show full names
+S: Jonathan Taylor | Christian McCaffrey | Bijan Robinson | Josh Jacobs | Ashton Jeanty
+A: Saquon Barkley | Javonte Williams | Kyren Williams | James Cook | Jahmyr Gibbs
+B: De'Von Achane | J.K. Dobbins | Jacory Croskey-Merritt | Rico Dowdle | Rachaad White
+C: Quinshon Judkins | Cam Skattebo | Travis Etienne
+D: Tony Pollard | David Montgomery | Derrick Henry
+E: D'Andre Swift | Breece Hall | Kenneth Walker III | Michael Carter
+F: Jaylen Warren | Chase Brown | Alvin Kamara
+G: Hassan Haskins | Zach Charbonnet | Rhamondre Stevenson
+H: RJ Harvey | TreVeyon Henderson
+I: Kareem Hunt | Kenny Gainwell | Isiah Pacheco
+
+
+## ffr
+captured: final board at 25:07, numbered 1-30 with full names and matchups
+S: Jonathan Taylor | Christian McCaffrey | Bijan Robinson | Saquon Barkley
+A: Jahmyr Gibbs | Javonte Williams | Josh Jacobs | James Cook | De'Von Achane | Kyren Williams
+B: Ashton Jeanty | J.K. Dobbins | Quinshon Judkins
+C: Rachaad White | Travis Etienne | Jacory Croskey-Merritt | Derrick Henry
+D: Kenneth Walker III | Michael Carter | Rico Dowdle | Tony Pollard | Cam Skattebo | Chuba Hubbard
+E: D'Andre Swift | Jaylen Warren | David Montgomery | Breece Hall
+F: Alvin Kamara | Rhamondre Stevenson | Zach Charbonnet
+
+## flock
+captured: final tier board at 23:46, numbered 1-35; the board shows last names with the matchup, full names read from the matchup (WILLIAMS #8 @ CAR is Javonte, #9 @ BAL is Kyren)
+S: Christian McCaffrey | Jonathan Taylor
+A: Bijan Robinson | Josh Jacobs | Jahmyr Gibbs
+B: James Cook | De'Von Achane | Javonte Williams | Kyren Williams | Saquon Barkley
+C: Ashton Jeanty | Breece Hall | Rico Dowdle | Quinshon Judkins
+D: Rachaad White | Travis Etienne | Cam Skattebo | Derrick Henry | Alvin Kamara
+E: J.K. Dobbins | Michael Carter | D'Andre Swift | Jacory Croskey-Merritt | Chase Brown | Kenneth Walker III | Jaylen Warren | David Montgomery
+F: Rhamondre Stevenson | TreVeyon Henderson | Tony Pollard | Zach Charbonnet | RJ Harvey | Hassan Haskins | Kimani Vidal
+G: Kenny Gainwell

@@ -1,0 +1,606 @@
+{
+ "season": 2025,
+ "week": 2,
+ "position": "TE",
+ "scoring": "ppr",
+ "players_who_played": 99,
+ "shared_pool": [
+  "Jake Ferguson",
+  "Juwan Johnson",
+  "Trey McBride",
+  "Tyler Warren",
+  "Travis Kelce",
+  "Harold Fannin Jr.",
+  "David Njoku",
+  "Kyle Pitts Sr.",
+  "Dalton Kincaid",
+  "Sam LaPorta",
+  "Brenton Strange",
+  "T.J. Hockenson",
+  "Hunter Henry",
+  "Mark Andrews"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 18,
+ "surprises": [
+  {
+   "player": "Mark Andrews",
+   "consensus": 5.0,
+   "finish": 54.0,
+   "points": 1.4,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 6,
+    "josh-hayden": 4
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Hunter Henry",
+   "consensus": 11.0,
+   "finish": 44.5,
+   "points": 1.9,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 8,
+    "josh-hayden": 14
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "T.J. Hockenson",
+   "consensus": 8.5,
+   "finish": 41.5,
+   "points": 2.2,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 9,
+    "josh-hayden": 8
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Sam LaPorta",
+   "consensus": 4.0,
+   "finish": 30.0,
+   "points": 5.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 3,
+    "josh-hayden": 5
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Brenton Strange",
+   "consensus": 12.5,
+   "finish": 37.0,
+   "points": 4.7,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 12,
+    "josh-hayden": 13
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Zach Ertz",
+   "consensus": 16.5,
+   "finish": 2.0,
+   "points": 18.4,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 14,
+    "josh-hayden": null
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Cade Otton",
+   "consensus": 18.5,
+   "finish": 31.0,
+   "points": 5.5,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "josh-hayden": 18
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Dalton Schultz",
+   "consensus": 15.5,
+   "finish": 28.0,
+   "points": 5.9,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "josh-hayden": 12
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "Tucker Kraft",
+   "consensus": 13.0,
+   "finish": 1.0,
+   "points": 24.4,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 7,
+    "josh-hayden": null
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 18,
+   "did_not_play": [
+    "Dallas Goedert"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.4889,
+   "pairwise_shared": [
+    44,
+    90
+   ],
+   "pairwise_accuracy_full_list": 0.4889,
+   "pairwise_full_list": [
+    66,
+    135
+   ],
+   "spearman_shared": -0.0176,
+   "mean_rank_error_shared": 4.86,
+   "top12_hits": 5,
+   "top24_hits": 12,
+   "top12_points": 108.7,
+   "biggest_misses_shared": [
+    {
+     "player": "Jake Ferguson",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 1.0,
+     "points": 16.8
+    },
+    {
+     "player": "Mark Andrews",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 14.0,
+     "points": 1.4
+    },
+    {
+     "player": "Sam LaPorta",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 10.0,
+     "points": 5.6
+    }
+   ],
+   "surprise_accuracy": 0.6667,
+   "surprise_calls": [
+    6,
+    9
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    0
+   ],
+   "bust_calls": [
+    4,
+    3
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.5714,
+   "balanced_accuracy": 0.7857,
+   "best_call": {
+    "player": "Tucker Kraft",
+    "rank": 7,
+    "consensus": 13.0,
+    "finish": 1.0,
+    "points": 24.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.0,
+    "gap": 12.0
+   },
+   "worst_call": {
+    "player": "Hunter Henry",
+    "rank": 8,
+    "consensus": 11.0,
+    "finish": 44.5,
+    "points": 1.9,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 33.5
+   },
+   "best_breakout_call": {
+    "player": "Tucker Kraft",
+    "rank": 7,
+    "consensus": 13.0,
+    "finish": 1.0,
+    "points": 24.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 6.0,
+    "gap": 12.0
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 22,
+   "did_not_play": [],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.6444,
+   "pairwise_shared": [
+    58,
+    90
+   ],
+   "pairwise_accuracy_full_list": 0.6435,
+   "pairwise_full_list": [
+    148,
+    230
+   ],
+   "spearman_shared": 0.4004,
+   "mean_rank_error_shared": 3.57,
+   "top12_hits": 6,
+   "top24_hits": 12,
+   "top12_points": 108.8,
+   "biggest_misses_shared": [
+    {
+     "player": "Mark Andrews",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 14.0,
+     "points": 1.4
+    },
+    {
+     "player": "David Njoku",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 7.0,
+     "points": 8.0
+    },
+    {
+     "player": "Jake Ferguson",
+     "ranked_in_pool": 7,
+     "finished_in_pool": 1.0,
+     "points": 16.8
+    }
+   ],
+   "surprise_accuracy": 0.3333,
+   "surprise_calls": [
+    3,
+    9
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    2
+   ],
+   "bust_calls": [
+    3,
+    4
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.4286,
+   "balanced_accuracy": 0.2143,
+   "best_call": {
+    "player": "Hunter Henry",
+    "rank": 14,
+    "consensus": 11.0,
+    "finish": 44.5,
+    "points": 1.9,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 33.5
+   },
+   "worst_call": {
+    "player": "Tucker Kraft",
+    "rank": null,
+    "consensus": 13.0,
+    "finish": 1.0,
+    "points": 24.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 6.0,
+    "gap": 12.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Tucker Kraft",
+    "rank": null,
+    "consensus": 13.0,
+    "finish": 1.0,
+    "points": 24.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 6.0,
+    "gap": 12.0
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "points": 24.4,
+   "finish": 1.0,
+   "played": true,
+   "kiorkof": 7,
+   "josh-hayden": null
+  },
+  {
+   "player": "Zach Ertz",
+   "team": "WAS",
+   "points": 18.4,
+   "finish": 2.0,
+   "played": true,
+   "kiorkof": 14,
+   "josh-hayden": null
+  },
+  {
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "points": 16.8,
+   "finish": 3.0,
+   "played": true,
+   "kiorkof": 15,
+   "josh-hayden": 7
+  },
+  {
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "points": 15.9,
+   "finish": 4.0,
+   "played": true,
+   "kiorkof": 10,
+   "josh-hayden": 6
+  },
+  {
+   "player": "Trey McBride",
+   "team": "ARI",
+   "points": 13.8,
+   "finish": 5.0,
+   "played": true,
+   "kiorkof": 1,
+   "josh-hayden": 1
+  },
+  {
+   "player": "Ja'Tavion Sanders",
+   "team": "CAR",
+   "points": 12.4,
+   "finish": 6.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 22
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "points": 11.9,
+   "finish": 7.0,
+   "played": true,
+   "kiorkof": 4,
+   "josh-hayden": 2
+  },
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 10.1,
+   "finish": 10.0,
+   "played": true,
+   "kiorkof": 5,
+   "josh-hayden": 3
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "points": 9.8,
+   "finish": 12.0,
+   "played": true,
+   "kiorkof": 13,
+   "josh-hayden": 9
+  },
+  {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "points": 8.8,
+   "finish": 14.0,
+   "played": true,
+   "kiorkof": 2,
+   "josh-hayden": null
+  },
+  {
+   "player": "David Njoku",
+   "team": "CLE",
+   "points": 8.0,
+   "finish": 15.0,
+   "played": true,
+   "kiorkof": 11,
+   "josh-hayden": 15
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 7.7,
+   "finish": 18.0,
+   "played": true,
+   "kiorkof": 16,
+   "josh-hayden": 10
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 7.7,
+   "finish": 18.0,
+   "played": true,
+   "kiorkof": 17,
+   "josh-hayden": 11
+  },
+  {
+   "player": "Chig Okonkwo",
+   "team": "TEN",
+   "points": 7.5,
+   "finish": 20.5,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 17
+  },
+  {
+   "player": "Theo Johnson",
+   "team": "NYG",
+   "points": 7.4,
+   "finish": 22.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 20
+  },
+  {
+   "player": "Jonnu Smith",
+   "team": "PIT",
+   "points": 6.7,
+   "finish": 25.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 16
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "points": 5.9,
+   "finish": 28.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 12
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "points": 5.6,
+   "finish": 30.0,
+   "played": true,
+   "kiorkof": 3,
+   "josh-hayden": 5
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "points": 5.5,
+   "finish": 31.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 18
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 4.7,
+   "finish": 37.0,
+   "played": true,
+   "kiorkof": 12,
+   "josh-hayden": 13
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "points": 2.2,
+   "finish": 41.5,
+   "played": true,
+   "kiorkof": 9,
+   "josh-hayden": 8
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 1.9,
+   "finish": 44.5,
+   "played": true,
+   "kiorkof": 8,
+   "josh-hayden": 14
+  },
+  {
+   "player": "Mason Taylor",
+   "team": "NYJ",
+   "points": 1.5,
+   "finish": 52.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 21
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 1.4,
+   "finish": 54.0,
+   "played": true,
+   "kiorkof": 6,
+   "josh-hayden": 4
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "points": 0,
+   "finish": 78.0,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 19
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 18,
+   "josh-hayden": null
+  }
+ ]
+}

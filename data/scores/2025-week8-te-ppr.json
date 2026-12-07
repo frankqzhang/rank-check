@@ -1,0 +1,615 @@
+{
+ "season": 2025,
+ "week": 8,
+ "position": "TE",
+ "scoring": "ppr",
+ "players_who_played": 81,
+ "shared_pool": [
+  "Tucker Kraft",
+  "Harold Fannin Jr.",
+  "Dallas Goedert",
+  "Kyle Pitts Sr.",
+  "George Kittle",
+  "Tyler Warren",
+  "Cade Otton",
+  "Mark Andrews",
+  "Dalton Schultz",
+  "Dalton Kincaid",
+  "Jake Ferguson"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Jake Ferguson",
+   "consensus": 2.3,
+   "finish": 64.5,
+   "points": 0,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "kiorkof": 2,
+    "josh-hayden": 3
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Dalton Kincaid",
+   "consensus": 8.3,
+   "finish": 34.0,
+   "points": 3.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 5,
+    "kiorkof": 10,
+    "josh-hayden": 10
+   },
+   "right": [
+    "kiorkof",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Dalton Schultz",
+   "consensus": 11.3,
+   "finish": 28.0,
+   "points": 4.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "kiorkof": 14,
+    "josh-hayden": 11
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
+   ]
+  },
+  {
+   "player": "T.J. Hockenson",
+   "consensus": 14.3,
+   "finish": 26.0,
+   "points": 4.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 14,
+    "kiorkof": 12,
+    "josh-hayden": null
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Tyler Warren",
+   "consensus": 1.0,
+   "finish": 12.5,
+   "points": 9.3,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "kiorkof": 1,
+    "josh-hayden": 1
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Mark Andrews",
+   "consensus": 10.7,
+   "finish": 21.0,
+   "points": 6.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "kiorkof": 11,
+    "josh-hayden": 15
+   },
+   "right": [
+    "kiorkof",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "consensus": 13.7,
+   "finish": 4.0,
+   "points": 18.4,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 16,
+    "kiorkof": 16,
+    "josh-hayden": 9
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr",
+    "kiorkof"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 11,
+   "pairwise_accuracy_shared": 0.5636,
+   "pairwise_shared": [
+    31,
+    55
+   ],
+   "pairwise_accuracy_full_list": 0.6083,
+   "pairwise_full_list": [
+    73,
+    120
+   ],
+   "spearman_shared": 0.2364,
+   "mean_rank_error_shared": 3.27,
+   "top12_hits": 6,
+   "top24_hits": 13,
+   "top12_points": 153.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Jake Ferguson",
+     "ranked_in_pool": 3,
+     "finished_in_pool": 11.0,
+     "points": 0
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "ranked_in_pool": 8,
+     "finished_in_pool": 2.0,
+     "points": 18.4
+    },
+    {
+     "player": "Tyler Warren",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 6.0,
+     "points": 9.3
+    }
+   ],
+   "surprise_accuracy": 0.8333,
+   "surprise_calls": [
+    5,
+    6
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    4,
+    1
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.8,
+   "balanced_accuracy": 0.9,
+   "best_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 9,
+    "consensus": 13.7,
+    "finish": 4.0,
+    "points": 18.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 9.7
+   },
+   "worst_call": {
+    "player": "Dalton Schultz",
+    "rank": 11,
+    "consensus": 11.3,
+    "finish": 28.0,
+    "points": 4.4,
+    "kind": "bust",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 16.7
+   },
+   "best_breakout_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 9,
+    "consensus": 13.7,
+    "finish": 4.0,
+    "points": 18.4,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.7,
+    "gap": 9.7
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 11,
+   "pairwise_accuracy_shared": 0.4909,
+   "pairwise_shared": [
+    27,
+    55
+   ],
+   "pairwise_accuracy_full_list": 0.5667,
+   "pairwise_full_list": [
+    68,
+    120
+   ],
+   "spearman_shared": -0.0545,
+   "mean_rank_error_shared": 3.45,
+   "top12_hits": 6,
+   "top24_hits": 12,
+   "top12_points": 152.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Harold Fannin Jr.",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 2.0,
+     "points": 18.4
+    },
+    {
+     "player": "Jake Ferguson",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 11.0,
+     "points": 0
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "ranked_in_pool": 9,
+     "finished_in_pool": 4.0,
+     "points": 14.9
+    }
+   ],
+   "surprise_accuracy": 0.5,
+   "surprise_calls": [
+    3,
+    6
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    3,
+    2
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.3,
+   "best_call": {
+    "player": "Dalton Schultz",
+    "rank": 14,
+    "consensus": 11.3,
+    "finish": 28.0,
+    "points": 4.4,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.7,
+    "gap": 16.7
+   },
+   "worst_call": {
+    "player": "T.J. Hockenson",
+    "rank": 12,
+    "consensus": 14.3,
+    "finish": 26.0,
+    "points": 4.6,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 11.7
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 16,
+    "consensus": 13.7,
+    "finish": 4.0,
+    "points": 18.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 9.7
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 11,
+   "pairwise_accuracy_shared": 0.3636,
+   "pairwise_shared": [
+    20,
+    55
+   ],
+   "pairwise_accuracy_full_list": 0.4583,
+   "pairwise_full_list": [
+    55,
+    120
+   ],
+   "spearman_shared": -0.3,
+   "mean_rank_error_shared": 4.36,
+   "top12_hits": 5,
+   "top24_hits": 12,
+   "top12_points": 138.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Harold Fannin Jr.",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 2.0,
+     "points": 18.4
+    },
+    {
+     "player": "Jake Ferguson",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 11.0,
+     "points": 0
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 4.0,
+     "points": 14.9
+    }
+   ],
+   "surprise_accuracy": 0.0,
+   "surprise_calls": [
+    0,
+    6
+   ],
+   "surprise_pushes": 1,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    0,
+    5
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "best_call": null,
+   "worst_call": {
+    "player": "Mark Andrews",
+    "rank": 6,
+    "consensus": 10.7,
+    "finish": 21.0,
+    "points": 6.4,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.7,
+    "gap": 10.3
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Harold Fannin Jr.",
+    "rank": 16,
+    "consensus": 13.7,
+    "finish": 4.0,
+    "points": 18.4,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.3,
+    "gap": 9.7
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "points": 33.3,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 4,
+   "kiorkof": 3,
+   "josh-hayden": 4
+  },
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 21.9,
+   "finish": 2.0,
+   "played": true,
+   "ffr": null,
+   "kiorkof": 7,
+   "josh-hayden": 5
+  },
+  {
+   "player": "Oronde Gadsden",
+   "team": "LAC",
+   "points": 18.7,
+   "finish": 3.0,
+   "played": true,
+   "ffr": 8,
+   "kiorkof": 5,
+   "josh-hayden": null
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "points": 18.4,
+   "finish": 4.0,
+   "played": true,
+   "ffr": 16,
+   "kiorkof": 16,
+   "josh-hayden": 9
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "points": 17.8,
+   "finish": 5.0,
+   "played": true,
+   "ffr": 7,
+   "kiorkof": 6,
+   "josh-hayden": 6
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 14.9,
+   "finish": 6.0,
+   "played": true,
+   "ffr": 11,
+   "kiorkof": 13,
+   "josh-hayden": 8
+  },
+  {
+   "player": "Mason Taylor",
+   "team": "NYJ",
+   "points": 14.4,
+   "finish": 7.0,
+   "played": true,
+   "ffr": null,
+   "kiorkof": 9,
+   "josh-hayden": 14
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "points": 14.3,
+   "finish": 8.0,
+   "played": true,
+   "ffr": 3,
+   "kiorkof": 4,
+   "josh-hayden": 2
+  },
+  {
+   "player": "David Njoku",
+   "team": "CLE",
+   "points": 13.7,
+   "finish": 9.0,
+   "played": true,
+   "ffr": 15,
+   "kiorkof": null,
+   "josh-hayden": null
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "points": 9.3,
+   "finish": 12.5,
+   "played": true,
+   "ffr": 1,
+   "kiorkof": 1,
+   "josh-hayden": 1
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "points": 8.0,
+   "finish": 14.5,
+   "played": true,
+   "ffr": 10,
+   "kiorkof": 8,
+   "josh-hayden": 7
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 7.7,
+   "finish": 16.0,
+   "played": true,
+   "ffr": null,
+   "kiorkof": 15,
+   "josh-hayden": 16
+  },
+  {
+   "player": "Evan Engram",
+   "team": "DEN",
+   "points": 7.6,
+   "finish": 17.0,
+   "played": true,
+   "ffr": 12,
+   "kiorkof": null,
+   "josh-hayden": 12
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "points": 6.8,
+   "finish": 20.0,
+   "played": true,
+   "ffr": 13,
+   "kiorkof": null,
+   "josh-hayden": 13
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 6.4,
+   "finish": 21.0,
+   "played": true,
+   "ffr": 6,
+   "kiorkof": 11,
+   "josh-hayden": 15
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "points": 4.6,
+   "finish": 26.0,
+   "played": true,
+   "ffr": 14,
+   "kiorkof": 12,
+   "josh-hayden": null
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "points": 4.4,
+   "finish": 28.0,
+   "played": true,
+   "ffr": 9,
+   "kiorkof": 14,
+   "josh-hayden": 11
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 3.3,
+   "finish": 34.0,
+   "played": true,
+   "ffr": 5,
+   "kiorkof": 10,
+   "josh-hayden": 10
+  },
+  {
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "points": 0,
+   "finish": 64.5,
+   "played": true,
+   "ffr": 2,
+   "kiorkof": 2,
+   "josh-hayden": 3
+  }
+ ]
+}

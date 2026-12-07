@@ -1,0 +1,22 @@
+## ffr
+captured: final numbered tier board at 21:10 (16 QBs)
+S: Drake Maye | Josh Allen
+A: Lamar Jackson | Dak Prescott | Jalen Hurts | Justin Herbert | Caleb Williams
+B: Baker Mayfield | Joe Flacco | Jared Goff
+C: Patrick Mahomes | Matthew Stafford | Bo Nix | Aaron Rodgers | Mac Jones | Jacoby Brissett
+
+## kiorkof
+captured: final tier board at 29:04, after the TEs (16 QBs; tiles show full names)
+S: Josh Allen | Lamar Jackson | Justin Herbert
+A: Drake Maye | Dak Prescott | Matthew Stafford | Patrick Mahomes
+B: Jalen Hurts | Joe Flacco | Mac Jones | Caleb Williams
+C: Baker Mayfield | Jared Goff | Sam Darnold
+D: Jacoby Brissett | Jameis Winston
+
+## josh-hayden
+captured: final QB tier board at 48:23, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-28; 28 QBs, tiles show short names; posted after Thursday night, so the Jets and Patriots QBs are absent; the Brissett, Mills, Winston and Gabriel tiles carry no name and are identified by photo, jersey and the chapter list)
+A: Josh Allen | Lamar Jackson | Jalen Hurts | Dak Prescott | Justin Herbert | Patrick Mahomes
+B: Joe Flacco | Matthew Stafford | Caleb Williams | Brock Purdy | Marcus Mariota | Aaron Rodgers
+C: Geno Smith | Sam Darnold | Baker Mayfield | J.J. McCarthy | Tua Tagovailoa | Jordan Love
+D: Jacoby Brissett | Jared Goff | Bo Nix | Davis Mills | Trevor Lawrence | Jameis Winston
+E: Michael Penix Jr. | Bryce Young | Cam Ward | Dillon Gabriel

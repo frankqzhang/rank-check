@@ -1,0 +1,18 @@
+## flock
+captured: final tier board at 12:20, quarterbacks first, before the TEs (28 QBs)
+S: Josh Allen | Lamar Jackson
+A: Jayden Daniels | Jalen Hurts
+B: Joe Burrow
+C: Bo Nix | Baker Mayfield | Patrick Mahomes | Kyler Murray | Trevor Lawrence
+D: Caleb Williams | Brock Purdy | Jordan Love | Jared Goff
+E: Drake Maye | Dak Prescott | Justin Fields | J.J. McCarthy | Daniel Jones
+F: Justin Herbert | Michael Penix Jr. | C.J. Stroud | Tua Tagovailoa | Bryce Young | Matthew Stafford | Joe Flacco | Geno Smith | Sam Darnold
+
+## kiorkof
+captured: final tier board at 16:51, quarterbacks first, before the TEs (18 QBs; tiles show full names)
+S: Lamar Jackson | Jalen Hurts | Josh Allen | Jayden Daniels
+A: Joe Burrow | Baker Mayfield | Bo Nix
+B: Brock Purdy | Trevor Lawrence | Patrick Mahomes
+C: Kyler Murray | Drake Maye
+D: Caleb Williams | Jordan Love | J.J. McCarthy
+E: Justin Fields | Bryce Young | Justin Herbert

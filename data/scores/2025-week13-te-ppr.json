@@ -1,0 +1,359 @@
+{
+ "season": 2025,
+ "week": 13,
+ "position": "TE",
+ "scoring": "ppr",
+ "players_who_played": 102,
+ "shared_pool": [
+  "Brock Bowers",
+  "Trey McBride",
+  "Travis Kelce",
+  "Kyle Pitts Sr.",
+  "Brenton Strange",
+  "Isaiah Likely",
+  "Dalton Schultz",
+  "Hunter Henry",
+  "Harold Fannin Jr.",
+  "Tyler Warren",
+  "George Kittle",
+  "Juwan Johnson",
+  "Mark Andrews",
+  "Jake Ferguson",
+  "Theo Johnson",
+  "Colston Loveland",
+  "Dallas Goedert",
+  "Oronde Gadsden",
+  "Cade Otton"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 19,
+ "surprises": [
+  {
+   "player": "Oronde Gadsden",
+   "consensus": 7.0,
+   "finish": 36.5,
+   "points": 3.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 7
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Cade Otton",
+   "consensus": 19.0,
+   "finish": 41.5,
+   "points": 2.9,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 19
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Dallas Goedert",
+   "consensus": 13.0,
+   "finish": 31.0,
+   "points": 4.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 13
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Colston Loveland",
+   "consensus": 14.0,
+   "finish": 28.5,
+   "points": 5.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 14
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Mark Andrews",
+   "consensus": 5.0,
+   "finish": 17.0,
+   "points": 8.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 5
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Theo Johnson",
+   "consensus": 16.0,
+   "finish": 27.0,
+   "points": 5.9,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 16
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "George Kittle",
+   "consensus": 4.0,
+   "finish": 15.0,
+   "points": 10.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 4
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Jake Ferguson",
+   "consensus": 8.0,
+   "finish": 18.0,
+   "points": 8.6,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 8
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Isaiah Likely",
+   "consensus": 18.0,
+   "finish": 9.5,
+   "points": 12.5,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 18
+   },
+   "right": [],
+   "wrong": []
+  }
+ ],
+ "scores": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "ranked": 19,
+   "did_not_play": [],
+   "shared_pool_size": 19,
+   "pairwise_accuracy_shared": 0.6331,
+   "pairwise_shared": [
+    107,
+    169
+   ],
+   "pairwise_accuracy_full_list": 0.6331,
+   "pairwise_full_list": [
+    107,
+    169
+   ],
+   "spearman_shared": 0.4012,
+   "mean_rank_error_shared": 4.84,
+   "top12_hits": 5,
+   "top24_hits": 14,
+   "top12_points": 151.8,
+   "biggest_misses_shared": [
+    {
+     "player": "Isaiah Likely",
+     "ranked_in_pool": 18,
+     "finished_in_pool": 6.5,
+     "points": 12.5
+    },
+    {
+     "player": "Oronde Gadsden",
+     "ranked_in_pool": 7,
+     "finished_in_pool": 18.0,
+     "points": 3.7
+    },
+    {
+     "player": "Dalton Schultz",
+     "ranked_in_pool": 17,
+     "finished_in_pool": 6.5,
+     "points": 12.5
+    }
+   ],
+   "surprise_accuracy": null,
+   "surprise_calls": [
+    0,
+    0
+   ],
+   "surprise_pushes": 9,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    0,
+    0
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": null,
+   "balanced_accuracy": null,
+   "best_call": null,
+   "worst_call": null,
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  }
+ ],
+ "players": [
+  {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "points": 22.3,
+   "finish": 1.0,
+   "played": true,
+   "josh-hayden": 3
+  },
+  {
+   "player": "Trey McBride",
+   "team": "ARI",
+   "points": 22.2,
+   "finish": 2.0,
+   "played": true,
+   "josh-hayden": 1
+  },
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 15.5,
+   "finish": 4.0,
+   "played": true,
+   "josh-hayden": 2
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 15.2,
+   "finish": 5.0,
+   "played": true,
+   "josh-hayden": 9
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 13.5,
+   "finish": 7.0,
+   "played": true,
+   "josh-hayden": 12
+  },
+  {
+   "player": "Isaiah Likely",
+   "team": "BAL",
+   "points": 12.5,
+   "finish": 9.5,
+   "played": true,
+   "josh-hayden": 18
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "points": 12.5,
+   "finish": 9.5,
+   "played": true,
+   "josh-hayden": 17
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 11.3,
+   "finish": 12.5,
+   "played": true,
+   "josh-hayden": 11
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "points": 11.3,
+   "finish": 12.5,
+   "played": true,
+   "josh-hayden": 15
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "points": 11.2,
+   "finish": 14.0,
+   "played": true,
+   "josh-hayden": 6
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "points": 10.7,
+   "finish": 15.0,
+   "played": true,
+   "josh-hayden": 4
+  },
+  {
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "points": 8.9,
+   "finish": 16.0,
+   "played": true,
+   "josh-hayden": 10
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 8.7,
+   "finish": 17.0,
+   "played": true,
+   "josh-hayden": 5
+  },
+  {
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "points": 8.6,
+   "finish": 18.0,
+   "played": true,
+   "josh-hayden": 8
+  },
+  {
+   "player": "Theo Johnson",
+   "team": "NYG",
+   "points": 5.9,
+   "finish": 27.0,
+   "played": true,
+   "josh-hayden": 16
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "points": 5.8,
+   "finish": 28.5,
+   "played": true,
+   "josh-hayden": 14
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "points": 4.7,
+   "finish": 31.0,
+   "played": true,
+   "josh-hayden": 13
+  },
+  {
+   "player": "Oronde Gadsden",
+   "team": "LAC",
+   "points": 3.7,
+   "finish": 36.5,
+   "played": true,
+   "josh-hayden": 7
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "points": 2.9,
+   "finish": 41.5,
+   "played": true,
+   "josh-hayden": 19
+  }
+ ]
+}

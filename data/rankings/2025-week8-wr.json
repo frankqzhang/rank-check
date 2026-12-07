@@ -1,0 +1,821 @@
+{
+ "season": 2025,
+ "week": 8,
+ "position": "WR",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "ztaZ7C9f99A",
+   "video_url": "https://www.youtube.com/watch?v=ztaZ7C9f99A",
+   "title": "Week 8 Fantasy Football WR Rankings (Top 39)",
+   "published": "2025-10-24",
+   "captured_from": "final tier board at 55:14, read left to right, top to bottom (rows 1-8 to 33-40; #28, #34 and #36 carry no label on the board, named on air as Tez Johnson, Kendrick Bourne and Sterling Shepard; HIGGINS at #12 is Tee in a Bengals jersey, at #38 Jayden in a Texans jersey)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Courtland Sutton"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Michael Pittman Jr."
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Rome Odunze"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "Xavier Worthy"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Romeo Doubs"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 21,
+     "tier": "C",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 22,
+     "tier": "C",
+     "player": "Rashid Shaheed"
+    },
+    {
+     "rank": 23,
+     "tier": "C",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 24,
+     "tier": "C",
+     "player": "Alec Pierce"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 26,
+     "tier": "D",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 27,
+     "tier": "D",
+     "player": "Darnell Mooney"
+    },
+    {
+     "rank": 28,
+     "tier": "D",
+     "player": "Tez Johnson"
+    },
+    {
+     "rank": 29,
+     "tier": "D",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 30,
+     "tier": "D",
+     "player": "Jerry Jeudy"
+    },
+    {
+     "rank": 31,
+     "tier": "D",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 32,
+     "tier": "D",
+     "player": "Keon Coleman"
+    },
+    {
+     "rank": 33,
+     "tier": "E",
+     "player": "Jauan Jennings"
+    },
+    {
+     "rank": 34,
+     "tier": "E",
+     "player": "Kendrick Bourne"
+    },
+    {
+     "rank": 35,
+     "tier": "E",
+     "player": "Troy Franklin"
+    },
+    {
+     "rank": 36,
+     "tier": "E",
+     "player": "Sterling Shepard"
+    },
+    {
+     "rank": 37,
+     "tier": "E",
+     "player": "Xavier Legette"
+    },
+    {
+     "rank": 38,
+     "tier": "E",
+     "player": "Jayden Higgins"
+    },
+    {
+     "rank": 39,
+     "tier": "E",
+     "player": "Josh Downs"
+    },
+    {
+     "rank": 40,
+     "tier": "E",
+     "player": "Elic Ayomanor"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "tYS-TtppHdo",
+   "video_url": "https://www.youtube.com/watch?v=tYS-TtppHdo",
+   "title": "Top 40 Wide Receiver Rankings & Tiers - Week 8 Fantasy Football",
+   "published": "2025-10-23",
+   "captured_from": "final tier board at 20:30, numbered 1-43 (#32-35 read at 20:10, before a subscribe overlay covered them); the board shows last names with the matchup, full names read from matchup and jersey",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Courtland Sutton"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Rome Odunze"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Michael Pittman Jr."
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Quentin Johnston"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Keenan Allen"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Xavier Worthy"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Romeo Doubs"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Rashid Shaheed"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Matthew Golden"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 31,
+     "tier": "E",
+     "player": "Darnell Mooney"
+    },
+    {
+     "rank": 32,
+     "tier": "E",
+     "player": "Kendrick Bourne"
+    },
+    {
+     "rank": 33,
+     "tier": "E",
+     "player": "Jauan Jennings"
+    },
+    {
+     "rank": 34,
+     "tier": "E",
+     "player": "Kayshon Boutte"
+    },
+    {
+     "rank": 35,
+     "tier": "E",
+     "player": "Tez Johnson"
+    },
+    {
+     "rank": 36,
+     "tier": "F",
+     "player": "Troy Franklin"
+    },
+    {
+     "rank": 37,
+     "tier": "F",
+     "player": "Alec Pierce"
+    },
+    {
+     "rank": 38,
+     "tier": "F",
+     "player": "Keon Coleman"
+    },
+    {
+     "rank": 39,
+     "tier": "F",
+     "player": "Elic Ayomanor"
+    },
+    {
+     "rank": 40,
+     "tier": "F",
+     "player": "Jerry Jeudy"
+    },
+    {
+     "rank": 41,
+     "tier": "F",
+     "player": "Christian Kirk"
+    },
+    {
+     "rank": 42,
+     "tier": "F",
+     "player": "Xavier Legette"
+    },
+    {
+     "rank": 43,
+     "tier": "F",
+     "player": "Sterling Shepard"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "1fKaiCr0i9Q",
+   "video_url": "https://www.youtube.com/watch?v=1fKaiCr0i9Q",
+   "title": "Top 30 Wide Receiver Rankings For Week 8 Fantasy Football",
+   "published": "2025-10-22",
+   "captured_from": "final board at 21:21, numbered 1-30 with full names and matchups",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Rome Odunze"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Courtland Sutton"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Michael Pittman Jr."
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "AJ Brown"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Keenan Allen"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Quentin Johnston"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Chris Godwin"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Xavier Worthy"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Ricky Pearsall"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "DJ Moore"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Romeo Doubs"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Tee Higgins"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "Tov06Mxjp94",
+   "video_url": "https://www.youtube.com/watch?v=Tov06Mxjp94",
+   "title": "Week 8 Wide Receiver Rankings & Tiers - 2025 Fantasy Football",
+   "published": "2025-10-22",
+   "captured_from": "final tier board at 36:33, numbered 1-40; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "CeeDee Lamb"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Rashee Rice"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Emeka Egbuka"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Courtland Sutton"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Chris Olave"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Michael Pittman Jr."
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Tetairoa McMillan"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Rome Odunze"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Keenan Allen"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Quentin Johnston"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Romeo Doubs"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Ricky Pearsall"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Xavier Worthy"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Tez Johnson"
+    },
+    {
+     "rank": 31,
+     "tier": "F",
+     "player": "Alec Pierce"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Rashid Shaheed"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Jaylin Noel"
+    },
+    {
+     "rank": 34,
+     "tier": "G",
+     "player": "Marvin Mims Jr."
+    },
+    {
+     "rank": 35,
+     "tier": "G",
+     "player": "Troy Franklin"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 37,
+     "tier": "H",
+     "player": "Xavier Legette"
+    },
+    {
+     "rank": 38,
+     "tier": "H",
+     "player": "Kayshon Boutte"
+    },
+    {
+     "rank": 39,
+     "tier": "I",
+     "player": "Josh Downs"
+    },
+    {
+     "rank": 40,
+     "tier": "I",
+     "player": "Matthew Golden"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+## josh-hayden
+captured: final tier board at 53:19, read left to right, top to bottom (rows 1-8 to 33-40; WILSON at #9 wears a Cardinals jersey)
+A: Ja'Marr Chase | Rashee Rice | CeeDee Lamb | Jaxon Smith-Njigba | Puka Nacua | Davante Adams | Amon-Ra St. Brown | George Pickens
+B: Michael Wilson | Jaylen Waddle | Tetairoa McMillan | Ladd McConkey | Chris Olave | DeVonta Smith | A.J. Brown | Nico Collins
+C: Courtland Sutton | Emeka Egbuka | Justin Jefferson | Stefon Diggs | Zay Flowers | Wan'Dale Robinson | Deebo Samuel | Jameson Williams
+D: Troy Franklin | Michael Pittman Jr. | Brian Thomas Jr. | Xavier Worthy | Romeo Doubs | Christian Watson | Quentin Johnston | Khalil Shakir
+E: Darnell Mooney | Rome Odunze | Tre Tucker | DJ Moore | Keenan Allen | Alec Pierce | Jauan Jennings | Jakobi Meyers
+
+## flock
+captured: final tier board at 18:33, numbered 1-49; the board shows last names with the matchup, full names read from matchup and jersey (WILSON at #33 plays for Arizona, HIGGINS at #46 for Houston, MEYERS at #39 for Jacksonville)
+S: Jaxon Smith-Njigba | Ja'Marr Chase | Puka Nacua
+A: Amon-Ra St. Brown | Rashee Rice | George Pickens | CeeDee Lamb
+B: Davante Adams | Nico Collins | Chris Olave | Jaylen Waddle
+C: Emeka Egbuka | Justin Jefferson | Tetairoa McMillan | Michael Pittman Jr.
+D: Zay Flowers | Wan'Dale Robinson | DeVonta Smith | Deebo Samuel | Ladd McConkey | A.J. Brown | Stefon Diggs
+E: Brian Thomas Jr. | DK Metcalf | Rome Odunze | Courtland Sutton | Alec Pierce | Troy Franklin | Christian Watson | Jameson Williams | Marvin Harrison Jr.
+F: Romeo Doubs | Michael Wilson | Darnell Mooney | Xavier Worthy | Jauan Jennings | Khalil Shakir | Quentin Johnston | Jakobi Meyers | Keenan Allen | DJ Moore
+G: Ricky Pearsall | Kayshon Boutte | Chimere Dike | Chris Godwin | Jayden Higgins | Jordan Addison | Tre Tucker | John Metchie
+
+## ffr
+captured: final board at 21:38, numbered 1-30 with full names and matchups (empty G row below)
+S: Ja'Marr Chase | Jaxon Smith-Njigba
+A: Puka Nacua | George Pickens | Rashee Rice | Amon-Ra St. Brown | Davante Adams
+B: CeeDee Lamb | Nico Collins | Michael Wilson | Jaylen Waddle | Chris Olave | Ladd McConkey
+C: Emeka Egbuka | Michael Pittman Jr. | Justin Jefferson | Tetairoa McMillan
+D: Christian Watson | Jameson Williams | Zay Flowers | Rome Odunze | Troy Franklin
+E: DeVonta Smith | AJ Brown | Quentin Johnston | Khalil Shakir
+F: Darnell Mooney | Wan'Dale Robinson | Jayden Reed | DK Metcalf
+## kiorkof
+captured: final tier board at 32:25, numbered 1-43 (empty I row); tiles show full names
+S: Ja'Marr Chase | Jaxon Smith-Njigba | Rashee Rice | Puka Nacua | Amon-Ra St. Brown
+A: George Pickens | CeeDee Lamb | Davante Adams | A.J. Brown
+B: Jaylen Waddle | Chris Olave | Stefon Diggs | Ladd McConkey | Wan'Dale Robinson
+C: DeVonta Smith | Nico Collins | Justin Jefferson | Emeka Egbuka
+D: Marvin Harrison Jr. | Michael Wilson | Troy Franklin | Khalil Shakir | Rome Odunze
+E: Deebo Samuel | Parker Washington | Jameson Williams | Tetairoa McMillan | Christian Watson
+F: Xavier Worthy | Courtland Sutton | Michael Pittman Jr. | Jauan Jennings | Zay Flowers
+G: DK Metcalf | Jakobi Meyers | Quentin Johnston | John Metchie III | Chimere Dike
+H: Romeo Doubs | Darnell Mooney | Jayden Higgins | Alec Pierce | Ricky Pearsall
+

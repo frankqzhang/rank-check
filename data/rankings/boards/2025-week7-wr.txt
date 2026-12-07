@@ -1,0 +1,39 @@
+## josh-hayden
+captured: final tier board at 57:26, read left to right, top to bottom (rows 1-8 to 33-37; #24 and #33 carry no label on the board, named on air as Kendrick Bourne and Jordan Whittington)
+A: Amon-Ra St. Brown | Drake London | Davante Adams | Jaxon Smith-Njigba | Justin Jefferson | Rome Odunze | Nico Collins | CeeDee Lamb
+B: George Pickens | Rashee Rice | Brian Thomas Jr. | Courtland Sutton | Mike Evans | Jaylen Waddle | Ladd McConkey | Quentin Johnston
+C: Chris Olave | Michael Pittman Jr. | Keenan Allen | Romeo Doubs | Tetairoa McMillan | Xavier Worthy | Stefon Diggs | Kendrick Bourne
+D: A.J. Brown | DeVonta Smith | Deebo Samuel | Jameson Williams | Tre Tucker | Jerry Jeudy | Matthew Golden | Jordan Addison
+E: Jordan Whittington | Rashid Shaheed | Jauan Jennings | Wan'Dale Robinson | DJ Moore
+
+## flock
+captured: final tier board at 23:20, numbered 1-50; the board shows last names with the matchup, full names read from matchup and jersey
+S: Jaxon Smith-Njigba | Amon-Ra St. Brown | Justin Jefferson
+A: CeeDee Lamb | Drake London | Davante Adams | Rome Odunze | Ja'Marr Chase | Nico Collins | George Pickens
+B: Rashee Rice | Jaylen Waddle | Deebo Samuel | Brian Thomas Jr. | DK Metcalf | Tetairoa McMillan | Courtland Sutton
+C: Chris Olave | Quentin Johnston | A.J. Brown | Michael Pittman Jr. | Ladd McConkey | Keenan Allen | Xavier Worthy
+D: Stefon Diggs | DeVonta Smith | Jordan Addison | Terry McLaurin | Kendrick Bourne | Tee Higgins | Jameson Williams | Wan'Dale Robinson | Jakobi Meyers | Romeo Doubs | Matthew Golden
+E: Jerry Jeudy | Rashid Shaheed | DJ Moore | Jauan Jennings | Tre Tucker | Cooper Kupp
+F: Marquise Brown | Elic Ayomanor | Kayshon Boutte | Josh Downs | Sterling Shepard | Travis Hunter | Jalen Coker | Christian Kirk | Troy Franklin
+
+## ffr
+captured: final board at 24:54, numbered 1-30 with full names and matchups
+S: Amon-Ra St. Brown | CeeDee Lamb
+A: Jaxon Smith-Njigba | Ja'Marr Chase | Drake London | Puka Nacua
+B: Justin Jefferson | George Pickens | Rashee Rice | Davante Adams
+C: Rome Odunze | Nico Collins | Mike Evans
+D: Jaylen Waddle | Brian Thomas Jr. | Ladd McConkey | DK Metcalf | Tetairoa McMillan | Courtland Sutton
+E: Quentin Johnston | Michael Pittman Jr. | Terry McLaurin | Ricky Pearsall | Deebo Samuel | AJ Brown
+F: Sterling Shepard | Chris Olave | Jameson Williams | Jordan Addison | Keenan Allen
+
+## kiorkof
+captured: final tier board at 30:46, numbered 1-37 (empty I row); tiles show full names
+S: Amon-Ra St. Brown | Jaxon Smith-Njigba | Drake London | Ja'Marr Chase | Davante Adams
+A: Rashee Rice | Justin Jefferson | Nico Collins | George Pickens | CeeDee Lamb
+B: Rome Odunze | DK Metcalf | Courtland Sutton | Brian Thomas Jr. | Deebo Samuel
+C: Ladd McConkey | A.J. Brown | Mike Evans | Chris Olave | Quentin Johnston
+D: Michael Pittman Jr. | Xavier Worthy | Jaylen Waddle | Stefon Diggs
+E: Kendrick Bourne | Terry McLaurin | Tetairoa McMillan
+F: Jordan Addison | DeVonta Smith | Jameson Williams | Keenan Allen
+G: Tee Higgins | Matthew Golden | Luther Burden III
+H: Romeo Doubs | Tre Tucker | Wan'Dale Robinson

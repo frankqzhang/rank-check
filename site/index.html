@@ -8,20 +8,22 @@
 <meta name="description" content="Weekly fantasy football rankings from YouTube creators, graded against what actually happened.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=ed2601c5e5">
+<link rel="stylesheet" href="style.css?v=2dc33f5abb">
 </head>
 <body data-page="summary">
 <header class="turf band" style="padding-bottom:clamp(28px,4vw,48px)">
   <div class="wrap">
     <div class="top">
-      <a class="mark" href="./"><i></i>Rank Check</a>
-      <nav><a href="./" aria-current="page">Summary</a><a href="players.html" data-to="players.html">Every player</a><a href="breakouts.html" data-to="breakouts.html">Breakouts</a><a href="#method">How it's scored</a></nav>
+      <a class="mark" href="./" data-home="./"><i></i>Rank Check</a>
+      <nav><a href="./" data-home="./" aria-current="page">Summary</a><a href="players.html" data-to="players.html">Every player</a><a href="breakouts.html" data-to="breakouts.html">Breakouts</a><a href="#method">How it's scored</a></nav>
       <div class="segs">
+      <div class="seg" role="group" aria-label="Season"><button data-s="2026">2026</button><button data-s="2025">2025</button></div>
       <div class="seg" role="group" aria-label="Position"><button data-p="QB" title="Quarterbacks">QB</button><button data-p="RB" title="Running backs">RB</button><button data-p="WR" title="Wide receivers">WR</button><button data-p="TE" title="Tight ends">TE</button></div>
       <div class="seg" role="group" aria-label="Headline score"><button data-m="balanced" title="Breakouts and busts weighted equally">Balanced</button><button data-m="breakouts" title="Breakout calls only">Breakouts</button></div>
       <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
     </div>
     <h1 id="title">Rank Check</h1>
+    <p class="note" id="season-note" hidden></p>
     <div class="hero">
       <div class="panel">
         <h3 id="chart-title">Share of surprises called right, by week</h3>
@@ -83,6 +85,6 @@
 </main>
 
 <footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
-<script src="app.js?v=101f1dd118"></script>
+<script src="app.js?v=3f792528a5"></script>
 </body>
 </html>

@@ -1,0 +1,16 @@
+## flock
+captured: final tier board at 18:02, after the QBs, before the defenses; the A tier is empty (24 TEs)
+S: Brock Bowers | Trey McBride | George Kittle
+B: Mark Andrews | Travis Kelce | David Njoku | Sam LaPorta | T.J. Hockenson
+C: Tucker Kraft | Tyler Warren | Evan Engram | Dallas Goedert
+D: Dalton Kincaid | Colston Loveland | Kyle Pitts | Hunter Henry | Jake Ferguson | Zach Ertz
+E: Jonnu Smith | Brenton Strange | Chig Okonkwo | Cade Otton | Pat Freiermuth | Dalton Schultz
+
+## kiorkof
+captured: final tier board at 30:45, after the QBs (17 TEs; tiles show full names)
+S: Trey McBride | Brock Bowers | George Kittle
+A: David Njoku | Travis Kelce
+B: T.J. Hockenson | Mark Andrews | Sam LaPorta
+C: Tyler Warren | Tucker Kraft
+D: Evan Engram | Kyle Pitts | Jake Ferguson
+E: Colston Loveland | Hunter Henry | Cade Otton | Dallas Goedert

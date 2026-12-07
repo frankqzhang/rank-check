@@ -1,0 +1,294 @@
+{
+ "season": 2025,
+ "week": 14,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "7vFQvmR9TY8",
+   "video_url": "https://www.youtube.com/watch?v=7vFQvmR9TY8",
+   "title": "Week 14 Fantasy Football QB & TE Rankings (Top 16)",
+   "published": "2025-12-04",
+   "captured_from": "final numbered tier board at 12:21, tight ends first, before the QBs (16 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Ross Dwelley"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "PqXun1GDyFw",
+   "video_url": "https://www.youtube.com/watch?v=PqXun1GDyFw",
+   "title": "Week 14 Tight End & Quarterback Rankings - 2025 Fantasy Football",
+   "published": "2025-12-04",
+   "captured_from": "final tier board at 13:53, tight ends first, before the QBs (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 10,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 13,
+     "tier": "E",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Oronde Gadsden"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Dallas Goedert"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "cXv9XZVhV30",
+   "video_url": "https://www.youtube.com/watch?v=cXv9XZVhV30",
+   "title": "Week 14 Fantasy Football QB & TE Rankings (Top 26)",
+   "published": "2025-12-05",
+   "captured_from": "final TE tier board at 57:58, after the QBs, read left to right, top to bottom (rows 1-6, 7-12 and 13-19, the last holding 6 tiles; 18 TEs, tiles show short names; posted after Thursday night, so the Cowboys and Lions TEs are absent; the 11th tile (Dolphins, no name) is Darren Waller by photo, and the Seahawks and suit-photo tiles in the last row are AJ Barner and Oronde Gadsden II, both per the captions)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Oronde Gadsden II"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Colston Loveland"
+    }
+   ]
+  }
+ ]
+}

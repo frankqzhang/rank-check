@@ -1,11 +1,12 @@
-"""Collect rankings, results and scores into site/data.json, which the site's pages read.
+"""Collect one season's rankings, results and scores into site/data-<season>.json, which the site's pages read.
 
 Run after score.py:  python scripts/build_site.py 2026          (every position with season scores)
                      python scripts/build_site.py 2026 WR RB    (just these)
-                     python scripts/build_site.py --stamp       (only re-stamp asset versions, after editing app.js / style.css)
+                     python scripts/build_site.py --stamp       (only re-stamp, after editing app.js / style.css)
 The pages (site/index.html, players.html, breakouts.html) are static and share site/app.js and site/style.css;
 serve the site/ folder from any static host. Each run stamps the pages' app.js?v=... and style.css?v=... links with
-a hash of the file, so a browser never pairs a new page with an old cached script.
+a hash of the file, so a browser never pairs a new page with an old cached script, and fills the pages' season
+switch with every season that has a data file (newest first; the newest is the default).
 """
 import hashlib
 import json
@@ -132,12 +133,17 @@ def build(season, pos):
 def main(season, positions=None):
     positions = positions or [x for x in POSITIONS
                               if (ROOT / "data" / "scores" / f"{season}-season-{x.lower()}-ppr.json").exists()]
+    built = {pos: build(season, pos) for pos in positions}
+    people = creators(load(ROOT / "data" / "videos.json"))
+    # a channel is active in a season if it has boards at any position; inactive ones keep their colour slot
+    for c in people:
+        c["active"] = any(r["id"] == c["id"] for p in built.values() for r in p["season_scores"]["ppr"])
     out = {
         "season": int(season), "updated": date.today().isoformat(), "formats": FORMATS,
-        "creators": creators(load(ROOT / "data" / "videos.json")),
-        "positions": {pos: build(season, pos) for pos in positions},
+        "creators": people,
+        "positions": built,
     }
-    dest = ROOT / "site" / "data.json"
+    dest = ROOT / "site" / f"data-{season}.json"
     dest.parent.mkdir(exist_ok=True)
     dest.write_text(json.dumps(out, separators=(",", ":")), encoding="utf-8")
     print(f"wrote {dest.relative_to(ROOT)} ({dest.stat().st_size // 1024} KB)")
@@ -145,16 +151,20 @@ def main(season, positions=None):
 
 
 ASSETS = ["app.js", "style.css"]
+SEASON_SEG = re.compile(r'(<div class="seg" role="group" aria-label="Season">).*?(</div>)')
 
 
 def stamp():
-    """Point every page at the current version of each shared asset: app.js?v=<hash of app.js>."""
+    """Point every page at the current version of each shared asset (app.js?v=<hash of app.js>), and list
+    every season that has a site/data-<season>.json in the pages' season switch, newest first."""
     site = ROOT / "site"
     # hash with LF line endings, so a Windows checkout (CRLF) doesn't re-stamp unchanged files
     ver = {a: hashlib.sha256((site / a).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:10] for a in ASSETS}
+    seasons = sorted((p.stem.split("-")[1] for p in site.glob("data-*.json")), reverse=True)
+    buttons = "".join(f'<button data-s="{s}">{s}</button>' for s in seasons)
     for page in sorted(site.glob("*.html")):
         s = page.read_text(encoding="utf-8")
-        t = s
+        t = SEASON_SEG.sub(lambda m: m.group(1) + buttons + m.group(2), s)
         for a, v in ver.items():
             t = re.sub(re.escape(a) + r"\?v=[0-9a-z]*", f"{a}?v={v}", t)
         if t != s:

@@ -1,0 +1,25 @@
+## flock
+captured: final tier board at 9:00, quarterbacks first, before the TEs (22 QBs)
+S: Lamar Jackson | Josh Allen
+A: Jalen Hurts | Justin Herbert
+B: Jayden Daniels | Patrick Mahomes | Caleb Williams | Baker Mayfield
+C: Daniel Jones | Drake Maye | Bo Nix | Kyler Murray | Dak Prescott | Jared Goff
+D: Jordan Love | Michael Penix Jr. | Sam Darnold | Trevor Lawrence
+E: C.J. Stroud | Matthew Stafford | Carson Wentz | Geno Smith
+
+## kiorkof
+captured: final tier board at 25:04, after the TEs (16 QBs; tiles show full names)
+S: Josh Allen | Lamar Jackson
+A: Jayden Daniels | Patrick Mahomes | Jalen Hurts
+B: Caleb Williams | Justin Herbert | Drake Maye
+C: Daniel Jones | Dak Prescott | Baker Mayfield | Kyler Murray
+D: Jordan Love | Jared Goff
+E: Bo Nix | Trevor Lawrence
+
+## josh-hayden
+captured: final QB tier board at 40:38, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-30; 30 QBs, tiles show short names; posted after Thursday night, so the Bills and Dolphins QBs are absent; MAC is the 49ers' Mac Jones, RUSS is Russell Wilson)
+A: Lamar Jackson | Patrick Mahomes | Caleb Williams | Dak Prescott | Jalen Hurts | Justin Herbert
+B: Daniel Jones | Baker Mayfield | Jordan Love | Drake Maye | Kyler Murray | Bo Nix
+C: Michael Penix Jr. | Sam Darnold | Jared Goff | Trevor Lawrence | Marcus Mariota | C.J. Stroud
+D: Matthew Stafford | Geno Smith | Mac Jones | Russell Wilson | Aaron Rodgers | Carson Wentz
+E: Jake Browning | Bryce Young | Tyrod Taylor | Cam Ward | Spencer Rattler | Joe Flacco

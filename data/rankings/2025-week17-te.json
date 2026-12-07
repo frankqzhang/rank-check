@@ -1,0 +1,207 @@
+{
+ "season": 2025,
+ "week": 17,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "ATw-Tr4eDeY",
+   "video_url": "https://www.youtube.com/watch?v=ATw-Tr4eDeY",
+   "title": "Week 17 Fantasy Football RB & TE Rankings (Top 40)",
+   "published": "2025-12-23",
+   "captured_from": "final TE tier board at 56:28 (after the RB board in the same video), read left to right, top to bottom (tiers 1, 2-7, 8-14, 15-19; the \"1\" row holds two tiles); #15 and #19 carry no label, named by the video's chapters and on air as Darren Waller and Dawson Knox; TAYSOM is Taysom Hill, TERRANCE is the Rams' Terrance Ferguson",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Taysom Hill"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Mike Gesicki"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Terrance Ferguson"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Dawson Knox"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "VGad0ii6Q5Y",
+   "video_url": "https://www.youtube.com/watch?v=VGad0ii6Q5Y",
+   "title": "Week 17 Quarterback & Tight End Rankings - 2025 Fantasy Football",
+   "published": "2025-12-26",
+   "captured_from": "final tier board at 12:32, tight ends first, before the QBs (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Taysom Hill"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Mike Gesicki"
+    }
+   ]
+  }
+ ]
+}

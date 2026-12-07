@@ -1,0 +1,21 @@
+## ffr
+captured: final numbered tier board at 12:01, tight ends first, before the QBs (16 TEs)
+S: Trey McBride | Jake Ferguson | Tyler Warren | Brock Bowers | Tucker Kraft | George Kittle
+A: Oronde Gadsden | Zach Ertz | Mark Andrews | Travis Kelce | Dalton Kincaid
+B: Sam LaPorta | Kyle Pitts
+C: Evan Engram | Hunter Henry | AJ Barner
+
+## kiorkof
+captured: final tier board at 21:08 (16 TEs; tiles show full names)
+S: Tyler Warren | Tucker Kraft
+A: Trey McBride | Jake Ferguson | Brock Bowers | George Kittle
+B: Oronde Gadsden | Zach Ertz
+C: Kyle Pitts | Sam LaPorta | Travis Kelce | Mark Andrews
+D: Dalton Kincaid | AJ Barner | Colston Loveland
+E: T.J. Hockenson
+
+## josh-hayden
+captured: final TE tier board at 68:43, after the QBs, read left to right, top to bottom (rows labeled 1-6, 7-12 and 13-16, the last holding five tiles; 17 TEs, tiles show short names; THEO is Theo Johnson; two tiles have no name label and are named from the hosts' read-through of the board: Oronde Gadsden II, 7th, and AJ Barner, 17th)
+A: Trey McBride | Tucker Kraft | Tyler Warren | Brock Bowers | George Kittle | Travis Kelce
+B: Oronde Gadsden II | Dalton Kincaid | Jake Ferguson | Sam LaPorta | Colston Loveland | Zach Ertz
+C: Theo Johnson | Kyle Pitts | Hunter Henry | Evan Engram | AJ Barner

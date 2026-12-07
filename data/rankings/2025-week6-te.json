@@ -1,0 +1,314 @@
+{
+ "season": 2025,
+ "week": 6,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "Nl-S8ilXykY",
+   "video_url": "https://www.youtube.com/watch?v=Nl-S8ilXykY",
+   "title": "Week 6 Rankings & Tiers (QB/TE/DST)",
+   "published": "2025-10-09",
+   "captured_from": "final tier board at 15:10, after the QBs, before the defenses; surname tiles with matchup logos (18 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Theo Johnson"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Mark Andrews"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "33y__HYpnDY",
+   "video_url": "https://www.youtube.com/watch?v=33y__HYpnDY",
+   "title": "Week 6 QB & TE Rankings + Tiers - 2025 Fantasy Football",
+   "published": "2025-10-09",
+   "captured_from": "final tier board at 13:42, tight ends first, before the QBs (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Theo Johnson"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Juwan Johnson"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "3GyuZtAZ1Bs",
+   "video_url": "https://www.youtube.com/watch?v=3GyuZtAZ1Bs",
+   "title": "Week 6 Fantasy Football QB and TE Rankings (Top 30)",
+   "published": "2025-10-11",
+   "captured_from": "final TE tier board at 45:34, after the QBs, read left to right, top to bottom (rows 1-6 to 19-20; 20 TEs, tiles show short names; TAYLOR is Mason Taylor, JUWAN is Juwan Johnson; two tiles have no name label and are named from the hosts' read-through of the board: Jake Tonges, 12th, and AJ Barner, 17th)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Jake Tonges"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Colston Loveland"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Mark Andrews"
+    }
+   ]
+  }
+ ]
+}

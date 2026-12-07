@@ -1,0 +1,42 @@
+## josh-hayden
+captured: final tier board at 56:01, read left to right, top to bottom (rows 1-8 to 33); tiles show short names (RICO is Carolina's Rico Dowdle, WOODY is Houston's Woody Marks, BILL is Washington's Jacory Croskey-Merritt, BRASHARD is Kansas City's Brashard Smith)
+A: Jonathan Taylor | Bijan Robinson | Christian McCaffrey | Derrick Henry | Josh Jacobs | James Cook | De'Von Achane | Saquon Barkley
+B: Javonte Williams | Rachaad White | Cam Skattebo | D'Andre Swift | Quinshon Judkins | J.K. Dobbins | Chase Brown | Kimani Vidal
+C: Breece Hall | Jaylen Warren | Isiah Pacheco | Jordan Mason | Rhamondre Stevenson | Rico Dowdle | Chuba Hubbard | Alvin Kamara
+D: Woody Marks | Jacory Croskey-Merritt | Tyler Allgeier | Brashard Smith | Nick Chubb | Kyle Monangai | RJ Harvey | Tony Pollard
+E: Tyjae Spears
+
+## kiorkof
+captured: final tier board at 31:23, numbered 1-36; tiles show full names
+S: Jonathan Taylor | Bijan Robinson | Christian McCaffrey
+A: Josh Jacobs | Cam Skattebo | Derrick Henry
+B: James Cook | Javonte Williams | De'Von Achane | Rachaad White
+C: Jordan Mason | Saquon Barkley | Alvin Kamara | D'Andre Swift
+D: Breece Hall | J.K. Dobbins | Kimani Vidal
+E: Jaylen Warren | Quinshon Judkins | Rhamondre Stevenson | Chase Brown
+F: Isiah Pacheco | Rico Dowdle | Tony Pollard | Woody Marks | Jacory Croskey-Merritt
+G: Chuba Hubbard | Nick Chubb | Tyler Allgeier | Kyle Monangai
+H: Brashard Smith | Tyjae Spears | RJ Harvey
+I: Kenny Gainwell | Tyrone Tracy | TreVeyon Henderson
+
+
+## ffr
+captured: final board at 21:45, numbered 1-30 with full names and matchups (Pollard's number is hidden; he sits between 28 and 30)
+S: Jonathan Taylor | Bijan Robinson | Christian McCaffrey
+A: Josh Jacobs | De'Von Achane | James Cook | Derrick Henry | Javonte Williams
+B: Cam Skattebo | D'Andre Swift | Quinshon Judkins | Rachaad White | Saquon Barkley | J.K. Dobbins
+C: Rico Dowdle | Jordan Mason | Kimani Vidal | Jaylen Warren | Woody Marks
+D: Jacory Croskey-Merritt | Alvin Kamara | Rhamondre Stevenson
+E: Chuba Hubbard | Breece Hall | Chase Brown | Isiah Pacheco
+F: Tyler Allgeier | Tyjae Spears | Tony Pollard | Kyle Monangai
+
+## flock
+captured: final tier board at 19:04-20:00 (read across frames around a stats table and promo overlays), numbered 1-50 plus two tiles past 50 whose numbers stay hidden; the board shows last names with the matchup, full names read from the matchup; the board skips numbers 31-34 (CHUBB is labelled 35, the F tier starts at 36)
+S: Bijan Robinson | Jonathan Taylor | Christian McCaffrey
+A: De'Von Achane | James Cook | Josh Jacobs | Javonte Williams
+B: Saquon Barkley | Derrick Henry | Rachaad White | Cam Skattebo | Quinshon Judkins | Chase Brown | J.K. Dobbins
+C: D'Andre Swift | Jaylen Warren | Breece Hall | Alvin Kamara | Kimani Vidal
+D: Jordan Mason | Rico Dowdle | Rhamondre Stevenson | Jacory Croskey-Merritt | Isiah Pacheco | Woody Marks | Chuba Hubbard
+E: Aaron Jones | Tyler Allgeier | Tony Pollard | RJ Harvey | Nick Chubb
+F: Tyrone Tracy | Tyjae Spears | Justice Hill | TreVeyon Henderson | Kenny Gainwell | Chris Rodriguez Jr.
+G: Kyle Monangai | Emanuel Wilson | Sean Tucker | Brashard Smith | Isaiah Davis | Dylan Sampson | Jerome Ford | Ollie Gordon | Brian Robinson Jr. | Kaleb Johnson | Ray Davis

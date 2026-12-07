@@ -1,0 +1,359 @@
+{
+ "season": 2025,
+ "week": 6,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "Nl-S8ilXykY",
+   "video_url": "https://www.youtube.com/watch?v=Nl-S8ilXykY",
+   "title": "Week 6 Rankings & Tiers (QB/TE/DST)",
+   "published": "2025-10-09",
+   "captured_from": "final tier board at 9:28, quarterbacks first, before the TEs; surname tiles with matchup logos (19 QBs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Daniel Jones"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Michael Penix Jr."
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Jaxson Dart"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "33y__HYpnDY",
+   "video_url": "https://www.youtube.com/watch?v=33y__HYpnDY",
+   "title": "Week 6 QB & TE Rankings + Tiers - 2025 Fantasy Football",
+   "published": "2025-10-09",
+   "captured_from": "final tier board at 24:53, after the TEs (16 QBs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Daniel Jones"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Trevor Lawrence"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "3GyuZtAZ1Bs",
+   "video_url": "https://www.youtube.com/watch?v=3GyuZtAZ1Bs",
+   "title": "Week 6 Fantasy Football QB and TE Rankings (Top 30)",
+   "published": "2025-10-11",
+   "captured_from": "final QB tier board at 42:46, just before the tight ends, read left to right, top to bottom (rows 1-6 to 25-30; 28 QBs, tiles show short names; posted after Thursday night, so the Eagles and Giants QBs are absent; MAC is the 49ers' Mac Jones; the board's bottom edge hides three name labels in the last row, identified by photo and jersey as Jacoby Brissett (Cardinals), Dillon Gabriel (Browns) and Cooper Rush (Ravens), matching the video's chapter list)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Daniel Jones"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Mac Jones"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Bryce Young"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Spencer Rattler"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Michael Penix Jr."
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Cam Ward"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Aaron Rodgers"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Dillon Gabriel"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Cooper Rush"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Joe Flacco"
+    }
+   ]
+  }
+ ]
+}

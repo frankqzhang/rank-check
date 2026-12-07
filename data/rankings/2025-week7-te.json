@@ -1,0 +1,212 @@
+{
+ "season": 2025,
+ "week": 7,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "VYpnHNH5aJI",
+   "video_url": "https://www.youtube.com/watch?v=VYpnHNH5aJI",
+   "title": "Week 7 QB & TE Rankings + Tiers - 2025 Fantasy Football",
+   "published": "2025-10-16",
+   "captured_from": "final tier board at 16:01, tight ends first, before the QBs (16 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "AJ Barner"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Hunter Henry"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "U5dN4MpGbBI",
+   "video_url": "https://www.youtube.com/watch?v=U5dN4MpGbBI",
+   "title": "Week 7 Fantasy Football QB and TE Rankings (Top 26)",
+   "published": "2025-10-18",
+   "captured_from": "final TE tier board at 61:26, after the QBs, read left to right, top to bottom (rows 1-6 to 19-20; 20 TEs, tiles show short names; TAYLOR is Mason Taylor, HOCK is T.J. Hockenson, THEO is Theo Johnson, TAYSOM is Taysom Hill; two tiles have no name label and are named from the hosts' read-through of the board: Darren Waller, 12th, and Michael Mayer, 13th)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Michael Mayer"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Theo Johnson"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Taysom Hill"
+    }
+   ]
+  }
+ ]
+}

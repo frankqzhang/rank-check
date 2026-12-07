@@ -1,0 +1,319 @@
+{
+ "season": 2025,
+ "week": 5,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "Agsz7N3MWao",
+   "video_url": "https://www.youtube.com/watch?v=Agsz7N3MWao",
+   "title": "Week 5 Rankings & Tiers (QB/TE/DST)",
+   "published": "2025-10-02",
+   "captured_from": "tier board at 13:57, after the QBs, before the defenses; surname tiles with matchup logos (19 TEs)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Evan Engram"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "SnLQeqAEQJ4",
+   "video_url": "https://www.youtube.com/watch?v=SnLQeqAEQJ4",
+   "title": "Week 5 QB & TE Rankings + Tiers - 2025 Fantasy Football",
+   "published": "2025-10-02",
+   "captured_from": "final tier board at 14:50, tight ends first, before the QBs (18 TEs; tiles show full names)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "David Njoku"
+    }
+   ]
+  },
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "THnxe78f_ns",
+   "video_url": "https://www.youtube.com/watch?v=THnxe78f_ns",
+   "title": "Week 5 Fantasy Football QB and TE Rankings (Top 30)",
+   "published": "2025-10-04",
+   "captured_from": "final TE tier board at 31:38, after the QBs, read left to right, top to bottom (tiers S to C; 18 TEs, tiles show short names; JUWAN is Juwan Johnson, TAYLOR is Mason Taylor, HOCK is T.J. Hockenson)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Tyler Warren"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Darren Waller"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Brenton Strange"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Mason Taylor"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Harold Fannin Jr."
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Tommy Tremble"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Mark Andrews"
+    }
+   ]
+  }
+ ]
+}

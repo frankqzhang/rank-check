@@ -1,0 +1,761 @@
+{
+ "season": 2025,
+ "week": 7,
+ "position": "RB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "josh-hayden",
+   "creator": "Yahoo Fantasy Football - Josh & Hayden",
+   "channel_url": "https://www.youtube.com/@JoshandHayden",
+   "video_id": "c9ZCX8ggFRc",
+   "video_url": "https://www.youtube.com/watch?v=c9ZCX8ggFRc",
+   "title": "Ranking Every RB Ahead of Week 7 Fantasy Football",
+   "published": "2025-10-15",
+   "captured_from": "final tier board at 46:41, read left to right, top to bottom (rows 1-8 to 33-39); #32 and #35 carry no label, named by the video's chapters as Michael Carter and Bam (Zonovan) Knight; RICO is Carolina's Rico Dowdle, BILL is Washington's Jacory Croskey-Merritt, WOODY is Houston's Woody Marks",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "A",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "Kimani Vidal"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jacory Croskey-Merritt"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 21,
+     "tier": "C",
+     "player": "J.K. Dobbins"
+    },
+    {
+     "rank": 22,
+     "tier": "C",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 23,
+     "tier": "C",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 24,
+     "tier": "C",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 26,
+     "tier": "D",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 27,
+     "tier": "D",
+     "player": "Isiah Pacheco"
+    },
+    {
+     "rank": 28,
+     "tier": "D",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 29,
+     "tier": "D",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 30,
+     "tier": "D",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 31,
+     "tier": "D",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 32,
+     "tier": "D",
+     "player": "Michael Carter"
+    },
+    {
+     "rank": 33,
+     "tier": "E",
+     "player": "Kareem Hunt"
+    },
+    {
+     "rank": 34,
+     "tier": "E",
+     "player": "Nick Chubb"
+    },
+    {
+     "rank": 35,
+     "tier": "E",
+     "player": "Zonovan Knight"
+    },
+    {
+     "rank": 36,
+     "tier": "E",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 37,
+     "tier": "E",
+     "player": "Tyler Allgeier"
+    },
+    {
+     "rank": 38,
+     "tier": "E",
+     "player": "RJ Harvey"
+    },
+    {
+     "rank": 39,
+     "tier": "E",
+     "player": "TreVeyon Henderson"
+    }
+   ]
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "izOKtAFn12w",
+   "video_url": "https://www.youtube.com/watch?v=izOKtAFn12w",
+   "title": "Week 7 Running Back Rankings & Tiers - 2025 Fantasy Football",
+   "published": "2025-10-14",
+   "captured_from": "final tier board at 29:18, numbered 1-36 (empty I row); tiles show full names (BAM KNIGHT is Arizona's Zonovan Knight)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "J.K. Dobbins"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jacory Croskey-Merritt"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Kimani Vidal"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 26,
+     "tier": "F",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Zonovan Knight"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "TreVeyon Henderson"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Michael Carter"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Isiah Pacheco"
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Nick Chubb"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "NBU8V4GaVKY",
+   "video_url": "https://www.youtube.com/watch?v=NBU8V4GaVKY",
+   "title": "Top 30 Running Back Rankings For Week 7 Fantasy Football",
+   "published": "2025-10-15",
+   "captured_from": "final board at 21:52, numbered 1-30 with full names and matchups",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "J.K. Dobbins"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Jacory Croskey-Merritt"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Kimani Vidal"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Michael Carter"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "8jNgrdlGJsM",
+   "video_url": "https://www.youtube.com/watch?v=8jNgrdlGJsM",
+   "title": "Top 40 Running Back Rankings & Tiers - Week 7 Fantasy Football",
+   "published": "2025-10-15",
+   "captured_from": "final tier board at 22:12, numbered 1-36; the board shows last names with the matchup, full names read from the matchup (WILLIAMS #7 vs WAS is Javonte, #8 vs JAX in London is Kyren)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Quinshon Judkins"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Cam Skattebo"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Jacory Croskey-Merritt"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Ashton Jeanty"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "J.K. Dobbins"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Jordan Mason"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Kimani Vidal"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Zonovan Knight"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Woody Marks"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "TreVeyon Henderson"
+    },
+    {
+     "rank": 31,
+     "tier": "E",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 32,
+     "tier": "F",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 33,
+     "tier": "F",
+     "player": "Isiah Pacheco"
+    },
+    {
+     "rank": 34,
+     "tier": "F",
+     "player": "Kareem Hunt"
+    },
+    {
+     "rank": 35,
+     "tier": "F",
+     "player": "Kenny Gainwell"
+    },
+    {
+     "rank": 36,
+     "tier": "F",
+     "player": "Michael Carter"
+    }
+   ]
+  }
+ ]
+}

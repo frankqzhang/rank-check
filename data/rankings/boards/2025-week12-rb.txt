@@ -1,0 +1,42 @@
+## josh-hayden
+captured: final tier board at 42:54, read left to right, top to bottom (rows 1-8 to 33-34); #20 and #32 carry no label, named by the video's chapters as Sean Tucker and Devin Singletary; RICO is Carolina's Rico Dowdle, WOODY is Houston's Woody Marks, BAM is Arizona's Zonovan Knight
+A: Jahmyr Gibbs | Christian McCaffrey | Jonathan Taylor | Bijan Robinson | Derrick Henry | Rico Dowdle | James Cook | Travis Etienne
+B: TreVeyon Henderson | Kyren Williams | Saquon Barkley | Josh Jacobs | Chase Brown | D'Andre Swift | Javonte Williams | Woody Marks
+C: Kareem Hunt | Kenneth Walker III | Breece Hall | Sean Tucker | David Montgomery | Ashton Jeanty | Aaron Jones | Alvin Kamara
+D: Zonovan Knight | Quinshon Judkins | Rhamondre Stevenson | Zach Charbonnet | Tyrone Tracy | Jaylen Warren | Kenny Gainwell | Devin Singletary
+E: Rachaad White | Kyle Monangai | Tyler Allgeier | Blake Corum
+
+
+## kiorkof
+captured: final tier board at 31:21, numbered 1-36 (empty I row); tiles show full names (BAM KNIGHT is Zonovan Knight)
+S: Christian McCaffrey | Jahmyr Gibbs | Jonathan Taylor | Bijan Robinson | TreVeyon Henderson
+A: Derrick Henry | Kyren Williams | Rico Dowdle | Saquon Barkley | James Cook
+B: Emanuel Wilson | Javonte Williams | Travis Etienne | Chase Brown | Woody Marks
+C: Ashton Jeanty | Bucky Irving | Kenneth Walker III | Aaron Jones
+D: Kareem Hunt | Alvin Kamara | Quinshon Judkins
+E: Jaylen Warren | D'Andre Swift | Breece Hall
+F: Zach Charbonnet | David Montgomery | Tyrone Tracy
+G: Kyle Monangai | Bhayshul Tuten | Sean Tucker | Kenny Gainwell
+H: Zonovan Knight | Devin Singletary | Tyjae Spears | Rhamondre Stevenson
+
+## ffr
+captured: final board at 22:33, numbered 1-30 with full names and matchups (BAM KNIGHT is Zonovan Knight)
+S: Christian McCaffrey | Jonathan Taylor | Jahmyr Gibbs
+A: Bijan Robinson | Derrick Henry | James Cook
+B: Saquon Barkley | Rico Dowdle | Kyren Williams
+C: TreVeyon Henderson | Javonte Williams | Chase Brown | Quinshon Judkins
+D: Ashton Jeanty | D'Andre Swift | Breece Hall | Woody Marks | Travis Etienne | Jaylen Warren | Bucky Irving
+E: Kenneth Walker III | Emanuel Wilson | Kareem Hunt
+F: Kyle Monangai | Aaron Jones | Rhamondre Stevenson | Zonovan Knight | Alvin Kamara
+G: Bhayshul Tuten | David Montgomery
+
+## flock
+captured: final tier board at 20:09, numbered 1-38; the board shows last names with the matchup, full names read from the matchup (WILLIAMS #10 vs TB is Kyren, #12 vs PHI is Javonte)
+S: Christian McCaffrey | Jonathan Taylor
+A: Jahmyr Gibbs | Bijan Robinson
+B: James Cook | Saquon Barkley | Rico Dowdle | TreVeyon Henderson
+C: Derrick Henry | Kyren Williams | Chase Brown | Javonte Williams | Ashton Jeanty
+D: Travis Etienne | Emanuel Wilson | Quinshon Judkins | Breece Hall
+E: D'Andre Swift | Kenneth Walker III | Woody Marks | Sean Tucker | Jaylen Warren | Aaron Jones | Zonovan Knight | David Montgomery | Kareem Hunt
+F: Alvin Kamara | Kenny Gainwell | Tyrone Tracy | Devin Singletary | Kyle Monangai | Zach Charbonnet
+G: Rachaad White | Tyler Allgeier | Tony Pollard | Tyjae Spears | Blake Corum | Jordan Mason
