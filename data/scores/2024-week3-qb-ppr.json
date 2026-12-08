@@ -1,0 +1,570 @@
+{
+ "season": 2024,
+ "week": 3,
+ "position": "QB",
+ "scoring": "ppr",
+ "players_who_played": 42,
+ "shared_pool": [
+  "Josh Allen",
+  "Dak Prescott",
+  "Jayden Daniels",
+  "Lamar Jackson",
+  "Joe Burrow",
+  "Sam Darnold",
+  "Patrick Mahomes",
+  "Kyler Murray",
+  "Geno Smith",
+  "Jalen Hurts",
+  "C.J. Stroud",
+  "Baker Mayfield",
+  "Derek Carr",
+  "Anthony Richardson Sr."
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 15,
+ "surprises": [
+  {
+   "player": "Anthony Richardson Sr.",
+   "consensus": 8.5,
+   "finish": 31.0,
+   "points": 7.08,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "flock": 8
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jalen Hurts",
+   "consensus": 3.0,
+   "finish": 24.0,
+   "points": 11.94,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "flock": 2
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Derek Carr",
+   "consensus": 9.5,
+   "finish": 29.0,
+   "points": 8.98,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 5,
+    "flock": 14
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "C.J. Stroud",
+   "consensus": 8.5,
+   "finish": 25.0,
+   "points": 11.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 10,
+    "flock": 7
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Baker Mayfield",
+   "consensus": 11.5,
+   "finish": 27.0,
+   "points": 9.52,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 11,
+    "flock": 12
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Kyler Murray",
+   "consensus": 3.5,
+   "finish": 17.0,
+   "points": 15.78,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "flock": 5
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Dak Prescott",
+   "consensus": 13.5,
+   "finish": 2.0,
+   "points": 29.86,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 14,
+    "flock": 13
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Patrick Mahomes",
+   "consensus": 5.0,
+   "finish": 15.0,
+   "points": 17.38,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 4
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Brock Purdy",
+   "consensus": 13.5,
+   "finish": 5.0,
+   "points": 25.78,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 11
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 21,
+   "did_not_play": [],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5934,
+   "pairwise_shared": [
+    54,
+    91
+   ],
+   "pairwise_accuracy_full_list": 0.5714,
+   "pairwise_full_list": [
+    120,
+    210
+   ],
+   "spearman_shared": 0.2571,
+   "mean_rank_error_shared": 4.0,
+   "top12_hits": 5,
+   "top24_hits": 16,
+   "top12_points": 225.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 2.0,
+     "points": 29.86
+    },
+    {
+     "player": "Sam Darnold",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 6.0,
+     "points": 23.24
+    },
+    {
+     "player": "Jalen Hurts",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 10.0,
+     "points": 11.94
+    }
+   ],
+   "surprise_accuracy": 0.5556,
+   "surprise_calls": [
+    5,
+    9
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    0
+   ],
+   "bust_calls": [
+    3,
+    4
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.4286,
+   "balanced_accuracy": 0.7143,
+   "best_call": {
+    "player": "Derek Carr",
+    "rank": 14,
+    "consensus": 9.5,
+    "finish": 29.0,
+    "points": 8.98,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.5,
+    "gap": 19.5
+   },
+   "worst_call": {
+    "player": "C.J. Stroud",
+    "rank": 7,
+    "consensus": 8.5,
+    "finish": 25.0,
+    "points": 11.8,
+    "kind": "bust",
+    "hit": false,
+    "lean": 1.5,
+    "gap": 16.5
+   },
+   "best_breakout_call": {
+    "player": "Brock Purdy",
+    "rank": 11,
+    "consensus": 13.5,
+    "finish": 5.0,
+    "points": 25.78,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.5,
+    "gap": 8.5
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 15,
+   "did_not_play": [
+    "Jordan Love"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5385,
+   "pairwise_shared": [
+    49,
+    91
+   ],
+   "pairwise_accuracy_full_list": 0.5385,
+   "pairwise_full_list": [
+    49,
+    91
+   ],
+   "spearman_shared": 0.1473,
+   "mean_rank_error_shared": 4.14,
+   "top12_hits": 4,
+   "top24_hits": 10,
+   "top12_points": 206.2,
+   "biggest_misses_shared": [
+    {
+     "player": "Dak Prescott",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 2.0,
+     "points": 29.86
+    },
+    {
+     "player": "Sam Darnold",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 6.0,
+     "points": 23.24
+    },
+    {
+     "player": "Derek Carr",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 13.0,
+     "points": 8.98
+    }
+   ],
+   "surprise_accuracy": 0.4444,
+   "surprise_calls": [
+    4,
+    9
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    2
+   ],
+   "bust_calls": [
+    4,
+    3
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.5714,
+   "balanced_accuracy": 0.2857,
+   "best_call": {
+    "player": "C.J. Stroud",
+    "rank": 10,
+    "consensus": 8.5,
+    "finish": 25.0,
+    "points": 11.8,
+    "kind": "bust",
+    "hit": true,
+    "lean": 1.5,
+    "gap": 16.5
+   },
+   "worst_call": {
+    "player": "Derek Carr",
+    "rank": 5,
+    "consensus": 9.5,
+    "finish": 29.0,
+    "points": 8.98,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.5,
+    "gap": 19.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Brock Purdy",
+    "rank": null,
+    "consensus": 13.5,
+    "finish": 5.0,
+    "points": 25.78,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.5,
+    "gap": 8.5
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 30.92,
+   "finish": 1.0,
+   "played": true,
+   "ffr": 1,
+   "flock": 1
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 29.86,
+   "finish": 2.0,
+   "played": true,
+   "ffr": 13,
+   "flock": 13
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 28.06,
+   "finish": 3.0,
+   "played": true,
+   "ffr": 8,
+   "flock": 9
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 25.98,
+   "finish": 4.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 3
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 25.78,
+   "finish": 5.0,
+   "played": true,
+   "ffr": null,
+   "flock": 11
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 25.36,
+   "finish": 7.0,
+   "played": true,
+   "ffr": 7,
+   "flock": 6
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "MIN",
+   "points": 23.24,
+   "finish": 9.0,
+   "played": true,
+   "ffr": 14,
+   "flock": 19
+  },
+  {
+   "player": "Justin Fields",
+   "team": "PIT",
+   "points": 19.4,
+   "finish": 12.0,
+   "played": true,
+   "ffr": null,
+   "flock": 15
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 19.32,
+   "finish": 14.0,
+   "played": true,
+   "ffr": null,
+   "flock": 21
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 17.38,
+   "finish": 15.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 4
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "ARI",
+   "points": 15.78,
+   "finish": 17.0,
+   "played": true,
+   "ffr": 2,
+   "flock": 5
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 15.56,
+   "finish": 19.0,
+   "played": true,
+   "ffr": null,
+   "flock": 10
+  },
+  {
+   "player": "Gardner Minshew II",
+   "team": "LV",
+   "points": 14.96,
+   "finish": 20.0,
+   "played": true,
+   "ffr": null,
+   "flock": 20
+  },
+  {
+   "player": "Geno Smith",
+   "team": "SEA",
+   "points": 13.36,
+   "finish": 21.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 16
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "ATL",
+   "points": 12.1,
+   "finish": 23.0,
+   "played": true,
+   "ffr": null,
+   "flock": 18
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 11.94,
+   "finish": 24.0,
+   "played": true,
+   "ffr": 4,
+   "flock": 2
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 11.8,
+   "finish": 25.0,
+   "played": true,
+   "ffr": 10,
+   "flock": 7
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "points": 10.42,
+   "finish": 26.0,
+   "played": true,
+   "ffr": null,
+   "flock": 17
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 9.52,
+   "finish": 27.0,
+   "played": true,
+   "ffr": 11,
+   "flock": 12
+  },
+  {
+   "player": "Derek Carr",
+   "team": "NO",
+   "points": 8.98,
+   "finish": 29.0,
+   "played": true,
+   "ffr": 5,
+   "flock": 14
+  },
+  {
+   "player": "Anthony Richardson Sr.",
+   "team": "IND",
+   "points": 7.08,
+   "finish": 31.0,
+   "played": true,
+   "ffr": 9,
+   "flock": 8
+  },
+  {
+   "player": "Jordan Love",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 15,
+   "flock": null
+  }
+ ]
+}

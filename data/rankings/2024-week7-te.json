@@ -1,0 +1,202 @@
+{
+ "season": 2024,
+ "week": 7,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "CmeYPvEpqIU",
+   "video_url": "https://www.youtube.com/watch?v=CmeYPvEpqIU",
+   "title": "Week 7 Tight End & Quarterback Rankings - 2024 Fantasy Football",
+   "published": "2024-10-17",
+   "captured_from": "final TE tier board at 13:49, before the QB section of the same video, numbered 1-16; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Mark Andrews"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "dj_8jmjNsAQ",
+   "video_url": "https://www.youtube.com/watch?v=dj_8jmjNsAQ",
+   "title": "Week 7 Fantasy Football Rankings & Tiers (QB / TE / DST)",
+   "published": "2024-10-17",
+   "captured_from": "final TE tier board at 15:48, after the QBs and before the defenses; numbered 1-18 with full names (the E row is empty), read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Tyler Conklin"
+    }
+   ]
+  }
+ ]
+}

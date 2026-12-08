@@ -1,0 +1,23 @@
+## kiorkof
+captured: final TE tier board at 13:29, just before the QB section of the same video, numbered 1-16; tiles show full names
+S: Dallas Goedert | Dalton Kincaid | Travis Kelce
+A: Jake Ferguson | Brock Bowers
+B: Sam LaPorta | George Kittle | Kyle Pitts
+C: Cole Kmet | Mike Gesicki | Pat Freiermuth
+D: Mark Andrews | Tyler Conklin | Isaiah Likely
+E: Zach Ertz | Dalton Schultz
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Kittle "if he plays this game he's my number one", Bowers, Goedert 3, Ferguson and Kincaid 4-5, LaPorta and Kelce 6-7, Pitts 8, Strange 9, Likely 10, Kmet, Hill 12, then a last tier of Conklin, Gesicki and Ertz); 15 TEs
+S: George Kittle | Brock Bowers
+A: Dallas Goedert | Jake Ferguson | Dalton Kincaid
+B: Sam LaPorta | Travis Kelce | Kyle Pitts | Brenton Strange
+C: Isaiah Likely | Cole Kmet | Taysom Hill
+D: Tyler Conklin | Mike Gesicki | Zach Ertz
+
+## flock
+captured: final TE tier board at 20:19, after the QBs and before the defenses; numbered 1-18 with full names (the D row is empty; a stats panel covers the rows below it), read left to right
+S: Brock Bowers | Dalton Kincaid | Dallas Goedert
+A: Travis Kelce | Kyle Pitts | Mark Andrews
+B: Zach Ertz | Isaiah Likely | Cole Kmet | Mike Gesicki | Pat Freiermuth
+C: Taysom Hill | Dalton Schultz | Colby Parkinson | Tyler Conklin | Cade Otton | Noah Fant | Hunter Henry

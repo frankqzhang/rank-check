@@ -1,0 +1,34 @@
+## kiorkof
+captured: final tier board at 33:20, numbered 1-40; tiles show full names
+S: Saquon Barkley | De'Von Achane | Joe Mixon | Bijan Robinson | Jahmyr Gibbs
+A: Derrick Henry | Josh Jacobs | Chase Brown | Breece Hall | Christian McCaffrey
+B: Bucky Irving | Kyren Williams | James Cook | Kenneth Walker III | David Montgomery
+C: Jonathan Taylor | Alvin Kamara | Aaron Jones | Chuba Hubbard
+D: Tony Pollard | Rachaad White | James Conner
+E: Rico Dowdle | Tyrone Tracy Jr. | Rhamondre Stevenson
+F: Isiah Pacheco | Najee Harris | Gus Edwards
+G: D'Andre Swift | Jaylen Warren | Tank Bigsby | Nick Chubb
+H: Jeremy McNichols | Ameer Abdullah | Javonte Williams | Kareem Hunt | Travis Etienne
+I: Tyjae Spears | Chris Rodriguez Jr. | Roschon Johnson
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Mixon 1, Gibbs 2, Barkley 3, Henry 4, Walker 5, Robinson 6, Achane 7, Jacobs 8, Cook 9, Brown 10, Williams 11, Kamara 12, Hall "tentatively" 13, Montgomery 14, Hubbard "still ranked over Christian McCaffrey", McCaffrey 16, Tracy 17, Taylor 18, Irving 19, Jones 20, Pacheco 21, Dowdle 22, Stevenson and Pollard 23-24, McNichols 25, Conner 26, Swift 27, White 28, Harris and Warren 29-30); 30 RBs
+S: Joe Mixon | Jahmyr Gibbs | Saquon Barkley | Derrick Henry
+A: Kenneth Walker III | Bijan Robinson | De'Von Achane | Josh Jacobs
+B: James Cook | Chase Brown | Kyren Williams | Alvin Kamara
+C: Breece Hall | David Montgomery | Chuba Hubbard | Christian McCaffrey
+D: Tyrone Tracy Jr. | Jonathan Taylor | Bucky Irving | Aaron Jones
+E: Isiah Pacheco | Rico Dowdle | Rhamondre Stevenson | Tony Pollard | Jeremy McNichols | James Conner
+F: D'Andre Swift | Rachaad White | Najee Harris | Jaylen Warren
+
+## flock
+captured: final tier board at 17:42, numbered 1-36 with full names, read left to right
+S: Saquon Barkley
+A: Joe Mixon | Derrick Henry | Alvin Kamara | De'Von Achane | Bijan Robinson
+B: Jahmyr Gibbs | Christian McCaffrey | Kyren Williams | Breece Hall | Chase Brown | Josh Jacobs
+C: James Cook | David Montgomery | Kenneth Walker III | Isiah Pacheco | Jonathan Taylor
+D: Aaron Jones | Chuba Hubbard | James Conner | Bucky Irving | Tony Pollard
+E: Tyrone Tracy Jr. | D'Andre Swift
+F: Brian Robinson Jr. | Rhamondre Stevenson | Gus Edwards | Rachaad White | Rico Dowdle | Najee Harris | Nick Chubb
+G: Javonte Williams | Travis Etienne Jr.
+H: Austin Ekeler | Jaylen Warren | Kareem Hunt

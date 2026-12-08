@@ -1,0 +1,212 @@
+{
+ "season": 2024,
+ "week": 2,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "ACexl1Ufk30",
+   "video_url": "https://www.youtube.com/watch?v=ACexl1Ufk30",
+   "title": "Top 16 TE & QB Rankings - Week 2 Fantasy Football",
+   "published": "2024-09-12",
+   "captured_from": "final QB tier board at 13:42, just before the TE section of the same video, numbered 1-16; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Anthony Richardson"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Joe Burrow"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "m9wd_TTJyjo",
+   "video_url": "https://www.youtube.com/watch?v=m9wd_TTJyjo",
+   "title": "Week 2 Rankings & Tiers (QB / TE / DST)",
+   "published": "2024-09-13",
+   "captured_from": "final QB tier board at 8:37, quarterbacks first, before the TEs; 20 tiles visible, numbered 1-20 with full names (any lower row sits below the video frame; posted after Thursday night, so the Bills and Dolphins QBs are absent), read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Anthony Richardson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 9,
+     "tier": "D",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 10,
+     "tier": "D",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 13,
+     "tier": "E",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 17,
+     "tier": "F",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 18,
+     "tier": "F",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 19,
+     "tier": "F",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 20,
+     "tier": "F",
+     "player": "Geno Smith"
+    }
+   ]
+  }
+ ]
+}

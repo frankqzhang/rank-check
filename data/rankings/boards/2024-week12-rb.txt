@@ -1,0 +1,33 @@
+## kiorkof
+captured: final tier board at 33:18, numbered 1-36; tiles show full names
+S: Christian McCaffrey | De'Von Achane | Joe Mixon | Saquon Barkley | Derrick Henry
+A: James Conner | Josh Jacobs | Jahmyr Gibbs
+B: Kyren Williams | Kenneth Walker III | David Montgomery | Jonathan Taylor | Brian Robinson Jr.
+C: Bucky Irving | Rhamondre Stevenson | Isiah Pacheco | J.K. Dobbins | Najee Harris
+D: Aaron Jones | Chuba Hubbard | Tyrone Tracy Jr. | Rachaad White
+E: Tony Pollard | D'Andre Swift | Javonte Williams
+F: Nick Chubb | Jaylen Warren | Rico Dowdle | Austin Ekeler
+G: Ameer Abdullah | Kareem Hunt
+H: Roschon Johnson | Cam Akers
+I: Jerome Ford | Trey Benson | Jonathon Brooks
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Henry 4, Gibbs 5, McCaffrey and Jacobs "in the same tier", Williams 8, Conner and Walker 9-10, Robinson 11, Montgomery 12, Tracy 13, Dobbins 14, Taylor 15, Pacheco 16, Harris 17, White 18, Pollard 19, Swift 20, Hubbard 22, Irving 23, Jones 24, Williams 25, Dowdle 26, Chubb 27, Johnson 29, Warren 30); Stevenson (21) and Estime (28) come between spoken ranks; 30 RBs
+S: Joe Mixon | Saquon Barkley | De'Von Achane
+A: Derrick Henry | Jahmyr Gibbs | Christian McCaffrey | Josh Jacobs
+B: Kyren Williams | James Conner | Kenneth Walker III | Brian Robinson Jr. | David Montgomery
+C: Tyrone Tracy Jr. | J.K. Dobbins | Jonathan Taylor | Isiah Pacheco | Najee Harris
+D: Rachaad White | Tony Pollard | D'Andre Swift | Rhamondre Stevenson | Chuba Hubbard
+E: Bucky Irving | Aaron Jones | Javonte Williams | Rico Dowdle | Nick Chubb
+F: Audric Estime | Roschon Johnson | Jaylen Warren
+
+## flock
+captured: final tier board at 17:10 (titled Top 40; the board holds 37, the H row is empty), numbered 1-37 with full names, read left to right
+S: Saquon Barkley | Christian McCaffrey | De'Von Achane | Joe Mixon | Derrick Henry | Kyren Williams | Jahmyr Gibbs
+A: Kenneth Walker III | Josh Jacobs | James Conner | David Montgomery | Jonathan Taylor
+B: Brian Robinson Jr. | Isiah Pacheco | J.K. Dobbins | Aaron Jones
+C: D'Andre Swift | Tyrone Tracy Jr. | Rhamondre Stevenson | Rachaad White
+D: Chuba Hubbard | Javonte Williams | Najee Harris | Tony Pollard
+E: Bucky Irving | Rico Dowdle | Nick Chubb
+F: Kareem Hunt | Austin Ekeler | Audric Estime | Jaylen Warren | Jonathon Brooks | Cam Akers
+G: Roschon Johnson | Gus Edwards | Jerome Ford | Justice Hill

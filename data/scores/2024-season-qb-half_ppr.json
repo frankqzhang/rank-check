@@ -1,0 +1,243 @@
+{
+ "season": 2024,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "weeks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  11,
+  12,
+  14,
+  15,
+  16
+ ],
+ "surprise_spots": 8,
+ "surprises": 92,
+ "leaderboard": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "weeks_scored": 12,
+   "surprise_accuracy": 0.5075,
+   "surprise_calls": [
+    34,
+    67
+   ],
+   "surprise_pushes": 16,
+   "breakout_calls": [
+    12,
+    4
+   ],
+   "bust_calls": [
+    22,
+    29
+   ],
+   "breakout_accuracy": 0.75,
+   "bust_accuracy": 0.4314,
+   "balanced_accuracy": 0.5907,
+   "weeks_won": 8,
+   "weeks_won_by": {
+    "balanced": 8,
+    "breakouts": 8
+   },
+   "weekly_by": {
+    "balanced": {
+     "1": 0.75,
+     "2": 0.7857,
+     "4": 0.6666,
+     "5": 0.25,
+     "8": 0.625,
+     "9": 0.2,
+     "10": 0.625,
+     "11": 0.5,
+     "12": 0.6666,
+     "14": 0.0,
+     "15": 0.7,
+     "16": 0.75
+    },
+    "breakouts": {
+     "1": 1.0,
+     "2": 1.0,
+     "4": 0.3333,
+     "5": null,
+     "8": 1.0,
+     "9": 0.0,
+     "10": 1.0,
+     "11": 0.5,
+     "12": 1.0,
+     "14": null,
+     "15": 1.0,
+     "16": 1.0
+    }
+   },
+   "pairwise_accuracy_shared": 0.6008,
+   "pairwise_shared": [
+    769,
+    1280
+   ],
+   "avg_weekly_accuracy": 0.6023,
+   "weeks_won_pairs": 5,
+   "avg_spearman": 0.2669,
+   "top12_hit_rate": 0.5764,
+   "top24_hit_rate": 0.5833,
+   "avg_top12_points": 242.6,
+   "weekly_accuracy": {
+    "1": 0.7692,
+    "2": 0.5824,
+    "4": 0.4095,
+    "5": 0.5385,
+    "8": 0.4762,
+    "9": 0.775,
+    "10": 0.5934,
+    "11": 0.5048,
+    "12": 0.5667,
+    "14": 0.8667,
+    "15": 0.675,
+    "16": 0.4706
+   }
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "weeks_scored": 13,
+   "surprise_accuracy": 0.5263,
+   "surprise_calls": [
+    40,
+    76
+   ],
+   "surprise_pushes": 16,
+   "breakout_calls": [
+    7,
+    11
+   ],
+   "bust_calls": [
+    33,
+    25
+   ],
+   "breakout_accuracy": 0.3889,
+   "bust_accuracy": 0.569,
+   "balanced_accuracy": 0.4789,
+   "weeks_won": 6,
+   "weeks_won_by": {
+    "balanced": 6,
+    "breakouts": 5
+   },
+   "weekly_by": {
+    "balanced": {
+     "1": 0.8334,
+     "2": 0.2143,
+     "3": 0.7143,
+     "4": 0.3333,
+     "5": 0.75,
+     "8": 0.375,
+     "9": 0.8,
+     "10": 0.375,
+     "11": 0.5,
+     "12": 0.3333,
+     "14": 1.0,
+     "15": 0.3,
+     "16": 0.25
+    },
+    "breakouts": {
+     "1": 1.0,
+     "2": 0.0,
+     "3": 1.0,
+     "4": 0.6667,
+     "5": null,
+     "8": 0.0,
+     "9": 1.0,
+     "10": 0.0,
+     "11": 0.5,
+     "12": 0.0,
+     "14": null,
+     "15": 0.0,
+     "16": 0.0
+    }
+   },
+   "pairwise_accuracy_shared": 0.6061,
+   "pairwise_shared": [
+    831,
+    1371
+   ],
+   "avg_weekly_accuracy": 0.6094,
+   "weeks_won_pairs": 9,
+   "avg_spearman": 0.303,
+   "top12_hit_rate": 0.5385,
+   "top24_hit_rate": 0.6987,
+   "avg_top12_points": 237.8,
+   "weekly_accuracy": {
+    "1": 0.8132,
+    "2": 0.6484,
+    "3": 0.5934,
+    "4": 0.3714,
+    "5": 0.5495,
+    "8": 0.4667,
+    "9": 0.7417,
+    "10": 0.7253,
+    "11": 0.5143,
+    "12": 0.5667,
+    "14": 0.7238,
+    "15": 0.7,
+    "16": 0.5074
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "weeks_scored": 2,
+   "surprise_accuracy": 0.375,
+   "surprise_calls": [
+    6,
+    16
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    3
+   ],
+   "bust_calls": [
+    6,
+    7
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.4615,
+   "balanced_accuracy": 0.2308,
+   "weeks_won": 0,
+   "weeks_won_by": {
+    "balanced": 0,
+    "breakouts": 0
+   },
+   "weekly_by": {
+    "balanced": {
+     "1": 0.1666,
+     "3": 0.2857
+    },
+    "breakouts": {
+     "1": 0.0,
+     "3": 0.0
+    }
+   },
+   "pairwise_accuracy_shared": 0.6484,
+   "pairwise_shared": [
+    118,
+    182
+   ],
+   "avg_weekly_accuracy": 0.6483,
+   "weeks_won_pairs": 0,
+   "avg_spearman": 0.4022,
+   "top12_hit_rate": 0.4583,
+   "top24_hit_rate": 0.4583,
+   "avg_top12_points": 211.8,
+   "weekly_accuracy": {
+    "1": 0.7582,
+    "3": 0.5385
+   }
+  }
+ ]
+}

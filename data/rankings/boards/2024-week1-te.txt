@@ -1,0 +1,27 @@
+## kiorkof
+captured: final TE tier board at 16:28, just before the QB section, numbered 1-16; tiles show full names
+S: Travis Kelce | Sam LaPorta
+A: Trey McBride | Dalton Kincaid | Evan Engram | Mark Andrews
+B: George Kittle | Kyle Pitts
+C: David Njoku | Jake Ferguson
+D: Taysom Hill | Pat Freiermuth | Hunter Henry
+E: Dallas Goedert | Brock Bowers | Dalton Schultz
+
+## ffr
+captured: from the spoken rankings in the video's transcript, checked against the named tier board at 12:31: tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Andrews, Kelce 2, LaPorta 3, Kincaid 4, McBride, Kittle 6, Engram 7, Pitts 8, Ferguson 9, Njoku 10, Conklin 11, Hill 12, Bowers 13 (the captions mishear his name; the board tile reads Brock Bowers), Ertz 14, Goedert 15); 15 TEs
+S: Mark Andrews | Travis Kelce | Sam LaPorta
+A: Dalton Kincaid | Trey McBride | George Kittle | Evan Engram
+B: Kyle Pitts | Jake Ferguson | David Njoku
+C: Tyler Conklin | Taysom Hill | Brock Bowers
+D: Zach Ertz | Dallas Goedert
+
+## flock
+captured: final TE tier board at 16:21, after the QBs and before the defenses; numbered 1-27 with full names, read left to right
+S: Sam LaPorta | Travis Kelce
+A: Trey McBride | Mark Andrews | Dalton Kincaid
+B: Kyle Pitts | Evan Engram | George Kittle
+C: Jake Ferguson | David Njoku
+D: Dallas Goedert | Brock Bowers | Dalton Schultz | Taysom Hill
+E: Luke Musgrave | Pat Freiermuth
+F: Cole Kmet | Cade Otton | Noah Fant | Hunter Henry | Tyler Conklin
+G: Jonnu Smith | Juwan Johnson | Mike Gesicki | Ben Sinnott | Greg Dulcich | Isaiah Likely

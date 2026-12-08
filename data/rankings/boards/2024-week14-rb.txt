@@ -1,0 +1,32 @@
+## kiorkof
+captured: final tier board at 30:32, numbered 1-36 (tier I left empty); tiles show full names
+S: Saquon Barkley | Alvin Kamara | Bijan Robinson | De'Von Achane | Chase Brown
+A: Josh Jacobs | Bucky Irving | Jahmyr Gibbs | James Cook | Tony Pollard
+B: David Montgomery | Kyren Williams | Kenneth Walker III | James Conner | Isaac Guerendo
+C: Rico Dowdle | Breece Hall | Aaron Jones | Najee Harris | Isiah Pacheco
+D: Chuba Hubbard | Rachaad White | Tyrone Tracy Jr. | Travis Etienne
+E: D'Andre Swift | Jaylen Warren
+F: Nick Chubb | Gus Edwards | Tank Bigsby | Alexander Mattison
+G: Tyjae Spears | Ameer Abdullah
+H: Kenny Gainwell | Jamaal Williams | Ray Davis | Zach Charbonnet
+
+## ffr
+captured: the video has no captions, so the order comes from the name table shown under the faces-only board for each player or pair as they came up, matched tile by tile to the board at 19:02 (tier rows S 1, A 5, B 4, C 5, D 6, E 4, F 2, G 3); 30 RBs
+S: Saquon Barkley
+A: Bijan Robinson | De'Von Achane | Jahmyr Gibbs | Chase Brown | Alvin Kamara
+B: James Cook | Kyren Williams | Bucky Irving | Josh Jacobs
+C: David Montgomery | Isaac Guerendo | Breece Hall | James Conner | Kenneth Walker III
+D: D'Andre Swift | Aaron Jones | Chuba Hubbard | Tyrone Tracy Jr. | Rico Dowdle | Najee Harris
+E: Tony Pollard | Rachaad White | Nick Chubb | Jaylen Warren
+F: Alexander Mattison | Isiah Pacheco
+G: Kimani Vidal | Gus Edwards | Travis Etienne Jr.
+
+## flock
+captured: final tier board at 22:32 (titled Top 36; 33 tiles are visible, numbered 1-33 with full names; any lower row sits below the video frame), read left to right
+S: Saquon Barkley
+A: De'Von Achane | Alvin Kamara | Chase Brown | Bijan Robinson | Jahmyr Gibbs
+B: Kyren Williams | James Cook | Breece Hall | Bucky Irving | Josh Jacobs
+C: David Montgomery | Kenneth Walker III | Isiah Pacheco | James Conner
+D: Najee Harris | Aaron Jones | Isaac Guerendo | Rico Dowdle | Tony Pollard | D'Andre Swift | Tyrone Tracy Jr.
+E: Nick Chubb | Chuba Hubbard | Rachaad White
+F: Jaylen Warren | Travis Etienne Jr. | Gus Edwards | Jonathon Brooks | Kareem Hunt | Jerome Ford | Zach Charbonnet | Tyler Allgeier

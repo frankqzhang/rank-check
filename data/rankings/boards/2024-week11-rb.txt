@@ -1,0 +1,32 @@
+## kiorkof
+captured: final tier board at 32:53 (a schedule segment follows), numbered 1-36; tiles show full names
+S: Christian McCaffrey | Bijan Robinson | Joe Mixon
+A: De'Von Achane | Jonathan Taylor | Saquon Barkley | Derrick Henry
+B: Kyren Williams | Alvin Kamara | Jahmyr Gibbs | Chase Brown | Josh Jacobs
+C: Kenneth Walker III | Kareem Hunt | Aaron Jones
+D: Breece Hall | David Montgomery | James Cook
+E: Austin Ekeler | D'Andre Swift | J.K. Dobbins | Rhamondre Stevenson
+F: Nick Chubb | Tony Pollard | Najee Harris
+G: Travis Etienne | Alexander Mattison | Rico Dowdle
+H: Audric Estime | Jaylen Warren | Tyjae Spears
+I: Tyler Allgeier | Jerome Ford | Tank Bigsby | Gus Edwards | Braelon Allen
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Achane 5, McCaffrey 6, Kamara 7, Williams 8, Gibbs 9, Walker 10, Taylor 11, Hall 12, Montgomery 13, Hunt 14, Cook 15, Brown 16, Jacobs 17, Dobbins 19, Chubb 20, Jones 21, Harris 22, Stevenson 23, Robinson 24, Dowdle 25, Mattison 27, Estime 28, Etienne 29, Warren 30); Swift (18) and Pollard (26, the Titans back "sharing opportunities with Tyjae Spears") come between spoken ranks; 30 RBs
+S: Saquon Barkley | Joe Mixon | Derrick Henry | Bijan Robinson
+A: De'Von Achane | Christian McCaffrey | Alvin Kamara | Kyren Williams | Jahmyr Gibbs | Kenneth Walker III
+B: Jonathan Taylor | Breece Hall | David Montgomery | Kareem Hunt | James Cook
+C: Chase Brown | Josh Jacobs | D'Andre Swift | J.K. Dobbins
+D: Nick Chubb | Aaron Jones | Najee Harris | Rhamondre Stevenson
+E: Brian Robinson Jr. | Rico Dowdle | Tony Pollard
+F: Alexander Mattison | Audric Estime | Travis Etienne | Jaylen Warren
+
+## flock
+captured: final tier board at 16:49, numbered 1-40 with full names, read left to right
+S: Christian McCaffrey | Saquon Barkley | De'Von Achane | Derrick Henry | Alvin Kamara | Kyren Williams | Joe Mixon | Bijan Robinson
+A: Breece Hall | Jahmyr Gibbs | Kenneth Walker III | Jonathan Taylor | Chase Brown
+B: David Montgomery | Aaron Jones | Josh Jacobs | James Cook | Kareem Hunt
+C: J.K. Dobbins | Brian Robinson Jr. | D'Andre Swift | Rhamondre Stevenson
+D: Najee Harris | Tony Pollard | Nick Chubb | Rico Dowdle
+E: Travis Etienne Jr. | Audric Estime | Javonte Williams | Alexander Mattison | Austin Ekeler | Jaylen Warren
+F: Tyler Allgeier | Gus Edwards | Ray Davis | Tank Bigsby | Roschon Johnson | Tyjae Spears | Raheem Mostert | Braelon Allen

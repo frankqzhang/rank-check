@@ -1,0 +1,207 @@
+{
+ "season": 2024,
+ "week": 9,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "rnxKNzPJ-g0",
+   "video_url": "https://www.youtube.com/watch?v=rnxKNzPJ-g0",
+   "title": "Week 9 Tight End & Quarterback Rankings - 2024 Fantasy Football",
+   "published": "2024-10-31",
+   "captured_from": "final TE tier board at 14:42, before the QB section of the same video, numbered 1-16; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Mike Gesicki"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "XuKkaaE0uSg",
+   "video_url": "https://www.youtube.com/watch?v=XuKkaaE0uSg",
+   "title": "Week 9 Fantasy Football Rankings (QB / TE / DST)",
+   "published": "2024-10-31",
+   "captured_from": "final TE tier board at 9:56, tight ends first in this video, before the QBs; numbered 1-19 with full names (the E row is empty), read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Cole Kmet"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Mike Gesicki"
+    }
+   ]
+  }
+ ]
+}

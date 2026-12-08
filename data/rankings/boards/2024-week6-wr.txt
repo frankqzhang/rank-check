@@ -1,0 +1,32 @@
+## kiorkof
+captured: final tier board at 35:06, numbered 1-40 (tier I left empty); tiles show full names
+S: Ja'Marr Chase | CeeDee Lamb | Malik Nabers | Amon-Ra St. Brown | Drake London
+A: A.J. Brown | Jayden Reed | Deebo Samuel | Chris Godwin | Stefon Diggs
+B: DK Metcalf | DJ Moore | Brandon Aiyuk | Tee Higgins | Garrett Wilson
+C: Zay Flowers | Terry McLaurin | Diontae Johnson | DeVonta Smith
+D: Tank Dell | Marvin Harrison Jr. | Mike Evans | Darnell Mooney
+E: George Pickens | Brian Thomas Jr. | Rashid Shaheed | Calvin Ridley | Chris Olave
+F: Jakobi Meyers | Ladd McConkey | Dontayvion Wicks | Amari Cooper | Michael Pittman Jr.
+G: Wan'Dale Robinson | Jaxon Smith-Njigba | Jameson Williams | Khalil Shakir
+H: Jalen Tolbert | Courtland Sutton | Tyler Lockett
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Nabers 4, Reed 5, Lamb 6, Samuel 7, Metcalf 8, Harrison 9, London 10, Diggs 11, Godwin 12, Moore 13, McLaurin 14, Wilson 15, Johnson 16, Evans 17, Smith 18, Shakir 19, Higgins 20, Mooney 21, Thomas 23, Flowers 24, Aiyuk 25, Meyers 26, Downs 28, Robinson 29, Pickens 30); Olave (22) and Dell (27) round out their tiers without a spoken number; 30 WRs
+S: Ja'Marr Chase | A.J. Brown | Amon-Ra St. Brown
+A: Malik Nabers | Jayden Reed | CeeDee Lamb
+B: Deebo Samuel | DK Metcalf | Marvin Harrison Jr. | Drake London
+C: Stefon Diggs | Chris Godwin | DJ Moore
+D: Terry McLaurin | Garrett Wilson | Diontae Johnson | Mike Evans
+E: DeVonta Smith | Khalil Shakir | Tee Higgins | Darnell Mooney | Chris Olave
+F: Brian Thomas Jr. | Zay Flowers | Brandon Aiyuk | Jakobi Meyers | Tank Dell
+G: Josh Downs | Wan'Dale Robinson | George Pickens
+
+## flock
+captured: final tier board at 28:36 (between sponsor panels), numbered 1-49 with full names, read left to right; row G stays empty
+S: CeeDee Lamb | Ja'Marr Chase | Amon-Ra St. Brown | Malik Nabers | A.J. Brown | Drake London
+A: Stefon Diggs | Deebo Samuel | Jayden Reed | Garrett Wilson | Chris Godwin
+B: DK Metcalf | Diontae Johnson | DeVonta Smith | Brandon Aiyuk | DJ Moore | Marvin Harrison Jr. | Mike Evans | Terry McLaurin | Brian Thomas Jr. | Tee Higgins
+C: George Pickens | Zay Flowers | Amari Cooper | Christian Kirk | Darnell Mooney | Tank Dell | Jaxon Smith-Njigba | Dontayvion Wicks
+D: Chris Olave | Jameson Williams | Calvin Ridley | Josh Downs | Wan'Dale Robinson | Jalen Tolbert
+E: DeAndre Hopkins | Jakobi Meyers | Ladd McConkey | Keon Coleman | Khalil Shakir | Rashid Shaheed | Rome Odunze
+F: Xavier Legette | Keenan Allen | Courtland Sutton | Michael Wilson | Romeo Doubs | Quentin Johnston | Jerry Jeudy

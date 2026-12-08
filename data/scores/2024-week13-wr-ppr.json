@@ -1,0 +1,1153 @@
+{
+ "season": 2024,
+ "week": 13,
+ "position": "WR",
+ "scoring": "ppr",
+ "players_who_played": 165,
+ "shared_pool": [
+  "Terry McLaurin",
+  "Mike Evans",
+  "DJ Moore",
+  "Ladd McConkey",
+  "Ja'Marr Chase",
+  "Tyreek Hill",
+  "Nico Collins",
+  "Jayden Reed",
+  "Tee Higgins",
+  "Drake London",
+  "Puka Nacua",
+  "Marvin Harrison Jr.",
+  "Justin Jefferson",
+  "George Pickens",
+  "Courtland Sutton",
+  "Jakobi Meyers",
+  "Malik Nabers",
+  "Amon-Ra St. Brown",
+  "Jaxon Smith-Njigba",
+  "A.J. Brown",
+  "Jaylen Waddle",
+  "DK Metcalf",
+  "Zay Flowers",
+  "Garrett Wilson",
+  "Jauan Jennings",
+  "Calvin Ridley",
+  "CeeDee Lamb",
+  "Darnell Mooney",
+  "Cooper Kupp"
+ ],
+ "surprise_spots": 12,
+ "surprise_depth": 30,
+ "surprises": [
+  {
+   "player": "Cooper Kupp",
+   "consensus": 5.7,
+   "finish": 74.0,
+   "points": 4.7,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 5,
+    "ffr": 6,
+    "flock": 6
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "CeeDee Lamb",
+   "consensus": 12.0,
+   "finish": 68.5,
+   "points": 5.9,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 11,
+    "ffr": 15,
+    "flock": 10
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof",
+    "flock"
+   ]
+  },
+  {
+   "player": "Darnell Mooney",
+   "consensus": 24.3,
+   "finish": 72.0,
+   "points": 5.0,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 28,
+    "ffr": 19,
+    "flock": 26
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Calvin Ridley",
+   "consensus": 27.3,
+   "finish": 65.0,
+   "points": 6.5,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 29,
+    "ffr": 25,
+    "flock": 28
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Jauan Jennings",
+   "consensus": 20.0,
+   "finish": 53.0,
+   "points": 8.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 17,
+    "ffr": 12,
+    "flock": 31
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Khalil Shakir",
+   "consensus": 29.0,
+   "finish": 61.0,
+   "points": 7.0,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 25,
+    "ffr": null,
+    "flock": 37
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "A.J. Brown",
+   "consensus": 3.0,
+   "finish": 34.5,
+   "points": 11.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 4,
+    "ffr": 3,
+    "flock": 2
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Garrett Wilson",
+   "consensus": 19.7,
+   "finish": 49.5,
+   "points": 9.1,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 27,
+    "ffr": 18,
+    "flock": 14
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Jerry Jeudy",
+   "consensus": 30.7,
+   "finish": 1.0,
+   "points": 40.5,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 37,
+    "ffr": null,
+    "flock": 30
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "consensus": 4.7,
+   "finish": 32.0,
+   "points": 12.3,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 6,
+    "ffr": 4,
+    "flock": 4
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Keenan Allen",
+   "consensus": 30.7,
+   "finish": 4.5,
+   "points": 24.3,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 30,
+    "ffr": null,
+    "flock": 42
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "DK Metcalf",
+   "consensus": 16.7,
+   "finish": 38.5,
+   "points": 10.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 19,
+    "ffr": 11,
+    "flock": 20
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Zay Flowers",
+   "consensus": 24.3,
+   "finish": 42.0,
+   "points": 10.1,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 31,
+    "ffr": 17,
+    "flock": 25
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "DJ Moore",
+   "consensus": 23.7,
+   "finish": 7.0,
+   "points": 23.7,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 20,
+    "ffr": 20,
+    "flock": 32
+   },
+   "right": [
+    "kiorkof",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "consensus": 17.3,
+   "finish": 33.0,
+   "points": 11.9,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 21,
+    "ffr": 10,
+    "flock": 21
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Justin Jefferson",
+   "consensus": 6.3,
+   "finish": 22.0,
+   "points": 16.9,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 7,
+    "ffr": 7,
+    "flock": 5
+   },
+   "right": [
+    "kiorkof",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Puka Nacua",
+   "consensus": 5.0,
+   "finish": 19.5,
+   "points": 17.3,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 3,
+    "ffr": 5,
+    "flock": 7
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 43,
+   "did_not_play": [
+    "DeVonta Smith"
+   ],
+   "shared_pool_size": 29,
+   "pairwise_accuracy_shared": 0.5679,
+   "pairwise_shared": [
+    230,
+    405
+   ],
+   "pairwise_accuracy_full_list": 0.6221,
+   "pairwise_full_list": [
+    535,
+    860
+   ],
+   "spearman_shared": 0.2215,
+   "mean_rank_error_shared": 8.14,
+   "top12_hits": 1,
+   "top24_hits": 16,
+   "top12_points": 177.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Cooper Kupp",
+     "ranked_in_pool": 5,
+     "finished_in_pool": 29.0,
+     "points": 4.7
+    },
+    {
+     "player": "Jayden Reed",
+     "ranked_in_pool": 28,
+     "finished_in_pool": 8.0,
+     "points": 19.7
+    },
+    {
+     "player": "Terry McLaurin",
+     "ranked_in_pool": 21,
+     "finished_in_pool": 1.0,
+     "points": 27.3
+    }
+   ],
+   "surprise_accuracy": 0.6471,
+   "surprise_calls": [
+    11,
+    17
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    2,
+    1
+   ],
+   "bust_calls": [
+    9,
+    5
+   ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.6429,
+   "balanced_accuracy": 0.6548,
+   "best_call": {
+    "player": "Garrett Wilson",
+    "rank": 27,
+    "consensus": 19.7,
+    "finish": 49.5,
+    "points": 9.1,
+    "kind": "bust",
+    "hit": true,
+    "lean": 7.3,
+    "gap": 29.8
+   },
+   "worst_call": {
+    "player": "Khalil Shakir",
+    "rank": 25,
+    "consensus": 29.0,
+    "finish": 61.0,
+    "points": 7.0,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 32.0
+   },
+   "best_breakout_call": {
+    "player": "DJ Moore",
+    "rank": 20,
+    "consensus": 23.7,
+    "finish": 7.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.7,
+    "gap": 16.7
+   },
+   "worst_breakout_call": {
+    "player": "Jerry Jeudy",
+    "rank": 37,
+    "consensus": 30.7,
+    "finish": 1.0,
+    "points": 40.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 29.7
+   }
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 46,
+   "did_not_play": [
+    "DeVonta Smith",
+    "Keon Coleman"
+   ],
+   "shared_pool_size": 29,
+   "pairwise_accuracy_shared": 0.5877,
+   "pairwise_shared": [
+    238,
+    405
+   ],
+   "pairwise_accuracy_full_list": 0.6339,
+   "pairwise_full_list": [
+    599,
+    945
+   ],
+   "spearman_shared": 0.2594,
+   "mean_rank_error_shared": 7.93,
+   "top12_hits": 4,
+   "top24_hits": 15,
+   "top12_points": 199.9,
+   "biggest_misses_shared": [
+    {
+     "player": "DJ Moore",
+     "ranked_in_pool": 27,
+     "finished_in_pool": 3.0,
+     "points": 23.7
+    },
+    {
+     "player": "Cooper Kupp",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 29.0,
+     "points": 4.7
+    },
+    {
+     "player": "A.J. Brown",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 20.0,
+     "points": 11.6
+    }
+   ],
+   "surprise_accuracy": 0.5882,
+   "surprise_calls": [
+    10,
+    17
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    1,
+    2
+   ],
+   "bust_calls": [
+    9,
+    5
+   ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.6429,
+   "balanced_accuracy": 0.4881,
+   "best_call": {
+    "player": "Jauan Jennings",
+    "rank": 31,
+    "consensus": 20.0,
+    "finish": 53.0,
+    "points": 8.6,
+    "kind": "bust",
+    "hit": true,
+    "lean": 11.0,
+    "gap": 33.0
+   },
+   "worst_call": {
+    "player": "DJ Moore",
+    "rank": 32,
+    "consensus": 23.7,
+    "finish": 7.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.3,
+    "gap": 16.7
+   },
+   "best_breakout_call": {
+    "player": "Jerry Jeudy",
+    "rank": 30,
+    "consensus": 30.7,
+    "finish": 1.0,
+    "points": 40.5,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 0.7,
+    "gap": 29.7
+   },
+   "worst_breakout_call": {
+    "player": "DJ Moore",
+    "rank": 32,
+    "consensus": 23.7,
+    "finish": 7.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 7.3,
+    "gap": 16.7
+   }
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "ranked": 30,
+   "did_not_play": [
+    "DeVonta Smith"
+   ],
+   "shared_pool_size": 29,
+   "pairwise_accuracy_shared": 0.5407,
+   "pairwise_shared": [
+    219,
+    405
+   ],
+   "pairwise_accuracy_full_list": 0.5407,
+   "pairwise_full_list": [
+    219,
+    405
+   ],
+   "spearman_shared": 0.0778,
+   "mean_rank_error_shared": 10.0,
+   "top12_hits": 2,
+   "top24_hits": 14,
+   "top12_points": 179.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Cooper Kupp",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 29.0,
+     "points": 4.7
+    },
+    {
+     "player": "Tyreek Hill",
+     "ranked_in_pool": 24,
+     "finished_in_pool": 6.0,
+     "points": 20.3
+    },
+    {
+     "player": "Ladd McConkey",
+     "ranked_in_pool": 21,
+     "finished_in_pool": 4.0,
+     "points": 20.7
+    }
+   ],
+   "surprise_accuracy": 0.3333,
+   "surprise_calls": [
+    5,
+    15
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    1,
+    2
+   ],
+   "bust_calls": [
+    4,
+    8
+   ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 0.3333,
+   "balanced_accuracy": 0.3333,
+   "best_call": {
+    "player": "DJ Moore",
+    "rank": 20,
+    "consensus": 23.7,
+    "finish": 7.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.7,
+    "gap": 16.7
+   },
+   "worst_call": {
+    "player": "Jauan Jennings",
+    "rank": 12,
+    "consensus": 20.0,
+    "finish": 53.0,
+    "points": 8.6,
+    "kind": "bust",
+    "hit": false,
+    "lean": 8.0,
+    "gap": 33.0
+   },
+   "best_breakout_call": {
+    "player": "DJ Moore",
+    "rank": 20,
+    "consensus": 23.7,
+    "finish": 7.0,
+    "points": 23.7,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.7,
+    "gap": 16.7
+   },
+   "worst_breakout_call": {
+    "player": "Jerry Jeudy",
+    "rank": null,
+    "consensus": 30.7,
+    "finish": 1.0,
+    "points": 40.5,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 0.3,
+    "gap": 29.7
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Jerry Jeudy",
+   "team": "CLE",
+   "points": 40.5,
+   "finish": 1.0,
+   "played": true,
+   "kiorkof": 37,
+   "ffr": null,
+   "flock": 29
+  },
+  {
+   "player": "Terry McLaurin",
+   "team": "WAS",
+   "points": 27.3,
+   "finish": 2.0,
+   "played": true,
+   "kiorkof": 23,
+   "ffr": 8,
+   "flock": 11
+  },
+  {
+   "player": "Mike Evans",
+   "team": "TB",
+   "points": 25.8,
+   "finish": 3.0,
+   "played": true,
+   "kiorkof": 16,
+   "ffr": 14,
+   "flock": 9
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "CHI",
+   "points": 24.3,
+   "finish": 4.5,
+   "played": true,
+   "kiorkof": 30,
+   "ffr": null,
+   "flock": 41
+  },
+  {
+   "player": "DJ Moore",
+   "team": "CHI",
+   "points": 23.7,
+   "finish": 7.0,
+   "played": true,
+   "kiorkof": 20,
+   "ffr": 20,
+   "flock": 31
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 20.7,
+   "finish": 9.0,
+   "played": true,
+   "kiorkof": 13,
+   "ffr": 21,
+   "flock": 17
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "points": 20.6,
+   "finish": 10.0,
+   "played": true,
+   "kiorkof": 1,
+   "ffr": 2,
+   "flock": 1
+  },
+  {
+   "player": "Tyreek Hill",
+   "team": "MIA",
+   "points": 20.3,
+   "finish": 11.0,
+   "played": true,
+   "kiorkof": 15,
+   "ffr": 24,
+   "flock": 12
+  },
+  {
+   "player": "Nico Collins",
+   "team": "HOU",
+   "points": 19.9,
+   "finish": 12.5,
+   "played": true,
+   "kiorkof": 2,
+   "ffr": 1,
+   "flock": 3
+  },
+  {
+   "player": "Jayden Reed",
+   "team": "GB",
+   "points": 19.7,
+   "finish": 14.0,
+   "played": true,
+   "kiorkof": 33,
+   "ffr": 23,
+   "flock": 18
+  },
+  {
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "points": 18.7,
+   "finish": 16.0,
+   "played": true,
+   "kiorkof": 18,
+   "ffr": null,
+   "flock": 28
+  },
+  {
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "points": 17.9,
+   "finish": 17.0,
+   "played": true,
+   "kiorkof": 9,
+   "ffr": 16,
+   "flock": 16
+  },
+  {
+   "player": "Davante Adams",
+   "team": "NYJ",
+   "points": 17.6,
+   "finish": 18.0,
+   "played": true,
+   "kiorkof": 22,
+   "ffr": null,
+   "flock": 23
+  },
+  {
+   "player": "Drake London",
+   "team": "ATL",
+   "points": 17.3,
+   "finish": 19.5,
+   "played": true,
+   "kiorkof": 10,
+   "ffr": 9,
+   "flock": 8
+  },
+  {
+   "player": "Puka Nacua",
+   "team": "LAR",
+   "points": 17.3,
+   "finish": 19.5,
+   "played": true,
+   "kiorkof": 3,
+   "ffr": 5,
+   "flock": 7
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "ARI",
+   "points": 17.0,
+   "finish": 21.0,
+   "played": true,
+   "kiorkof": 24,
+   "ffr": 27,
+   "flock": 22
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": 16.9,
+   "finish": 22.0,
+   "played": true,
+   "kiorkof": 7,
+   "ffr": 7,
+   "flock": 5
+  },
+  {
+   "player": "George Pickens",
+   "team": "PIT",
+   "points": 16.4,
+   "finish": 23.0,
+   "played": true,
+   "kiorkof": 12,
+   "ffr": 22,
+   "flock": 19
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "points": 16.2,
+   "finish": 24.0,
+   "played": true,
+   "kiorkof": 8,
+   "ffr": 13,
+   "flock": 15
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": "LV",
+   "points": 15.7,
+   "finish": 25.0,
+   "played": true,
+   "kiorkof": 26,
+   "ffr": 26,
+   "flock": 33
+  },
+  {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "points": 15.3,
+   "finish": 26.0,
+   "played": true,
+   "kiorkof": 14,
+   "ffr": 28,
+   "flock": 13
+  },
+  {
+   "player": "DeAndre Hopkins",
+   "team": "KC",
+   "points": 13.0,
+   "finish": 29.0,
+   "played": true,
+   "kiorkof": 39,
+   "ffr": null,
+   "flock": 24
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "points": 12.3,
+   "finish": 32.0,
+   "played": true,
+   "kiorkof": 6,
+   "ffr": 4,
+   "flock": 4
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "points": 11.9,
+   "finish": 33.0,
+   "played": true,
+   "kiorkof": 21,
+   "ffr": 10,
+   "flock": 21
+  },
+  {
+   "player": "A.J. Brown",
+   "team": "PHI",
+   "points": 11.6,
+   "finish": 34.5,
+   "played": true,
+   "kiorkof": 4,
+   "ffr": 3,
+   "flock": 2
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "MIA",
+   "points": 11.3,
+   "finish": 36.0,
+   "played": true,
+   "kiorkof": 34,
+   "ffr": 29,
+   "flock": 39
+  },
+  {
+   "player": "DK Metcalf",
+   "team": "SEA",
+   "points": 10.6,
+   "finish": 38.5,
+   "played": true,
+   "kiorkof": 19,
+   "ffr": 11,
+   "flock": 20
+  },
+  {
+   "player": "Xavier Worthy",
+   "team": "KC",
+   "points": 10.4,
+   "finish": 41.0,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 43
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 10.1,
+   "finish": 42.0,
+   "played": true,
+   "kiorkof": 31,
+   "ffr": 17,
+   "flock": 25
+  },
+  {
+   "player": "Jameson Williams",
+   "team": "DET",
+   "points": 9.6,
+   "finish": 43.5,
+   "played": true,
+   "kiorkof": 41,
+   "ffr": null,
+   "flock": 34
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "points": 9.4,
+   "finish": 46.0,
+   "played": true,
+   "kiorkof": 32,
+   "ffr": null,
+   "flock": 38
+  },
+  {
+   "player": "Michael Pittman Jr.",
+   "team": "IND",
+   "points": 9.2,
+   "finish": 48.0,
+   "played": true,
+   "kiorkof": 40,
+   "ffr": null,
+   "flock": 40
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 9.1,
+   "finish": 49.5,
+   "played": true,
+   "kiorkof": 27,
+   "ffr": 18,
+   "flock": 14
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "points": 8.7,
+   "finish": 52.0,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 44
+  },
+  {
+   "player": "Jauan Jennings",
+   "team": "SF",
+   "points": 8.6,
+   "finish": 53.0,
+   "played": true,
+   "kiorkof": 17,
+   "ffr": 12,
+   "flock": 30
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "points": 7.0,
+   "finish": 61.0,
+   "played": true,
+   "kiorkof": 25,
+   "ffr": null,
+   "flock": 36
+  },
+  {
+   "player": "Calvin Ridley",
+   "team": "TEN",
+   "points": 6.5,
+   "finish": 65.0,
+   "played": true,
+   "kiorkof": 29,
+   "ffr": 25,
+   "flock": 27
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "points": 5.9,
+   "finish": 68.5,
+   "played": true,
+   "kiorkof": 11,
+   "ffr": 15,
+   "flock": 10
+  },
+  {
+   "player": "Darnell Mooney",
+   "team": "ATL",
+   "points": 5.0,
+   "finish": 72.0,
+   "played": true,
+   "kiorkof": 28,
+   "ffr": 19,
+   "flock": 26
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": "LAR",
+   "points": 4.7,
+   "finish": 74.0,
+   "played": true,
+   "kiorkof": 5,
+   "ffr": 6,
+   "flock": 6
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "points": 4.5,
+   "finish": 76.5,
+   "played": true,
+   "kiorkof": 38,
+   "ffr": null,
+   "flock": 42
+  },
+  {
+   "player": "Amari Cooper",
+   "team": "BUF",
+   "points": 4.2,
+   "finish": 80.0,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 35
+  },
+  {
+   "player": "Deebo Samuel Sr.",
+   "team": "SF",
+   "points": 4.0,
+   "finish": 82.0,
+   "played": true,
+   "kiorkof": 35,
+   "ffr": null,
+   "flock": 32
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "points": 3.3,
+   "finish": 88.0,
+   "played": true,
+   "kiorkof": 36,
+   "ffr": null,
+   "flock": 37
+  },
+  {
+   "player": "Quentin Johnston",
+   "team": "LAC",
+   "points": 3.2,
+   "finish": 90.0,
+   "played": true,
+   "kiorkof": 42,
+   "ffr": null,
+   "flock": null
+  },
+  {
+   "player": "Keon Coleman",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 46
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 43,
+   "ffr": 30,
+   "flock": 45
+  }
+ ]
+}

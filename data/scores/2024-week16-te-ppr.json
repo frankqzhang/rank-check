@@ -1,0 +1,492 @@
+{
+ "season": 2024,
+ "week": 16,
+ "position": "TE",
+ "scoring": "ppr",
+ "players_who_played": 102,
+ "shared_pool": [
+  "Brock Bowers",
+  "George Kittle",
+  "Sam LaPorta",
+  "Hunter Henry",
+  "Mark Andrews",
+  "Jonnu Smith",
+  "Jake Ferguson",
+  "Tucker Kraft",
+  "Travis Kelce",
+  "Dalton Kincaid",
+  "Trey McBride",
+  "T.J. Hockenson",
+  "Pat Freiermuth",
+  "Brenton Strange"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Brenton Strange",
+   "consensus": 10.0,
+   "finish": 40.0,
+   "points": 2.2,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 8,
+    "flock": 12
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "consensus": 16.5,
+   "finish": 46.0,
+   "points": 1.7,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "flock": 16
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Trey McBride",
+   "consensus": 1.0,
+   "finish": 28.0,
+   "points": 5.0,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 1,
+    "flock": 1
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "T.J. Hockenson",
+   "consensus": 9.0,
+   "finish": 29.5,
+   "points": 4.7,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 12,
+    "flock": 6
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Pat Freiermuth",
+   "consensus": 12.0,
+   "finish": 31.0,
+   "points": 4.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 10,
+    "flock": 14
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Dalton Kincaid",
+   "consensus": 9.0,
+   "finish": 25.0,
+   "points": 5.5,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 9,
+    "flock": 9
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Travis Kelce",
+   "consensus": 6.0,
+   "finish": 18.5,
+   "points": 8.0,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 7,
+    "flock": 5
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
+   "did_not_play": [
+    "Cade Otton"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.5714,
+   "pairwise_shared": [
+    52,
+    91
+   ],
+   "pairwise_accuracy_full_list": 0.6,
+   "pairwise_full_list": [
+    63,
+    105
+   ],
+   "spearman_shared": 0.2088,
+   "mean_rank_error_shared": 4.14,
+   "top12_hits": 6,
+   "top24_hits": 10,
+   "top12_points": 124.4,
+   "biggest_misses_shared": [
+    {
+     "player": "Trey McBride",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 11.0,
+     "points": 5.0
+    },
+    {
+     "player": "Hunter Henry",
+     "ranked_in_pool": 13,
+     "finished_in_pool": 4.0,
+     "points": 13.9
+    },
+    {
+     "player": "Jake Ferguson",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 7.0,
+     "points": 10.0
+    }
+   ],
+   "surprise_accuracy": 0.6,
+   "surprise_calls": [
+    3,
+    5
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    3,
+    2
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.6,
+   "best_call": {
+    "player": "T.J. Hockenson",
+    "rank": 12,
+    "consensus": 9.0,
+    "finish": 29.5,
+    "points": 4.7,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 20.5
+   },
+   "worst_call": {
+    "player": "Brenton Strange",
+    "rank": 8,
+    "consensus": 10.0,
+    "finish": 40.0,
+    "points": 2.2,
+    "kind": "bust",
+    "hit": false,
+    "lean": 2.0,
+    "gap": 30.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [
+    "Cade Otton"
+   ],
+   "shared_pool_size": 14,
+   "pairwise_accuracy_shared": 0.6264,
+   "pairwise_shared": [
+    57,
+    91
+   ],
+   "pairwise_accuracy_full_list": 0.6013,
+   "pairwise_full_list": [
+    92,
+    153
+   ],
+   "spearman_shared": 0.3495,
+   "mean_rank_error_shared": 3.71,
+   "top12_hits": 6,
+   "top24_hits": 12,
+   "top12_points": 128.6,
+   "biggest_misses_shared": [
+    {
+     "player": "Trey McBride",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 11.0,
+     "points": 5.0
+    },
+    {
+     "player": "Jake Ferguson",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 7.0,
+     "points": 10.0
+    },
+    {
+     "player": "Hunter Henry",
+     "ranked_in_pool": 10,
+     "finished_in_pool": 4.0,
+     "points": 13.9
+    }
+   ],
+   "surprise_accuracy": 0.4,
+   "surprise_calls": [
+    2,
+    5
+   ],
+   "surprise_pushes": 2,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    2,
+    3
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.4,
+   "balanced_accuracy": 0.4,
+   "best_call": {
+    "player": "Brenton Strange",
+    "rank": 12,
+    "consensus": 10.0,
+    "finish": 40.0,
+    "points": 2.2,
+    "kind": "bust",
+    "hit": true,
+    "lean": 2.0,
+    "gap": 30.0
+   },
+   "worst_call": {
+    "player": "T.J. Hockenson",
+    "rank": 6,
+    "consensus": 9.0,
+    "finish": 29.5,
+    "points": 4.7,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 20.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  }
+ ],
+ "players": [
+  {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "points": 20.9,
+   "finish": 1.0,
+   "played": true,
+   "kiorkof": 2,
+   "flock": 3
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "points": 18.6,
+   "finish": 3.0,
+   "played": true,
+   "kiorkof": 3,
+   "flock": 2
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "points": 15.5,
+   "finish": 4.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 16
+  },
+  {
+   "player": "David Njoku",
+   "team": "CLE",
+   "points": 14.6,
+   "finish": 5.0,
+   "played": true,
+   "kiorkof": 6,
+   "flock": null
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "points": 14.3,
+   "finish": 6.0,
+   "played": true,
+   "kiorkof": 5,
+   "flock": 7
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 13.9,
+   "finish": 7.0,
+   "played": true,
+   "kiorkof": 14,
+   "flock": 10
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 13.8,
+   "finish": 8.0,
+   "played": true,
+   "kiorkof": 11,
+   "flock": 8
+  },
+  {
+   "player": "Jonnu Smith",
+   "team": "MIA",
+   "points": 12.2,
+   "finish": 9.0,
+   "played": true,
+   "kiorkof": 4,
+   "flock": 4
+  },
+  {
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "points": 10.0,
+   "finish": 12.0,
+   "played": true,
+   "kiorkof": 15,
+   "flock": 14
+  },
+  {
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "points": 9.5,
+   "finish": 13.5,
+   "played": true,
+   "kiorkof": 13,
+   "flock": 12
+  },
+  {
+   "player": "Cole Kmet",
+   "team": "CHI",
+   "points": 8.9,
+   "finish": 16.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 18
+  },
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 8.0,
+   "finish": 18.5,
+   "played": true,
+   "kiorkof": 7,
+   "flock": 5
+  },
+  {
+   "player": "Stone Smartt",
+   "team": "LAC",
+   "points": 6.7,
+   "finish": 23.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 17
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 5.5,
+   "finish": 25.0,
+   "played": true,
+   "kiorkof": 9,
+   "flock": 9
+  },
+  {
+   "player": "Trey McBride",
+   "team": "ARI",
+   "points": 5.0,
+   "finish": 28.0,
+   "played": true,
+   "kiorkof": 1,
+   "flock": 1
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "points": 4.7,
+   "finish": 29.5,
+   "played": true,
+   "kiorkof": 12,
+   "flock": 6
+  },
+  {
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "points": 4.6,
+   "finish": 31.0,
+   "played": true,
+   "kiorkof": 10,
+   "flock": 13
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 2.2,
+   "finish": 40.0,
+   "played": true,
+   "kiorkof": 8,
+   "flock": 11
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 1.7,
+   "finish": 46.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 15
+  },
+  {
+   "player": "Cade Otton",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 16,
+   "flock": 19
+  }
+ ]
+}

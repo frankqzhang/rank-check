@@ -1,0 +1,212 @@
+{
+ "season": 2024,
+ "week": 3,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "_fSN9gRMANo",
+   "video_url": "https://www.youtube.com/watch?v=_fSN9gRMANo",
+   "title": "Top 15 Quarterback Rankings For Week 3 Fantasy Football",
+   "published": "2024-09-19",
+   "captured_from": "from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Allen, Murray 2, Jackson 3, Hurts 4, Carr 5, Mahomes 6, Burrow 7, Daniels, Richardson, Stroud 10, Mayfield, Love \"in case he plays\", Smith 13, Prescott 14, Darnold 15); 15 QBs",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Derek Carr"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Anthony Richardson"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Sam Darnold"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "qE34sl_i-Ho",
+   "video_url": "https://www.youtube.com/watch?v=qE34sl_i-Ho",
+   "title": "Week 3 Fantasy Football Rankings & Tiers (QB / TE / DST)",
+   "published": "2024-09-20",
+   "captured_from": "final QB tier board at 17:16, after the TEs and before the defenses; numbered 1-21 with full names, read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Anthony Richardson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Dak Prescott"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Derek Carr"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Justin Fields"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "Gardner Minshew"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Caleb Williams"
+    }
+   ]
+  }
+ ]
+}

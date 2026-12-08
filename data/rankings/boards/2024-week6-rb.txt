@@ -1,0 +1,32 @@
+## kiorkof
+captured: final tier board at 35:39, numbered 1-40; tiles show full names
+S: Saquon Barkley | Derrick Henry | Bijan Robinson
+A: Jordan Mason | Alvin Kamara | Josh Jacobs | Jahmyr Gibbs
+B: Tony Pollard | Chuba Hubbard | Kenneth Walker III | James Cook | David Montgomery
+C: James Conner | Breece Hall | D'Andre Swift | Tyrone Tracy Jr. | Chase Brown
+D: J.K. Dobbins | Brian Robinson Jr. | Tank Bigsby | Najee Harris | Javonte Williams
+E: Cam Akers | Travis Etienne | Trey Sermon | Rhamondre Stevenson | Rachaad White
+F: Rico Dowdle | Zack Moss | Austin Ekeler
+G: Jerome Ford | Dare Ogunbowale | Tyjae Spears
+H: Bucky Irving | Tyler Allgeier | Antonio Gibson | Alexander Mattison
+I: Tyler Goodson | Roschon Johnson | Jaleel McLaughlin
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Henry 1, Barkley 2, Cook 5, Gibbs 6, Conner 8, Hall 9, Hubbard 10, Robinson 11, Robinson 12, Walker 13, Swift 14, Jacobs and Pollard 15-16, Dobbins and Stevenson 17-18, Brown 19, Etienne 20, Tracy 21, Dowdle 22, Ekeler 25, Ogunbowale 26, Williams 28, Harris 29, Ford 30); 30 RBs
+S: Derrick Henry | Saquon Barkley | Alvin Kamara | Jordan Mason
+A: James Cook | Jahmyr Gibbs | David Montgomery | James Conner
+B: Breece Hall | Chuba Hubbard | Bijan Robinson | Brian Robinson Jr. | Kenneth Walker III
+C: D'Andre Swift | Josh Jacobs | Tony Pollard | J.K. Dobbins | Rhamondre Stevenson | Chase Brown
+D: Travis Etienne | Tyrone Tracy Jr. | Rico Dowdle
+E: Rachaad White | Bucky Irving | Austin Ekeler | Dare Ogunbowale | Zack Moss
+F: Javonte Williams | Najee Harris | Jerome Ford
+
+## flock
+captured: final tier board at 23:45 (titled Top 40; the board holds 39), numbered 1-39 with full names, read left to right
+S: Saquon Barkley | Derrick Henry | Jahmyr Gibbs | Jordan Mason
+A: Alvin Kamara | Bijan Robinson | Jonathan Taylor | Kenneth Walker III | Breece Hall | Josh Jacobs | James Cook
+B: Brian Robinson Jr. | James Conner | Joe Mixon | Chuba Hubbard | David Montgomery | Najee Harris
+C: D'Andre Swift | Tony Pollard | Zack Moss | Rico Dowdle
+D: J.K. Dobbins | Travis Etienne Jr. | Jerome Ford | Rachaad White | Tyrone Tracy Jr. | Chase Brown | Rhamondre Stevenson
+E: Javonte Williams | Alexander Mattison | Bucky Irving | Roschon Johnson | Tank Bigsby | Zach Charbonnet | Braelon Allen | Tyler Allgeier
+F: Austin Ekeler | Tyjae Spears | Antonio Gibson

@@ -1,0 +1,31 @@
+## kiorkof
+captured: final tier board at 37:22, numbered 1-41; tiles show full names
+S: Jordan Mason | Derrick Henry | Alvin Kamara
+A: Kenneth Walker III | Kyren Williams | Chuba Hubbard | Aaron Jones | Josh Jacobs
+B: Bijan Robinson | Breece Hall | Brian Robinson Jr. | James Conner
+C: James Cook | D'Andre Swift | Rhamondre Stevenson | Joe Mixon
+D: Travis Etienne | Kareem Hunt | Trey Sermon
+E: Zack Moss | Jerome Ford | Najee Harris | Devin Singletary | De'Von Achane
+F: Rachaad White | Javonte Williams | Austin Ekeler | Bucky Irving | Rico Dowdle
+G: Alexander Mattison | Chase Brown | Justice Hill
+H: Braelon Allen | Tyler Allgeier | Antonio Gibson | Roschon Johnson | Emanuel Wilson
+I: Tank Bigsby | Zach Charbonnet | Tyler Goodson | Nick Chubb
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Henry and Kamara "1-2", Mason 4, Hall 6, Williams 7, Jones 8, Robinson 9, Conner 10, Jacobs 11, Robinson 12, Stevenson 14, Etienne 15, Hubbard 16, Hunt 17, Achane 18, Moss 19, Brown 20, Irving 21, Ekeler 22, Ford 23, Sermon 24, Harris 25, Singletary 26, White 27, Allen 28); the last tier is Swift and Dowdle; 30 RBs
+S: Derrick Henry | Alvin Kamara
+A: James Cook | Jordan Mason | Kenneth Walker III | Breece Hall | Kyren Williams | Aaron Jones
+B: Brian Robinson Jr. | James Conner | Josh Jacobs | Bijan Robinson | Joe Mixon
+C: Rhamondre Stevenson | Travis Etienne | Chuba Hubbard | Kareem Hunt | De'Von Achane
+D: Zack Moss | Chase Brown | Bucky Irving | Austin Ekeler | Jerome Ford
+E: Trey Sermon | Najee Harris | Devin Singletary | Rachaad White | Braelon Allen
+F: D'Andre Swift | Rico Dowdle
+
+## flock
+captured: final tier board at 33:03 (between stat tables and sponsor panels), numbered 1-40 with full names, read left to right
+S: Kyren Williams | Jordan Mason | Alvin Kamara | Derrick Henry | Bijan Robinson
+A: Breece Hall | Kenneth Walker III | Aaron Jones | Josh Jacobs | Joe Mixon | James Conner | James Cook
+B: De'Von Achane | Chuba Hubbard | Najee Harris | Brian Robinson Jr. | Travis Etienne Jr.
+C: Zack Moss | D'Andre Swift | Jerome Ford | Devin Singletary | Chase Brown | Kareem Hunt | Trey Sermon | Rachaad White | Rico Dowdle
+D: Rhamondre Stevenson | Bucky Irving | Zach Charbonnet | Braelon Allen | Javonte Williams | Alexander Mattison | Austin Ekeler
+E: Justice Hill | Antonio Gibson | Tyler Allgeier | Roschon Johnson | Zamir White | Emanuel Wilson | Tank Bigsby

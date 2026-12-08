@@ -1,0 +1,17 @@
+## kiorkof
+captured: final TE tier board at 13:33, before the QB section of the same video, numbered 1-17; tiles show full names
+S: Brock Bowers | Travis Kelce | George Kittle
+A: Trey McBride | David Njoku | Cade Otton
+B: Will Dissly | Jonnu Smith | Dallas Goedert
+C: Hunter Henry | T.J. Hockenson
+D: Sam LaPorta | Zach Ertz | Mark Andrews
+E: Luke Schoonmaker | Ja'Tavion Sanders | Tucker Kraft
+
+## flock
+captured: final TE tier board at 15:42, just before the defenses; numbered 1-16 with full names, read left to right; row F is empty (a stats panel for the newest tile, #16 Cole Kmet, covers the right side)
+S: Brock Bowers | George Kittle | Trey McBride | Travis Kelce
+A: David Njoku | Cade Otton
+B: T.J. Hockenson | Sam LaPorta | Dallas Goedert
+C: Mark Andrews | Jonnu Smith | Zach Ertz
+D: Hunter Henry | Tucker Kraft
+E: Pat Freiermuth | Cole Kmet

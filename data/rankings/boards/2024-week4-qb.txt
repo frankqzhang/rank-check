@@ -1,0 +1,16 @@
+## kiorkof
+captured: final QB tier board at 24:47 (the TE board comes first in the same video), numbered 1-16; tiles show full names
+S: Josh Allen
+A: Kyler Murray | Jayden Daniels | Lamar Jackson
+B: Joe Burrow | C.J. Stroud | Dak Prescott | Patrick Mahomes
+C: Geno Smith | Brock Purdy | Justin Fields | Baker Mayfield
+D: Jalen Hurts | Caleb Williams | Jordan Love | Sam Darnold
+
+## flock
+captured: final QB tier board at 10:39, quarterbacks first, before the TEs; 19 tiles visible, numbered 1-19 with full names (the F row sits at the bottom edge of the frame; posted after Thursday night, so the Cowboys and Giants QBs are absent), read left to right
+S: Josh Allen
+A: Kyler Murray | Jalen Hurts | Lamar Jackson | Jayden Daniels
+B: Patrick Mahomes | Joe Burrow | C.J. Stroud
+C: Jared Goff | Anthony Richardson
+D: Jordan Love | Baker Mayfield | Geno Smith | Brock Purdy | Sam Darnold | Justin Fields
+E: Kirk Cousins | Caleb Williams | Aaron Rodgers

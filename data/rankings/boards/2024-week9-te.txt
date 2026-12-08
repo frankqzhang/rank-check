@@ -1,0 +1,16 @@
+## kiorkof
+captured: final TE tier board at 14:42, before the QB section of the same video, numbered 1-16; tiles show full names
+S: Travis Kelce | Brock Bowers | Trey McBride
+A: David Njoku | Cade Otton
+B: Kyle Pitts | Evan Engram | Jake Ferguson
+C: Mark Andrews | Sam LaPorta | Tucker Kraft
+D: T.J. Hockenson | Dalton Kincaid
+E: Zach Ertz | Dalton Schultz | Mike Gesicki
+
+## flock
+captured: final TE tier board at 9:56, tight ends first in this video, before the QBs; numbered 1-19 with full names (the E row is empty), read left to right
+S: Brock Bowers | Travis Kelce | Trey McBride
+A: Evan Engram | David Njoku
+B: Cade Otton | Kyle Pitts | Dalton Kincaid | Sam LaPorta
+C: Jake Ferguson | Cole Kmet | Dallas Goedert | T.J. Hockenson | Tucker Kraft
+D: Dalton Schultz | Mark Andrews | Hunter Henry | Zach Ertz | Mike Gesicki

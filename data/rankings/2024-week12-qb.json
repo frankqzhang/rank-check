@@ -1,0 +1,207 @@
+{
+ "season": 2024,
+ "week": 12,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "xBpOTW4UxAE",
+   "video_url": "https://www.youtube.com/watch?v=xBpOTW4UxAE",
+   "title": "Week 12 Tight End & Quarterback Rankings - 2024 Fantasy Football",
+   "published": "2024-11-21",
+   "captured_from": "final QB tier board at 25:02 (the TE board comes first in the same video), numbered 1-17; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Anthony Richardson"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Matthew Stafford"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "DTk8-lWeCd4",
+   "video_url": "https://www.youtube.com/watch?v=DTk8-lWeCd4",
+   "title": "Week 12 Fantasy Football Rankings & Tiers (QB, TE, DST)",
+   "published": "2024-11-21",
+   "captured_from": "final QB tier board at 9:48, just before the tight ends; numbered 1-18 with full names, read left to right; tiles are added one at a time and rows D-F stay empty (a stats panel for the newest tile, #18 Sam Darnold, sits over them until the TE section starts)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Anthony Richardson"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Sam Darnold"
+    }
+   ]
+  }
+ ]
+}

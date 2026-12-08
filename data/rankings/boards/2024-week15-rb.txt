@@ -1,0 +1,32 @@
+## kiorkof
+captured: final tier board at 27:19, numbered 1-36; tiles show full names
+S: Saquon Barkley | Bijan Robinson | Derrick Henry | Joe Mixon | Josh Jacobs
+A: Chase Brown | De'Von Achane | Kyren Williams | Zach Charbonnet
+B: James Conner | Rachaad White | Chuba Hubbard | Jahmyr Gibbs | Aaron Jones
+C: David Montgomery | Rico Dowdle | Brian Robinson Jr. | Tony Pollard
+D: Alvin Kamara | Jonathan Taylor | James Cook
+E: Najee Harris | Rhamondre Stevenson | Isaac Guerendo
+F: Braelon Allen | Isaiah Davis | Tyrone Tracy Jr. | Isiah Pacheco
+G: Sincere McCormick | Jaylen Warren | D'Andre Swift
+H: Travis Etienne | Tank Bigsby
+I: Gus Edwards | Sean Tucker | Nick Chubb
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Henry 1, Barkley 2, Mixon 3, Robinson 4, Jacobs 5, Charbonnet 6 "if he is by himself" with Walker not ranked, Gibbs 7, Williams 8, Brown 9, Achane and Hubbard 10-11, Conner 12, Montgomery 13, Jones 14, Kamara 15, Cook 16, Guerendo and Robinson Jr. 17-18, Dowdle, Pacheco 20, Pollard 21, Taylor 22, Stevenson 23, White 24, Allen 25, Harris 26, Davis 27, Tracy, McCormick 29, Swift 30; Irving left unranked); 30 RBs
+S: Derrick Henry | Saquon Barkley | Joe Mixon
+A: Bijan Robinson | Josh Jacobs | Zach Charbonnet | Jahmyr Gibbs
+B: Kyren Williams | Chase Brown | De'Von Achane | Chuba Hubbard
+C: James Conner | David Montgomery | Aaron Jones
+D: Alvin Kamara | James Cook | Isaac Guerendo | Brian Robinson Jr. | Rico Dowdle
+E: Isiah Pacheco | Tony Pollard | Jonathan Taylor | Rhamondre Stevenson
+F: Rachaad White | Braelon Allen | Najee Harris | Isaiah Davis
+G: Tyrone Tracy Jr. | Sincere McCormick | D'Andre Swift
+
+## flock
+captured: final tier board at 19:28 (titled Top 40; the board holds 36), numbered 1-36 with full names, read left to right
+S: Bijan Robinson | Saquon Barkley | Derrick Henry | De'Von Achane | Joe Mixon
+A: Chase Brown | Jahmyr Gibbs | Alvin Kamara | Josh Jacobs | Kyren Williams
+B: James Conner | David Montgomery | Chuba Hubbard | James Cook | Breece Hall | Jonathan Taylor
+C: Aaron Jones | Isiah Pacheco | Rico Dowdle | Bucky Irving | Brian Robinson Jr. | Patrick Taylor | Zach Charbonnet | Kenneth Walker III
+D: Tony Pollard | Rachaad White | Rhamondre Stevenson | Najee Harris | D'Andre Swift | Tyrone Tracy Jr.
+E: Javonte Williams | Nick Chubb | Gus Edwards | Jaylen Warren | Sincere McCormick | Travis Etienne Jr.

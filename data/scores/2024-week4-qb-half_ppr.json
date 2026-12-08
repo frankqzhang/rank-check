@@ -1,0 +1,542 @@
+{
+ "season": 2024,
+ "week": 4,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "players_who_played": 37,
+ "shared_pool": [
+  "Justin Fields",
+  "Jordan Love",
+  "Baker Mayfield",
+  "Jayden Daniels",
+  "Lamar Jackson",
+  "C.J. Stroud",
+  "Geno Smith",
+  "Sam Darnold",
+  "Joe Burrow",
+  "Jalen Hurts",
+  "Brock Purdy",
+  "Patrick Mahomes",
+  "Caleb Williams",
+  "Kyler Murray",
+  "Josh Allen"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Josh Allen",
+   "consensus": 1.0,
+   "finish": 28.0,
+   "points": 7.3,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 1,
+    "flock": 1
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Kyler Murray",
+   "consensus": 2.0,
+   "finish": 24.0,
+   "points": 9.98,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 2,
+    "flock": 2
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Anthony Richardson Sr.",
+   "consensus": 13.5,
+   "finish": 31.0,
+   "points": 5.24,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "flock": 10
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Justin Fields",
+   "consensus": 13.5,
+   "finish": 1.0,
+   "points": 31.98,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 11,
+    "flock": 16
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jordan Love",
+   "consensus": 13.0,
+   "finish": 2.0,
+   "points": 31.16,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 15,
+    "flock": 11
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Patrick Mahomes",
+   "consensus": 7.0,
+   "finish": 17.0,
+   "points": 14.0,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 8,
+    "flock": 6
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Baker Mayfield",
+   "consensus": 12.0,
+   "finish": 3.0,
+   "points": 28.88,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 12,
+    "flock": 12
+   },
+   "right": [],
+   "wrong": []
+  },
+  {
+   "player": "Jared Goff",
+   "consensus": 13.0,
+   "finish": 4.0,
+   "points": 26.68,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": null,
+    "flock": 9
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.4095,
+   "pairwise_shared": [
+    43,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.425,
+   "pairwise_full_list": [
+    51,
+    120
+   ],
+   "spearman_shared": -0.3036,
+   "mean_rank_error_shared": 5.2,
+   "top12_hits": 8,
+   "top24_hits": 15,
+   "top12_points": 236.5,
+   "biggest_misses_shared": [
+    {
+     "player": "Josh Allen",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 15.0,
+     "points": 7.3
+    },
+    {
+     "player": "Jordan Love",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 2.0,
+     "points": 31.16
+    },
+    {
+     "player": "Kyler Murray",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 14.0,
+     "points": 9.98
+    }
+   ],
+   "surprise_accuracy": 0.6,
+   "surprise_calls": [
+    3,
+    5
+   ],
+   "surprise_pushes": 3,
+   "breakout_calls": [
+    1,
+    2
+   ],
+   "bust_calls": [
+    2,
+    0
+   ],
+   "breakout_accuracy": 0.3333,
+   "bust_accuracy": 1.0,
+   "balanced_accuracy": 0.6666,
+   "best_call": {
+    "player": "Anthony Richardson Sr.",
+    "rank": null,
+    "consensus": 13.5,
+    "finish": 31.0,
+    "points": 5.24,
+    "kind": "bust",
+    "hit": true,
+    "lean": 3.5,
+    "gap": 17.5
+   },
+   "worst_call": {
+    "player": "Jared Goff",
+    "rank": null,
+    "consensus": 13.0,
+    "finish": 4.0,
+    "points": 26.68,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 9.0
+   },
+   "best_breakout_call": {
+    "player": "Justin Fields",
+    "rank": 11,
+    "consensus": 13.5,
+    "finish": 1.0,
+    "points": 31.98,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 2.5,
+    "gap": 12.5
+   },
+   "worst_breakout_call": {
+    "player": "Jared Goff",
+    "rank": null,
+    "consensus": 13.0,
+    "finish": 4.0,
+    "points": 26.68,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 4.0,
+    "gap": 9.0
+   }
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 19,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.3714,
+   "pairwise_shared": [
+    39,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.462,
+   "pairwise_full_list": [
+    79,
+    171
+   ],
+   "spearman_shared": -0.3357,
+   "mean_rank_error_shared": 5.6,
+   "top12_hits": 7,
+   "top24_hits": 16,
+   "top12_points": 229.0,
+   "biggest_misses_shared": [
+    {
+     "player": "Josh Allen",
+     "ranked_in_pool": 1,
+     "finished_in_pool": 15.0,
+     "points": 7.3
+    },
+    {
+     "player": "Justin Fields",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 1.0,
+     "points": 31.98
+    },
+    {
+     "player": "Kyler Murray",
+     "ranked_in_pool": 2,
+     "finished_in_pool": 14.0,
+     "points": 9.98
+    }
+   ],
+   "surprise_accuracy": 0.4,
+   "surprise_calls": [
+    2,
+    5
+   ],
+   "surprise_pushes": 3,
+   "breakout_calls": [
+    2,
+    1
+   ],
+   "bust_calls": [
+    0,
+    2
+   ],
+   "breakout_accuracy": 0.6667,
+   "bust_accuracy": 0.0,
+   "balanced_accuracy": 0.3333,
+   "best_call": {
+    "player": "Jared Goff",
+    "rank": 9,
+    "consensus": 13.0,
+    "finish": 4.0,
+    "points": 26.68,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 9.0
+   },
+   "worst_call": {
+    "player": "Anthony Richardson Sr.",
+    "rank": 10,
+    "consensus": 13.5,
+    "finish": 31.0,
+    "points": 5.24,
+    "kind": "bust",
+    "hit": false,
+    "lean": 3.5,
+    "gap": 17.5
+   },
+   "best_breakout_call": {
+    "player": "Jared Goff",
+    "rank": 9,
+    "consensus": 13.0,
+    "finish": 4.0,
+    "points": 26.68,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 4.0,
+    "gap": 9.0
+   },
+   "worst_breakout_call": {
+    "player": "Justin Fields",
+    "rank": 16,
+    "consensus": 13.5,
+    "finish": 1.0,
+    "points": 31.98,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 2.5,
+    "gap": 12.5
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Justin Fields",
+   "team": "PIT",
+   "points": 31.98,
+   "finish": 1.0,
+   "played": true,
+   "kiorkof": 11,
+   "flock": 16
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 31.16,
+   "finish": 2.0,
+   "played": true,
+   "kiorkof": 15,
+   "flock": 11
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 28.88,
+   "finish": 3.0,
+   "played": true,
+   "kiorkof": 12,
+   "flock": 12
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 26.68,
+   "finish": 4.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 9
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 25.02,
+   "finish": 5.0,
+   "played": true,
+   "kiorkof": 3,
+   "flock": 5
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 23.64,
+   "finish": 6.0,
+   "played": true,
+   "kiorkof": 4,
+   "flock": 4
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 23.5,
+   "finish": 7.0,
+   "played": true,
+   "kiorkof": 6,
+   "flock": 8
+  },
+  {
+   "player": "Geno Smith",
+   "team": "SEA",
+   "points": 22.6,
+   "finish": 8.0,
+   "played": true,
+   "kiorkof": 9,
+   "flock": 13
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "MIN",
+   "points": 21.5,
+   "finish": 9.0,
+   "played": true,
+   "kiorkof": 16,
+   "flock": 15
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 17.28,
+   "finish": 10.0,
+   "played": true,
+   "kiorkof": 5,
+   "flock": 7
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 16.74,
+   "finish": 11.0,
+   "played": true,
+   "kiorkof": 7,
+   "flock": null
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 16.32,
+   "finish": 13.0,
+   "played": true,
+   "kiorkof": 13,
+   "flock": 3
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 15.62,
+   "finish": 14.0,
+   "played": true,
+   "kiorkof": 10,
+   "flock": 14
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 14.0,
+   "finish": 17.0,
+   "played": true,
+   "kiorkof": 8,
+   "flock": 6
+  },
+  {
+   "player": "Aaron Rodgers",
+   "team": "NYJ",
+   "points": 11.6,
+   "finish": 20.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 19
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 11.48,
+   "finish": 21.0,
+   "played": true,
+   "kiorkof": 14,
+   "flock": 18
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "ARI",
+   "points": 9.98,
+   "finish": 24.0,
+   "played": true,
+   "kiorkof": 2,
+   "flock": 2
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "ATL",
+   "points": 8.52,
+   "finish": 26.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 17
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 7.3,
+   "finish": 28.0,
+   "played": true,
+   "kiorkof": 1,
+   "flock": 1
+  },
+  {
+   "player": "Anthony Richardson Sr.",
+   "team": "IND",
+   "points": 5.24,
+   "finish": 31.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 10
+  }
+ ]
+}

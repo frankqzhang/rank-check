@@ -1,0 +1,33 @@
+## kiorkof
+captured: final tier board at 30:57, numbered 1-40 (tier I left empty); tiles show full names
+S: Ja'Marr Chase | Amon-Ra St. Brown | Justin Jefferson | Puka Nacua | Tee Higgins
+A: Mike Evans | A.J. Brown | Tyreek Hill | Drake London | George Pickens
+B: Cooper Kupp | Ladd McConkey | Jerry Jeudy | Jayden Reed | DJ Moore
+C: CeeDee Lamb | Malik Nabers | Jauan Jennings | Davante Adams | Jaxon Smith-Njigba
+D: Brian Thomas Jr. | Jakobi Meyers | Marvin Harrison Jr. | DK Metcalf | Calvin Ridley
+E: Keenan Allen | Khalil Shakir | Jaylen Waddle | Deebo Samuel
+F: DeAndre Hopkins | Garrett Wilson | DeVonta Smith
+G: Jameson Williams | Nick Westbrook-Ikhine | Jordan Addison | Marquez Valdes-Scantling
+H: Adam Thielen | Darnell Mooney | Christian Watson | Cedric Tillman
+
+## ffr
+captured: the video has no captions, so the order comes from the name table shown under the faces-only board for each player or pair as they came up, matched tile by tile to the final board at 22:36 (tier rows); 30 WRs
+S: Ja'Marr Chase
+A: Amon-Ra St. Brown | Puka Nacua | Justin Jefferson | A.J. Brown | Mike Evans
+B: Tee Higgins | Cooper Kupp | DJ Moore
+C: Jaxon Smith-Njigba | Jerry Jeudy | Drake London | DK Metcalf
+D: Jauan Jennings | Ladd McConkey | CeeDee Lamb | Tyreek Hill
+E: Jayden Reed | George Pickens | Jakobi Meyers | Marvin Harrison Jr. | Keenan Allen | Calvin Ridley
+F: DeAndre Hopkins | Garrett Wilson | Malik Nabers | Davante Adams
+G: Jameson Williams | Jordan Addison | Nick Westbrook-Ikhine
+
+## flock
+captured: final tier board at 22:47, numbered 1-42 with full names, read left to right (the title says top 40; the board runs to 42)
+S: Ja'Marr Chase
+A: A.J. Brown | Justin Jefferson | Amon-Ra St. Brown
+B: Puka Nacua | Mike Evans | Drake London | Cooper Kupp | CeeDee Lamb | Tee Higgins
+C: George Pickens | Tyreek Hill | Garrett Wilson | Ladd McConkey | Malik Nabers
+D: DK Metcalf | Jerry Jeudy | Jaxon Smith-Njigba | DJ Moore | Jayden Reed | Davante Adams | DeVonta Smith | Marvin Harrison Jr.
+E: Jakobi Meyers | Brian Thomas Jr. | DeAndre Hopkins | Darnell Mooney | Jauan Jennings | Calvin Ridley
+F: Jameson Williams | Khalil Shakir | Keenan Allen | Deebo Samuel | Jaylen Waddle | Jordan Addison | Rome Odunze | Cedric Tillman
+G: Amari Cooper | Adam Thielen | Nick Westbrook-Ikhine | Marquez Valdes-Scantling | Elijah Moore

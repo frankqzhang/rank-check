@@ -1,0 +1,334 @@
+{
+ "season": 2024,
+ "week": 1,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "jFNCYiaJJrM",
+   "video_url": "https://www.youtube.com/watch?v=jFNCYiaJJrM",
+   "title": "Top 16 QB & TE Rankings - Week 1 Fantasy Football",
+   "published": "2024-09-04",
+   "captured_from": "final TE tier board at 16:28, just before the QB section, numbered 1-16; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Taysom Hill"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Dalton Schultz"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "ZckC_nnhbZQ",
+   "video_url": "https://www.youtube.com/watch?v=ZckC_nnhbZQ",
+   "title": "Top 15 Tight End Rankings For Week 1 Fantasy Football",
+   "published": "2024-09-04",
+   "captured_from": "from the spoken rankings in the video's transcript, checked against the named tier board at 12:31: tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Andrews, Kelce 2, LaPorta 3, Kincaid 4, McBride, Kittle 6, Engram 7, Pitts 8, Ferguson 9, Njoku 10, Conklin 11, Hill 12, Bowers 13 (the captions mishear his name; the board tile reads Brock Bowers), Ertz 14, Goedert 15); 15 TEs",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Tyler Conklin"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Taysom Hill"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "PmIOCoh6UWY",
+   "video_url": "https://www.youtube.com/watch?v=PmIOCoh6UWY",
+   "title": "Week 1 Fantasy Football Rankings & Tiers (QB, TE, & DST)",
+   "published": "2024-09-04",
+   "captured_from": "final TE tier board at 16:21, after the QBs and before the defenses; numbered 1-27 with full names, read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Jake Ferguson"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Taysom Hill"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Luke Musgrave"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 17,
+     "tier": "F",
+     "player": "Cole Kmet"
+    },
+    {
+     "rank": 18,
+     "tier": "F",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 19,
+     "tier": "F",
+     "player": "Noah Fant"
+    },
+    {
+     "rank": 20,
+     "tier": "F",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 21,
+     "tier": "F",
+     "player": "Tyler Conklin"
+    },
+    {
+     "rank": 22,
+     "tier": "G",
+     "player": "Jonnu Smith"
+    },
+    {
+     "rank": 23,
+     "tier": "G",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 24,
+     "tier": "G",
+     "player": "Mike Gesicki"
+    },
+    {
+     "rank": 25,
+     "tier": "G",
+     "player": "Ben Sinnott"
+    },
+    {
+     "rank": 26,
+     "tier": "G",
+     "player": "Greg Dulcich"
+    },
+    {
+     "rank": 27,
+     "tier": "G",
+     "player": "Isaiah Likely"
+    }
+   ]
+  }
+ ]
+}

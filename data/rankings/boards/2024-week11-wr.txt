@@ -1,0 +1,32 @@
+## kiorkof
+captured: final tier board at 33:02 (a schedule segment follows), numbered 1-36; tiles show full names
+S: Ja'Marr Chase | Justin Jefferson | Nico Collins
+A: George Pickens | Amon-Ra St. Brown | A.J. Brown | Deebo Samuel | Puka Nacua
+B: Tyreek Hill | Courtland Sutton | Terry McLaurin
+C: Davante Adams | Garrett Wilson | Jayden Reed | Cooper Kupp
+D: Cedric Tillman | DK Metcalf | Drake London | Zay Flowers | Jakobi Meyers
+E: CeeDee Lamb | Jauan Jennings | Khalil Shakir | Darnell Mooney
+F: DeVonta Smith | Tank Dell | Jaxon Smith-Njigba | Calvin Ridley
+G: DeAndre Hopkins | Jerry Jeudy | Josh Downs
+H: Jaylen Waddle | Amari Cooper | DJ Moore
+I: Romeo Doubs | Brian Thomas Jr.
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Chase 1, Collins 3, Jefferson 4, St. Brown 5, Wilson 6, McLaurin 7, Nacua 8, Kupp 9, Hill 10, Tillman 11, Reed 12, Pickens 13, London 14, Metcalf 15, Higgins 16, Hopkins 17, Mooney 18, Lamb 19, Smith 20, Samuel 21, Meyers 22, Downs 23, Flowers 24, Smith-Njigba 25, Jennings 26, Ridley 27, McConkey 28); the last tier is "two Buffalo wide receivers", Shakir then Cooper; 30 WRs
+S: Ja'Marr Chase | A.J. Brown | Nico Collins
+A: Justin Jefferson | Amon-Ra St. Brown | Garrett Wilson | Terry McLaurin | Puka Nacua | Cooper Kupp
+B: Tyreek Hill | Cedric Tillman | Jayden Reed | George Pickens
+C: Drake London | DK Metcalf | Tee Higgins | DeAndre Hopkins | Darnell Mooney
+D: CeeDee Lamb | DeVonta Smith | Deebo Samuel | Jakobi Meyers | Josh Downs | Zay Flowers
+E: Jaxon Smith-Njigba | Jauan Jennings | Calvin Ridley | Ladd McConkey
+F: Khalil Shakir | Amari Cooper
+
+## flock
+captured: final tier board at 27:53, numbered 1-45 with full names, read left to right; row G stays empty
+S: Ja'Marr Chase | Justin Jefferson | Nico Collins | A.J. Brown | Amon-Ra St. Brown | Puka Nacua | Cooper Kupp | Garrett Wilson
+A: Davante Adams | Drake London | Terry McLaurin | Tyreek Hill | Deebo Samuel | DK Metcalf
+B: George Pickens | CeeDee Lamb | Jayden Reed | DeAndre Hopkins | Amari Cooper | Tee Higgins
+C: Zay Flowers | DeVonta Smith | Ladd McConkey | Darnell Mooney
+D: Courtland Sutton | Calvin Ridley | Josh Downs | Brian Thomas Jr. | Cedric Tillman | Jaxon Smith-Njigba | DJ Moore
+E: Khalil Shakir | Jakobi Meyers | Jaylen Waddle | Jauan Jennings | Tank Dell | Jameson Williams | Romeo Doubs
+F: Jordan Addison | Ricky Pearsall | Keenan Allen | Rome Odunze | Xavier Worthy | Diontae Johnson | Christian Watson

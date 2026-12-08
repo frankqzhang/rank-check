@@ -1,0 +1,24 @@
+## kiorkof
+captured: final TE tier board at 23:14 (the QB board comes first in the same video), numbered 1-16; tiles show full names
+S: Sam LaPorta
+A: Travis Kelce | Trey McBride
+B: Kyle Pitts | George Kittle | Dalton Kincaid
+C: Mark Andrews | Evan Engram | Brock Bowers | Isaiah Likely
+D: Dallas Goedert | Colby Parkinson | Pat Freiermuth | Taysom Hill
+E: Juwan Johnson | Zach Ertz
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (LaPorta, McBride 2, Kittle 3, Bowers "top five", Kelce 5, Parkinson, Kincaid 7, Juwan Johnson 8, Engram 9, Andrews 10, Likely 11, Pitts 12, Goedert 13, Freiermuth 14, Theo Johnson); 15 TEs
+S: Sam LaPorta | Trey McBride | George Kittle
+A: Brock Bowers | Travis Kelce | Colby Parkinson
+B: Dalton Kincaid | Juwan Johnson | Evan Engram | Mark Andrews | Isaiah Likely
+C: Kyle Pitts | Dallas Goedert | Pat Freiermuth | Theo Johnson
+
+## flock
+captured: final TE tier board at 14:28, after the QBs and before the defenses; numbered 1-19 with full names (the F row is empty), read left to right
+S: Sam LaPorta | Trey McBride
+A: Travis Kelce | Kyle Pitts
+B: George Kittle | Mark Andrews | Brock Bowers
+C: Evan Engram | Isaiah Likely
+D: Dallas Goedert | Taysom Hill | Pat Freiermuth | Dalton Schultz
+E: Colby Parkinson | Cade Otton | Noah Fant | Hunter Henry | Mike Gesicki | Tucker Kraft

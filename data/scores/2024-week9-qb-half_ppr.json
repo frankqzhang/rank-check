@@ -1,0 +1,519 @@
+{
+ "season": 2024,
+ "week": 9,
+ "position": "QB",
+ "scoring": "half_ppr",
+ "players_who_played": 35,
+ "shared_pool": [
+  "Joe Burrow",
+  "Jalen Hurts",
+  "Patrick Mahomes",
+  "Lamar Jackson",
+  "Josh Allen",
+  "Sam Darnold",
+  "Jayden Daniels",
+  "Matthew Stafford",
+  "Bo Nix",
+  "Baker Mayfield",
+  "Kirk Cousins",
+  "Jameis Winston",
+  "Jared Goff",
+  "Caleb Williams",
+  "Kyler Murray",
+  "Joe Flacco"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 17,
+ "surprises": [
+  {
+   "player": "Kyler Murray",
+   "consensus": 7.0,
+   "finish": 30.0,
+   "points": 4.76,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 8,
+    "flock": 6
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Jared Goff",
+   "consensus": 10.5,
+   "finish": 27.0,
+   "points": 9.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 10,
+    "flock": 11
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Joe Flacco",
+   "consensus": 17.0,
+   "finish": 31.0,
+   "points": 4.06,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 16,
+    "flock": 21
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Caleb Williams",
+   "consensus": 15.5,
+   "finish": 28.0,
+   "points": 9.18,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 15,
+    "flock": 16
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Geno Smith",
+   "consensus": 15.0,
+   "finish": 3.0,
+   "points": 25.12,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": null,
+    "flock": 12
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Dak Prescott",
+   "consensus": 13.5,
+   "finish": 22.0,
+   "points": 12.32,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "flock": 9
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 21,
+   "did_not_play": [],
+   "shared_pool_size": 16,
+   "pairwise_accuracy_shared": 0.7417,
+   "pairwise_shared": [
+    89,
+    120
+   ],
+   "pairwise_accuracy_full_list": 0.6952,
+   "pairwise_full_list": [
+    146,
+    210
+   ],
+   "spearman_shared": 0.6559,
+   "mean_rank_error_shared": 3.25,
+   "top12_hits": 8,
+   "top24_hits": 17,
+   "top12_points": 241.7,
+   "biggest_misses_shared": [
+    {
+     "player": "Kyler Murray",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 15.0,
+     "points": 4.76
+    },
+    {
+     "player": "Bo Nix",
+     "ranked_in_pool": 14,
+     "finished_in_pool": 9.0,
+     "points": 18.22
+    },
+    {
+     "player": "Patrick Mahomes",
+     "ranked_in_pool": 8,
+     "finished_in_pool": 3.0,
+     "points": 24.54
+    }
+   ],
+   "surprise_accuracy": 0.6667,
+   "surprise_calls": [
+    4,
+    6
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    1,
+    0
+   ],
+   "bust_calls": [
+    3,
+    2
+   ],
+   "breakout_accuracy": 1.0,
+   "bust_accuracy": 0.6,
+   "balanced_accuracy": 0.8,
+   "best_call": {
+    "player": "Geno Smith",
+    "rank": 12,
+    "consensus": 15.0,
+    "finish": 3.0,
+    "points": 25.12,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 12.0
+   },
+   "worst_call": {
+    "player": "Dak Prescott",
+    "rank": 9,
+    "consensus": 13.5,
+    "finish": 22.0,
+    "points": 12.32,
+    "kind": "bust",
+    "hit": false,
+    "lean": 4.5,
+    "gap": 8.5
+   },
+   "best_breakout_call": {
+    "player": "Geno Smith",
+    "rank": 12,
+    "consensus": 15.0,
+    "finish": 3.0,
+    "points": 25.12,
+    "kind": "breakout",
+    "hit": true,
+    "lean": 3.0,
+    "gap": 12.0
+   },
+   "worst_breakout_call": null
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 17,
+   "did_not_play": [],
+   "shared_pool_size": 16,
+   "pairwise_accuracy_shared": 0.775,
+   "pairwise_shared": [
+    93,
+    120
+   ],
+   "pairwise_accuracy_full_list": 0.7647,
+   "pairwise_full_list": [
+    104,
+    136
+   ],
+   "spearman_shared": 0.7618,
+   "mean_rank_error_shared": 2.62,
+   "top12_hits": 7,
+   "top24_hits": 13,
+   "top12_points": 235.6,
+   "biggest_misses_shared": [
+    {
+     "player": "Kyler Murray",
+     "ranked_in_pool": 8,
+     "finished_in_pool": 15.0,
+     "points": 4.76
+    },
+    {
+     "player": "Joe Burrow",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 1.0,
+     "points": 30.14
+    },
+    {
+     "player": "Jameis Winston",
+     "ranked_in_pool": 16,
+     "finished_in_pool": 12.0,
+     "points": 13.1
+    }
+   ],
+   "surprise_accuracy": 0.3333,
+   "surprise_calls": [
+    2,
+    6
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    1
+   ],
+   "bust_calls": [
+    2,
+    3
+   ],
+   "breakout_accuracy": 0.0,
+   "bust_accuracy": 0.4,
+   "balanced_accuracy": 0.2,
+   "best_call": {
+    "player": "Dak Prescott",
+    "rank": null,
+    "consensus": 13.5,
+    "finish": 22.0,
+    "points": 12.32,
+    "kind": "bust",
+    "hit": true,
+    "lean": 4.5,
+    "gap": 8.5
+   },
+   "worst_call": {
+    "player": "Geno Smith",
+    "rank": null,
+    "consensus": 15.0,
+    "finish": 3.0,
+    "points": 25.12,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 12.0
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": {
+    "player": "Geno Smith",
+    "rank": null,
+    "consensus": 15.0,
+    "finish": 3.0,
+    "points": 25.12,
+    "kind": "breakout",
+    "hit": false,
+    "lean": 3.0,
+    "gap": 12.0
+   }
+  }
+ ],
+ "players": [
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 30.14,
+   "finish": 1.0,
+   "played": true,
+   "kiorkof": 6,
+   "flock": 5
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 29.9,
+   "finish": 2.0,
+   "played": true,
+   "kiorkof": 2,
+   "flock": 2
+  },
+  {
+   "player": "Geno Smith",
+   "team": "SEA",
+   "points": 25.12,
+   "finish": 3.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 12
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 24.54,
+   "finish": 4.0,
+   "played": true,
+   "kiorkof": 5,
+   "flock": 8
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 23.6,
+   "finish": 6.0,
+   "played": true,
+   "kiorkof": 3,
+   "flock": 1
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 23.1,
+   "finish": 7.0,
+   "played": true,
+   "kiorkof": 1,
+   "flock": 3
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "MIN",
+   "points": 21.0,
+   "finish": 9.0,
+   "played": true,
+   "kiorkof": 9,
+   "flock": 10
+  },
+  {
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "points": 19.86,
+   "finish": 11.0,
+   "played": true,
+   "kiorkof": 4,
+   "flock": 4
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 18.92,
+   "finish": 13.0,
+   "played": true,
+   "kiorkof": 11,
+   "flock": 13
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "points": 18.22,
+   "finish": 15.0,
+   "played": true,
+   "kiorkof": 7,
+   "flock": 19
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 18.0,
+   "finish": 16.0,
+   "played": true,
+   "kiorkof": 14,
+   "flock": 18
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "ATL",
+   "points": 17.78,
+   "finish": 17.0,
+   "played": true,
+   "kiorkof": 13,
+   "flock": 7
+  },
+  {
+   "player": "Tua Tagovailoa",
+   "team": "MIA",
+   "points": 17.54,
+   "finish": 19.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 17
+  },
+  {
+   "player": "Derek Carr",
+   "team": "NO",
+   "points": 13.44,
+   "finish": 20.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 14
+  },
+  {
+   "player": "Jameis Winston",
+   "team": "CLE",
+   "points": 13.1,
+   "finish": 21.0,
+   "played": true,
+   "kiorkof": 17,
+   "flock": 20
+  },
+  {
+   "player": "Dak Prescott",
+   "team": "DAL",
+   "points": 12.32,
+   "finish": 22.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 9
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 11.92,
+   "finish": 23.0,
+   "played": true,
+   "kiorkof": 12,
+   "flock": null
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 11.54,
+   "finish": 24.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 15
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 9.6,
+   "finish": 27.0,
+   "played": true,
+   "kiorkof": 10,
+   "flock": 11
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 9.18,
+   "finish": 28.0,
+   "played": true,
+   "kiorkof": 15,
+   "flock": 16
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "ARI",
+   "points": 4.76,
+   "finish": 30.0,
+   "played": true,
+   "kiorkof": 8,
+   "flock": 6
+  },
+  {
+   "player": "Joe Flacco",
+   "team": "IND",
+   "points": 4.06,
+   "finish": 31.0,
+   "played": true,
+   "kiorkof": 16,
+   "flock": 21
+  }
+ ]
+}

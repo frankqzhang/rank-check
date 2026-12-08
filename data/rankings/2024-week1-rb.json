@@ -1,0 +1,604 @@
+{
+ "season": 2024,
+ "week": 1,
+ "position": "RB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "6RcRa7wSe1I",
+   "video_url": "https://www.youtube.com/watch?v=6RcRa7wSe1I",
+   "title": "Top 40 Running Back Rankings - Week 1 Fantasy Football",
+   "published": "2024-09-02",
+   "captured_from": "final tier board at 38:49, numbered 1-40; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Isiah Pacheco"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "James Cook"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Joe Mixon"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "James Conner"
+    },
+    {
+     "rank": 19,
+     "tier": "D",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Raheem Mostert"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Jerome Ford"
+    },
+    {
+     "rank": 23,
+     "tier": "E",
+     "player": "Zamir White"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "Najee Harris"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Gus Edwards"
+    },
+    {
+     "rank": 30,
+     "tier": "G",
+     "player": "Zack Moss"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Brian Robinson Jr."
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 34,
+     "tier": "G",
+     "player": "Devin Singletary"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "Austin Ekeler"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 37,
+     "tier": "H",
+     "player": "Tyjae Spears"
+    },
+    {
+     "rank": 38,
+     "tier": "I",
+     "player": "Ezekiel Elliott"
+    },
+    {
+     "rank": 39,
+     "tier": "I",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 40,
+     "tier": "I",
+     "player": "Jaleel McLaughlin"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "hrw-zC4Wl0c",
+   "video_url": "https://www.youtube.com/watch?v=hrw-zC4Wl0c",
+   "title": "Top 30 Running Back Rankings For Week 1 Fantasy Football",
+   "published": "2024-09-03",
+   "captured_from": "from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Hall \"at number two\", Achane and Barkley 3-4, Robinson and Cook 5-6, Etienne 7, Gibbs 8, Williams 9, Henry 10, Taylor 11, Kamara 12, Pacheco 13, Jacobs 14, Conner 15, Mostert 16, White 17, Walker 18, Montgomery 19, Hubbard 20, Mixon 21, Moss 22, Swift 23, Ford 24, Robinson 25, Williams 26, Edwards 28, Dowdle 29, White 30); Singletary (27) closes his tier without a spoken number; 30 RBs",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "James Cook"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Travis Etienne"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Isiah Pacheco"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "James Conner"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "Raheem Mostert"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 21,
+     "tier": "C",
+     "player": "Joe Mixon"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Zack Moss"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Jerome Ford"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Brian Robinson Jr."
+    },
+    {
+     "rank": 26,
+     "tier": "D",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 27,
+     "tier": "D",
+     "player": "Devin Singletary"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Gus Edwards"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "Zamir White"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "m7AkjxWgwFQ",
+   "video_url": "https://www.youtube.com/watch?v=m7AkjxWgwFQ",
+   "title": "Week 1 Running Back Rankings & Tiers",
+   "published": "2024-09-03",
+   "captured_from": "tier board at 20:28, the last clear frame before the closing sponsor panels, numbered 1-42 with full names, read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Christian McCaffrey"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Bijan Robinson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Breece Hall"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Jahmyr Gibbs"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jonathan Taylor"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Saquon Barkley"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "De'Von Achane"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Kyren Williams"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Travis Etienne Jr."
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Isiah Pacheco"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Josh Jacobs"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "James Cook"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Rachaad White"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Derrick Henry"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "James Conner"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Kenneth Walker III"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "Joe Mixon"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Alvin Kamara"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "David Montgomery"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Jerome Ford"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Aaron Jones"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Najee Harris"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Rhamondre Stevenson"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "D'Andre Swift"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Raheem Mostert"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Zamir White"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Chuba Hubbard"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Jaylen Warren"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Tony Pollard"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "Javonte Williams"
+    },
+    {
+     "rank": 31,
+     "tier": "E",
+     "player": "Zack Moss"
+    },
+    {
+     "rank": 32,
+     "tier": "E",
+     "player": "Chase Brown"
+    },
+    {
+     "rank": 33,
+     "tier": "F",
+     "player": "Brian Robinson Jr."
+    },
+    {
+     "rank": 34,
+     "tier": "F",
+     "player": "Devin Singletary"
+    },
+    {
+     "rank": 35,
+     "tier": "F",
+     "player": "Gus Edwards"
+    },
+    {
+     "rank": 36,
+     "tier": "F",
+     "player": "Tyjae Spears"
+    },
+    {
+     "rank": 37,
+     "tier": "G",
+     "player": "Austin Ekeler"
+    },
+    {
+     "rank": 38,
+     "tier": "G",
+     "player": "Ezekiel Elliott"
+    },
+    {
+     "rank": 39,
+     "tier": "G",
+     "player": "Rico Dowdle"
+    },
+    {
+     "rank": 40,
+     "tier": "G",
+     "player": "Blake Corum"
+    },
+    {
+     "rank": 41,
+     "tier": "G",
+     "player": "Zach Charbonnet"
+    },
+    {
+     "rank": 42,
+     "tier": "G",
+     "player": "Trey Benson"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+## kiorkof
+captured: final tier board at 35:11, numbered 1-43; tiles show full names
+S: Ja'Marr Chase | Nico Collins | Puka Nacua | A.J. Brown | Cooper Kupp
+A: Amon-Ra St. Brown | Justin Jefferson | Courtland Sutton | Tee Higgins | Drake London
+B: CeeDee Lamb | George Pickens | Ladd McConkey | Malik Nabers
+C: Tyreek Hill | Mike Evans | Jauan Jennings | Brian Thomas Jr.
+D: DK Metcalf | DJ Moore | Jaxon Smith-Njigba | Davante Adams
+E: Terry McLaurin | Marvin Harrison Jr. | Khalil Shakir | Jakobi Meyers | Garrett Wilson
+F: Darnell Mooney | Calvin Ridley | Keenan Allen | Zay Flowers
+G: Jordan Addison | Jayden Reed | Jaylen Waddle | Deebo Samuel
+H: Tank Dell | Jerry Jeudy | Rome Odunze | DeAndre Hopkins
+I: Michael Pittman Jr. | Jameson Williams | Quentin Johnston | DeVonta Smith
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Collins 1, Chase 2, St. Brown 4, McLaurin 8, London 9, Jennings 12, Sutton 13, Evans and Lamb 14-15, Higgins 16, Flowers 17, Wilson 18, Mooney 19, Moore 20, McConkey 21, Pickens 22, Reed 23, Hill 24, Ridley 25, Smith 26, Meyers 27, Harrison 28, Nabers 29, Waddle 30); 30 WRs
+S: Nico Collins | Ja'Marr Chase | A.J. Brown
+A: Amon-Ra St. Brown | Puka Nacua | Cooper Kupp | Justin Jefferson
+B: Terry McLaurin | Drake London | Jaxon Smith-Njigba | DK Metcalf
+C: Jauan Jennings | Courtland Sutton | Mike Evans | CeeDee Lamb
+D: Tee Higgins | Zay Flowers | Garrett Wilson | Darnell Mooney | DJ Moore
+E: Ladd McConkey | George Pickens | Jayden Reed | Tyreek Hill
+F: Calvin Ridley | DeVonta Smith | Jakobi Meyers | Marvin Harrison Jr. | Malik Nabers | Jaylen Waddle
+
+## flock
+captured: final tier board at 20:53 (between sponsor panels), numbered 1-46 with full names, read left to right (the title says top 45; the board runs to 46); row H stays empty
+S: Ja'Marr Chase
+A: A.J. Brown | Nico Collins | Amon-Ra St. Brown | Justin Jefferson | Cooper Kupp | Puka Nacua | Drake London
+B: Mike Evans | CeeDee Lamb | Terry McLaurin | Tyreek Hill | Malik Nabers | Garrett Wilson
+C: Courtland Sutton | Tee Higgins | Ladd McConkey | Jayden Reed | George Pickens | DK Metcalf
+D: Jaxon Smith-Njigba | Marvin Harrison Jr. | Davante Adams | DeAndre Hopkins | Zay Flowers | Darnell Mooney | DeVonta Smith
+E: Calvin Ridley | Brian Thomas Jr. | Jerry Jeudy | Jauan Jennings | DJ Moore | Deebo Samuel | Jakobi Meyers | Jameson Williams
+F: Amari Cooper | Khalil Shakir | Tank Dell | Jordan Addison | Jaylen Waddle | Michael Pittman Jr. | Keenan Allen
+G: Rome Odunze | Xavier Worthy | Christian Watson | Keon Coleman

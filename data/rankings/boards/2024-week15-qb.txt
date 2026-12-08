@@ -1,0 +1,18 @@
+## kiorkof
+captured: final QB tier board at 24:09 (the TE board comes first in the same video), numbered 1-16; tiles show full names
+S: Josh Allen
+A: Lamar Jackson | Jayden Daniels | Joe Burrow | Jalen Hurts
+B: Sam Darnold | Tua Tagovailoa | Brock Purdy
+C: Jared Goff | Kyler Murray | Baker Mayfield | Matthew Stafford
+D: Jordan Love | Bo Nix | Caleb Williams
+E: Anthony Richardson
+
+## flock
+captured: final QB tier board at 11:44, just before the tight ends; numbered 1-24 with full names, read left to right
+S: Josh Allen | Lamar Jackson | Jayden Daniels | Jalen Hurts
+A: Joe Burrow
+B: Jared Goff | Brock Purdy | Kyler Murray
+C: Sam Darnold | Bo Nix | Tua Tagovailoa | Jordan Love | Justin Herbert | C.J. Stroud
+D: Patrick Mahomes | Baker Mayfield | Matthew Stafford | Anthony Richardson
+E: Kirk Cousins | Jameis Winston | Geno Smith | Drake Maye
+F: Caleb Williams | Russell Wilson

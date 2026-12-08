@@ -1,0 +1,654 @@
+{
+ "season": 2024,
+ "week": 7,
+ "position": "WR",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "1AdqN3qbJfM",
+   "video_url": "https://www.youtube.com/watch?v=1AdqN3qbJfM",
+   "title": "Week 7 Wide Receiver Rankings - 2024 Fantasy Football",
+   "published": "2024-10-16",
+   "captured_from": "final tier board at 36:42, numbered 1-43; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Chris Godwin"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Jayden Reed"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Diontae Johnson"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Cooper Kupp"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Mike Evans"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "Davante Adams"
+    },
+    {
+     "rank": 20,
+     "tier": "C",
+     "player": "Tank Dell"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Brian Thomas Jr."
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Tyreek Hill"
+    },
+    {
+     "rank": 24,
+     "tier": "E",
+     "player": "Brandon Aiyuk"
+    },
+    {
+     "rank": 25,
+     "tier": "E",
+     "player": "Darnell Mooney"
+    },
+    {
+     "rank": 26,
+     "tier": "E",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 27,
+     "tier": "F",
+     "player": "JuJu Smith-Schuster"
+    },
+    {
+     "rank": 28,
+     "tier": "F",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 29,
+     "tier": "F",
+     "player": "Demario Douglas"
+    },
+    {
+     "rank": 30,
+     "tier": "F",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 31,
+     "tier": "G",
+     "player": "Courtland Sutton"
+    },
+    {
+     "rank": 32,
+     "tier": "G",
+     "player": "Jakobi Meyers"
+    },
+    {
+     "rank": 33,
+     "tier": "G",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 34,
+     "tier": "H",
+     "player": "Josh Downs"
+    },
+    {
+     "rank": 35,
+     "tier": "H",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 36,
+     "tier": "H",
+     "player": "Romeo Doubs"
+    },
+    {
+     "rank": 37,
+     "tier": "H",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 38,
+     "tier": "H",
+     "player": "Tyler Lockett"
+    },
+    {
+     "rank": 39,
+     "tier": "I",
+     "player": "Michael Pittman Jr."
+    },
+    {
+     "rank": 40,
+     "tier": "I",
+     "player": "Jerry Jeudy"
+    },
+    {
+     "rank": 41,
+     "tier": "I",
+     "player": "Michael Wilson"
+    },
+    {
+     "rank": 42,
+     "tier": "I",
+     "player": "Xavier Legette"
+    },
+    {
+     "rank": 43,
+     "tier": "I",
+     "player": "Amari Cooper"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "22yiQ0RO6Bc",
+   "video_url": "https://www.youtube.com/watch?v=22yiQ0RO6Bc",
+   "title": "Top 30 Wide Receiver Rankings For Week 7 Fantasy Football",
+   "published": "2024-10-15",
+   "captured_from": "from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Jefferson 1, Chase 2, St. Brown 5, Evans 6, Reed and London 7-8, Samuel 9, Godwin 10, Wilson 11, Kupp 12, Diggs 13, McLaurin 14, Thomas 15, Johnson 16, Metcalf 17, Flowers 20, Shakir 21, Dell 22, Williams 23, Aiyuk and Hill 25-26, Addison 28, Mooney 29, Meyers 30); 30 WRs",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Mike Evans"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Jayden Reed"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Drake London"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Chris Godwin"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 12,
+     "tier": "B",
+     "player": "Cooper Kupp"
+    },
+    {
+     "rank": 13,
+     "tier": "B",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 14,
+     "tier": "B",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Brian Thomas Jr."
+    },
+    {
+     "rank": 16,
+     "tier": "C",
+     "player": "Diontae Johnson"
+    },
+    {
+     "rank": 17,
+     "tier": "C",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 18,
+     "tier": "C",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 19,
+     "tier": "C",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 20,
+     "tier": "D",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 21,
+     "tier": "D",
+     "player": "Khalil Shakir"
+    },
+    {
+     "rank": 22,
+     "tier": "D",
+     "player": "Tank Dell"
+    },
+    {
+     "rank": 23,
+     "tier": "D",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 24,
+     "tier": "D",
+     "player": "Xavier Worthy"
+    },
+    {
+     "rank": 25,
+     "tier": "D",
+     "player": "Brandon Aiyuk"
+    },
+    {
+     "rank": 26,
+     "tier": "D",
+     "player": "Tyreek Hill"
+    },
+    {
+     "rank": 27,
+     "tier": "E",
+     "player": "Demario Douglas"
+    },
+    {
+     "rank": 28,
+     "tier": "E",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 29,
+     "tier": "E",
+     "player": "Darnell Mooney"
+    },
+    {
+     "rank": 30,
+     "tier": "E",
+     "player": "Jakobi Meyers"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "ZnxL6DZLAOg",
+   "video_url": "https://www.youtube.com/watch?v=ZnxL6DZLAOg",
+   "title": "Top 50 Wide Receiver Rankings & Tiers (Week 7)",
+   "published": "2024-10-16",
+   "captured_from": "final tier board at 25:48 (between sponsor panels), numbered 1-49 with full names, read left to right; row F stays empty",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Justin Jefferson"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Ja'Marr Chase"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Amon-Ra St. Brown"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "A.J. Brown"
+    },
+    {
+     "rank": 5,
+     "tier": "S",
+     "player": "Malik Nabers"
+    },
+    {
+     "rank": 6,
+     "tier": "S",
+     "player": "Drake London"
+    },
+    {
+     "rank": 7,
+     "tier": "S",
+     "player": "Chris Godwin"
+    },
+    {
+     "rank": 8,
+     "tier": "A",
+     "player": "Cooper Kupp"
+    },
+    {
+     "rank": 9,
+     "tier": "A",
+     "player": "Stefon Diggs"
+    },
+    {
+     "rank": 10,
+     "tier": "A",
+     "player": "Terry McLaurin"
+    },
+    {
+     "rank": 11,
+     "tier": "A",
+     "player": "Deebo Samuel"
+    },
+    {
+     "rank": 12,
+     "tier": "A",
+     "player": "Mike Evans"
+    },
+    {
+     "rank": 13,
+     "tier": "A",
+     "player": "Diontae Johnson"
+    },
+    {
+     "rank": 14,
+     "tier": "A",
+     "player": "Jayden Reed"
+    },
+    {
+     "rank": 15,
+     "tier": "B",
+     "player": "DK Metcalf"
+    },
+    {
+     "rank": 16,
+     "tier": "B",
+     "player": "DeVonta Smith"
+    },
+    {
+     "rank": 17,
+     "tier": "B",
+     "player": "Garrett Wilson"
+    },
+    {
+     "rank": 18,
+     "tier": "B",
+     "player": "Davante Adams"
+    },
+    {
+     "rank": 19,
+     "tier": "B",
+     "player": "Brian Thomas Jr."
+    },
+    {
+     "rank": 20,
+     "tier": "B",
+     "player": "Tyreek Hill"
+    },
+    {
+     "rank": 21,
+     "tier": "B",
+     "player": "Tee Higgins"
+    },
+    {
+     "rank": 22,
+     "tier": "B",
+     "player": "Zay Flowers"
+    },
+    {
+     "rank": 23,
+     "tier": "B",
+     "player": "Amari Cooper"
+    },
+    {
+     "rank": 24,
+     "tier": "C",
+     "player": "Brandon Aiyuk"
+    },
+    {
+     "rank": 25,
+     "tier": "C",
+     "player": "Tank Dell"
+    },
+    {
+     "rank": 26,
+     "tier": "C",
+     "player": "Darnell Mooney"
+    },
+    {
+     "rank": 27,
+     "tier": "C",
+     "player": "George Pickens"
+    },
+    {
+     "rank": 28,
+     "tier": "C",
+     "player": "Xavier Worthy"
+    },
+    {
+     "rank": 29,
+     "tier": "C",
+     "player": "Jordan Addison"
+    },
+    {
+     "rank": 30,
+     "tier": "C",
+     "player": "Jaxon Smith-Njigba"
+    },
+    {
+     "rank": 31,
+     "tier": "C",
+     "player": "Jameson Williams"
+    },
+    {
+     "rank": 32,
+     "tier": "C",
+     "player": "Jaylen Waddle"
+    },
+    {
+     "rank": 33,
+     "tier": "D",
+     "player": "Ladd McConkey"
+    },
+    {
+     "rank": 34,
+     "tier": "D",
+     "player": "Wan'Dale Robinson"
+    },
+    {
+     "rank": 35,
+     "tier": "D",
+     "player": "Michael Wilson"
+    },
+    {
+     "rank": 36,
+     "tier": "D",
+     "player": "Josh Downs"
+    },
+    {
+     "rank": 37,
+     "tier": "D",
+     "player": "Michael Pittman Jr."
+    },
+    {
+     "rank": 38,
+     "tier": "D",
+     "player": "Christian Kirk"
+    },
+    {
+     "rank": 39,
+     "tier": "D",
+     "player": "Christian Watson"
+    },
+    {
+     "rank": 40,
+     "tier": "D",
+     "player": "Romeo Doubs"
+    },
+    {
+     "rank": 41,
+     "tier": "E",
+     "player": "Jerry Jeudy"
+    },
+    {
+     "rank": 42,
+     "tier": "E",
+     "player": "Jakobi Meyers"
+    },
+    {
+     "rank": 43,
+     "tier": "E",
+     "player": "Gabe Davis"
+    },
+    {
+     "rank": 44,
+     "tier": "E",
+     "player": "Xavier Legette"
+    },
+    {
+     "rank": 45,
+     "tier": "E",
+     "player": "Courtland Sutton"
+    },
+    {
+     "rank": 46,
+     "tier": "E",
+     "player": "Tyler Lockett"
+    },
+    {
+     "rank": 47,
+     "tier": "E",
+     "player": "Demario Douglas"
+    },
+    {
+     "rank": 48,
+     "tier": "E",
+     "player": "DeAndre Hopkins"
+    },
+    {
+     "rank": 49,
+     "tier": "E",
+     "player": "Calvin Ridley"
+    }
+   ]
+  }
+ ]
+}

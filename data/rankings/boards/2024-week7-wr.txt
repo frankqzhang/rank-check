@@ -1,0 +1,30 @@
+## kiorkof
+captured: final tier board at 36:42, numbered 1-43; tiles show full names
+S: Justin Jefferson | A.J. Brown | Malik Nabers | Amon-Ra St. Brown | Ja'Marr Chase
+A: Drake London | Chris Godwin | Stefon Diggs | Jayden Reed | Terry McLaurin
+B: Zay Flowers | Diontae Johnson | Cooper Kupp | Mike Evans | DK Metcalf
+C: Garrett Wilson | DeVonta Smith | Tee Higgins | Davante Adams | Tank Dell
+D: Deebo Samuel | Brian Thomas Jr. | Tyreek Hill
+E: Brandon Aiyuk | Darnell Mooney | Jordan Addison
+F: JuJu Smith-Schuster | Jaxon Smith-Njigba | Demario Douglas | Wan'Dale Robinson
+G: Courtland Sutton | Jakobi Meyers | Jameson Williams
+H: Josh Downs | George Pickens | Romeo Doubs | Ladd McConkey | Tyler Lockett
+I: Michael Pittman Jr. | Jerry Jeudy | Michael Wilson | Xavier Legette | Amari Cooper
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Jefferson 1, Chase 2, St. Brown 5, Evans 6, Reed and London 7-8, Samuel 9, Godwin 10, Wilson 11, Kupp 12, Diggs 13, McLaurin 14, Thomas 15, Johnson 16, Metcalf 17, Flowers 20, Shakir 21, Dell 22, Williams 23, Aiyuk and Hill 25-26, Addison 28, Mooney 29, Meyers 30); 30 WRs
+S: Justin Jefferson | Ja'Marr Chase | A.J. Brown | Malik Nabers
+A: Amon-Ra St. Brown | Mike Evans | Jayden Reed | Drake London | Deebo Samuel | Chris Godwin
+B: Garrett Wilson | Cooper Kupp | Stefon Diggs | Terry McLaurin
+C: Brian Thomas Jr. | Diontae Johnson | DK Metcalf | Tee Higgins | DeVonta Smith
+D: Zay Flowers | Khalil Shakir | Tank Dell | Jameson Williams | Xavier Worthy | Brandon Aiyuk | Tyreek Hill
+E: Demario Douglas | Jordan Addison | Darnell Mooney | Jakobi Meyers
+
+## flock
+captured: final tier board at 25:48 (between sponsor panels), numbered 1-49 with full names, read left to right; row F stays empty
+S: Justin Jefferson | Ja'Marr Chase | Amon-Ra St. Brown | A.J. Brown | Malik Nabers | Drake London | Chris Godwin
+A: Cooper Kupp | Stefon Diggs | Terry McLaurin | Deebo Samuel | Mike Evans | Diontae Johnson | Jayden Reed
+B: DK Metcalf | DeVonta Smith | Garrett Wilson | Davante Adams | Brian Thomas Jr. | Tyreek Hill | Tee Higgins | Zay Flowers | Amari Cooper
+C: Brandon Aiyuk | Tank Dell | Darnell Mooney | George Pickens | Xavier Worthy | Jordan Addison | Jaxon Smith-Njigba | Jameson Williams | Jaylen Waddle
+D: Ladd McConkey | Wan'Dale Robinson | Michael Wilson | Josh Downs | Michael Pittman Jr. | Christian Kirk | Christian Watson | Romeo Doubs
+E: Jerry Jeudy | Jakobi Meyers | Gabe Davis | Xavier Legette | Courtland Sutton | Tyler Lockett | Demario Douglas | DeAndre Hopkins | Calvin Ridley

@@ -1,0 +1,24 @@
+## kiorkof
+captured: final QB tier board at 28:20 (the TE board comes first in the same video), numbered 1-17; tiles show full names
+S: Josh Allen | Jalen Hurts
+A: Patrick Mahomes | Anthony Richardson | C.J. Stroud | Lamar Jackson
+B: Joe Burrow | Jordan Love | Kyler Murray | Matthew Stafford
+C: Jayden Daniels | Tua Tagovailoa | Trevor Lawrence | Jared Goff | Caleb Williams
+D: Dak Prescott | Brock Purdy
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Allen 1, Jackson and Mahomes 2-3, Hurts 4, Tagovailoa 5, Murray 6, Love 7, Stroud 8, Goff 9, Williams 10, Richardson, Prescott 12, Lawrence 13, Burrow 14, Cousins 15); 15 QBs
+S: Josh Allen | Lamar Jackson | Patrick Mahomes
+A: Jalen Hurts | Tua Tagovailoa | Kyler Murray
+B: Jordan Love | C.J. Stroud | Jared Goff | Caleb Williams | Anthony Richardson | Dak Prescott
+C: Trevor Lawrence | Joe Burrow | Kirk Cousins
+
+## flock
+captured: final QB tier board at 8:48, quarterbacks first, before the TEs; numbered 1-26 with full names, read left to right
+S: Josh Allen | Jalen Hurts
+A: Anthony Richardson | C.J. Stroud | Patrick Mahomes | Lamar Jackson
+B: Kyler Murray | Jordan Love | Joe Burrow
+C: Jayden Daniels | Tua Tagovailoa | Jared Goff | Caleb Williams | Brock Purdy
+D: Dak Prescott | Trevor Lawrence | Matthew Stafford | Kirk Cousins
+E: Geno Smith | Justin Herbert | Deshaun Watson | Baker Mayfield
+F: Aaron Rodgers | Sam Darnold | Will Levis | Daniel Jones

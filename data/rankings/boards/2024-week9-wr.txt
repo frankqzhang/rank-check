@@ -1,0 +1,33 @@
+## kiorkof
+captured: final tier board at 32:30, numbered 1-40; tiles show full names
+S: Justin Jefferson | CeeDee Lamb | Ja'Marr Chase | A.J. Brown | Tyreek Hill
+A: Amon-Ra St. Brown | Puka Nacua | Drake London | DK Metcalf | Malik Nabers
+B: Chris Olave | Terry McLaurin | Garrett Wilson | Cooper Kupp | Zay Flowers
+C: Josh Downs | DeVonta Smith | Brian Thomas Jr. | Tee Higgins | Marvin Harrison Jr.
+D: Tank Dell | Courtland Sutton | Michael Pittman Jr. | Davante Adams
+E: Romeo Doubs | Calvin Ridley | Jakobi Meyers
+F: Jayden Reed | DJ Moore | Jaylen Waddle
+G: Cedric Tillman | Khalil Shakir | Ladd McConkey
+H: Keon Coleman | DeAndre Hopkins | Amari Cooper
+I: Jaxon Smith-Njigba | Xavier Worthy | Darnell Mooney | Jerry Jeudy
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Lamb "number one", Chase 2, Brown 3, Jefferson 4, Hill 5, London 6, St. Brown 9, Reed 10, Dell 14, Wilson 15, Kupp 16, Cooper 17, Olave 18, Higgins and Smith 19-20, Flowers 22, Harrison 23, Doubs 24, Hopkins 25, Adams 26, Coleman 27, Meyers 28); 30 WRs
+S: CeeDee Lamb | Ja'Marr Chase | A.J. Brown | Justin Jefferson
+A: Tyreek Hill | Drake London | Puka Nacua | Malik Nabers
+B: Amon-Ra St. Brown | Jayden Reed | Terry McLaurin
+C: DK Metcalf | Brian Thomas Jr. | Tank Dell | Garrett Wilson | Cooper Kupp
+D: Amari Cooper | Chris Olave | Tee Higgins | DeVonta Smith
+E: Ladd McConkey | Zay Flowers | Marvin Harrison Jr. | Romeo Doubs
+F: DeAndre Hopkins | Davante Adams | Keon Coleman | Jakobi Meyers
+G: Josh Downs | Michael Pittman Jr.
+
+## flock
+captured: final tier board at 19:37 (before the sponsor panels), numbered 1-42 with full names, read left to right (the title says top 36; the board runs to 42); row G stays empty
+S: CeeDee Lamb | Ja'Marr Chase | Justin Jefferson | A.J. Brown | Amon-Ra St. Brown | Tyreek Hill
+A: Malik Nabers | Drake London | Puka Nacua | Chris Olave | Cooper Kupp
+B: DK Metcalf | Tee Higgins | Garrett Wilson | DeVonta Smith | Terry McLaurin | Davante Adams
+C: Tank Dell | Marvin Harrison Jr. | Jaylen Waddle | Amari Cooper | Jayden Reed | DJ Moore
+D: Darnell Mooney | Josh Downs | Ladd McConkey | Zay Flowers | DeAndre Hopkins | Calvin Ridley | Xavier Worthy
+E: Jakobi Meyers | Cedric Tillman | Jaxon Smith-Njigba | Khalil Shakir | Keon Coleman | Michael Pittman Jr. | Gabe Davis | Jordan Addison
+F: Romeo Doubs | Keenan Allen | Jalen McMillan | Xavier Legette

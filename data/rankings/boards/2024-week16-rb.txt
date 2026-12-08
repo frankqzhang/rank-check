@@ -1,0 +1,22 @@
+## kiorkof
+captured: final tier board at 27:44, numbered 1-36 (tier I left empty); tiles show full names
+S: Jahmyr Gibbs | Saquon Barkley | Josh Jacobs | Chase Brown | Bijan Robinson
+A: James Conner | James Cook | De'Von Achane | Derrick Henry | Joe Mixon
+B: Aaron Jones | Jonathan Taylor | Kyren Williams | Rico Dowdle | Chuba Hubbard
+C: Bucky Irving | Isaac Guerendo | Brian Robinson Jr. | Rachaad White
+D: Breece Hall | Kenneth Walker III | Tony Pollard
+E: Najee Harris | D'Andre Swift | Tank Bigsby | Kendre Miller | Tyrone Tracy Jr.
+F: Travis Etienne | Isiah Pacheco | Jaylen Warren | Rhamondre Stevenson
+G: Gus Edwards | Jerome Ford | Alexander Mattison
+H: Tyjae Spears | Zach Charbonnet
+
+## flock
+captured: final tier board at 20:25, numbered 1-36 with full names, read left to right
+S: Jahmyr Gibbs | Saquon Barkley | Bijan Robinson
+A: Chase Brown | De'Von Achane | Josh Jacobs | Derrick Henry | Joe Mixon
+B: James Conner | Kyren Williams | James Cook
+C: Chuba Hubbard | Jonathan Taylor | Rico Dowdle | Breece Hall
+D: Aaron Jones | Isaac Guerendo | Bucky Irving | Brian Robinson Jr. | Jerome Ford
+E: D'Andre Swift | Tony Pollard | Najee Harris
+F: Isiah Pacheco | Rhamondre Stevenson | Zach Charbonnet | Kenneth Walker III | Tyrone Tracy Jr. | Rachaad White | Kendre Miller
+G: Ameer Abdullah | Travis Etienne Jr. | Jaylen Warren | Tyjae Spears | Javonte Williams | Gus Edwards

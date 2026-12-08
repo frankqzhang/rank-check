@@ -1,0 +1,22 @@
+## kiorkof
+captured: final tier board at 25:14, numbered 1-36 (tier I left empty); tiles show full names
+S: Ja'Marr Chase | Justin Jefferson
+A: Amon-Ra St. Brown | Puka Nacua | Brian Thomas Jr. | Mike Evans
+B: A.J. Brown | Davante Adams | Tee Higgins | Terry McLaurin | Jaxon Smith-Njigba
+C: Malik Nabers | CeeDee Lamb | Tyreek Hill | Ladd McConkey
+D: DJ Moore | Keenan Allen | Jordan Addison | Adam Thielen | Deebo Samuel
+E: Courtland Sutton | Drake London | Jauan Jennings | Cooper Kupp
+F: Jalen McMillan | Jameson Williams | Calvin Ridley | DeVonta Smith | DK Metcalf
+G: Jakobi Meyers | Khalil Shakir | Garrett Wilson | Marvin Harrison Jr. | Jayden Reed
+H: Darnell Mooney | Jerry Jeudy
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Chase 1, Jefferson 2, Nacua 3, Thomas 4, St. Brown 5, Collins 6, Evans 7, Adams 8, McLaurin 9, Lamb 10, Higgins 11, Smith-Njigba 12, Brown 13, Allen 14, McConkey 15, Nabers 16, Addison 17, Wilson 18, Sutton 19, Pickens 20, the two Falcons 22-23, Moore 24, Thielen 25, Reed 26, Williams 27, Metcalf 30); 30 WRs
+S: Ja'Marr Chase | Justin Jefferson | Puka Nacua
+A: Brian Thomas Jr. | Amon-Ra St. Brown | Nico Collins
+B: Mike Evans | Davante Adams | Terry McLaurin | CeeDee Lamb
+C: Tee Higgins | Jaxon Smith-Njigba | A.J. Brown | Keenan Allen
+D: Ladd McConkey | Malik Nabers | Jordan Addison | Garrett Wilson
+E: Courtland Sutton | George Pickens | Zay Flowers | Drake London | Darnell Mooney
+F: DJ Moore | Adam Thielen | Jayden Reed | Jameson Williams
+G: Tyreek Hill | Cooper Kupp | DK Metcalf

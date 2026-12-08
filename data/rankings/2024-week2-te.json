@@ -1,0 +1,294 @@
+{
+ "season": 2024,
+ "week": 2,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "ACexl1Ufk30",
+   "video_url": "https://www.youtube.com/watch?v=ACexl1Ufk30",
+   "title": "Top 16 TE & QB Rankings - Week 2 Fantasy Football",
+   "published": "2024-09-12",
+   "captured_from": "final TE tier board at 23:14 (the QB board comes first in the same video), numbered 1-16; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 7,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Taysom Hill"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Zach Ertz"
+    }
+   ]
+  },
+  {
+   "id": "ffr",
+   "creator": "Fantasy Football Roundup",
+   "channel_url": "https://www.youtube.com/@FantasyFootballRoundup-k1g",
+   "video_id": "VrnTy957lcM",
+   "video_url": "https://www.youtube.com/watch?v=VrnTy957lcM",
+   "title": "Top 15 Tight End Rankings For Week 2 Fantasy Football",
+   "published": "2024-09-12",
+   "captured_from": "from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (LaPorta, McBride 2, Kittle 3, Bowers \"top five\", Kelce 5, Parkinson, Kincaid 7, Juwan Johnson 8, Engram 9, Andrews 10, Likely 11, Pitts 12, Goedert 13, Freiermuth 14, Theo Johnson); 15 TEs",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Dalton Kincaid"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Juwan Johnson"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 15,
+     "tier": "C",
+     "player": "Theo Johnson"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "m9wd_TTJyjo",
+   "video_url": "https://www.youtube.com/watch?v=m9wd_TTJyjo",
+   "title": "Week 2 Rankings & Tiers (QB / TE / DST)",
+   "published": "2024-09-13",
+   "captured_from": "final TE tier board at 14:28, after the QBs and before the defenses; numbered 1-19 with full names (the F row is empty), read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Kyle Pitts"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 8,
+     "tier": "C",
+     "player": "Evan Engram"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Isaiah Likely"
+    },
+    {
+     "rank": 10,
+     "tier": "D",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 11,
+     "tier": "D",
+     "player": "Taysom Hill"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Dalton Schultz"
+    },
+    {
+     "rank": 14,
+     "tier": "E",
+     "player": "Colby Parkinson"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Noah Fant"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 18,
+     "tier": "E",
+     "player": "Mike Gesicki"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Tucker Kraft"
+    }
+   ]
+  }
+ ]
+}

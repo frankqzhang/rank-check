@@ -1,0 +1,18 @@
+## kiorkof
+captured: final QB tier board at 13:42, just before the TE section of the same video, numbered 1-16; tiles show full names
+S: Josh Allen | Jalen Hurts | Lamar Jackson | Anthony Richardson
+A: Jayden Daniels | C.J. Stroud
+B: Kyler Murray | Dak Prescott | Patrick Mahomes
+C: Jared Goff | Baker Mayfield
+D: Brock Purdy | Tua Tagovailoa | Justin Fields
+E: Matthew Stafford | Joe Burrow
+
+## flock
+captured: final QB tier board at 8:37, quarterbacks first, before the TEs; 20 tiles visible, numbered 1-20 with full names (any lower row sits below the video frame; posted after Thursday night, so the Bills and Dolphins QBs are absent), read left to right
+S: Jalen Hurts | Lamar Jackson
+A: Anthony Richardson | Patrick Mahomes
+B: Kyler Murray | C.J. Stroud
+C: Jayden Daniels | Joe Burrow
+D: Jared Goff | Brock Purdy | Dak Prescott | Justin Fields
+E: Trevor Lawrence | Matthew Stafford | Kirk Cousins | Baker Mayfield
+F: Justin Herbert | Caleb Williams | Sam Darnold | Geno Smith

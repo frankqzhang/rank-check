@@ -1,0 +1,31 @@
+## kiorkof
+captured: final tier board at 33:28, numbered 1-36 (tier I left empty); tiles show full names
+S: Amon-Ra St. Brown | A.J. Brown | Justin Jefferson | Cooper Kupp | Nico Collins
+A: Tyreek Hill | Malik Nabers | Mike Evans | Terry McLaurin
+B: Puka Nacua | CeeDee Lamb | Courtland Sutton | Jauan Jennings
+C: DK Metcalf | George Pickens | Jaxon Smith-Njigba | Ladd McConkey | Zay Flowers
+D: Marvin Harrison Jr. | Deebo Samuel | Calvin Ridley | Jayden Reed
+E: Quentin Johnston | Jameson Williams | Josh Downs | DeVonta Smith
+F: DJ Moore | Tank Dell | Cedric Tillman | Jerry Jeudy
+G: DeAndre Hopkins | Jakobi Meyers | Rome Odunze
+H: Romeo Doubs | Jordan Addison | Michael Pittman Jr.
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Collins "number one", Nacua 5, Kupp 6, Metcalf 9, Hill 10, Jennings 11, Smith-Njigba 12, Lamb 13, Pickens 14, Flowers 15, Nabers 16, McConkey 19, Hopkins 20, Samuel 21, Williams 22, Reed 23, Smith 24, Downs 25, Ridley 26, the two Browns receivers 27-28); the last tier is Doubs and Watson; 30 WRs
+S: Nico Collins | Amon-Ra St. Brown | A.J. Brown | Justin Jefferson
+A: Puka Nacua | Cooper Kupp | Terry McLaurin | Mike Evans
+B: DK Metcalf | Tyreek Hill | Jauan Jennings
+C: Jaxon Smith-Njigba | CeeDee Lamb | George Pickens | Zay Flowers | Malik Nabers
+D: Courtland Sutton | Marvin Harrison Jr. | Ladd McConkey | DeAndre Hopkins | Deebo Samuel | Jameson Williams | Jayden Reed
+E: DeVonta Smith | Josh Downs | Calvin Ridley | Cedric Tillman | Jerry Jeudy
+F: Romeo Doubs | Christian Watson
+
+## flock
+captured: final tier board at 18:12 (before the sponsor panels), numbered 1-39 with full names, read left to right (the title says top 40; the board stops at 39); rows G-H stay empty
+S: Justin Jefferson | Amon-Ra St. Brown | A.J. Brown
+A: Nico Collins | Cooper Kupp | Puka Nacua | Mike Evans | Tyreek Hill | Malik Nabers
+B: DK Metcalf | Terry McLaurin | CeeDee Lamb | George Pickens | Marvin Harrison Jr.
+C: Jaxon Smith-Njigba | Ladd McConkey | Courtland Sutton | Jayden Reed | DeAndre Hopkins | Zay Flowers | DeVonta Smith | Deebo Samuel
+D: Josh Downs | Jauan Jennings | Calvin Ridley | DJ Moore
+E: Jakobi Meyers | Jameson Williams | Tank Dell | Cedric Tillman | Jerry Jeudy | Jordan Addison
+F: Rome Odunze | Xavier Worthy | Jaylen Waddle | Keenan Allen | Michael Pittman Jr. | Christian Watson | Quentin Johnston

@@ -1,0 +1,17 @@
+## kiorkof
+captured: final TE tier board at 15:57, before the QB section of the same video, numbered 1-16; tiles show full names
+S: George Kittle | Travis Kelce | Cade Otton
+A: Trey McBride | Mike Gesicki | Evan Engram
+B: Mark Andrews | Hunter Henry | Dalton Kincaid
+C: Kyle Pitts | T.J. Hockenson | Taysom Hill
+D: Jake Ferguson | Zach Ertz
+E: Sam LaPorta | Dallas Goedert
+
+## flock
+captured: final TE tier board at 17:55, after the QBs and before the defenses; numbered 1-18 with full names (the F row is empty), read left to right
+S: George Kittle | Travis Kelce | Trey McBride | Cade Otton
+A: Evan Engram | Dalton Kincaid
+B: Kyle Pitts | Mike Gesicki
+C: Dallas Goedert | Jake Ferguson
+D: Sam LaPorta | Hunter Henry | Taysom Hill | T.J. Hockenson
+E: Mark Andrews | Cole Kmet | Pat Freiermuth | Zach Ertz

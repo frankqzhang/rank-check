@@ -1,0 +1,202 @@
+{
+ "season": 2024,
+ "week": 14,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "RWnsM8edW7c",
+   "video_url": "https://www.youtube.com/watch?v=RWnsM8edW7c",
+   "title": "Week 14 Tight End & Quarterback Rankings - 2024 Fantasy Football",
+   "published": "2024-12-05",
+   "captured_from": "final QB tier board at 25:50 (the TE board comes first in the same video), numbered 1-16; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 7,
+     "tier": "A",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Russell Wilson"
+    },
+    {
+     "rank": 10,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 11,
+     "tier": "B",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Jameis Winston"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Will Levis"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "l4-bLE7awGc",
+   "video_url": "https://www.youtube.com/watch?v=l4-bLE7awGc",
+   "title": "Week 14 Rankings & Tiers (QB, TE, DST)",
+   "published": "2024-12-05",
+   "captured_from": "final QB tier board at 11:16, just before the tight ends; numbered 1-18 with full names, read left to right; rows E-G are empty (seen as the board fades out; a stats panel for the newest tile, #18 Caleb Williams, covers them before that)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 4,
+     "tier": "B",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 5,
+     "tier": "B",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Russell Wilson"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Jameis Winston"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Caleb Williams"
+    }
+   ]
+  }
+ ]
+}

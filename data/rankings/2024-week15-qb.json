@@ -1,0 +1,232 @@
+{
+ "season": 2024,
+ "week": 15,
+ "position": "QB",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "NFEAu7Eapqk",
+   "video_url": "https://www.youtube.com/watch?v=NFEAu7Eapqk",
+   "title": "Week 15 Tight End & Quarterback Rankings - 2024 Fantasy Football",
+   "published": "2024-12-12",
+   "captured_from": "final QB tier board at 24:09 (the TE board comes first in the same video), numbered 1-16; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "A",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "A",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Anthony Richardson"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "zAsyqq4XtmE",
+   "video_url": "https://www.youtube.com/watch?v=zAsyqq4XtmE",
+   "title": "Week 15 Rankings & Tiers (QB / TE / DST)",
+   "published": "2024-12-12",
+   "captured_from": "final QB tier board at 11:44, just before the tight ends; numbered 1-24 with full names, read left to right",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Josh Allen"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Lamar Jackson"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Jayden Daniels"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Jalen Hurts"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "Joe Burrow"
+    },
+    {
+     "rank": 6,
+     "tier": "B",
+     "player": "Jared Goff"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Brock Purdy"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Kyler Murray"
+    },
+    {
+     "rank": 9,
+     "tier": "C",
+     "player": "Sam Darnold"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Bo Nix"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Tua Tagovailoa"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Jordan Love"
+    },
+    {
+     "rank": 13,
+     "tier": "C",
+     "player": "Justin Herbert"
+    },
+    {
+     "rank": 14,
+     "tier": "C",
+     "player": "C.J. Stroud"
+    },
+    {
+     "rank": 15,
+     "tier": "D",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "rank": 16,
+     "tier": "D",
+     "player": "Baker Mayfield"
+    },
+    {
+     "rank": 17,
+     "tier": "D",
+     "player": "Matthew Stafford"
+    },
+    {
+     "rank": 18,
+     "tier": "D",
+     "player": "Anthony Richardson"
+    },
+    {
+     "rank": 19,
+     "tier": "E",
+     "player": "Kirk Cousins"
+    },
+    {
+     "rank": 20,
+     "tier": "E",
+     "player": "Jameis Winston"
+    },
+    {
+     "rank": 21,
+     "tier": "E",
+     "player": "Geno Smith"
+    },
+    {
+     "rank": 22,
+     "tier": "E",
+     "player": "Drake Maye"
+    },
+    {
+     "rank": 23,
+     "tier": "F",
+     "player": "Caleb Williams"
+    },
+    {
+     "rank": 24,
+     "tier": "F",
+     "player": "Russell Wilson"
+    }
+   ]
+  }
+ ]
+}

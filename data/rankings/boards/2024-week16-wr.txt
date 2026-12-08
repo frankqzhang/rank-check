@@ -1,0 +1,33 @@
+## kiorkof
+captured: final tier board at 31:42, numbered 1-40; tiles show full names
+S: Ja'Marr Chase | Puka Nacua | Nico Collins | Justin Jefferson | Mike Evans
+A: A.J. Brown | Amon-Ra St. Brown | Tyreek Hill | CeeDee Lamb | Davante Adams
+B: Tee Higgins | Brian Thomas Jr. | Terry McLaurin | Malik Nabers | DJ Moore
+C: Courtland Sutton | Cooper Kupp | Jauan Jennings | Ladd McConkey | Jaxon Smith-Njigba
+D: DeVonta Smith | Khalil Shakir | Drake London | Garrett Wilson
+E: Keenan Allen | Jakobi Meyers | Jerry Jeudy | Jordan Addison
+F: Marvin Harrison Jr. | Adam Thielen | Calvin Ridley | Zay Flowers
+G: Jameson Williams | Deebo Samuel | DK Metcalf | Romeo Doubs
+H: Josh Downs | Michael Pittman Jr. | DeAndre Hopkins
+I: George Pickens
+
+## ffr
+captured: from the spoken rankings in the video's transcript (the board tiles show faces only): tiers as he introduces each one, players in the order he names them within a tier, which matches every rank he says aloud (Jefferson 4, McLaurin 5, St. Brown 6, Evans 7, Lamb 8, Brown 9, Adams 10, Jeudy 11, Smith-Njigba 12, Higgins 13, Addison 14, Jennings 15, Hill 16, Kupp 17, Thomas 18, Sutton 19, McConkey 20, Wilson 21, Moore 24, Nabers 25, Metcalf 26, Flowers 27, Shakir 28, Williams 29, Smith 30); London and Mooney (22-23) share a tier without spoken numbers; 30 WRs
+S: Ja'Marr Chase | Nico Collins | Puka Nacua
+A: Justin Jefferson | Terry McLaurin | Amon-Ra St. Brown | Mike Evans
+B: CeeDee Lamb | A.J. Brown | Davante Adams | Jerry Jeudy
+C: Jaxon Smith-Njigba | Tee Higgins | Jordan Addison | Jauan Jennings | Tyreek Hill | Cooper Kupp
+D: Brian Thomas Jr. | Courtland Sutton | Ladd McConkey | Garrett Wilson
+E: Drake London | Darnell Mooney | DJ Moore | Malik Nabers
+F: DK Metcalf | Zay Flowers | Khalil Shakir | Jameson Williams | DeVonta Smith
+
+## flock
+captured: final tier board at 22:24, numbered 1-41 with full names, read left to right (the title says top 40; the board runs to 41)
+S: Ja'Marr Chase
+A: Puka Nacua | Justin Jefferson | Amon-Ra St. Brown | Nico Collins
+B: CeeDee Lamb | Mike Evans | Drake London | A.J. Brown | Davante Adams
+C: Tyreek Hill | Courtland Sutton | Tee Higgins | Ladd McConkey | Brian Thomas Jr. | Jaxon Smith-Njigba
+D: Garrett Wilson | Cooper Kupp | Terry McLaurin | Jauan Jennings | DeVonta Smith | Malik Nabers
+E: Jerry Jeudy | Zay Flowers | Jakobi Meyers | DJ Moore | Jordan Addison | Jameson Williams | Adam Thielen
+F: Marvin Harrison Jr. | DK Metcalf | Calvin Ridley | Josh Downs | Khalil Shakir | Keenan Allen | Jayden Reed
+G: Darnell Mooney | Michael Pittman Jr. | DeAndre Hopkins | Deebo Samuel | Romeo Doubs

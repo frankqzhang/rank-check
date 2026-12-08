@@ -1,0 +1,366 @@
+{
+ "season": 2024,
+ "week": 14,
+ "position": "QB",
+ "scoring": "ppr",
+ "players_who_played": 33,
+ "shared_pool": [
+  "Josh Allen",
+  "Sam Darnold",
+  "Joe Burrow",
+  "Jalen Hurts",
+  "Tua Tagovailoa",
+  "Jared Goff",
+  "Brock Purdy",
+  "Baker Mayfield",
+  "Kyler Murray",
+  "Jameis Winston",
+  "Russell Wilson",
+  "Jordan Love",
+  "Patrick Mahomes",
+  "Caleb Williams",
+  "Justin Herbert"
+ ],
+ "surprise_spots": 8,
+ "surprise_depth": 16,
+ "surprises": [
+  {
+   "player": "Will Levis",
+   "consensus": 16.5,
+   "finish": 26.0,
+   "points": 7.02,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 16,
+    "flock": null
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
+   ]
+  }
+ ],
+ "scores": [
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "ranked": 18,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.7238,
+   "pairwise_shared": [
+    76,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.7712,
+   "pairwise_full_list": [
+    118,
+    153
+   ],
+   "spearman_shared": 0.6036,
+   "mean_rank_error_shared": 2.93,
+   "top12_hits": 9,
+   "top24_hits": 18,
+   "top12_points": 290.5,
+   "biggest_misses_shared": [
+    {
+     "player": "Sam Darnold",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 2.0,
+     "points": 34.58
+    },
+    {
+     "player": "Jordan Love",
+     "ranked_in_pool": 6,
+     "finished_in_pool": 12.0,
+     "points": 14.54
+    },
+    {
+     "player": "Kyler Murray",
+     "ranked_in_pool": 4,
+     "finished_in_pool": 9.0,
+     "points": 19.96
+    }
+   ],
+   "surprise_accuracy": 1.0,
+   "surprise_calls": [
+    1,
+    1
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    1,
+    0
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 1.0,
+   "balanced_accuracy": 1.0,
+   "best_call": {
+    "player": "Will Levis",
+    "rank": null,
+    "consensus": 16.5,
+    "finish": 26.0,
+    "points": 7.02,
+    "kind": "bust",
+    "hit": true,
+    "lean": 0.5,
+    "gap": 9.5
+   },
+   "worst_call": null,
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  },
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "ranked": 16,
+   "did_not_play": [],
+   "shared_pool_size": 15,
+   "pairwise_accuracy_shared": 0.8667,
+   "pairwise_shared": [
+    91,
+    105
+   ],
+   "pairwise_accuracy_full_list": 0.8833,
+   "pairwise_full_list": [
+    106,
+    120
+   ],
+   "spearman_shared": 0.8429,
+   "mean_rank_error_shared": 1.73,
+   "top12_hits": 9,
+   "top24_hits": 15,
+   "top12_points": 290.5,
+   "biggest_misses_shared": [
+    {
+     "player": "Jared Goff",
+     "ranked_in_pool": 12,
+     "finished_in_pool": 6.0,
+     "points": 23.02
+    },
+    {
+     "player": "Jameis Winston",
+     "ranked_in_pool": 15,
+     "finished_in_pool": 10.0,
+     "points": 17.28
+    },
+    {
+     "player": "Caleb Williams",
+     "ranked_in_pool": 11,
+     "finished_in_pool": 14.0,
+     "points": 14.06
+    }
+   ],
+   "surprise_accuracy": 0.0,
+   "surprise_calls": [
+    0,
+    1
+   ],
+   "surprise_pushes": 0,
+   "breakout_calls": [
+    0,
+    0
+   ],
+   "bust_calls": [
+    0,
+    1
+   ],
+   "breakout_accuracy": null,
+   "bust_accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "best_call": null,
+   "worst_call": {
+    "player": "Will Levis",
+    "rank": 16,
+    "consensus": 16.5,
+    "finish": 26.0,
+    "points": 7.02,
+    "kind": "bust",
+    "hit": false,
+    "lean": 0.5,
+    "gap": 9.5
+   },
+   "best_breakout_call": null,
+   "worst_breakout_call": null
+  }
+ ],
+ "players": [
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "points": 51.88,
+   "finish": 1.0,
+   "played": true,
+   "kiorkof": 1,
+   "flock": 1
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "MIN",
+   "points": 34.58,
+   "finish": 2.0,
+   "played": true,
+   "kiorkof": 4,
+   "flock": 12
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "points": 25.56,
+   "finish": 3.0,
+   "played": true,
+   "kiorkof": 2,
+   "flock": 3
+  },
+  {
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "points": 24.22,
+   "finish": 4.0,
+   "played": true,
+   "kiorkof": 3,
+   "flock": 2
+  },
+  {
+   "player": "Tua Tagovailoa",
+   "team": "MIA",
+   "points": 23.54,
+   "finish": 5.0,
+   "played": true,
+   "kiorkof": 5,
+   "flock": 8
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "points": 23.02,
+   "finish": 6.0,
+   "played": true,
+   "kiorkof": 12,
+   "flock": 7
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "points": 22.1,
+   "finish": 7.0,
+   "played": true,
+   "kiorkof": 6,
+   "flock": 10
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "points": 21.0,
+   "finish": 8.0,
+   "played": true,
+   "kiorkof": 7,
+   "flock": 5
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "points": 20.8,
+   "finish": 9.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 13
+  },
+  {
+   "player": "Kyler Murray",
+   "team": "ARI",
+   "points": 19.96,
+   "finish": 10.0,
+   "played": true,
+   "kiorkof": 8,
+   "flock": 4
+  },
+  {
+   "player": "Jameis Winston",
+   "team": "CLE",
+   "points": 17.28,
+   "finish": 12.0,
+   "played": true,
+   "kiorkof": 15,
+   "flock": 15
+  },
+  {
+   "player": "Russell Wilson",
+   "team": "PIT",
+   "points": 16.02,
+   "finish": 13.0,
+   "played": true,
+   "kiorkof": 9,
+   "flock": 9
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "points": 14.54,
+   "finish": 16.0,
+   "played": true,
+   "kiorkof": 10,
+   "flock": 6
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "points": 14.1,
+   "finish": 17.0,
+   "played": true,
+   "kiorkof": 13,
+   "flock": 11
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "points": 14.06,
+   "finish": 18.0,
+   "played": true,
+   "kiorkof": 11,
+   "flock": 18
+  },
+  {
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "points": 13.72,
+   "finish": 19.0,
+   "played": true,
+   "kiorkof": 14,
+   "flock": 14
+  },
+  {
+   "player": "Geno Smith",
+   "team": "SEA",
+   "points": 13.32,
+   "finish": 21.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 16
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "ATL",
+   "points": 11.76,
+   "finish": 23.0,
+   "played": true,
+   "kiorkof": null,
+   "flock": 17
+  },
+  {
+   "player": "Will Levis",
+   "team": "TEN",
+   "points": 7.02,
+   "finish": 26.0,
+   "played": true,
+   "kiorkof": 16,
+   "flock": null
+  }
+ ]
+}

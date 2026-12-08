@@ -1,0 +1,197 @@
+{
+ "season": 2024,
+ "week": 12,
+ "position": "TE",
+ "notes": "Order is each creator's final on-screen board. 'team' is only set where a name is ambiguous or shown with a last name only; it is used to match players to stats.",
+ "sources": [
+  {
+   "id": "kiorkof",
+   "creator": "Andrew Kiorkof",
+   "channel_url": "https://www.youtube.com/@AndrewKiorkof",
+   "video_id": "xBpOTW4UxAE",
+   "video_url": "https://www.youtube.com/watch?v=xBpOTW4UxAE",
+   "title": "Week 12 Tight End & Quarterback Rankings - 2024 Fantasy Football",
+   "published": "2024-11-21",
+   "captured_from": "final TE tier board at 13:33, before the QB section of the same video, numbered 1-17; tiles show full names",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 4,
+     "tier": "A",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "Will Dissly"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Jonnu Smith"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 12,
+     "tier": "D",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Luke Schoonmaker"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Ja'Tavion Sanders"
+    },
+    {
+     "rank": 17,
+     "tier": "E",
+     "player": "Tucker Kraft"
+    }
+   ]
+  },
+  {
+   "id": "flock",
+   "creator": "Flock Fantasy",
+   "channel_url": "https://www.youtube.com/@Flockfantasy",
+   "video_id": "DTk8-lWeCd4",
+   "video_url": "https://www.youtube.com/watch?v=DTk8-lWeCd4",
+   "title": "Week 12 Fantasy Football Rankings & Tiers (QB, TE, DST)",
+   "published": "2024-11-21",
+   "captured_from": "final TE tier board at 15:42, just before the defenses; numbered 1-16 with full names, read left to right; row F is empty (a stats panel for the newest tile, #16 Cole Kmet, covers the right side)",
+   "rankings": [
+    {
+     "rank": 1,
+     "tier": "S",
+     "player": "Brock Bowers"
+    },
+    {
+     "rank": 2,
+     "tier": "S",
+     "player": "George Kittle"
+    },
+    {
+     "rank": 3,
+     "tier": "S",
+     "player": "Trey McBride"
+    },
+    {
+     "rank": 4,
+     "tier": "S",
+     "player": "Travis Kelce"
+    },
+    {
+     "rank": 5,
+     "tier": "A",
+     "player": "David Njoku"
+    },
+    {
+     "rank": 6,
+     "tier": "A",
+     "player": "Cade Otton"
+    },
+    {
+     "rank": 7,
+     "tier": "B",
+     "player": "T.J. Hockenson"
+    },
+    {
+     "rank": 8,
+     "tier": "B",
+     "player": "Sam LaPorta"
+    },
+    {
+     "rank": 9,
+     "tier": "B",
+     "player": "Dallas Goedert"
+    },
+    {
+     "rank": 10,
+     "tier": "C",
+     "player": "Mark Andrews"
+    },
+    {
+     "rank": 11,
+     "tier": "C",
+     "player": "Jonnu Smith"
+    },
+    {
+     "rank": 12,
+     "tier": "C",
+     "player": "Zach Ertz"
+    },
+    {
+     "rank": 13,
+     "tier": "D",
+     "player": "Hunter Henry"
+    },
+    {
+     "rank": 14,
+     "tier": "D",
+     "player": "Tucker Kraft"
+    },
+    {
+     "rank": 15,
+     "tier": "E",
+     "player": "Pat Freiermuth"
+    },
+    {
+     "rank": 16,
+     "tier": "E",
+     "player": "Cole Kmet"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+## kiorkof
+captured: final QB tier board at 25:36 (the TE board comes first in the same video), numbered 1-16; tiles show full names
+S: Jalen Hurts | Lamar Jackson
+A: Josh Allen | Brock Purdy | Joe Burrow | Jayden Daniels
+B: Bo Nix | Russell Wilson | C.J. Stroud
+C: Jared Goff | Jordan Love | Justin Herbert
+D: Patrick Mahomes | Tua Tagovailoa
+E: Geno Smith | Jameis Winston
+
+## flock
+captured: final QB tier board at 8:29, quarterbacks first, before the TEs; 20 tiles visible, numbered 1-20 with full names (a stats panel covers the D-F rows for the whole QB segment, so any lower tiers are not visible), read left to right
+S: Lamar Jackson | Jalen Hurts | Jayden Daniels | Josh Allen
+A: Joe Burrow | Brock Purdy | Jordan Love
+B: Patrick Mahomes | Bo Nix | Jared Goff | Tua Tagovailoa | Drake Maye | C.J. Stroud
+C: Geno Smith | Matthew Stafford | Kirk Cousins | Sam Darnold | Justin Herbert | Russell Wilson | Aaron Rodgers

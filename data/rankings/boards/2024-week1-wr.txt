@@ -1,0 +1,33 @@
+## kiorkof
+captured: final tier board at 37:42, numbered 1-40; tiles show full names
+S: Tyreek Hill | CeeDee Lamb | Amon-Ra St. Brown | Justin Jefferson
+A: Ja'Marr Chase | Puka Nacua | A.J. Brown | Mike Evans
+B: Garrett Wilson | Nico Collins | Cooper Kupp | Deebo Samuel | Davante Adams
+C: Drake London | Jaylen Waddle | Marvin Harrison Jr. | Chris Olave
+D: DJ Moore | DK Metcalf | Michael Pittman Jr. | Tee Higgins
+E: Chris Godwin | Rashee Rice | DeVonta Smith | Stefon Diggs | Amari Cooper
+F: Zay Flowers | Malik Nabers | Tank Dell
+G: Terry McLaurin | Brandon Aiyuk | George Pickens | Calvin Ridley
+H: Keenan Allen | Christian Kirk | Diontae Johnson
+I: Joshua Palmer | Jayden Reed | Courtland Sutton | Jaxon Smith-Njigba
+
+## ffr
+captured: names from the rank/name table shown under a faces-only tier board as each player came up (ranks 4, 12, 20 and 26 never appear in the table and come from the spoken ranking: "Ja'Marr Chase at four", "Marvin Harrison Jr at 12", "Davante Adams is at 20", "Malik Nabers at 26"); tier rows from the final board at 21:40; 30 WRs
+S: Tyreek Hill | CeeDee Lamb | Amon-Ra St. Brown
+A: Ja'Marr Chase | Justin Jefferson | Nico Collins | A.J. Brown | Mike Evans | Garrett Wilson
+B: Puka Nacua | Chris Olave | Marvin Harrison Jr. | Rashee Rice | DJ Moore | Jaylen Waddle
+C: Michael Pittman Jr. | DeVonta Smith | Cooper Kupp | Deebo Samuel
+D: Davante Adams | Drake London | Tee Higgins | Stefon Diggs
+E: Brandon Aiyuk | Amari Cooper | Malik Nabers | Terry McLaurin
+F: Keenan Allen | Calvin Ridley | Jayden Reed
+
+## flock
+captured: final tier board at 28:18, numbered 1-50 with full names, read left to right; row H stays empty
+S: Tyreek Hill | Amon-Ra St. Brown
+A: CeeDee Lamb | Justin Jefferson | A.J. Brown | Ja'Marr Chase | Puka Nacua
+B: Nico Collins | Garrett Wilson | Drake London | Jaylen Waddle | Chris Olave | Deebo Samuel | Cooper Kupp | Davante Adams
+C: Marvin Harrison Jr. | Mike Evans | DeVonta Smith | Brandon Aiyuk | DK Metcalf | DJ Moore | Rashee Rice
+D: Stefon Diggs | Michael Pittman Jr. | Tee Higgins | Malik Nabers | Zay Flowers | Tank Dell | Amari Cooper
+E: Terry McLaurin | Calvin Ridley | George Pickens | Jayden Reed | Chris Godwin | Keenan Allen | Christian Kirk
+F: Xavier Worthy | Christian Watson | Diontae Johnson | Jaxon Smith-Njigba | Courtland Sutton | Jordan Addison | Rome Odunze
+G: Brian Thomas Jr. | Joshua Palmer | Jameson Williams | Keon Coleman | Ladd McConkey | DeAndre Hopkins | Tyler Lockett
