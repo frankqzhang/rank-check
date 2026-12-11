@@ -278,7 +278,32 @@
     "gap": 9.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 3.99,
+   "gap_total": 68.9,
+   "gap_weight": 17.25,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Oronde Gadsden",
+     "rank": 4,
+     "finish": 20.5,
+     "gap": 8.7
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 6.0,
+     "gap": 6.2
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 11,
+     "finish": 32.0,
+     "gap": 6.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -363,7 +388,32 @@
     "gap": 32.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.53,
+   "gap_total": 78.07,
+   "gap_weight": 17.25,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Cade Otton",
+     "rank": 5,
+     "finish": 27.5,
+     "gap": 9.4
+    },
+    {
+     "player": "Oronde Gadsden",
+     "rank": 4,
+     "finish": 20.5,
+     "gap": 8.7
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 7,
+     "finish": 32.0,
+     "gap": 8.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -446,7 +496,32 @@
     "gap": 27.2
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.54,
+   "gap_total": 78.3,
+   "gap_weight": 17.25,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Oronde Gadsden",
+     "rank": 3,
+     "finish": 20.5,
+     "gap": 10.2
+    },
+    {
+     "player": "Cade Otton",
+     "rank": 5,
+     "finish": 27.5,
+     "gap": 9.4
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 8,
+     "finish": 39.5,
+     "gap": 8.6
+    }
+   ]
   }
  ],
  "players": [
@@ -541,16 +616,6 @@
    "josh-hayden": 15
   },
   {
-   "player": "Theo Johnson",
-   "team": "NYG",
-   "points": 5.1,
-   "finish": 20.5,
-   "played": true,
-   "ffr": 10,
-   "kiorkof": 7,
-   "josh-hayden": 13
-  },
-  {
    "player": "Oronde Gadsden",
    "team": "LAC",
    "points": 5.1,
@@ -559,6 +624,16 @@
    "ffr": 4,
    "kiorkof": 4,
    "josh-hayden": 3
+  },
+  {
+   "player": "Theo Johnson",
+   "team": "NYG",
+   "points": 5.1,
+   "finish": 20.5,
+   "played": true,
+   "ffr": 10,
+   "kiorkof": 7,
+   "josh-hayden": 13
   },
   {
    "player": "Cade Otton",

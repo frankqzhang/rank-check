@@ -268,7 +268,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 14.3
-   }
+   },
+   "accuracy_gap": 7.78,
+   "gap_total": 145.89,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 27.0,
+     "gap": 22.3
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Justin Herbert",
+     "rank": 5,
+     "finish": 20.0,
+     "gap": 11.3
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -371,7 +396,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 16.7
-   }
+   },
+   "accuracy_gap": 8.17,
+   "gap_total": 153.28,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 27.0,
+     "gap": 22.3
+    },
+    {
+     "player": "Caleb Williams",
+     "rank": 6,
+     "finish": 24.5,
+     "gap": 12.9
+    },
+    {
+     "player": "Justin Herbert",
+     "rank": 4,
+     "finish": 20.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -466,7 +516,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 14.3
-   }
+   },
+   "accuracy_gap": 8.38,
+   "gap_total": 157.17,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 27.0,
+     "gap": 22.3
+    },
+    {
+     "player": "Caleb Williams",
+     "rank": 5,
+     "finish": 24.5,
+     "gap": 14.2
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 11.8
+    }
+   ]
   }
  ],
  "players": [

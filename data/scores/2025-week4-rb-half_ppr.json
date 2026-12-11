@@ -384,7 +384,32 @@
     "lean": 3.2,
     "gap": 15.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.37,
+   "gap_total": 217.47,
+   "gap_weight": 34.13,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 17.2
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 22.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -489,7 +514,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.7,
+   "gap_total": 228.63,
+   "gap_weight": 34.13,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 15,
+     "finish": 1.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 17.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -594,7 +644,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 6.77,
+   "gap_total": 231.08,
+   "gap_weight": 34.13,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 20,
+     "finish": 1.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 22.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -689,7 +764,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.59,
+   "gap_total": 224.73,
+   "gap_weight": 34.13,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 19.4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 22.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 13.8
+    }
+   ]
   }
  ],
  "players": [

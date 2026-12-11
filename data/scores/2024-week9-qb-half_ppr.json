@@ -220,7 +220,32 @@
     "lean": 3.0,
     "gap": 12.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.84,
+   "gap_total": 124.45,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Kyler Murray",
+     "rank": 6,
+     "finish": 30.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 11,
+     "finish": 27.0,
+     "gap": 11.1
+    },
+    {
+     "player": "Lamar Jackson",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 10.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -313,7 +338,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 12.0
-   }
+   },
+   "accuracy_gap": 6.81,
+   "gap_total": 123.92,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Kyler Murray",
+     "rank": 8,
+     "finish": 30.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 10,
+     "finish": 27.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 11.6
+    }
+   ]
   }
  ],
  "players": [

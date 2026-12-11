@@ -160,27 +160,6 @@
    ]
   },
   {
-   "player": "Garrett Wilson",
-   "consensus": 11.8,
-   "finish": 44.0,
-   "points": 6.4,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 9,
-    "flock": 12,
-    "josh-hayden": 13,
-    "kiorkof": 13
-   },
-   "right": [
-    "flock",
-    "josh-hayden",
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Jaylen Waddle",
    "consensus": 25.8,
    "finish": 58.0,
@@ -199,6 +178,27 @@
     "ffr",
     "flock",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Garrett Wilson",
+   "consensus": 11.8,
+   "finish": 44.0,
+   "points": 6.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 9,
+    "flock": 12,
+    "josh-hayden": 13,
+    "kiorkof": 13
+   },
+   "right": [
+    "flock",
+    "josh-hayden",
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -265,27 +265,6 @@
    ]
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "consensus": 31.8,
-   "finish": 57.0,
-   "points": 4.9,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 31,
-    "flock": 51,
-    "josh-hayden": null,
-    "kiorkof": null
-   },
-   "right": [
-    "flock",
-    "josh-hayden",
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Drake London",
    "consensus": 5.8,
    "finish": 31.0,
@@ -304,6 +283,27 @@
    "wrong": [
     "flock",
     "josh-hayden"
+   ]
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "consensus": 31.8,
+   "finish": 57.0,
+   "points": 4.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 31,
+    "flock": 51,
+    "josh-hayden": null,
+    "kiorkof": null
+   },
+   "right": [
+    "flock",
+    "josh-hayden",
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -653,7 +653,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 28.8
-   }
+   },
+   "accuracy_gap": 7.8,
+   "gap_total": 284.99,
+   "gap_weight": 36.54,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 20.5
+    },
+    {
+     "player": "Drake London",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 13.1
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 3,
+     "finish": 23.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -758,7 +783,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 28.8
-   }
+   },
+   "accuracy_gap": 8.06,
+   "gap_total": 294.58,
+   "gap_weight": 36.54,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Christian Watson",
+     "rank": 2,
+     "finish": 38.5,
+     "gap": 19.2
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 6,
+     "finish": 54.5,
+     "gap": 14.9
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 3,
+     "finish": 23.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -863,7 +913,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 7.79,
+   "gap_total": 284.72,
+   "gap_weight": 36.54,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 20.5
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 4,
+     "finish": 38.5,
+     "gap": 14.8
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 3,
+     "finish": 23.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -956,7 +1031,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 8.33,
+   "gap_total": 304.47,
+   "gap_weight": 36.54,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 20.5
+    },
+    {
+     "player": "Drake London",
+     "rank": 2,
+     "finish": 31.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 4,
+     "finish": 38.5,
+     "gap": 14.8
+    }
+   ]
   }
  ],
  "players": [
@@ -994,17 +1094,6 @@
    "kiorkof": 30
   },
   {
-   "player": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "points": 19.4,
-   "finish": 4.5,
-   "played": true,
-   "ffr": 1,
-   "flock": 2,
-   "josh-hayden": null,
-   "kiorkof": 2
-  },
-  {
    "player": "Matthew Golden",
    "team": "GB",
    "points": 19.4,
@@ -1014,6 +1103,17 @@
    "flock": 16,
    "josh-hayden": 10,
    "kiorkof": 12
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "points": 19.4,
+   "finish": 4.5,
+   "played": true,
+   "ffr": 1,
+   "flock": 2,
+   "josh-hayden": null,
+   "kiorkof": 2
   },
   {
    "player": "DeVonta Smith",
@@ -1192,17 +1292,6 @@
    "kiorkof": 6
   },
   {
-   "player": "Jakobi Meyers",
-   "team": "JAX",
-   "points": 10.8,
-   "finish": 27.5,
-   "played": true,
-   "ffr": null,
-   "flock": 36,
-   "josh-hayden": 35,
-   "kiorkof": 34
-  },
-  {
    "player": "Xavier Worthy",
    "team": "KC",
    "points": 10.8,
@@ -1212,6 +1301,17 @@
    "flock": 25,
    "josh-hayden": 29,
    "kiorkof": 23
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": "JAX",
+   "points": 10.8,
+   "finish": 27.5,
+   "played": true,
+   "ffr": null,
+   "flock": 36,
+   "josh-hayden": 35,
+   "kiorkof": 34
   },
   {
    "player": "Romeo Doubs",
@@ -1434,17 +1534,6 @@
    "kiorkof": null
   },
   {
-   "player": "Makai Lemon",
-   "team": "PHI",
-   "points": 3.4,
-   "finish": 67.5,
-   "played": true,
-   "ffr": null,
-   "flock": 44,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Dontayvion Wicks",
    "team": "PHI",
    "points": 3.4,
@@ -1454,6 +1543,17 @@
    "flock": 43,
    "josh-hayden": 37,
    "kiorkof": 35
+  },
+  {
+   "player": "Makai Lemon",
+   "team": "PHI",
+   "points": 3.4,
+   "finish": 67.5,
+   "played": true,
+   "ffr": null,
+   "flock": 44,
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Terry McLaurin",
@@ -1533,17 +1633,6 @@
    "kiorkof": null
   },
   {
-   "player": "Rashee Rice",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 31,
-   "flock": null,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "DJ Moore",
    "team": null,
    "points": null,
@@ -1553,6 +1642,17 @@
    "flock": null,
    "josh-hayden": null,
    "kiorkof": 36
+  },
+  {
+   "player": "Rashee Rice",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 31,
+   "flock": null,
+   "josh-hayden": null,
+   "kiorkof": null
   }
  ]
 }

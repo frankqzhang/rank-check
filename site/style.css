@@ -75,6 +75,7 @@ td strong{font-weight:700}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;font-size:15px;margin:0}
 .facts dt{color:var(--mute)}
 .facts dd{margin:0 0 6px;font-weight:600}
+.facts .full{grid-column:1/-1}
 .card .vid{font-size:15px;margin-top:auto}
 .tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-bottom:12px;font-size:15px}
 .tools label{display:flex;align-items:center;gap:8px;cursor:pointer}

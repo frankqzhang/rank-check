@@ -220,7 +220,32 @@
     "lean": 2.5,
     "gap": 8.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.56,
+   "gap_total": 122.81,
+   "gap_weight": 18.71,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Purdy",
+     "rank": 8,
+     "finish": 31.0,
+     "gap": 17.3
+    },
+    {
+     "player": "Tua Tagovailoa",
+     "rank": 7,
+     "finish": 29.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Sam Darnold",
+     "rank": 6,
+     "finish": 20.0,
+     "gap": 9.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -313,7 +338,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 8.5
-   }
+   },
+   "accuracy_gap": 6.45,
+   "gap_total": 120.74,
+   "gap_weight": 18.71,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Purdy",
+     "rank": 7,
+     "finish": 31.0,
+     "gap": 18.1
+    },
+    {
+     "player": "Tua Tagovailoa",
+     "rank": 11,
+     "finish": 29.0,
+     "gap": 13.0
+    },
+    {
+     "player": "Kyler Murray",
+     "rank": 8,
+     "finish": 22.0,
+     "gap": 9.7
+    }
+   ]
   }
  ],
  "players": [

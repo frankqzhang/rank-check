@@ -13,12 +13,12 @@
   "James Conner",
   "Brian Robinson Jr.",
   "Jerome Ford",
-  "Breece Hall",
   "David Montgomery",
+  "Breece Hall",
   "Jahmyr Gibbs",
   "Isiah Pacheco",
-  "Bijan Robinson",
   "Rachaad White",
+  "Bijan Robinson",
   "Zack Moss",
   "Kyren Williams",
   "James Cook III",
@@ -540,7 +540,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 7.21,
+   "gap_total": 235.84,
+   "gap_weight": 32.73,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 19.5,
+     "gap": 15.6
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 29.0,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -645,7 +670,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 7.14,
+   "gap_total": 233.59,
+   "gap_weight": 32.73,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 14.3
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 2,
+     "finish": 14.5,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -750,7 +800,32 @@
     "hit": false,
     "lean": 7.3,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 7.25,
+   "gap_total": 237.45,
+   "gap_weight": 32.73,
+   "gap_pool": 37,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Joe Mixon",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 2,
+     "finish": 14.5,
+     "gap": 13.2
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": null,
+     "finish": 5.0,
+     "gap": 12.6
+    }
+   ]
   }
  ],
  "players": [
@@ -805,16 +880,6 @@
    "flock": 17
   },
   {
-   "player": "Aaron Jones Sr.",
-   "team": "MIN",
-   "points": 17.9,
-   "finish": 8.5,
-   "played": true,
-   "kiorkof": 18,
-   "ffr": null,
-   "flock": 20
-  },
-  {
    "player": "Kenneth Walker III",
    "team": "SEA",
    "points": 17.9,
@@ -823,6 +888,16 @@
    "kiorkof": 10,
    "ffr": 17,
    "flock": 15
+  },
+  {
+   "player": "Aaron Jones Sr.",
+   "team": "MIN",
+   "points": 17.9,
+   "finish": 8.5,
+   "played": true,
+   "kiorkof": 18,
+   "ffr": null,
+   "flock": 20
   },
   {
    "player": "James Conner",
@@ -865,16 +940,6 @@
    "flock": 19
   },
   {
-   "player": "Breece Hall",
-   "team": "NYJ",
-   "points": 15.8,
-   "finish": 14.5,
-   "played": true,
-   "kiorkof": 1,
-   "ffr": 1,
-   "flock": 2
-  },
-  {
    "player": "David Montgomery",
    "team": "DET",
    "points": 15.8,
@@ -883,6 +948,16 @@
    "kiorkof": 19,
    "ffr": 18,
    "flock": 18
+  },
+  {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "points": 15.8,
+   "finish": 14.5,
+   "played": true,
+   "kiorkof": 1,
+   "ffr": 1,
+   "flock": 2
   },
   {
    "player": "Jahmyr Gibbs",
@@ -905,16 +980,6 @@
    "flock": 9
   },
   {
-   "player": "Bijan Robinson",
-   "team": "ATL",
-   "points": 13.6,
-   "finish": 19.5,
-   "played": true,
-   "kiorkof": 2,
-   "ffr": 4,
-   "flock": 1
-  },
-  {
    "player": "Rachaad White",
    "team": "TB",
    "points": 13.6,
@@ -923,6 +988,16 @@
    "kiorkof": 15,
    "ffr": 16,
    "flock": 12
+  },
+  {
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "points": 13.6,
+   "finish": 19.5,
+   "played": true,
+   "kiorkof": 2,
+   "ffr": 4,
+   "flock": 1
   },
   {
    "player": "Zack Moss",
@@ -1095,16 +1170,6 @@
    "flock": 25
   },
   {
-   "player": "Jaleel McLaughlin",
-   "team": "DEN",
-   "points": 3.3,
-   "finish": 48.5,
-   "played": true,
-   "kiorkof": 39,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Gus Edwards",
    "team": "LAC",
    "points": 3.3,
@@ -1113,6 +1178,16 @@
    "kiorkof": 28,
    "ffr": 27,
    "flock": 34
+  },
+  {
+   "player": "Jaleel McLaughlin",
+   "team": "DEN",
+   "points": 3.3,
+   "finish": 48.5,
+   "played": true,
+   "kiorkof": 39,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Jaylen Warren",

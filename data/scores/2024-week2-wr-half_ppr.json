@@ -25,8 +25,8 @@
   "Garrett Wilson",
   "Jaylen Waddle",
   "Brandon Aiyuk",
-  "Stefon Diggs",
   "Mike Evans",
+  "Stefon Diggs",
   "Cooper Kupp",
   "Ja'Marr Chase",
   "Tyreek Hill",
@@ -204,15 +204,15 @@
    ]
   },
   {
-   "player": "Stefon Diggs",
-   "consensus": 18.7,
-   "finish": 46.0,
-   "points": 5.7,
+   "player": "Jaylen Waddle",
+   "consensus": 11.7,
+   "finish": 39.0,
+   "points": 6.5,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 20,
-    "ffr": 18,
-    "flock": 18
+    "kiorkof": 13,
+    "ffr": 11,
+    "flock": 11
    },
    "right": [
     "kiorkof"
@@ -223,15 +223,15 @@
    ]
   },
   {
-   "player": "Jaylen Waddle",
-   "consensus": 11.7,
-   "finish": 39.0,
-   "points": 6.5,
+   "player": "Stefon Diggs",
+   "consensus": 18.7,
+   "finish": 46.0,
+   "points": 5.7,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 13,
-    "ffr": 11,
-    "flock": 11
+    "kiorkof": 20,
+    "ffr": 18,
+    "flock": 18
    },
    "right": [
     "kiorkof"
@@ -394,24 +394,6 @@
    ]
   },
   {
-   "player": "Zay Flowers",
-   "consensus": 25.0,
-   "finish": 11.0,
-   "points": 18.6,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 25,
-    "ffr": 27,
-    "flock": 23
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "DJ Moore",
    "consensus": 17.0,
    "finish": 31.0,
@@ -428,6 +410,24 @@
    "wrong": [
     "ffr",
     "flock"
+   ]
+  },
+  {
+   "player": "Zay Flowers",
+   "consensus": 25.0,
+   "finish": 11.0,
+   "points": 18.6,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 25,
+    "ffr": 27,
+    "flock": 23
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -555,7 +555,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 7.91,
+   "gap_total": 285.71,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 1,
+     "finish": 54.0,
+     "gap": 26.1
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 2,
+     "finish": 46.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 24,
+     "finish": 1.0,
+     "gap": 19.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -661,7 +686,32 @@
     "hit": false,
     "lean": 6.7,
     "gap": 15.3
-   }
+   },
+   "accuracy_gap": 8.09,
+   "gap_total": 292.4,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 1,
+     "finish": 54.0,
+     "gap": 26.1
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 20,
+     "finish": 1.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 18.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -769,7 +819,32 @@
     "hit": false,
     "lean": 4.3,
     "gap": 17.7
-   }
+   },
+   "accuracy_gap": 8.17,
+   "gap_total": 295.11,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 1,
+     "finish": 54.0,
+     "gap": 26.1
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 18.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1024,16 +1099,6 @@
    "flock": null
   },
   {
-   "player": "Stefon Diggs",
-   "team": "HOU",
-   "points": 5.7,
-   "finish": 46.0,
-   "played": true,
-   "kiorkof": 19,
-   "ffr": 17,
-   "flock": 17
-  },
-  {
    "player": "Mike Evans",
    "team": "TB",
    "points": 5.7,
@@ -1042,6 +1107,16 @@
    "kiorkof": 8,
    "ffr": 11,
    "flock": 13
+  },
+  {
+   "player": "Stefon Diggs",
+   "team": "HOU",
+   "points": 5.7,
+   "finish": 46.0,
+   "played": true,
+   "kiorkof": 19,
+   "ffr": 17,
+   "flock": 17
   },
   {
    "player": "Cooper Kupp",
@@ -1224,6 +1299,16 @@
    "flock": 34
   },
   {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "points": 0,
+   "finish": 141.0,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 33
+  },
+  {
    "player": "Christian Watson",
    "team": "GB",
    "points": 0,
@@ -1234,14 +1319,14 @@
    "flock": 39
   },
   {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "points": 0,
-   "finish": 141.0,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 33
+   "player": "A.J. Brown",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 39,
+   "ffr": 29,
+   "flock": 47
   },
   {
    "player": "Tee Higgins",
@@ -1272,16 +1357,6 @@
    "kiorkof": 40,
    "ffr": 30,
    "flock": 48
-  },
-  {
-   "player": "A.J. Brown",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 39,
-   "ffr": 29,
-   "flock": 47
   }
  ]
 }

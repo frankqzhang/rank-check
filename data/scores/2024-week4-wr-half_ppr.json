@@ -13,8 +13,8 @@
   "Amon-Ra St. Brown",
   "Justin Jefferson",
   "Malik Nabers",
-  "Ja'Marr Chase",
   "Stefon Diggs",
+  "Ja'Marr Chase",
   "Jameson Williams",
   "Marvin Harrison Jr.",
   "Chris Olave",
@@ -436,7 +436,32 @@
     "lean": 1.0,
     "gap": 21.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.78,
+   "gap_total": 239.72,
+   "gap_weight": 35.38,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 4,
+     "finish": 106.0,
+     "gap": 22.9
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 22,
+     "finish": 2.0,
+     "gap": 15.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -532,7 +557,32 @@
     "lean": 4.0,
     "gap": 21.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.05,
+   "gap_total": 249.32,
+   "gap_weight": 35.38,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 2,
+     "finish": 106.0,
+     "gap": 27.4
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 19,
+     "finish": 2.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 18,
+     "finish": 95.0,
+     "gap": 12.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -628,7 +678,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 7.46,
+   "gap_total": 263.94,
+   "gap_weight": 35.38,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 5,
+     "finish": 106.0,
+     "gap": 21.2
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 28,
+     "finish": 2.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Tyreek Hill",
+     "rank": 8,
+     "finish": 55.5,
+     "gap": 13.4
+    }
+   ]
   }
  ],
  "players": [
@@ -733,16 +808,6 @@
    "flock": 10
   },
   {
-   "player": "Ja'Marr Chase",
-   "team": "CIN",
-   "points": 16.0,
-   "finish": 14.5,
-   "played": true,
-   "kiorkof": 4,
-   "ffr": 6,
-   "flock": 4
-  },
-  {
    "player": "Stefon Diggs",
    "team": "HOU",
    "points": 16.0,
@@ -751,6 +816,16 @@
    "kiorkof": 13,
    "ffr": 16,
    "flock": 22
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "points": 16.0,
+   "finish": 14.5,
+   "played": true,
+   "kiorkof": 4,
+   "ffr": 6,
+   "flock": 4
   },
   {
    "player": "Christian Kirk",
@@ -1073,16 +1148,6 @@
    "flock": 28
   },
   {
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "points": 1.5,
-   "finish": 95.0,
-   "played": true,
-   "kiorkof": 17,
-   "ffr": 26,
-   "flock": 24
-  },
-  {
    "player": "Rome Odunze",
    "team": "CHI",
    "points": 1.5,
@@ -1091,6 +1156,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 29
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 1.5,
+   "finish": 95.0,
+   "played": true,
+   "kiorkof": 17,
+   "ffr": 26,
+   "flock": 24
   },
   {
    "player": "Rashee Rice",
@@ -1103,14 +1178,14 @@
    "flock": 5
   },
   {
-   "player": "Tank Dell",
+   "player": "DeVonta Smith",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": 45
+   "kiorkof": null,
+   "ffr": 28,
+   "flock": null
   },
   {
    "player": "Davante Adams",
@@ -1123,14 +1198,14 @@
    "flock": 44
   },
   {
-   "player": "DeVonta Smith",
+   "player": "Tank Dell",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": null,
-   "ffr": 28,
-   "flock": null
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": 45
   }
  ]
 }

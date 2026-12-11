@@ -18,8 +18,8 @@
   "David Montgomery",
   "Jonathan Taylor",
   "Bijan Robinson",
-  "Jahmyr Gibbs",
   "Brian Robinson Jr.",
+  "Jahmyr Gibbs",
   "Devin Singletary",
   "Isiah Pacheco",
   "Travis Etienne Jr.",
@@ -321,7 +321,32 @@
     "lean": 3.7,
     "gap": 12.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.84,
+   "gap_total": 193.32,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Alvin Kamara",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 16.2
+    },
+    {
+     "player": "James Cook III",
+     "rank": 16,
+     "finish": 2.0,
+     "gap": 13.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -427,7 +452,32 @@
     "hit": false,
     "lean": 5.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 5.39,
+   "gap_total": 178.53,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Alvin Kamara",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 11.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 4,
+     "finish": 21.0,
+     "gap": 11.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -532,7 +582,32 @@
     "hit": false,
     "lean": 6.3,
     "gap": 15.7
-   }
+   },
+   "accuracy_gap": 6.43,
+   "gap_total": 212.85,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Alvin Kamara",
+     "rank": 16,
+     "finish": 1.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 11.0,
+     "gap": 15.6
+    },
+    {
+     "player": "James Cook III",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 14.5
+    }
+   ]
   }
  ],
  "players": [
@@ -677,16 +752,6 @@
    "flock": 2
   },
   {
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "points": 14.1,
-   "finish": 16.5,
-   "played": true,
-   "kiorkof": 9,
-   "ffr": 7,
-   "flock": 4
-  },
-  {
    "player": "Brian Robinson Jr.",
    "team": "WAS",
    "points": 14.1,
@@ -695,6 +760,16 @@
    "kiorkof": 20,
    "ffr": 19,
    "flock": 25
+  },
+  {
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "points": 14.1,
+   "finish": 16.5,
+   "played": true,
+   "kiorkof": 9,
+   "ffr": 7,
+   "flock": 4
   },
   {
    "player": "Devin Singletary",
@@ -967,16 +1042,6 @@
    "flock": 40
   },
   {
-   "player": "Raheem Mostert",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": null
-  },
-  {
    "player": "Kenneth Walker III",
    "team": null,
    "points": null,
@@ -985,6 +1050,16 @@
    "kiorkof": 39,
    "ffr": 29,
    "flock": 43
+  },
+  {
+   "player": "Raheem Mostert",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": null
   }
  ]
 }

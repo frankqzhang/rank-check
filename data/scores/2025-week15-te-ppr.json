@@ -389,7 +389,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 11.3
-   }
+   },
+   "accuracy_gap": 6.89,
+   "gap_total": 139.57,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Jake Ferguson",
+     "rank": 6,
+     "finish": 39.5,
+     "gap": 12.1
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -492,7 +517,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 10.3
-   }
+   },
+   "accuracy_gap": 7.1,
+   "gap_total": 143.85,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Mark Andrews",
+     "rank": 6,
+     "finish": 38.0,
+     "gap": 11.9
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 4,
+     "finish": 25.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 3,
+     "finish": 18.0,
+     "gap": 11.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -585,7 +635,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 10.3
-   }
+   },
+   "accuracy_gap": 7.18,
+   "gap_total": 145.34,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 7,
+     "finish": 80.5,
+     "gap": 13.6
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 3,
+     "finish": 18.0,
+     "gap": 11.1
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 9.9
+    }
+   ]
   }
  ],
  "players": [
@@ -750,16 +825,6 @@
    "josh-hayden": 6
   },
   {
-   "player": "Jake Ferguson",
-   "team": "DAL",
-   "points": 3.6,
-   "finish": 39.5,
-   "played": true,
-   "ffr": 6,
-   "kiorkof": 9,
-   "josh-hayden": 17
-  },
-  {
    "player": "Brenton Strange",
    "team": "JAX",
    "points": 3.6,
@@ -768,6 +833,16 @@
    "ffr": 14,
    "kiorkof": 11,
    "josh-hayden": 8
+  },
+  {
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "points": 3.6,
+   "finish": 39.5,
+   "played": true,
+   "ffr": 6,
+   "kiorkof": 9,
+   "josh-hayden": 17
   },
   {
    "player": "Hunter Henry",

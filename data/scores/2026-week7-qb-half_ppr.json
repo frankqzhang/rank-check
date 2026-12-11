@@ -118,25 +118,6 @@
    ]
   },
   {
-   "player": "Michael Penix Jr.",
-   "consensus": 16.3,
-   "finish": 8.0,
-   "points": 20.42,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": null,
-    "flock": 19,
-    "kiorkof": 15
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr",
-    "flock"
-   ]
-  },
-  {
    "player": "Jordan Love",
    "consensus": 4.7,
    "finish": 13.0,
@@ -153,6 +134,25 @@
    "wrong": [
     "flock",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Michael Penix Jr.",
+   "consensus": 16.3,
+   "finish": 8.0,
+   "points": 20.42,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 19,
+    "kiorkof": 15
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
    ]
   }
  ],
@@ -258,7 +258,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.56,
+   "gap_total": 118.92,
+   "gap_weight": 18.12,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bryce Young",
+     "rank": 11,
+     "finish": 24.0,
+     "gap": 9.0
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 7,
+     "finish": 19.0,
+     "gap": 8.7
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 12,
+     "finish": 25.0,
+     "gap": 8.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -332,12 +357,12 @@
     "gap": 13.0
    },
    "worst_call": {
-    "player": "Michael Penix Jr.",
-    "rank": 19,
-    "consensus": 16.3,
-    "finish": 8.0,
-    "points": 20.42,
-    "kind": "breakout",
+    "player": "Jordan Love",
+    "rank": 4,
+    "consensus": 4.7,
+    "finish": 13.0,
+    "points": 17.96,
+    "kind": "bust",
     "hit": false,
     "lean": 0.7,
     "gap": 8.3
@@ -363,7 +388,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 8.3
-   }
+   },
+   "accuracy_gap": 6.07,
+   "gap_total": 110.0,
+   "gap_weight": 18.12,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Joe Burrow",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 11.1
+    },
+    {
+     "player": "Bryce Young",
+     "rank": 10,
+     "finish": 24.0,
+     "gap": 9.7
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 6,
+     "finish": 19.0,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -456,7 +506,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.89,
+   "gap_total": 124.91,
+   "gap_weight": 18.12,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jared Goff",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 3,
+     "finish": 19.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Bryce Young",
+     "rank": 7,
+     "finish": 24.0,
+     "gap": 12.1
+    }
+   ]
   }
  ],
  "players": [

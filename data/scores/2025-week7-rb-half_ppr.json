@@ -179,27 +179,6 @@
    ]
   },
   {
-   "player": "Isiah Pacheco",
-   "consensus": 30.0,
-   "finish": 14.0,
-   "points": 11.9,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 27,
-    "kiorkof": 33,
-    "ffr": null,
-    "flock": 33
-   },
-   "right": [
-    "josh-hayden"
-   ],
-   "wrong": [
-    "kiorkof",
-    "ffr",
-    "flock"
-   ]
-  },
-  {
    "player": "Alvin Kamara",
    "consensus": 24.0,
    "finish": 40.0,
@@ -217,6 +196,27 @@
    ],
    "wrong": [
     "kiorkof",
+    "flock"
+   ]
+  },
+  {
+   "player": "Isiah Pacheco",
+   "consensus": 30.0,
+   "finish": 14.0,
+   "points": 11.9,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 27,
+    "kiorkof": 33,
+    "ffr": null,
+    "flock": 33
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof",
+    "ffr",
     "flock"
    ]
   },
@@ -305,23 +305,22 @@
    ]
   },
   {
-   "player": "Woody Marks",
-   "consensus": 30.5,
-   "finish": 17.5,
-   "points": 11.0,
-   "kind": "breakout",
+   "player": "David Montgomery",
+   "consensus": 23.0,
+   "finish": 36.0,
+   "points": 4.9,
+   "kind": "bust",
    "ranks": {
-    "josh-hayden": 31,
-    "kiorkof": 35,
-    "ffr": null,
-    "flock": 29
+    "josh-hayden": 22,
+    "kiorkof": 26,
+    "ffr": 21,
+    "flock": 23
    },
    "right": [
-    "flock"
+    "kiorkof"
    ],
    "wrong": [
     "josh-hayden",
-    "kiorkof",
     "ffr"
    ]
   },
@@ -346,22 +345,23 @@
    ]
   },
   {
-   "player": "David Montgomery",
-   "consensus": 23.0,
-   "finish": 36.0,
-   "points": 4.9,
-   "kind": "bust",
+   "player": "Woody Marks",
+   "consensus": 30.5,
+   "finish": 17.5,
+   "points": 11.0,
+   "kind": "breakout",
    "ranks": {
-    "josh-hayden": 22,
-    "kiorkof": 26,
-    "ffr": 21,
-    "flock": 23
+    "josh-hayden": 31,
+    "kiorkof": 35,
+    "ffr": null,
+    "flock": 29
    },
    "right": [
-    "kiorkof"
+    "flock"
    ],
    "wrong": [
     "josh-hayden",
+    "kiorkof",
     "ffr"
    ]
   }
@@ -468,7 +468,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 5.88,
+   "gap_total": 197.56,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 8,
+     "finish": 38.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 12,
+     "finish": 42.5,
+     "gap": 10.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -571,7 +596,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 5.87,
+   "gap_total": 197.34,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 6,
+     "finish": 25.0,
+     "gap": 11.0
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 5,
+     "finish": 21.0,
+     "gap": 10.8
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 11,
+     "finish": 38.0,
+     "gap": 10.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -664,7 +714,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 5.43,
+   "gap_total": 182.71,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 12,
+     "finish": 42.5,
+     "gap": 10.8
+    },
+    {
+     "player": "Zach Charbonnet",
+     "rank": 29,
+     "finish": 6.0,
+     "gap": 10.1
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 9.0,
+     "gap": 9.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -767,7 +842,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 23.0
-   }
+   },
+   "accuracy_gap": 5.35,
+   "gap_total": 180.06,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 9,
+     "finish": 38.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Zach Charbonnet",
+     "rank": 31,
+     "finish": 6.0,
+     "gap": 10.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 9.0,
+     "gap": 9.3
+    }
+   ]
   }
  ],
  "players": [

@@ -546,7 +546,32 @@
     "lean": 12.2,
     "gap": 18.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.21,
+   "gap_total": 289.91,
+   "gap_weight": 35.29,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 2,
+     "finish": 42.5,
+     "gap": 22.5
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 5,
+     "finish": 48.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 10,
+     "finish": 76.5,
+     "gap": 17.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -652,7 +677,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 17.8
-   }
+   },
+   "accuracy_gap": 8.46,
+   "gap_total": 298.54,
+   "gap_weight": 35.29,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 2,
+     "finish": 42.5,
+     "gap": 22.5
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 30.5,
+     "gap": 17.0
+    },
+    {
+     "player": "Michael Wilson",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -759,7 +809,32 @@
     "hit": false,
     "lean": 8.8,
     "gap": 18.2
-   }
+   },
+   "accuracy_gap": 8.25,
+   "gap_total": 291.23,
+   "gap_weight": 35.29,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 30.5,
+     "gap": 24.6
+    },
+    {
+     "player": "Michael Wilson",
+     "rank": 28,
+     "finish": 1.0,
+     "gap": 23.8
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 10,
+     "finish": 76.5,
+     "gap": 17.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -856,7 +931,32 @@
     "hit": false,
     "lean": 11.8,
     "gap": 18.2
-   }
+   },
+   "accuracy_gap": 8.8,
+   "gap_total": 310.57,
+   "gap_weight": 35.29,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Michael Wilson",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 24.7
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 30.5,
+     "gap": 19.5
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 4,
+     "finish": 48.0,
+     "gap": 18.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1114,17 +1214,6 @@
    "kiorkof": 31
   },
   {
-   "player": "Ja'Marr Chase",
-   "team": "CIN",
-   "points": 10.2,
-   "finish": 30.5,
-   "played": true,
-   "josh-hayden": 4,
-   "flock": 1,
-   "ffr": 2,
-   "kiorkof": 3
-  },
-  {
    "player": "Jordan Addison",
    "team": "MIN",
    "points": 10.2,
@@ -1134,6 +1223,17 @@
    "flock": 35,
    "ffr": null,
    "kiorkof": 37
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "points": 10.2,
+   "finish": 30.5,
+   "played": true,
+   "josh-hayden": 4,
+   "flock": 1,
+   "ffr": 2,
+   "kiorkof": 3
   },
   {
    "player": "Isaac TeSlaa",
@@ -1191,17 +1291,6 @@
    "kiorkof": 20
   },
   {
-   "player": "John Metchie III",
-   "team": "NYJ",
-   "points": 7.4,
-   "finish": 42.5,
-   "played": true,
-   "josh-hayden": 37,
-   "flock": 37,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Rashee Rice",
    "team": "KC",
    "points": 7.4,
@@ -1211,6 +1300,17 @@
    "flock": 6,
    "ffr": 9,
    "kiorkof": 2
+  },
+  {
+   "player": "John Metchie III",
+   "team": "NYJ",
+   "points": 7.4,
+   "finish": 42.5,
+   "played": true,
+   "josh-hayden": 37,
+   "flock": 37,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Pat Bryant",
@@ -1433,6 +1533,17 @@
    "kiorkof": null
   },
   {
+   "player": "Rome Odunze",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 40,
+   "flock": 53,
+   "ffr": 30,
+   "kiorkof": 39
+  },
+  {
    "player": "Greg Dortch",
    "team": "ARI",
    "points": null,
@@ -1464,17 +1575,6 @@
    "flock": 51,
    "ffr": 28,
    "kiorkof": null
-  },
-  {
-   "player": "Rome Odunze",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 40,
-   "flock": 53,
-   "ffr": 30,
-   "kiorkof": 39
   }
  ]
 }

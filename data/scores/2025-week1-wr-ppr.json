@@ -396,6 +396,26 @@
    ]
   },
   {
+   "player": "Malik Nabers",
+   "consensus": 6.0,
+   "finish": 29.0,
+   "points": 12.1,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 5,
+    "flock": 6,
+    "ffr": 9,
+    "kiorkof": 4
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof"
+   ]
+  },
+  {
    "player": "Deebo Samuel Sr.",
    "consensus": 29.0,
    "finish": 6.0,
@@ -413,26 +433,6 @@
    "wrong": [
     "josh-hayden",
     "flock",
-    "kiorkof"
-   ]
-  },
-  {
-   "player": "Malik Nabers",
-   "consensus": 6.0,
-   "finish": 29.0,
-   "points": 12.1,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 5,
-    "flock": 6,
-    "ffr": 9,
-    "kiorkof": 4
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden",
     "kiorkof"
    ]
   },
@@ -457,27 +457,6 @@
    ]
   },
   {
-   "player": "Garrett Wilson",
-   "consensus": 27.5,
-   "finish": 7.0,
-   "points": 22.5,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 28,
-    "flock": 24,
-    "ffr": 28,
-    "kiorkof": 30
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "ffr",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Davante Adams",
    "consensus": 20.5,
    "finish": 41.0,
@@ -495,6 +474,27 @@
    ],
    "wrong": [
     "flock",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Garrett Wilson",
+   "consensus": 27.5,
+   "finish": 7.0,
+   "points": 22.5,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 28,
+    "flock": 24,
+    "ffr": 28,
+    "kiorkof": 30
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr",
     "kiorkof"
    ]
   },
@@ -685,7 +685,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 23.5
-   }
+   },
+   "accuracy_gap": 10.33,
+   "gap_total": 387.33,
+   "gap_weight": 37.5,
+   "gap_pool": 46,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 75.5,
+     "gap": 28.0
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 5,
+     "finish": 100.5,
+     "gap": 24.1
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 25,
+     "finish": 1.0,
+     "gap": 22.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -791,7 +816,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 23.0
-   }
+   },
+   "accuracy_gap": 10.75,
+   "gap_total": 402.96,
+   "gap_weight": 37.5,
+   "gap_pool": 46,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 75.5,
+     "gap": 33.0
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 24,
+     "finish": 1.0,
+     "gap": 22.6
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 4,
+     "finish": 64.5,
+     "gap": 21.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -896,7 +946,32 @@
     "hit": false,
     "lean": 6.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 10.42,
+   "gap_total": 390.83,
+   "gap_weight": 37.5,
+   "gap_pool": 46,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 75.5,
+     "gap": 33.0
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 23,
+     "finish": 1.0,
+     "gap": 22.3
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 5,
+     "finish": 64.5,
+     "gap": 20.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -989,7 +1064,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 20.5
-   }
+   },
+   "accuracy_gap": 10.33,
+   "gap_total": 387.34,
+   "gap_weight": 37.5,
+   "gap_pool": 46,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 75.5,
+     "gap": 33.0
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 26,
+     "finish": 1.0,
+     "gap": 23.2
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 8,
+     "finish": 100.5,
+     "gap": 20.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1148,17 +1248,6 @@
    "kiorkof": 33
   },
   {
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "points": 14.8,
-   "finish": 20.5,
-   "played": true,
-   "josh-hayden": 3,
-   "flock": 2,
-   "ffr": 3,
-   "kiorkof": 2
-  },
-  {
    "player": "Ricky Pearsall",
    "team": "SF",
    "points": 14.8,
@@ -1168,6 +1257,17 @@
    "flock": 32,
    "ffr": null,
    "kiorkof": 23
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": 14.8,
+   "finish": 20.5,
+   "played": true,
+   "josh-hayden": 3,
+   "flock": 2,
+   "ffr": 3,
+   "kiorkof": 2
   },
   {
    "player": "Jayden Reed",

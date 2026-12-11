@@ -505,7 +505,32 @@
     "lean": 4.8,
     "gap": 13.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.64,
+   "gap_total": 225.89,
+   "gap_weight": 34.0,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 27.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -610,7 +635,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 7.21,
+   "gap_total": 245.18,
+   "gap_weight": 34.0,
+   "gap_pool": 40,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 19.9
+    },
+    {
+     "player": "James Cook III",
+     "rank": 15,
+     "finish": 1.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 17.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -713,7 +763,32 @@
     "hit": false,
     "lean": 7.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.85,
+   "gap_total": 232.89,
+   "gap_weight": 34.0,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 7,
+     "finish": 34.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -816,7 +891,32 @@
     "hit": false,
     "lean": 6.2,
     "gap": 19.8
-   }
+   },
+   "accuracy_gap": 7.26,
+   "gap_total": 246.98,
+   "gap_weight": 34.0,
+   "gap_pool": 40,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 33.0,
+     "gap": 17.5
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 23,
+     "finish": 3.0,
+     "gap": 14.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1063,17 +1163,6 @@
    "flock": 27
   },
   {
-   "player": "Rhamondre Stevenson",
-   "team": "NE",
-   "points": 9.2,
-   "finish": 29.5,
-   "played": true,
-   "josh-hayden": 39,
-   "kiorkof": null,
-   "ffr": 29,
-   "flock": 38
-  },
-  {
    "player": "David Montgomery",
    "team": "DET",
    "points": 9.2,
@@ -1083,6 +1172,17 @@
    "kiorkof": 35,
    "ffr": null,
    "flock": 30
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "points": 9.2,
+   "finish": 29.5,
+   "played": true,
+   "josh-hayden": 39,
+   "kiorkof": null,
+   "ffr": 29,
+   "flock": 38
   },
   {
    "player": "Aaron Jones Sr.",

@@ -81,20 +81,6 @@
    ]
   },
   {
-   "player": "Lamar Jackson",
-   "consensus": 2.0,
-   "finish": 16.0,
-   "points": 15.8,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 2,
-    "flock": 2,
-    "kiorkof": 2
-   },
-   "right": [],
-   "wrong": []
-  },
-  {
    "player": "Jayden Daniels",
    "consensus": 5.0,
    "finish": 19.0,
@@ -112,6 +98,20 @@
     "ffr",
     "flock"
    ]
+  },
+  {
+   "player": "Lamar Jackson",
+   "consensus": 2.0,
+   "finish": 16.0,
+   "points": 15.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "flock": 2,
+    "kiorkof": 2
+   },
+   "right": [],
+   "wrong": []
   },
   {
    "player": "Drake Maye",
@@ -263,7 +263,32 @@
     "lean": 0.7,
     "gap": 8.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.78,
+   "gap_total": 145.23,
+   "gap_weight": 18.67,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxson Dart",
+     "rank": 6,
+     "finish": 36.0,
+     "gap": 23.1
+    },
+    {
+     "player": "Trevor Lawrence",
+     "rank": 10,
+     "finish": 29.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 13.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -356,7 +381,32 @@
     "lean": 0.7,
     "gap": 8.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.35,
+   "gap_total": 155.9,
+   "gap_weight": 18.67,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxson Dart",
+     "rank": 6,
+     "finish": 36.0,
+     "gap": 23.1
+    },
+    {
+     "player": "Trevor Lawrence",
+     "rank": 9,
+     "finish": 29.0,
+     "gap": 15.2
+    },
+    {
+     "player": "Caleb Williams",
+     "rank": 7,
+     "finish": 27.0,
+     "gap": 14.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -449,7 +499,32 @@
     "hit": false,
     "lean": 1.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 8.56,
+   "gap_total": 159.73,
+   "gap_weight": 18.67,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Caleb Williams",
+     "rank": 3,
+     "finish": 27.0,
+     "gap": 19.6
+    },
+    {
+     "player": "Jaxson Dart",
+     "rank": 11,
+     "finish": 36.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 13.6
+    }
+   ]
   }
  ],
  "players": [

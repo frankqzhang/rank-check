@@ -18,8 +18,8 @@
   "Dallas Goedert",
   "Sam LaPorta",
   "Michael Mayer",
-  "Darren Waller",
-  "George Kittle"
+  "George Kittle",
+  "Darren Waller"
  ],
  "surprise_spots": 8,
  "surprise_depth": 16,
@@ -277,7 +277,32 @@
     "gap": 12.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.88,
+   "gap_total": 119.17,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 4,
+     "finish": 74.5,
+     "gap": 14.1
+    },
+    {
+     "player": "Oronde Gadsden",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 8.8
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 7,
+     "finish": 35.5,
+     "gap": 8.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -360,7 +385,32 @@
     "gap": 25.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.83,
+   "gap_total": 118.03,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 4,
+     "finish": 35.5,
+     "gap": 11.7
+    },
+    {
+     "player": "George Kittle",
+     "rank": 7,
+     "finish": 74.5,
+     "gap": 11.1
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 5,
+     "finish": 33.0,
+     "gap": 10.3
+    }
+   ]
   }
  ],
  "players": [

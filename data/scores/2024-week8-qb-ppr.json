@@ -271,7 +271,32 @@
     "lean": 4.0,
     "gap": 9.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 9.78,
+   "gap_total": 183.4,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jordan Love",
+     "rank": 3,
+     "finish": 33.0,
+     "gap": 25.1
+    },
+    {
+     "player": "C.J. Stroud",
+     "rank": 7,
+     "finish": 26.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Joe Burrow",
+     "rank": 5,
+     "finish": 23.0,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -364,7 +389,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 10.26,
+   "gap_total": 192.35,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jordan Love",
+     "rank": 4,
+     "finish": 33.0,
+     "gap": 23.4
+    },
+    {
+     "player": "C.J. Stroud",
+     "rank": 7,
+     "finish": 26.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Joe Burrow",
+     "rank": 5,
+     "finish": 23.0,
+     "gap": 13.3
+    }
+   ]
   }
  ],
  "players": [

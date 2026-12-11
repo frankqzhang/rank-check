@@ -603,7 +603,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 7.06,
+   "gap_total": 268.36,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 6,
+     "finish": 55.5,
+     "gap": 15.1
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 8,
+     "finish": 59.5,
+     "gap": 14.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -709,7 +734,32 @@
     "hit": false,
     "lean": 7.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 6.92,
+   "gap_total": 262.9,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 7,
+     "finish": 59.5,
+     "gap": 14.8
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 8,
+     "finish": 52.5,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -815,7 +865,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 7.17,
+   "gap_total": 272.56,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 8,
+     "finish": 59.5,
+     "gap": 14.1
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 7,
+     "finish": 52.5,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -920,7 +995,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 7.15,
+   "gap_total": 271.82,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 22,
+     "finish": 1.0,
+     "gap": 19.6
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 5,
+     "finish": 59.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 4,
+     "finish": 35.0,
+     "gap": 14.1
+    }
+   ]
   }
  ],
  "players": [

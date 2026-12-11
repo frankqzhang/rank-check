@@ -19,8 +19,8 @@
   "Bucky Irving",
   "James Conner",
   "Josh Jacobs",
-  "Kyren Williams",
   "Jaylen Warren",
+  "Kyren Williams",
   "Alvin Kamara",
   "Chase Brown",
   "Jonathan Taylor",
@@ -271,27 +271,6 @@
    ]
   },
   {
-   "player": "James Cook III",
-   "consensus": 16.8,
-   "finish": 4.0,
-   "points": 21.2,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 18,
-    "kiorkof": 17,
-    "ffr": 17,
-    "flock": 15
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "kiorkof",
-    "ffr"
-   ]
-  },
-  {
    "player": "Chase Brown",
    "consensus": 9.2,
    "finish": 22.0,
@@ -310,6 +289,27 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "James Cook III",
+   "consensus": 16.8,
+   "finish": 4.0,
+   "points": 21.2,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 18,
+    "kiorkof": 17,
+    "ffr": 17,
+    "flock": 15
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof",
+    "ffr"
    ]
   },
   {
@@ -436,7 +436,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 12.8
-   }
+   },
+   "accuracy_gap": 5.61,
+   "gap_total": 187.85,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 11.2
+    },
+    {
+     "player": "James Cook III",
+     "rank": 18,
+     "finish": 4.0,
+     "gap": 10.8
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 14,
+     "finish": 40.0,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -541,7 +566,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 23.8
-   }
+   },
+   "accuracy_gap": 5.95,
+   "gap_total": 199.02,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 5,
+     "finish": 22.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -644,7 +694,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 5.67,
+   "gap_total": 189.86,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 23.0,
+     "gap": 10.7
+    },
+    {
+     "player": "James Cook III",
+     "rank": 17,
+     "finish": 4.0,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -737,7 +812,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 5.93,
+   "gap_total": 198.47,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 23.0,
+     "gap": 11.8
+    }
+   ]
   }
  ],
  "players": [
@@ -940,17 +1040,6 @@
    "flock": 8
   },
   {
-   "player": "Kyren Williams",
-   "team": "LAR",
-   "points": 13.9,
-   "finish": 19.5,
-   "played": true,
-   "josh-hayden": 15,
-   "kiorkof": 13,
-   "ffr": 12,
-   "flock": 11
-  },
-  {
    "player": "Jaylen Warren",
    "team": "PIT",
    "points": 13.9,
@@ -960,6 +1049,17 @@
    "kiorkof": 26,
    "ffr": 29,
    "flock": 27
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "points": 13.9,
+   "finish": 19.5,
+   "played": true,
+   "josh-hayden": 15,
+   "kiorkof": 13,
+   "ffr": 12,
+   "flock": 11
   },
   {
    "player": "Alvin Kamara",
@@ -1050,17 +1150,6 @@
    "flock": 30
   },
   {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "points": 8.5,
-   "finish": 29.5,
-   "played": true,
-   "josh-hayden": 36,
-   "kiorkof": 34,
-   "ffr": 28,
-   "flock": 37
-  },
-  {
    "player": "Trey Benson",
    "team": "ARI",
    "points": 8.5,
@@ -1070,6 +1159,17 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 43
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "points": 8.5,
+   "finish": 29.5,
+   "played": true,
+   "josh-hayden": 36,
+   "kiorkof": 34,
+   "ffr": 28,
+   "flock": 37
   },
   {
    "player": "David Montgomery",

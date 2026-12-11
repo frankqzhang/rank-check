@@ -8,8 +8,8 @@
   "Amon-Ra St. Brown",
   "Brian Thomas Jr.",
   "Justin Jefferson",
-  "DK Metcalf",
   "A.J. Brown",
+  "DK Metcalf",
   "Drake London",
   "Tee Higgins",
   "Ja'Marr Chase",
@@ -518,7 +518,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 15.7
-   }
+   },
+   "accuracy_gap": 9.01,
+   "gap_total": 340.44,
+   "gap_weight": 37.79,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 11,
+     "finish": 129.5,
+     "gap": 20.3
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 16,
+     "finish": 102.5,
+     "gap": 16.3
+    },
+    {
+     "player": "Diontae Johnson",
+     "rank": 13,
+     "finish": 83.0,
+     "gap": 15.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -624,7 +649,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 14.3
-   }
+   },
+   "accuracy_gap": 9.16,
+   "gap_total": 346.32,
+   "gap_weight": 37.79,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 9,
+     "finish": 129.5,
+     "gap": 21.5
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 7,
+     "finish": 76.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 4,
+     "finish": 42.0,
+     "gap": 17.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -720,7 +770,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 15.7
-   }
+   },
+   "accuracy_gap": 9.41,
+   "gap_total": 355.52,
+   "gap_weight": 37.79,
+   "gap_pool": 47,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 3,
+     "finish": 42.0,
+     "gap": 20.0
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 9,
+     "finish": 76.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Diontae Johnson",
+     "rank": 12,
+     "finish": 83.0,
+     "gap": 16.4
+    }
+   ]
   }
  ],
  "players": [
@@ -735,16 +810,6 @@
    "flock": 3
   },
   {
-   "player": "Brian Thomas Jr.",
-   "team": "JAX",
-   "points": 22.1,
-   "finish": 3.0,
-   "played": true,
-   "kiorkof": 21,
-   "ffr": 14,
-   "flock": 18
-  },
-  {
    "player": "George Pickens",
    "team": "PIT",
    "points": 22.1,
@@ -753,6 +818,16 @@
    "kiorkof": 33,
    "ffr": null,
    "flock": 26
+  },
+  {
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "points": 22.1,
+   "finish": 3.0,
+   "played": true,
+   "kiorkof": 21,
+   "ffr": 14,
+   "flock": 18
   },
   {
    "player": "Justin Jefferson",
@@ -765,16 +840,6 @@
    "flock": 1
   },
   {
-   "player": "DK Metcalf",
-   "team": "SEA",
-   "points": 19.9,
-   "finish": 6.5,
-   "played": true,
-   "kiorkof": 14,
-   "ffr": 16,
-   "flock": 14
-  },
-  {
    "player": "A.J. Brown",
    "team": "PHI",
    "points": 19.9,
@@ -783,6 +848,16 @@
    "kiorkof": 2,
    "ffr": 3,
    "flock": 4
+  },
+  {
+   "player": "DK Metcalf",
+   "team": "SEA",
+   "points": 19.9,
+   "finish": 6.5,
+   "played": true,
+   "kiorkof": 14,
+   "ffr": 16,
+   "flock": 14
   },
   {
    "player": "Drake London",
@@ -1145,16 +1220,6 @@
    "flock": 35
   },
   {
-   "player": "DeAndre Hopkins",
-   "team": "TEN",
-   "points": 0.8,
-   "finish": 102.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 46
-  },
-  {
    "player": "DeVonta Smith",
    "team": "PHI",
    "points": 0.8,
@@ -1165,6 +1230,16 @@
    "flock": 15
   },
   {
+   "player": "DeAndre Hopkins",
+   "team": "TEN",
+   "points": 0.8,
+   "finish": 102.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 46
+  },
+  {
    "player": "Jameson Williams",
    "team": "DET",
    "points": 0.6,
@@ -1173,6 +1248,16 @@
    "kiorkof": 31,
    "ffr": 22,
    "flock": 30
+  },
+  {
+   "player": "Deebo Samuel Sr.",
+   "team": "SF",
+   "points": 0,
+   "finish": 129.5,
+   "played": true,
+   "kiorkof": 20,
+   "ffr": 9,
+   "flock": 10
   },
   {
    "player": "JuJu Smith-Schuster",
@@ -1195,16 +1280,6 @@
    "flock": 43
   },
   {
-   "player": "Deebo Samuel Sr.",
-   "team": "SF",
-   "points": 0,
-   "finish": 129.5,
-   "played": true,
-   "kiorkof": 20,
-   "ffr": 9,
-   "flock": 10
-  },
-  {
    "player": "Tank Dell",
    "team": "HOU",
    "points": 0,
@@ -1215,16 +1290,6 @@
    "flock": 24
   },
   {
-   "player": "Cooper Kupp",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 42,
-   "ffr": 29,
-   "flock": 48
-  },
-  {
    "player": "Jakobi Meyers",
    "team": null,
    "points": null,
@@ -1233,6 +1298,16 @@
    "kiorkof": 43,
    "ffr": 30,
    "flock": 49
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 42,
+   "ffr": 29,
+   "flock": 48
   }
  ]
 }

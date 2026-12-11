@@ -19,8 +19,8 @@
   "Christian McCaffrey",
   "Kenneth Walker III",
   "Najee Harris",
-  "Alvin Kamara",
   "Rhamondre Stevenson",
+  "Alvin Kamara",
   "Jaylen Warren",
   "Derrick Henry",
   "Bijan Robinson",
@@ -333,7 +333,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 5.99,
+   "gap_total": 197.57,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 24.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 13.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -438,7 +463,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 19.3
-   }
+   },
+   "accuracy_gap": 6.41,
+   "gap_total": 211.48,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 25.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 30.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -531,7 +581,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 5.58,
+   "gap_total": 184.2,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 4,
+     "finish": 25.0,
+     "gap": 13.9
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 8,
+     "finish": 27.0,
+     "gap": 10.2
+    }
+   ]
   }
  ],
  "players": [
@@ -706,16 +781,6 @@
    "flock": 23
   },
   {
-   "player": "Alvin Kamara",
-   "team": "NO",
-   "points": 12.9,
-   "finish": 18.5,
-   "played": true,
-   "kiorkof": 9,
-   "ffr": 7,
-   "flock": 5
-  },
-  {
    "player": "Rhamondre Stevenson",
    "team": "NE",
    "points": 12.9,
@@ -724,6 +789,16 @@
    "kiorkof": 22,
    "ffr": 23,
    "flock": 22
+  },
+  {
+   "player": "Alvin Kamara",
+   "team": "NO",
+   "points": 12.9,
+   "finish": 18.5,
+   "played": true,
+   "kiorkof": 9,
+   "ffr": 7,
+   "flock": 5
   },
   {
    "player": "Roschon Johnson",

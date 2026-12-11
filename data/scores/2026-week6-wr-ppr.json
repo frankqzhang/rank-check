@@ -26,8 +26,8 @@
   "Christian Watson",
   "Garrett Wilson",
   "Michael Wilson",
-  "Rome Odunze",
   "Davante Adams",
+  "Rome Odunze",
   "Terry McLaurin",
   "Ladd McConkey",
   "Denzel Boston"
@@ -244,27 +244,6 @@
    ]
   },
   {
-   "player": "Rome Odunze",
-   "consensus": 26.8,
-   "finish": 52.5,
-   "points": 6.9,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 22,
-    "flock": 32,
-    "josh-hayden": 24,
-    "kiorkof": 29
-   },
-   "right": [
-    "flock",
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr",
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Marvin Harrison Jr.",
    "consensus": 31.8,
    "finish": 57.5,
@@ -283,6 +262,27 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Rome Odunze",
+   "consensus": 26.8,
+   "finish": 52.5,
+   "points": 6.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 22,
+    "flock": 32,
+    "josh-hayden": 24,
+    "kiorkof": 29
+   },
+   "right": [
+    "flock",
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "josh-hayden"
    ]
   },
   {
@@ -674,7 +674,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 28.8
-   }
+   },
+   "accuracy_gap": 9.01,
+   "gap_total": 322.92,
+   "gap_weight": 35.85,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 22.9
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Drake London",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 14.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -779,7 +804,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 9.35,
+   "gap_total": 335.1,
+   "gap_weight": 35.85,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Christian Watson",
+     "rank": 2,
+     "finish": 40.0,
+     "gap": 21.8
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 6,
+     "finish": 52.5,
+     "gap": 16.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -884,7 +934,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 8.96,
+   "gap_total": 321.18,
+   "gap_weight": 35.85,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 22.9
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 16.8
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 3,
+     "finish": 18.0,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -987,7 +1062,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 16.8
-   }
+   },
+   "accuracy_gap": 9.68,
+   "gap_total": 347.08,
+   "gap_weight": 35.85,
+   "gap_pool": 43,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 22.9
+    },
+    {
+     "player": "Drake London",
+     "rank": 2,
+     "finish": 31.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 16.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1223,17 +1323,6 @@
    "kiorkof": null
   },
   {
-   "player": "George Pickens",
-   "team": "DAL",
-   "points": 13.3,
-   "finish": 27.5,
-   "played": true,
-   "ffr": 8,
-   "flock": 15,
-   "josh-hayden": 12,
-   "kiorkof": 10
-  },
-  {
    "player": "Jakobi Meyers",
    "team": "JAX",
    "points": 13.3,
@@ -1243,6 +1332,17 @@
    "flock": 36,
    "josh-hayden": 35,
    "kiorkof": 34
+  },
+  {
+   "player": "George Pickens",
+   "team": "DAL",
+   "points": 13.3,
+   "finish": 27.5,
+   "played": true,
+   "ffr": 8,
+   "flock": 15,
+   "josh-hayden": 12,
+   "kiorkof": 10
   },
   {
    "player": "Zay Flowers",
@@ -1399,17 +1499,6 @@
    "kiorkof": 33
   },
   {
-   "player": "Rome Odunze",
-   "team": "CHI",
-   "points": 6.9,
-   "finish": 52.5,
-   "played": true,
-   "ffr": 21,
-   "flock": 32,
-   "josh-hayden": 24,
-   "kiorkof": 28
-  },
-  {
    "player": "Davante Adams",
    "team": "LAR",
    "points": 6.9,
@@ -1419,6 +1508,17 @@
    "flock": 11,
    "josh-hayden": 11,
    "kiorkof": 14
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "points": 6.9,
+   "finish": 52.5,
+   "played": true,
+   "ffr": 21,
+   "flock": 32,
+   "josh-hayden": 24,
+   "kiorkof": 28
   },
   {
    "player": "Quentin Johnston",
@@ -1564,17 +1664,6 @@
    "kiorkof": null
   },
   {
-   "player": "Rashee Rice",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 31,
-   "flock": null,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "DJ Moore",
    "team": null,
    "points": null,
@@ -1584,6 +1673,17 @@
    "flock": null,
    "josh-hayden": null,
    "kiorkof": 36
+  },
+  {
+   "player": "Rashee Rice",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 31,
+   "flock": null,
+   "josh-hayden": null,
+   "kiorkof": null
   }
  ]
 }

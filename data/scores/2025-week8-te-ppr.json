@@ -241,7 +241,32 @@
     "lean": 4.7,
     "gap": 9.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.4,
+   "gap_total": 111.94,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jake Ferguson",
+     "rank": 3,
+     "finish": 64.5,
+     "gap": 18.9
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 1,
+     "finish": 12.5,
+     "gap": 15.9
+    },
+    {
+     "player": "Oronde Gadsden",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 10.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -334,7 +359,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 9.7
-   }
+   },
+   "accuracy_gap": 5.96,
+   "gap_total": 104.22,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jake Ferguson",
+     "rank": 2,
+     "finish": 64.5,
+     "gap": 21.4
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 1,
+     "finish": 12.5,
+     "gap": 15.9
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 10,
+     "finish": 34.0,
+     "gap": 7.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -417,7 +467,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 9.7
-   }
+   },
+   "accuracy_gap": 7.42,
+   "gap_total": 129.93,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jake Ferguson",
+     "rank": 2,
+     "finish": 64.5,
+     "gap": 21.4
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 1,
+     "finish": 12.5,
+     "gap": 15.9
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 13.2
+    }
+   ]
   }
  ],
  "players": [

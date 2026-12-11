@@ -368,7 +368,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 7.87,
+   "gap_total": 158.66,
+   "gap_weight": 20.17,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 5,
+     "finish": 32.0,
+     "gap": 12.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -471,7 +496,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 7.91,
+   "gap_total": 159.59,
+   "gap_weight": 20.17,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -574,7 +624,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 8.22,
+   "gap_total": 165.86,
+   "gap_weight": 20.17,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 2,
+     "finish": 37.0,
+     "gap": 18.8
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 13.4
+    }
+   ]
   }
  ],
  "players": [

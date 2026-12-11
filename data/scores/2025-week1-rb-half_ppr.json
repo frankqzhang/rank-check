@@ -26,8 +26,8 @@
   "Ashton Jeanty",
   "Jahmyr Gibbs",
   "TreVeyon Henderson",
-  "Jordan Mason",
   "D'Andre Swift",
+  "Jordan Mason",
   "Tony Pollard",
   "Omarion Hampton",
   "Nick Chubb",
@@ -207,16 +207,16 @@
    ]
   },
   {
-   "player": "J.K. Dobbins",
-   "consensus": 27.5,
-   "finish": 13.0,
-   "points": 13.8,
-   "kind": "breakout",
+   "player": "Tyrone Tracy Jr.",
+   "consensus": 24.5,
+   "finish": 39.0,
+   "points": 4.5,
+   "kind": "bust",
    "ranks": {
-    "josh-hayden": 24,
-    "kiorkof": 32,
-    "ffr": null,
-    "flock": 24
+    "josh-hayden": 30,
+    "kiorkof": 20,
+    "ffr": 22,
+    "flock": 26
    },
    "right": [
     "josh-hayden",
@@ -228,16 +228,16 @@
    ]
   },
   {
-   "player": "Tyrone Tracy Jr.",
-   "consensus": 24.5,
-   "finish": 39.0,
-   "points": 4.5,
-   "kind": "bust",
+   "player": "J.K. Dobbins",
+   "consensus": 27.5,
+   "finish": 13.0,
+   "points": 13.8,
+   "kind": "breakout",
    "ranks": {
-    "josh-hayden": 30,
-    "kiorkof": 20,
-    "ffr": 22,
-    "flock": 26
+    "josh-hayden": 24,
+    "kiorkof": 32,
+    "ffr": null,
+    "flock": 24
    },
    "right": [
     "josh-hayden",
@@ -414,7 +414,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 5.72,
+   "gap_total": 188.29,
+   "gap_weight": 32.92,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 10.6
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 4.5,
+     "gap": 10.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 7,
+     "finish": 25.0,
+     "gap": 10.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -519,7 +544,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 23.8
-   }
+   },
+   "accuracy_gap": 6.08,
+   "gap_total": 200.04,
+   "gap_weight": 32.92,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 7.5,
+     "gap": 13.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 4,
+     "finish": 25.0,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -622,7 +672,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 5.81,
+   "gap_total": 191.34,
+   "gap_weight": 32.92,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 7.5,
+     "gap": 13.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 25.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 9.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -715,7 +790,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 6.02,
+   "gap_total": 198.22,
+   "gap_weight": 32.92,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 7.5,
+     "gap": 13.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 4,
+     "finish": 25.0,
+     "gap": 13.2
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 11.8
+    }
+   ]
   }
  ],
  "players": [
@@ -830,17 +930,6 @@
    "flock": 12
   },
   {
-   "player": "Aaron Jones Sr.",
-   "team": "MIN",
-   "points": 14.2,
-   "finish": 11.5,
-   "played": true,
-   "josh-hayden": 23,
-   "kiorkof": 22,
-   "ffr": 27,
-   "flock": 25
-  },
-  {
    "player": "Jacory Croskey-Merritt",
    "team": "WAS",
    "points": 14.2,
@@ -850,6 +939,17 @@
    "kiorkof": 37,
    "ffr": null,
    "flock": 39
+  },
+  {
+   "player": "Aaron Jones Sr.",
+   "team": "MIN",
+   "points": 14.2,
+   "finish": 11.5,
+   "played": true,
+   "josh-hayden": 23,
+   "kiorkof": 22,
+   "ffr": 27,
+   "flock": 25
   },
   {
    "player": "J.K. Dobbins",
@@ -1006,17 +1106,6 @@
    "flock": 22
   },
   {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "points": 8.0,
-   "finish": 28.0,
-   "played": true,
-   "josh-hayden": 36,
-   "kiorkof": 34,
-   "ffr": 28,
-   "flock": 37
-  },
-  {
    "player": "Trey Benson",
    "team": "ARI",
    "points": 8.0,
@@ -1037,6 +1126,17 @@
    "kiorkof": 21,
    "ffr": 21,
    "flock": 21
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "points": 8.0,
+   "finish": 28.0,
+   "played": true,
+   "josh-hayden": 36,
+   "kiorkof": 34,
+   "ffr": 28,
+   "flock": 37
   },
   {
    "player": "RJ Harvey",

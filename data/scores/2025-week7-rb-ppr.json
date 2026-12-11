@@ -241,26 +241,6 @@
    ]
   },
   {
-   "player": "David Montgomery",
-   "consensus": 23.0,
-   "finish": 36.5,
-   "points": 5.9,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 22,
-    "kiorkof": 26,
-    "ffr": 21,
-    "flock": 23
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "ffr"
-   ]
-  },
-  {
    "player": "Rhamondre Stevenson",
    "consensus": 26.5,
    "finish": 13.0,
@@ -279,6 +259,26 @@
     "kiorkof",
     "ffr",
     "flock"
+   ]
+  },
+  {
+   "player": "David Montgomery",
+   "consensus": 23.0,
+   "finish": 36.5,
+   "points": 5.9,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 22,
+    "kiorkof": 26,
+    "ffr": 21,
+    "flock": 23
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr"
    ]
   },
   {
@@ -468,7 +468,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.1,
+   "gap_total": 205.12,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 11,
+     "finish": 40.5,
+     "gap": 11.8
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 6,
+     "finish": 25.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 5,
+     "finish": 21.5,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -571,7 +596,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 6.06,
+   "gap_total": 203.87,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 8,
+     "finish": 40.5,
+     "gap": 13.8
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 12,
+     "finish": 42.5,
+     "gap": 11.5
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -664,7 +714,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 5.68,
+   "gap_total": 191.06,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 12,
+     "finish": 42.5,
+     "gap": 11.5
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 24,
+     "finish": 7.0,
+     "gap": 10.0
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 15,
+     "finish": 40.5,
+     "gap": 9.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -767,7 +842,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 5.51,
+   "gap_total": 185.16,
+   "gap_weight": 33.62,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 9,
+     "finish": 40.5,
+     "gap": 13.2
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 24,
+     "finish": 7.0,
+     "gap": 10.0
+    },
+    {
+     "player": "Zach Charbonnet",
+     "rank": 31,
+     "finish": 8.0,
+     "gap": 9.4
+    }
+   ]
   }
  ],
  "players": [
@@ -1047,17 +1147,6 @@
    "flock": null
   },
   {
-   "player": "Breece Hall",
-   "team": "NYJ",
-   "points": 7.2,
-   "finish": 30.0,
-   "played": true,
-   "josh-hayden": 11,
-   "kiorkof": 19,
-   "ffr": 22,
-   "flock": 15
-  },
-  {
    "player": "RJ Harvey",
    "team": "DEN",
    "points": 7.2,
@@ -1067,6 +1156,17 @@
    "kiorkof": null,
    "ffr": null,
    "flock": null
+  },
+  {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "points": 7.2,
+   "finish": 30.0,
+   "played": true,
+   "josh-hayden": 11,
+   "kiorkof": 19,
+   "ffr": 22,
+   "flock": 15
   },
   {
    "player": "Kenneth Walker III",

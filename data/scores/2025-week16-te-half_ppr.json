@@ -325,7 +325,32 @@
     "gap": 9.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.01,
+   "gap_total": 115.19,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 8,
+     "finish": 83.0,
+     "gap": 10.5
+    },
+    {
+     "player": "Colby Parkinson",
+     "rank": 6,
+     "finish": 36.5,
+     "gap": 9.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -408,7 +433,32 @@
     "gap": 14.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.47,
+   "gap_total": 104.79,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 8,
+     "finish": 54.5,
+     "gap": 10.1
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 4,
+     "finish": 23.5,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -491,7 +541,32 @@
     "gap": 44.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.88,
+   "gap_total": 112.71,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 4,
+     "finish": 54.5,
+     "gap": 13.7
+    },
+    {
+     "player": "Colby Parkinson",
+     "rank": 7,
+     "finish": 36.5,
+     "gap": 8.8
+    }
+   ]
   }
  ],
  "players": [
@@ -626,16 +701,6 @@
    "josh-hayden": 4
   },
   {
-   "player": "Jake Ferguson",
-   "team": "DAL",
-   "points": 3.4,
-   "finish": 34.5,
-   "played": true,
-   "ffr": 16,
-   "kiorkof": 14,
-   "josh-hayden": 11
-  },
-  {
    "player": "Mark Andrews",
    "team": "BAL",
    "points": 3.4,
@@ -644,6 +709,16 @@
    "ffr": 15,
    "kiorkof": null,
    "josh-hayden": 14
+  },
+  {
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "points": 3.4,
+   "finish": 34.5,
+   "played": true,
+   "ffr": 16,
+   "kiorkof": 14,
+   "josh-hayden": 11
   },
   {
    "player": "Colby Parkinson",

@@ -430,27 +430,6 @@
    ]
   },
   {
-   "player": "Mike Evans",
-   "consensus": 16.0,
-   "finish": 33.0,
-   "points": 12.4,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 17,
-    "flock": 18,
-    "josh-hayden": 15,
-    "kiorkof": 14
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Luther Burden III",
    "consensus": 30.0,
    "finish": 13.0,
@@ -467,6 +446,27 @@
    ],
    "wrong": [
     "flock",
+    "josh-hayden",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Mike Evans",
+   "consensus": 16.0,
+   "finish": 33.0,
+   "points": 12.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 17,
+    "flock": 18,
+    "josh-hayden": 15,
+    "kiorkof": 14
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
     "josh-hayden",
     "kiorkof"
    ]
@@ -608,7 +608,32 @@
     "lean": 7.0,
     "gap": 17.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.66,
+   "gap_total": 279.72,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 3,
+     "finish": 36.0,
+     "gap": 18.1
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 8,
+     "finish": 73.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 21,
+     "finish": 87.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -714,7 +739,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 27.0
-   }
+   },
+   "accuracy_gap": 7.23,
+   "gap_total": 263.75,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 36.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 6,
+     "finish": 73.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 20,
+     "finish": 87.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -820,7 +870,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 7.46,
+   "gap_total": 272.45,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 36.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 6,
+     "finish": 73.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 16,
+     "finish": 87.0,
+     "gap": 14.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -925,7 +1000,32 @@
     "hit": false,
     "lean": 17.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 8.48,
+   "gap_total": 309.52,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 21.8
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 36.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 7,
+     "finish": 73.0,
+     "gap": 18.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1348,17 +1448,6 @@
    "kiorkof": 31
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "team": "ARI",
-   "points": 7.0,
-   "finish": 62.5,
-   "played": true,
-   "ffr": null,
-   "flock": 47,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Quentin Johnston",
    "team": "LAC",
    "points": 7.0,
@@ -1366,6 +1455,17 @@
    "played": true,
    "ffr": null,
    "flock": 44,
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "ARI",
+   "points": 7.0,
+   "finish": 62.5,
+   "played": true,
+   "ffr": null,
+   "flock": 47,
    "josh-hayden": null,
    "kiorkof": null
   },
@@ -1491,17 +1591,6 @@
    "kiorkof": null
   },
   {
-   "player": "Puka Nacua",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 32,
-   "flock": 49,
-   "josh-hayden": null,
-   "kiorkof": 35
-  },
-  {
    "player": "Adonai Mitchell",
    "team": null,
    "points": null,
@@ -1511,6 +1600,17 @@
    "flock": 50,
    "josh-hayden": 39,
    "kiorkof": 36
+  },
+  {
+   "player": "Puka Nacua",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 32,
+   "flock": 49,
+   "josh-hayden": null,
+   "kiorkof": 35
   }
  ]
 }

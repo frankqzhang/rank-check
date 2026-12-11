@@ -670,7 +670,32 @@
     "lean": 7.0,
     "gap": 15.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.09,
+   "gap_total": 262.39,
+   "gap_weight": 37.0,
+   "gap_pool": 45,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 3,
+     "finish": 35.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 8,
+     "finish": 73.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 21,
+     "finish": 88.0,
+     "gap": 10.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -776,7 +801,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 27.0
-   }
+   },
+   "accuracy_gap": 6.72,
+   "gap_total": 248.51,
+   "gap_weight": 37.0,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 35.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 6,
+     "finish": 73.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 20,
+     "finish": 88.0,
+     "gap": 11.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -882,7 +932,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 6.84,
+   "gap_total": 252.93,
+   "gap_weight": 37.0,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 35.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 6,
+     "finish": 73.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 16,
+     "finish": 88.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -987,7 +1062,32 @@
     "hit": false,
     "lean": 17.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.83,
+   "gap_total": 289.88,
+   "gap_weight": 37.0,
+   "gap_pool": 45,
+   "gap_penalties": 4,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 19.4
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 35.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 7,
+     "finish": 73.0,
+     "gap": 16.4
+    }
+   ]
   }
  ],
  "players": [
@@ -1102,17 +1202,6 @@
    "kiorkof": 18
   },
   {
-   "player": "Terry McLaurin",
-   "team": "WAS",
-   "points": 16.7,
-   "finish": 13.5,
-   "played": true,
-   "ffr": null,
-   "flock": 41,
-   "josh-hayden": null,
-   "kiorkof": 32
-  },
-  {
    "player": "CeeDee Lamb",
    "team": "DAL",
    "points": 16.7,
@@ -1122,6 +1211,17 @@
    "flock": 4,
    "josh-hayden": 5,
    "kiorkof": 4
+  },
+  {
+   "player": "Terry McLaurin",
+   "team": "WAS",
+   "points": 16.7,
+   "finish": 13.5,
+   "played": true,
+   "ffr": null,
+   "flock": 41,
+   "josh-hayden": null,
+   "kiorkof": 32
   },
   {
    "player": "Luther Burden III",
@@ -1157,17 +1257,6 @@
    "kiorkof": 24
   },
   {
-   "player": "Wan'Dale Robinson",
-   "team": "TEN",
-   "points": 15.2,
-   "finish": 19.5,
-   "played": true,
-   "ffr": null,
-   "flock": 48,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Chris Olave",
    "team": "NO",
    "points": 15.2,
@@ -1177,6 +1266,17 @@
    "flock": 6,
    "josh-hayden": 4,
    "kiorkof": 5
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "team": "TEN",
+   "points": 15.2,
+   "finish": 19.5,
+   "played": true,
+   "ffr": null,
+   "flock": 48,
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Zay Flowers",
@@ -1311,17 +1411,6 @@
    "kiorkof": 23
   },
   {
-   "player": "Malik Washington",
-   "team": "MIA",
-   "points": 8.6,
-   "finish": 43.5,
-   "played": true,
-   "ffr": null,
-   "flock": null,
-   "josh-hayden": 35,
-   "kiorkof": null
-  },
-  {
    "player": "Ladd McConkey",
    "team": "LAC",
    "points": 8.6,
@@ -1331,6 +1420,17 @@
    "flock": 22,
    "josh-hayden": 17,
    "kiorkof": 21
+  },
+  {
+   "player": "Malik Washington",
+   "team": "MIA",
+   "points": 8.6,
+   "finish": 43.5,
+   "played": true,
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": 35,
+   "kiorkof": null
   },
   {
    "player": "Denzel Boston",
@@ -1388,17 +1488,6 @@
    "kiorkof": null
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "team": "ARI",
-   "points": 5.5,
-   "finish": 61.5,
-   "played": true,
-   "ffr": null,
-   "flock": 47,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Quentin Johnston",
    "team": "LAC",
    "points": 5.5,
@@ -1410,15 +1499,15 @@
    "kiorkof": null
   },
   {
-   "player": "Devaughn Vele",
-   "team": "NO",
-   "points": 5.4,
-   "finish": 63.5,
+   "player": "Marvin Harrison Jr.",
+   "team": "ARI",
+   "points": 5.5,
+   "finish": 61.5,
    "played": true,
    "ffr": null,
-   "flock": 32,
-   "josh-hayden": 26,
-   "kiorkof": 33
+   "flock": 47,
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Jaylen Waddle",
@@ -1430,6 +1519,17 @@
    "flock": 18,
    "josh-hayden": 12,
    "kiorkof": 16
+  },
+  {
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "points": 5.4,
+   "finish": 63.5,
+   "played": true,
+   "ffr": null,
+   "flock": 32,
+   "josh-hayden": 26,
+   "kiorkof": 33
   },
   {
    "player": "Stefon Diggs",

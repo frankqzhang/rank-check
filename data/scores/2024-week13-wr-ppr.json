@@ -464,7 +464,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 29.7
-   }
+   },
+   "accuracy_gap": 8.58,
+   "gap_total": 300.33,
+   "gap_weight": 35.0,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Cooper Kupp",
+     "rank": 5,
+     "finish": 74.0,
+     "gap": 21.1
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 23,
+     "finish": 2.0,
+     "gap": 17.8
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 4,
+     "finish": 34.5,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -570,7 +595,32 @@
     "hit": false,
     "lean": 7.3,
     "gap": 16.7
-   }
+   },
+   "accuracy_gap": 8.19,
+   "gap_total": 286.53,
+   "gap_weight": 35.0,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 2,
+     "finish": 34.5,
+     "gap": 21.0
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 6,
+     "finish": 74.0,
+     "gap": 19.8
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 10,
+     "finish": 68.5,
+     "gap": 15.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -675,7 +725,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 29.7
-   }
+   },
+   "accuracy_gap": 8.8,
+   "gap_total": 307.91,
+   "gap_weight": 35.0,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Cooper Kupp",
+     "rank": 6,
+     "finish": 74.0,
+     "gap": 19.8
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 3,
+     "finish": 34.5,
+     "gap": 18.3
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 1,
+     "finish": 12.5,
+     "gap": 17.2
+    }
+   ]
   }
  ],
  "players": [

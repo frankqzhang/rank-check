@@ -59,25 +59,6 @@
    ]
   },
   {
-   "player": "Patrick Mahomes",
-   "consensus": 5.3,
-   "finish": 24.0,
-   "points": 8.8,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 10,
-    "kiorkof": 3,
-    "josh-hayden": 3
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "kiorkof",
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Tyrod Taylor",
    "consensus": 16.3,
    "finish": 35.0,
@@ -94,6 +75,25 @@
    ],
    "wrong": [
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Patrick Mahomes",
+   "consensus": 5.3,
+   "finish": 24.0,
+   "points": 8.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 10,
+    "kiorkof": 3,
+    "josh-hayden": 3
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof",
+    "josh-hayden"
    ]
   },
   {
@@ -246,7 +246,32 @@
     "lean": 2.3,
     "gap": 10.3
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.38,
+   "gap_total": 113.24,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 9,
+     "finish": 28.0,
+     "gap": 13.7
+    },
+    {
+     "player": "Shedeur Sanders",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 10.5
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 10,
+     "finish": 24.0,
+     "gap": 9.0
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -339,7 +364,32 @@
     "lean": 0.3,
     "gap": 10.3
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.71,
+   "gap_total": 136.79,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 4,
+     "finish": 28.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Jayden Daniels",
+     "rank": 6,
+     "finish": 29.0,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -432,7 +482,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 10.3
-   }
+   },
+   "accuracy_gap": 6.68,
+   "gap_total": 118.61,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Patrick Mahomes",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 8,
+     "finish": 28.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Shedeur Sanders",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 10.5
+    }
+   ]
   }
  ],
  "players": [
@@ -617,16 +692,6 @@
    "josh-hayden": 18
   },
   {
-   "player": "Cam Ward",
-   "team": "TEN",
-   "points": 12.08,
-   "finish": 19.5,
-   "played": true,
-   "ffr": null,
-   "kiorkof": null,
-   "josh-hayden": 26
-  },
-  {
    "player": "Baker Mayfield",
    "team": "TB",
    "points": 12.08,
@@ -635,6 +700,16 @@
    "ffr": null,
    "kiorkof": 12,
    "josh-hayden": 9
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "points": 12.08,
+   "finish": 19.5,
+   "played": true,
+   "ffr": null,
+   "kiorkof": null,
+   "josh-hayden": 26
   },
   {
    "player": "Tua Tagovailoa",

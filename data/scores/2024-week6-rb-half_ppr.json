@@ -498,7 +498,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 6.99,
+   "gap_total": 243.94,
+   "gap_weight": 34.88,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 33.0,
+     "gap": 24.7
+    },
+    {
+     "player": "Jordan Mason",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 14.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 22.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -606,7 +631,32 @@
     "hit": false,
     "lean": 6.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 6.92,
+   "gap_total": 241.44,
+   "gap_weight": 34.88,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Jordan Mason",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 14.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -714,7 +764,32 @@
     "hit": false,
     "lean": 5.7,
     "gap": 23.3
-   }
+   },
+   "accuracy_gap": 7.34,
+   "gap_total": 255.99,
+   "gap_weight": 34.88,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 33.0,
+     "gap": 24.7
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 22.0
+    },
+    {
+     "player": "Jordan Mason",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 14.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1089,16 +1164,6 @@
    "flock": 17
   },
   {
-   "player": "Cam Akers",
-   "team": "HOU",
-   "points": -0.1,
-   "finish": 93.5,
-   "played": true,
-   "kiorkof": 21,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Travis Etienne Jr.",
    "team": "JAX",
    "points": -0.1,
@@ -1109,24 +1174,14 @@
    "flock": 20
   },
   {
-   "player": "James Cook III",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 37,
-   "ffr": 27,
-   "flock": 36
-  },
-  {
-   "player": "Rachaad White",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": 38
+   "player": "Cam Akers",
+   "team": "HOU",
+   "points": -0.1,
+   "finish": 93.5,
+   "played": true,
+   "kiorkof": 21,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Jonathan Taylor",
@@ -1137,6 +1192,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 35
+  },
+  {
+   "player": "Rachaad White",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": 38
   },
   {
    "player": "Rhamondre Stevenson",
@@ -1157,6 +1222,16 @@
    "kiorkof": 38,
    "ffr": 28,
    "flock": 37
+  },
+  {
+   "player": "James Cook III",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 37,
+   "ffr": 27,
+   "flock": 36
   }
  ]
 }

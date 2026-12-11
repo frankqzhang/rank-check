@@ -525,7 +525,32 @@
     "lean": 8.5,
     "gap": 14.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.4,
+   "gap_total": 267.49,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 43.0,
+     "gap": 22.4
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 10,
+     "finish": 116.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": null,
+     "finish": 4.0,
+     "gap": 17.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -633,7 +658,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.59,
+   "gap_total": 274.17,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 9,
+     "finish": 116.0,
+     "gap": 21.0
+    },
+    {
+     "player": "DJ Moore",
+     "rank": 12,
+     "finish": 166.0,
+     "gap": 19.8
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 25,
+     "finish": 2.0,
+     "gap": 17.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -740,7 +790,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.88,
+   "gap_total": 284.76,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 43.0,
+     "gap": 22.4
+    },
+    {
+     "player": "DJ Moore",
+     "rank": 11,
+     "finish": 166.0,
+     "gap": 20.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 14,
+     "finish": 116.0,
+     "gap": 17.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -837,7 +912,32 @@
     "hit": false,
     "lean": 4.5,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.4,
+   "gap_total": 267.19,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "DJ Moore",
+     "rank": 11,
+     "finish": 166.0,
+     "gap": 20.5
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 3,
+     "finish": 43.0,
+     "gap": 19.6
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 27,
+     "finish": 2.0,
+     "gap": 18.3
+    }
+   ]
   }
  ],
  "players": [
@@ -930,17 +1030,6 @@
    "kiorkof": 6
   },
   {
-   "player": "Jaylen Waddle",
-   "team": "DEN",
-   "points": 21.8,
-   "finish": 9.5,
-   "played": true,
-   "ffr": 22,
-   "flock": 23,
-   "josh-hayden": 14,
-   "kiorkof": 25
-  },
-  {
    "player": "Rashod Bateman",
    "team": "BAL",
    "points": 21.8,
@@ -950,6 +1039,17 @@
    "flock": null,
    "josh-hayden": 40,
    "kiorkof": null
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "points": 21.8,
+   "finish": 9.5,
+   "played": true,
+   "ffr": 22,
+   "flock": 23,
+   "josh-hayden": 14,
+   "kiorkof": 25
   },
   {
    "player": "Stefon Diggs",
@@ -1172,17 +1272,6 @@
    "kiorkof": 31
   },
   {
-   "player": "Terry McLaurin",
-   "team": "WAS",
-   "points": 7.0,
-   "finish": 51.5,
-   "played": true,
-   "ffr": 20,
-   "flock": 25,
-   "josh-hayden": 17,
-   "kiorkof": 29
-  },
-  {
    "player": "Brian Thomas Jr.",
    "team": "JAX",
    "points": 7.0,
@@ -1192,6 +1281,17 @@
    "flock": 32,
    "josh-hayden": null,
    "kiorkof": null
+  },
+  {
+   "player": "Terry McLaurin",
+   "team": "WAS",
+   "points": 7.0,
+   "finish": 51.5,
+   "played": true,
+   "ffr": 20,
+   "flock": 25,
+   "josh-hayden": 17,
+   "kiorkof": 29
   },
   {
    "player": "Khalil Shakir",
@@ -1293,17 +1393,6 @@
    "kiorkof": 32
   },
   {
-   "player": "Michael Wilson",
-   "team": "ARI",
-   "points": 3.8,
-   "finish": 82.0,
-   "played": true,
-   "ffr": 27,
-   "flock": 40,
-   "josh-hayden": 38,
-   "kiorkof": null
-  },
-  {
    "player": "Jakobi Meyers",
    "team": "JAX",
    "points": 3.8,
@@ -1312,6 +1401,17 @@
    "ffr": null,
    "flock": 46,
    "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Michael Wilson",
+   "team": "ARI",
+   "points": 3.8,
+   "finish": 82.0,
+   "played": true,
+   "ffr": 27,
+   "flock": 40,
+   "josh-hayden": 38,
    "kiorkof": null
   },
   {
@@ -1414,17 +1514,6 @@
    "kiorkof": 39
   },
   {
-   "player": "Puka Nacua",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 28,
-   "flock": 47,
-   "josh-hayden": 42,
-   "kiorkof": 38
-  },
-  {
    "player": "Michael Pittman Jr.",
    "team": null,
    "points": null,
@@ -1445,6 +1534,17 @@
    "flock": 49,
    "josh-hayden": null,
    "kiorkof": 40
+  },
+  {
+   "player": "Puka Nacua",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 28,
+   "flock": 47,
+   "josh-hayden": 42,
+   "kiorkof": 38
   }
  ]
 }

@@ -27,8 +27,8 @@
   "De'Von Achane",
   "Rico Dowdle",
   "Rachaad White",
-  "J.K. Dobbins",
   "Carson Steele",
+  "J.K. Dobbins",
   "Tony Pollard",
   "Josh Jacobs",
   "James Conner",
@@ -501,7 +501,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 25.0
-   }
+   },
+   "accuracy_gap": 7.35,
+   "gap_total": 250.95,
+   "gap_weight": 34.12,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "James Conner",
+     "rank": 6,
+     "finish": 53.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 17,
+     "finish": 81.5,
+     "gap": 14.1
+    },
+    {
+     "player": "Chuba Hubbard",
+     "rank": 35,
+     "finish": 4.0,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -606,7 +631,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 13.7
-   }
+   },
+   "accuracy_gap": 8.3,
+   "gap_total": 283.08,
+   "gap_weight": 34.12,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 6,
+     "finish": 50.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 17.2
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 4,
+     "finish": 33.0,
+     "gap": 16.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -712,7 +762,32 @@
     "hit": false,
     "lean": 11.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 8.49,
+   "gap_total": 289.81,
+   "gap_weight": 34.12,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jordan Mason",
+     "rank": 1,
+     "finish": 24.0,
+     "gap": 23.4
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 11,
+     "finish": 81.5,
+     "gap": 17.9
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 16.9
+    }
+   ]
   }
  ],
  "players": [
@@ -997,14 +1072,14 @@
    "flock": 21
   },
   {
-   "player": "Jaleel McLaughlin",
-   "team": "DEN",
+   "player": "Carson Steele",
+   "team": "KC",
    "points": 8.4,
    "finish": 37.0,
    "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 47
+   "kiorkof": 34,
+   "ffr": 22,
+   "flock": 23
   },
   {
    "player": "J.K. Dobbins",
@@ -1017,14 +1092,14 @@
    "flock": 22
   },
   {
-   "player": "Carson Steele",
-   "team": "KC",
+   "player": "Jaleel McLaughlin",
+   "team": "DEN",
    "points": 8.4,
    "finish": 37.0,
    "played": true,
-   "kiorkof": 34,
-   "ffr": 22,
-   "flock": 23
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 47
   },
   {
    "player": "Justice Hill",

@@ -478,7 +478,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 5.27,
+   "gap_total": 180.78,
+   "gap_weight": 34.33,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "De'Von Achane",
+     "rank": 15,
+     "finish": 64.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Omarion Hampton",
+     "rank": 11,
+     "finish": 38.0,
+     "gap": 10.5
+    },
+    {
+     "player": "Jeremiyah Love",
+     "rank": 24,
+     "finish": 6.5,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -583,7 +608,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 4.92,
+   "gap_total": 168.92,
+   "gap_weight": 34.33,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "De'Von Achane",
+     "rank": 11,
+     "finish": 64.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 28.0,
+     "gap": 13.5
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 8,
+     "finish": 30.0,
+     "gap": 10.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -688,7 +738,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 5.53,
+   "gap_total": 189.74,
+   "gap_weight": 34.33,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 28.0,
+     "gap": 13.5
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 17,
+     "finish": 64.0,
+     "gap": 11.5
+    },
+    {
+     "player": "Jeremiyah Love",
+     "rank": 26,
+     "finish": 6.5,
+     "gap": 11.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -791,7 +866,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 5.49,
+   "gap_total": 188.51,
+   "gap_weight": 34.33,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "De'Von Achane",
+     "rank": 11,
+     "finish": 64.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 28.0,
+     "gap": 12.2
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 29,
+     "finish": 8.0,
+     "gap": 10.0
+    }
+   ]
   }
  ],
  "players": [
@@ -1214,17 +1314,6 @@
    "kiorkof": null
   },
   {
-   "player": "De'Von Achane",
-   "team": "MIA",
-   "points": 1.7,
-   "finish": 64.0,
-   "played": true,
-   "josh-hayden": 15,
-   "flock": 11,
-   "ffr": 11,
-   "kiorkof": 17
-  },
-  {
    "player": "Kaelon Black",
    "team": "SF",
    "points": 1.7,
@@ -1245,6 +1334,17 @@
    "flock": null,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "De'Von Achane",
+   "team": "MIA",
+   "points": 1.7,
+   "finish": 64.0,
+   "played": true,
+   "josh-hayden": 15,
+   "flock": 11,
+   "ffr": 11,
+   "kiorkof": 17
   },
   {
    "player": "Jadarian Price",

@@ -13,8 +13,8 @@
   "Brian Robinson Jr.",
   "Kyren Williams",
   "Jonathan Taylor",
-  "James Conner",
   "Tony Pollard",
+  "James Conner",
   "Aaron Jones Sr.",
   "Zack Moss",
   "David Montgomery",
@@ -23,8 +23,8 @@
   "Jerome Ford",
   "Tyjae Spears",
   "Josh Jacobs",
-  "Bijan Robinson",
   "Rachaad White",
+  "Bijan Robinson",
   "Najee Harris",
   "J.K. Dobbins",
   "Travis Etienne Jr.",
@@ -421,7 +421,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 24.3
-   }
+   },
+   "accuracy_gap": 7.05,
+   "gap_total": 237.96,
+   "gap_weight": 33.73,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Breece Hall",
+     "rank": 3,
+     "finish": 58.0,
+     "gap": 22.2
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 20.5,
+     "gap": 20.7
+    },
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 45.5,
+     "gap": 17.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -526,7 +551,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 24.3
-   }
+   },
+   "accuracy_gap": 7.22,
+   "gap_total": 243.58,
+   "gap_weight": 33.73,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Breece Hall",
+     "rank": 3,
+     "finish": 58.0,
+     "gap": 22.2
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 20.5,
+     "gap": 20.7
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 19.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -629,7 +679,32 @@
     "hit": false,
     "lean": 1.3,
     "gap": 14.7
-   }
+   },
+   "accuracy_gap": 7.23,
+   "gap_total": 244.03,
+   "gap_weight": 33.73,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Breece Hall",
+     "rank": 2,
+     "finish": 58.0,
+     "gap": 25.1
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 20.5,
+     "gap": 20.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 16.2
+    }
+   ]
   }
  ],
  "players": [
@@ -754,16 +829,6 @@
    "flock": 10
   },
   {
-   "player": "James Conner",
-   "team": "ARI",
-   "points": 17.8,
-   "finish": 14.5,
-   "played": true,
-   "kiorkof": 7,
-   "ffr": 7,
-   "flock": 7
-  },
-  {
    "player": "Tony Pollard",
    "team": "TEN",
    "points": 17.8,
@@ -772,6 +837,16 @@
    "kiorkof": 16,
    "ffr": 16,
    "flock": 25
+  },
+  {
+   "player": "James Conner",
+   "team": "ARI",
+   "points": 17.8,
+   "finish": 14.5,
+   "played": true,
+   "kiorkof": 7,
+   "ffr": 7,
+   "flock": 7
   },
   {
    "player": "Aaron Jones Sr.",
@@ -804,16 +879,6 @@
    "flock": 15
   },
   {
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "points": 12.6,
-   "finish": 20.5,
-   "played": true,
-   "kiorkof": 1,
-   "ffr": 1,
-   "flock": 1
-  },
-  {
    "player": "Rico Dowdle",
    "team": "DAL",
    "points": 12.6,
@@ -822,6 +887,16 @@
    "kiorkof": 34,
    "ffr": null,
    "flock": 30
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "points": 12.6,
+   "finish": 20.5,
+   "played": true,
+   "kiorkof": 1,
+   "ffr": 1,
+   "flock": 1
   },
   {
    "player": "Bucky Irving",
@@ -874,16 +949,6 @@
    "flock": null
   },
   {
-   "player": "Bijan Robinson",
-   "team": "ATL",
-   "points": 9.4,
-   "finish": 28.0,
-   "played": true,
-   "kiorkof": 5,
-   "ffr": 12,
-   "flock": 3
-  },
-  {
    "player": "Rachaad White",
    "team": "TB",
    "points": 9.4,
@@ -892,6 +957,16 @@
    "kiorkof": 28,
    "ffr": 27,
    "flock": 24
+  },
+  {
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "points": 9.4,
+   "finish": 28.0,
+   "played": true,
+   "kiorkof": 5,
+   "ffr": 12,
+   "flock": 3
   },
   {
    "player": "Javonte Williams",

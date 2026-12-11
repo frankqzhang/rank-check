@@ -558,7 +558,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 20.8
-   }
+   },
+   "accuracy_gap": 6.5,
+   "gap_total": 230.28,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 8,
+     "finish": 61.5,
+     "gap": 14.4
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 14,
+     "finish": 73.5,
+     "gap": 12.4
+    },
+    {
+     "player": "Jaylen Waddle",
+     "rank": 19,
+     "finish": 72.0,
+     "gap": 10.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -661,7 +686,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 6.98,
+   "gap_total": 247.53,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Jaylen Waddle",
+     "rank": 12,
+     "finish": 72.0,
+     "gap": 13.1
+    },
+    {
+     "player": "George Pickens",
+     "rank": 10,
+     "finish": 61.5,
+     "gap": 13.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -766,7 +816,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 7.12,
+   "gap_total": 252.23,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 8,
+     "finish": 61.5,
+     "gap": 14.4
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 11,
+     "finish": 76.5,
+     "gap": 14.2
+    },
+    {
+     "player": "Rashee Rice",
+     "rank": 5,
+     "finish": 36.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -859,7 +934,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 20.8
-   }
+   },
+   "accuracy_gap": 7.55,
+   "gap_total": 267.63,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 7,
+     "finish": 61.5,
+     "gap": 15.1
+    },
+    {
+     "player": "Rashee Rice",
+     "rank": 4,
+     "finish": 36.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 10,
+     "finish": 73.5,
+     "gap": 14.4
+    }
+   ]
   }
  ],
  "players": [
@@ -1326,17 +1426,6 @@
    "kiorkof": 20
   },
   {
-   "player": "Stefon Diggs",
-   "team": "NE",
-   "points": 4.1,
-   "finish": 68.5,
-   "played": true,
-   "josh-hayden": 28,
-   "flock": 20,
-   "ffr": null,
-   "kiorkof": 23
-  },
-  {
    "player": "Michael Pittman Jr.",
    "team": "IND",
    "points": 4.1,
@@ -1346,6 +1435,17 @@
    "flock": 32,
    "ffr": 28,
    "kiorkof": 30
+  },
+  {
+   "player": "Stefon Diggs",
+   "team": "NE",
+   "points": 4.1,
+   "finish": 68.5,
+   "played": true,
+   "josh-hayden": 28,
+   "flock": 20,
+   "ffr": null,
+   "kiorkof": 23
   },
   {
    "player": "Jaylen Waddle",

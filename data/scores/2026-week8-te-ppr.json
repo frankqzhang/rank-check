@@ -305,7 +305,32 @@
     "lean": 3.0,
     "gap": 11.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.21,
+   "gap_total": 96.32,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 4,
+     "finish": 41.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 6,
+     "finish": 28.0,
+     "gap": 10.1
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "rank": 10,
+     "finish": 2.0,
+     "gap": 8.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -388,7 +413,32 @@
     "gap": 16.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.07,
+   "gap_total": 112.21,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 7,
+     "finish": 41.0,
+     "gap": 11.5
+    },
+    {
+     "player": "Hunter Henry",
+     "rank": 5,
+     "finish": 26.5,
+     "gap": 10.7
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "rank": 13,
+     "finish": 2.0,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -483,7 +533,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 5.56,
+   "gap_total": 102.94,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "rank": 16,
+     "finish": 2.0,
+     "gap": 10.7
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 13,
+     "finish": 41.0,
+     "gap": 8.0
+    }
+   ]
   }
  ],
  "players": [

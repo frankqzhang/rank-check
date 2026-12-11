@@ -288,27 +288,6 @@
    ]
   },
   {
-   "player": "Rico Dowdle",
-   "consensus": 28.8,
-   "finish": 41.0,
-   "points": 5.4,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 27,
-    "flock": 28,
-    "ffr": null,
-    "kiorkof": 27
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "flock",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Rachaad White",
    "consensus": 23.8,
    "finish": 36.0,
@@ -327,6 +306,27 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Rico Dowdle",
+   "consensus": 28.8,
+   "finish": 41.0,
+   "points": 5.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 27,
+    "flock": 28,
+    "ffr": null,
+    "kiorkof": 27
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock",
+    "kiorkof"
    ]
   }
  ],
@@ -434,7 +434,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 5.57,
+   "gap_total": 201.52,
+   "gap_weight": 36.17,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 6,
+     "finish": 42.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 10.8
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 4,
+     "finish": 1.0,
+     "gap": 10.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -539,7 +564,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 5.56,
+   "gap_total": 201.02,
+   "gap_weight": 36.17,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 6,
+     "finish": 42.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 8,
+     "finish": 31.5,
+     "gap": 11.5
+    },
+    {
+     "player": "Cam Skattebo",
+     "rank": 22,
+     "finish": 6.0,
+     "gap": 10.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -645,7 +695,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 5.47,
+   "gap_total": 197.9,
+   "gap_weight": 36.17,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 10,
+     "finish": 42.0,
+     "gap": 13.0
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 7,
+     "finish": 31.5,
+     "gap": 12.6
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 10.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -740,7 +815,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 5.64,
+   "gap_total": 203.96,
+   "gap_weight": 36.17,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 12,
+     "finish": 42.0,
+     "gap": 11.6
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 9,
+     "finish": 31.5,
+     "gap": 10.9
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 10.8
+    }
+   ]
   }
  ],
  "players": [

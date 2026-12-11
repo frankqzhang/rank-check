@@ -10,8 +10,8 @@
   "DeVonta Smith",
   "Ja'Marr Chase",
   "Justin Jefferson",
-  "Zay Flowers",
   "Terry McLaurin",
+  "Zay Flowers",
   "Garrett Wilson",
   "Cooper Kupp",
   "Brian Thomas Jr.",
@@ -24,8 +24,8 @@
   "George Pickens",
   "Amon-Ra St. Brown",
   "Davante Adams",
-  "Jayden Reed",
   "Jaylen Waddle",
+  "Jayden Reed",
   "Wan'Dale Robinson",
   "Drake London",
   "DJ Moore",
@@ -597,7 +597,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 18.3
-   }
+   },
+   "accuracy_gap": 8.6,
+   "gap_total": 322.4,
+   "gap_weight": 37.5,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 48.0,
+     "gap": 25.1
+    },
+    {
+     "player": "Amari Cooper",
+     "rank": 13,
+     "finish": 111.5,
+     "gap": 15.7
+    },
+    {
+     "player": "Tyreek Hill",
+     "rank": 4,
+     "finish": 40.5,
+     "gap": 15.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -703,7 +728,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 18.3
-   }
+   },
+   "accuracy_gap": 8.83,
+   "gap_total": 331.23,
+   "gap_weight": 37.5,
+   "gap_pool": 47,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 3,
+     "finish": 40.5,
+     "gap": 17.4
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 1,
+     "finish": 13.5,
+     "gap": 16.1
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 64.0,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -809,7 +859,32 @@
     "hit": false,
     "lean": 6.0,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 8.63,
+   "gap_total": 323.45,
+   "gap_weight": 37.5,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 2,
+     "finish": 35.5,
+     "gap": 18.9
+    },
+    {
+     "player": "Drake London",
+     "rank": 5,
+     "finish": 64.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Tyreek Hill",
+     "rank": 3,
+     "finish": 40.5,
+     "gap": 17.4
+    }
+   ]
   }
  ],
  "players": [
@@ -884,16 +959,6 @@
    "flock": 3
   },
   {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "points": 15.5,
-   "finish": 13.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 47
-  },
-  {
    "player": "Justin Jefferson",
    "team": "MIN",
    "points": 15.5,
@@ -902,6 +967,16 @@
    "kiorkof": 1,
    "ffr": 1,
    "flock": 2
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "points": 15.5,
+   "finish": 13.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 47
   },
   {
    "player": "Khalil Shakir",
@@ -914,16 +989,6 @@
    "flock": 43
   },
   {
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "points": 15.0,
-   "finish": 16.5,
-   "played": true,
-   "kiorkof": 15,
-   "ffr": 17,
-   "flock": 19
-  },
-  {
    "player": "Terry McLaurin",
    "team": "WAS",
    "points": 15.0,
@@ -932,6 +997,16 @@
    "kiorkof": 23,
    "ffr": 26,
    "flock": 25
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 15.0,
+   "finish": 16.5,
+   "played": true,
+   "kiorkof": 15,
+   "ffr": 17,
+   "flock": 19
   },
   {
    "player": "Chris Olave",
@@ -1154,16 +1229,6 @@
    "flock": 31
   },
   {
-   "player": "Jayden Reed",
-   "team": "GB",
-   "points": 6.5,
-   "finish": 56.5,
-   "played": true,
-   "kiorkof": 9,
-   "ffr": 8,
-   "flock": 16
-  },
-  {
    "player": "Jaylen Waddle",
    "team": "MIA",
    "points": 6.5,
@@ -1174,14 +1239,14 @@
    "flock": 15
   },
   {
-   "player": "Christian Watson",
+   "player": "Jayden Reed",
    "team": "GB",
-   "points": 5.9,
-   "finish": 61.0,
+   "points": 6.5,
+   "finish": 56.5,
    "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 37
+   "kiorkof": 9,
+   "ffr": 8,
+   "flock": 16
   },
   {
    "player": "Jalen Tolbert",
@@ -1192,6 +1257,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 42
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "points": 5.9,
+   "finish": 61.0,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 37
   },
   {
    "player": "Wan'Dale Robinson",

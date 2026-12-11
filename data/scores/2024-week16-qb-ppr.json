@@ -104,14 +104,14 @@
    ]
   },
   {
-   "player": "Tua Tagovailoa",
-   "consensus": 13.0,
-   "finish": 23.0,
-   "points": 12.5,
-   "kind": "bust",
+   "player": "Justin Herbert",
+   "consensus": 17.0,
+   "finish": 7.0,
+   "points": 23.16,
+   "kind": "breakout",
    "ranks": {
-    "kiorkof": 15,
-    "flock": 11
+    "kiorkof": 16,
+    "flock": 20
    },
    "right": [
     "kiorkof"
@@ -121,14 +121,14 @@
    ]
   },
   {
-   "player": "Justin Herbert",
-   "consensus": 17.0,
-   "finish": 7.0,
-   "points": 23.16,
-   "kind": "breakout",
+   "player": "Tua Tagovailoa",
+   "consensus": 13.0,
+   "finish": 23.0,
+   "points": 12.5,
+   "kind": "bust",
    "ranks": {
-    "kiorkof": 16,
-    "flock": 20
+    "kiorkof": 15,
+    "flock": 11
    },
    "right": [
     "kiorkof"
@@ -247,7 +247,32 @@
     "lean": 1.0,
     "gap": 11.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.64,
+   "gap_total": 157.39,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 27.6
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 24.0,
+     "gap": 23.4
+    },
+    {
+     "player": "Jordan Love",
+     "rank": 7,
+     "finish": 25.5,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -340,7 +365,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 8.32,
+   "gap_total": 151.45,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 3,
+     "finish": 33.0,
+     "gap": 25.1
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 24.0,
+     "gap": 23.4
+    },
+    {
+     "player": "Matthew Stafford",
+     "rank": 13,
+     "finish": 31.0,
+     "gap": 12.5
+    }
+   ]
   }
  ],
  "players": [

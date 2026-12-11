@@ -235,7 +235,32 @@
     "lean": 0.5,
     "gap": 14.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.75,
+   "gap_total": 145.3,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Joe Burrow",
+     "rank": 5,
+     "finish": 28.0,
+     "gap": 17.6
+    },
+    {
+     "player": "Bo Nix",
+     "rank": 7,
+     "finish": 27.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Justin Fields",
+     "rank": 16,
+     "finish": 2.0,
+     "gap": 9.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -328,7 +353,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 6.77,
+   "gap_total": 126.97,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Joe Burrow",
+     "rank": 5,
+     "finish": 28.0,
+     "gap": 17.6
+    },
+    {
+     "player": "Bo Nix",
+     "rank": 6,
+     "finish": 27.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Justin Fields",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 10.0
+    }
+   ]
   }
  ],
  "players": [

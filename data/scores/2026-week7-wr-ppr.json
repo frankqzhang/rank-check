@@ -19,14 +19,14 @@
   "Chris Olave",
   "Christian Watson",
   "Michael Wilson",
-  "Matthew Golden",
   "Carnell Tate",
+  "Matthew Golden",
   "Jaylen Waddle",
   "Justin Jefferson",
   "Tetairoa McMillan",
   "DK Metcalf",
-  "Denzel Boston",
   "Germie Bernard",
+  "Denzel Boston",
   "Garrett Wilson",
   "Nico Collins",
   "Jalen Coker"
@@ -409,6 +409,26 @@
    ]
   },
   {
+   "player": "Chris Olave",
+   "consensus": 9.0,
+   "finish": 22.0,
+   "points": 11.6,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 6,
+    "flock": 9,
+    "josh-hayden": 11,
+    "kiorkof": 10
+   },
+   "right": [
+    "josh-hayden",
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
    "player": "Ja'Marr Chase",
    "consensus": 3.0,
    "finish": 16.0,
@@ -427,26 +447,6 @@
    "wrong": [
     "ffr",
     "kiorkof"
-   ]
-  },
-  {
-   "player": "Chris Olave",
-   "consensus": 9.0,
-   "finish": 22.0,
-   "points": 11.6,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 6,
-    "flock": 9,
-    "josh-hayden": 11,
-    "kiorkof": 10
-   },
-   "right": [
-    "josh-hayden",
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr"
    ]
   }
  ],
@@ -555,7 +555,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 6.75,
+   "gap_total": 244.49,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 19.4
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 8,
+     "finish": 73.5,
+     "gap": 17.9
+    },
+    {
+     "player": "Jalen Coker",
+     "rank": 11,
+     "finish": 81.0,
+     "gap": 16.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -662,7 +687,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 13.2
-   }
+   },
+   "accuracy_gap": 7.04,
+   "gap_total": 255.01,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 11,
+     "finish": 73.5,
+     "gap": 15.8
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 20,
+     "finish": 3.0,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -768,7 +818,32 @@
     "hit": false,
     "lean": 8.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 6.91,
+   "gap_total": 250.19,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 12,
+     "finish": 73.5,
+     "gap": 15.2
+    },
+    {
+     "player": "Jalen Coker",
+     "rank": 16,
+     "finish": 81.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -874,7 +949,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 21.2
-   }
+   },
+   "accuracy_gap": 7.37,
+   "gap_total": 266.7,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Zay Flowers",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 14.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1110,17 +1210,6 @@
    "kiorkof": 24
   },
   {
-   "player": "Matthew Golden",
-   "team": "GB",
-   "points": 9.9,
-   "finish": 27.5,
-   "played": true,
-   "ffr": 17,
-   "flock": 12,
-   "josh-hayden": 7,
-   "kiorkof": 12
-  },
-  {
    "player": "Carnell Tate",
    "team": "TEN",
    "points": 9.9,
@@ -1130,6 +1219,17 @@
    "flock": 25,
    "josh-hayden": 24,
    "kiorkof": 23
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "points": 9.9,
+   "finish": 27.5,
+   "played": true,
+   "ffr": 17,
+   "flock": 12,
+   "josh-hayden": 7,
+   "kiorkof": 12
   },
   {
    "player": "Jaylen Waddle",
@@ -1176,17 +1276,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "team": "HOU",
-   "points": 7.6,
-   "finish": 38.0,
-   "played": true,
-   "ffr": 25,
-   "flock": 45,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "DK Metcalf",
    "team": "PIT",
    "points": 7.6,
@@ -1196,6 +1285,17 @@
    "flock": 21,
    "josh-hayden": 19,
    "kiorkof": 18
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "points": 7.6,
+   "finish": 38.0,
+   "played": true,
+   "ffr": 25,
+   "flock": 45,
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Courtland Sutton",
@@ -1242,17 +1342,6 @@
    "kiorkof": 30
   },
   {
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "points": 5.7,
-   "finish": 46.5,
-   "played": true,
-   "ffr": 29,
-   "flock": 28,
-   "josh-hayden": 26,
-   "kiorkof": 28
-  },
-  {
    "player": "Germie Bernard",
    "team": "PIT",
    "points": 5.7,
@@ -1262,6 +1351,17 @@
    "flock": 23,
    "josh-hayden": 23,
    "kiorkof": 22
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "points": 5.7,
+   "finish": 46.5,
+   "played": true,
+   "ffr": 29,
+   "flock": 28,
+   "josh-hayden": 26,
+   "kiorkof": 28
   },
   {
    "player": "Ja'Kobi Lane",
@@ -1385,17 +1485,6 @@
    "kiorkof": 33
   },
   {
-   "player": "Christian Kirk",
-   "team": "SF",
-   "points": 0,
-   "finish": 117.0,
-   "played": true,
-   "ffr": null,
-   "flock": null,
-   "josh-hayden": 37,
-   "kiorkof": null
-  },
-  {
    "player": "Kalif Raymond",
    "team": "CHI",
    "points": 0,
@@ -1407,15 +1496,15 @@
    "kiorkof": null
   },
   {
-   "player": "DeVonta Smith",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 31,
-   "flock": 47,
-   "josh-hayden": 39,
-   "kiorkof": 35
+   "player": "Christian Kirk",
+   "team": "SF",
+   "points": 0,
+   "finish": 117.0,
+   "played": true,
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": 37,
+   "kiorkof": null
   },
   {
    "player": "Emeka Egbuka",
@@ -1427,6 +1516,17 @@
    "flock": 48,
    "josh-hayden": 40,
    "kiorkof": 36
+  },
+  {
+   "player": "DeVonta Smith",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 31,
+   "flock": 47,
+   "josh-hayden": 39,
+   "kiorkof": 35
   },
   {
    "player": "Dontayvion Wicks",

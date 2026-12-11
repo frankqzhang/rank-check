@@ -378,7 +378,32 @@
     "lean": 1.2,
     "gap": 12.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.69,
+   "gap_total": 194.49,
+   "gap_weight": 34.21,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 17.7
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 8,
+     "finish": 57.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -473,7 +498,32 @@
     "lean": 0.2,
     "gap": 12.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.6,
+   "gap_total": 191.51,
+   "gap_weight": 34.21,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 17.7
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 9,
+     "finish": 57.5,
+     "gap": 15.7
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -569,7 +619,32 @@
     "lean": 0.2,
     "gap": 12.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.19,
+   "gap_total": 211.63,
+   "gap_weight": 34.21,
+   "gap_pool": 40,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 17.7
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 7,
+     "finish": 57.5,
+     "gap": 17.4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -662,7 +737,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 6.19,
+   "gap_total": 211.83,
+   "gap_weight": 34.21,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 17.7
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 9,
+     "finish": 57.5,
+     "gap": 15.7
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.5
+    }
+   ]
   }
  ],
  "players": [
@@ -843,17 +943,6 @@
    "kiorkof": 16
   },
   {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "points": 9.7,
-   "finish": 21.0,
-   "played": true,
-   "josh-hayden": 16,
-   "flock": 9,
-   "ffr": 13,
-   "kiorkof": 11
-  },
-  {
    "player": "Blake Corum",
    "team": "LAR",
    "points": 9.7,
@@ -863,6 +952,17 @@
    "flock": 29,
    "ffr": null,
    "kiorkof": 34
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "points": 9.7,
+   "finish": 21.0,
+   "played": true,
+   "josh-hayden": 16,
+   "flock": 9,
+   "ffr": 13,
+   "kiorkof": 11
   },
   {
    "player": "Bijan Robinson",
@@ -1074,17 +1174,6 @@
    "kiorkof": 37
   },
   {
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "points": 2.5,
-   "finish": 57.5,
-   "played": true,
-   "josh-hayden": 9,
-   "flock": 8,
-   "ffr": 9,
-   "kiorkof": 7
-  },
-  {
    "player": "Kaelon Black",
    "team": "SF",
    "points": 2.5,
@@ -1094,6 +1183,17 @@
    "flock": null,
    "ffr": null,
    "kiorkof": 35
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "points": 2.5,
+   "finish": 57.5,
+   "played": true,
+   "josh-hayden": 9,
+   "flock": 8,
+   "ffr": 9,
+   "kiorkof": 7
   },
   {
    "player": "Chris Rodriguez Jr.",
@@ -1107,17 +1207,6 @@
    "kiorkof": null
   },
   {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 35,
-   "ffr": null,
-   "kiorkof": 39
-  },
-  {
    "player": "RJ Harvey",
    "team": null,
    "points": null,
@@ -1127,6 +1216,17 @@
    "flock": 36,
    "ffr": null,
    "kiorkof": 40
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 35,
+   "ffr": null,
+   "kiorkof": 39
   }
  ]
 }

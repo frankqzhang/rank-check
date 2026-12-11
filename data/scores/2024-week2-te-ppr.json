@@ -289,7 +289,32 @@
     "gap": 14.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.49,
+   "gap_total": 142.25,
+   "gap_weight": 19.0,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 22.5
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 2,
+     "finish": 47.5,
+     "gap": 20.1
+    },
+    {
+     "player": "George Kittle",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -374,7 +399,32 @@
     "gap": 62.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.71,
+   "gap_total": 127.55,
+   "gap_weight": 19.0,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 22.5
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 5,
+     "finish": 47.5,
+     "gap": 14.1
+    },
+    {
+     "player": "Juwan Johnson",
+     "rank": 8,
+     "finish": 75.5,
+     "gap": 12.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -459,7 +509,32 @@
     "gap": 20.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.36,
+   "gap_total": 139.8,
+   "gap_weight": 19.0,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 22.5
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 3,
+     "finish": 47.5,
+     "gap": 17.7
+    },
+    {
+     "player": "George Kittle",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 11.2
+    }
+   ]
   }
  ],
  "players": [
@@ -654,16 +729,6 @@
    "flock": 3
   },
   {
-   "player": "Juwan Johnson",
-   "team": "NO",
-   "points": 0,
-   "finish": 75.5,
-   "played": true,
-   "kiorkof": 14,
-   "ffr": 8,
-   "flock": null
-  },
-  {
    "player": "Theo Johnson",
    "team": "NYG",
    "points": 0,
@@ -671,6 +736,16 @@
    "played": true,
    "kiorkof": null,
    "ffr": 14,
+   "flock": null
+  },
+  {
+   "player": "Juwan Johnson",
+   "team": "NO",
+   "points": 0,
+   "finish": 75.5,
+   "played": true,
+   "kiorkof": 14,
+   "ffr": 8,
    "flock": null
   },
   {

@@ -263,7 +263,32 @@
     "lean": 3.0,
     "gap": 10.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.5,
+   "gap_total": 101.83,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 3,
+     "finish": 21.5,
+     "gap": 11.0
+    },
+    {
+     "player": "Jonnu Smith",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 11.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -359,7 +384,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 10.0
-   }
+   },
+   "accuracy_gap": 5.67,
+   "gap_total": 104.81,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Jonnu Smith",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 10.1
+    }
+   ]
   }
  ],
  "players": [
@@ -517,15 +567,6 @@
    "flock": 15
   },
   {
-   "player": "David Njoku",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 15,
-   "flock": 17
-  },
-  {
    "player": "Evan Engram",
    "team": "JAX",
    "points": null,
@@ -533,6 +574,15 @@
    "played": false,
    "kiorkof": 16,
    "flock": 18
+  },
+  {
+   "player": "David Njoku",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 15,
+   "flock": 17
   }
  ]
 }

@@ -244,27 +244,6 @@
    ]
   },
   {
-   "player": "RJ Harvey",
-   "consensus": 27.5,
-   "finish": 13.0,
-   "points": 14.6,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 36,
-    "flock": 27,
-    "ffr": 25,
-    "kiorkof": 27
-   },
-   "right": [
-    "flock",
-    "ffr",
-    "kiorkof"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Alvin Kamara",
    "consensus": 26.5,
    "finish": 12.0,
@@ -283,6 +262,27 @@
    "wrong": [
     "josh-hayden",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "RJ Harvey",
+   "consensus": 27.5,
+   "finish": 13.0,
+   "points": 14.6,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 36,
+    "flock": 27,
+    "ffr": 25,
+    "kiorkof": 27
+   },
+   "right": [
+    "flock",
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
    ]
   },
   {
@@ -404,7 +404,32 @@
     "lean": 4.8,
     "gap": 15.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.85,
+   "gap_total": 235.94,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 32.0,
+     "gap": 26.7
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 8,
+     "finish": 47.5,
+     "gap": 15.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 7,
+     "finish": 40.0,
+     "gap": 14.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -512,7 +537,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 6.85,
+   "gap_total": 235.95,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 32.0,
+     "gap": 26.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 18.8
+    },
+    {
+     "player": "Cam Skattebo",
+     "rank": 18,
+     "finish": 80.5,
+     "gap": 13.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -619,7 +669,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 6.93,
+   "gap_total": 238.84,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 32.0,
+     "gap": 21.3
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 18.8
+    },
+    {
+     "player": "Cam Skattebo",
+     "rank": 17,
+     "finish": 80.5,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -716,7 +791,32 @@
     "hit": false,
     "lean": 4.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 6.8,
+   "gap_total": 234.37,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 32.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 7,
+     "finish": 40.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 10,
+     "finish": 47.5,
+     "gap": 14.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1161,17 +1261,6 @@
    "kiorkof": 36
   },
   {
-   "player": "Saquon Barkley",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 27,
-   "kiorkof": null
-  },
-  {
    "player": "Breece Hall",
    "team": null,
    "points": null,
@@ -1192,6 +1281,17 @@
    "flock": 35,
    "ffr": 29,
    "kiorkof": 34
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": 27,
+   "kiorkof": null
   },
   {
    "player": "Quinshon Judkins",

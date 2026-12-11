@@ -20,8 +20,8 @@
   "Chase Brown",
   "Cam Skattebo",
   "Kyren Williams",
-  "Jeremiyah Love",
   "Rhamondre Stevenson",
+  "Jeremiyah Love",
   "Travis Etienne Jr.",
   "Christian McCaffrey",
   "Bhayshul Tuten",
@@ -207,25 +207,6 @@
    ]
   },
   {
-   "player": "J.K. Dobbins",
-   "consensus": 32.0,
-   "finish": 49.0,
-   "points": 3.6,
-   "kind": "bust",
-   "ranks": {
-    "flock": 35,
-    "ffr": 32,
-    "josh-hayden": 31,
-    "kiorkof": 32
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Chuba Hubbard",
    "consensus": 26.0,
    "finish": 9.0,
@@ -242,6 +223,25 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "J.K. Dobbins",
+   "consensus": 32.0,
+   "finish": 49.0,
+   "points": 3.6,
+   "kind": "bust",
+   "ranks": {
+    "flock": 35,
+    "ffr": 32,
+    "josh-hayden": 31,
+    "kiorkof": 32
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
    ]
   },
   {
@@ -400,7 +400,32 @@
     "lean": 4.0,
     "gap": 17.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.1,
+   "gap_total": 208.16,
+   "gap_weight": 34.1,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 22.5,
+     "gap": 15.1
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 4,
+     "finish": 28.0,
+     "gap": 14.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -503,7 +528,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 6.29,
+   "gap_total": 214.56,
+   "gap_weight": 34.1,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 22.5,
+     "gap": 15.1
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 4,
+     "finish": 27.0,
+     "gap": 14.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -596,7 +646,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 6.46,
+   "gap_total": 220.28,
+   "gap_weight": 34.1,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 22.5,
+     "gap": 15.1
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 5,
+     "finish": 27.0,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -689,7 +764,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 6.45,
+   "gap_total": 220.12,
+   "gap_weight": 34.1,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 3,
+     "finish": 28.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Omarion Hampton",
+     "rank": 4,
+     "finish": 30.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 13.8
+    }
+   ]
   }
  ],
  "players": [
@@ -870,17 +970,6 @@
    "kiorkof": 33
   },
   {
-   "player": "Jeremiyah Love",
-   "team": "ARI",
-   "points": 12.0,
-   "finish": 18.5,
-   "played": true,
-   "flock": 24,
-   "ffr": 19,
-   "josh-hayden": 25,
-   "kiorkof": 20
-  },
-  {
    "player": "Rhamondre Stevenson",
    "team": "NE",
    "points": 12.0,
@@ -890,6 +979,17 @@
    "ffr": 24,
    "josh-hayden": 18,
    "kiorkof": 17
+  },
+  {
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "points": 12.0,
+   "finish": 18.5,
+   "played": true,
+   "flock": 24,
+   "ffr": 19,
+   "josh-hayden": 25,
+   "kiorkof": 20
   },
   {
    "player": "Jordan Mason",
@@ -903,17 +1003,6 @@
    "kiorkof": 31
   },
   {
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "points": 11.3,
-   "finish": 22.5,
-   "played": true,
-   "flock": 3,
-   "ffr": 8,
-   "josh-hayden": 3,
-   "kiorkof": 3
-  },
-  {
    "player": "Travis Etienne Jr.",
    "team": "NO",
    "points": 11.3,
@@ -923,6 +1012,17 @@
    "ffr": 18,
    "josh-hayden": 14,
    "kiorkof": 14
+  },
+  {
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "points": 11.3,
+   "finish": 22.5,
+   "played": true,
+   "flock": 3,
+   "ffr": 8,
+   "josh-hayden": 3,
+   "kiorkof": 3
   },
   {
    "player": "Aaron Jones Sr.",
@@ -1123,17 +1223,6 @@
    "kiorkof": 30
   },
   {
-   "player": "Chris Rodriguez Jr.",
-   "team": "JAX",
-   "points": 2.3,
-   "finish": 60.0,
-   "played": true,
-   "flock": null,
-   "ffr": null,
-   "josh-hayden": 33,
-   "kiorkof": null
-  },
-  {
    "player": "Kenny Gainwell",
    "team": "TB",
    "points": 2.3,
@@ -1143,6 +1232,17 @@
    "ffr": null,
    "josh-hayden": 34,
    "kiorkof": 35
+  },
+  {
+   "player": "Chris Rodriguez Jr.",
+   "team": "JAX",
+   "points": 2.3,
+   "finish": 60.0,
+   "played": true,
+   "flock": null,
+   "ffr": null,
+   "josh-hayden": 33,
+   "kiorkof": null
   }
  ]
 }

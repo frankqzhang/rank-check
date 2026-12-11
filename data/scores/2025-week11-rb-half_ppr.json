@@ -456,7 +456,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 29.8
-   }
+   },
+   "accuracy_gap": 6.39,
+   "gap_total": 222.41,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 20.5
+    },
+    {
+     "player": "Sean Tucker",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 9,
+     "finish": 36.5,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -559,7 +584,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 6.54,
+   "gap_total": 227.6,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Sean Tucker",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 6,
+     "finish": 46.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 11,
+     "finish": 36.5,
+     "gap": 10.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -662,7 +712,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.58,
+   "gap_total": 228.79,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 4,
+     "finish": 46.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Sean Tucker",
+     "rank": 30,
+     "finish": 1.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 9,
+     "finish": 36.5,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -755,7 +830,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.59,
+   "gap_total": 229.24,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 20.5
+    },
+    {
+     "player": "Sean Tucker",
+     "rank": 34,
+     "finish": 1.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 4,
+     "finish": 20.5,
+     "gap": 11.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1079,17 +1179,6 @@
    "flock": 11
   },
   {
-   "player": "Tyjae Spears",
-   "team": "TEN",
-   "points": 5.9,
-   "finish": 38.5,
-   "played": true,
-   "josh-hayden": 33,
-   "kiorkof": 35,
-   "ffr": null,
-   "flock": 33
-  },
-  {
    "player": "Quinshon Judkins",
    "team": "CLE",
    "points": 5.9,
@@ -1099,6 +1188,17 @@
    "kiorkof": 18,
    "ffr": 13,
    "flock": 15
+  },
+  {
+   "player": "Tyjae Spears",
+   "team": "TEN",
+   "points": 5.9,
+   "finish": 38.5,
+   "played": true,
+   "josh-hayden": 33,
+   "kiorkof": 35,
+   "ffr": null,
+   "flock": 33
   },
   {
    "player": "Zach Charbonnet",

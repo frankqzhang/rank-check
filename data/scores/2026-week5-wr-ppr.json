@@ -348,27 +348,6 @@
    ]
   },
   {
-   "player": "Amon-Ra St. Brown",
-   "consensus": 2.8,
-   "finish": 23.0,
-   "points": 12.9,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 4,
-    "flock": 4,
-    "josh-hayden": 2,
-    "kiorkof": 1
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Josh Downs",
    "consensus": 23.8,
    "finish": 44.0,
@@ -387,6 +366,27 @@
    "wrong": [
     "flock",
     "josh-hayden"
+   ]
+  },
+  {
+   "player": "Amon-Ra St. Brown",
+   "consensus": 2.8,
+   "finish": 23.0,
+   "points": 12.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 4,
+    "flock": 4,
+    "josh-hayden": 2,
+    "kiorkof": 1
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof"
    ]
   },
   {
@@ -569,7 +569,32 @@
     "lean": 5.2,
     "gap": 14.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.36,
+   "gap_total": 297.58,
+   "gap_weight": 35.6,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 87.0,
+     "gap": 34.1
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 5,
+     "finish": 34.0,
+     "gap": 13.9
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 16,
+     "finish": 71.5,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -678,7 +703,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 8.07,
+   "gap_total": 287.32,
+   "gap_weight": 35.6,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 5,
+     "finish": 87.0,
+     "gap": 22.3
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 14.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -786,7 +836,32 @@
     "hit": false,
     "lean": 11.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 7.97,
+   "gap_total": 283.88,
+   "gap_weight": 35.6,
+   "gap_pool": 43,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Michael Wilson",
+     "rank": 6,
+     "finish": 50.0,
+     "gap": 16.2
+    },
+    {
+     "player": "George Pickens",
+     "rank": null,
+     "finish": 5.0,
+     "gap": 15.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -892,7 +967,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 8.96,
+   "gap_total": 319.03,
+   "gap_weight": 35.6,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 3,
+     "finish": 87.0,
+     "gap": 26.0
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 23.0,
+     "gap": 22.2
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 10,
+     "finish": 71.5,
+     "gap": 16.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1106,17 +1206,6 @@
    "kiorkof": null
   },
   {
-   "player": "Dontayvion Wicks",
-   "team": "PHI",
-   "points": 11.3,
-   "finish": 29.5,
-   "played": true,
-   "ffr": null,
-   "flock": 36,
-   "josh-hayden": null,
-   "kiorkof": 33
-  },
-  {
    "player": "Wan'Dale Robinson",
    "team": "TEN",
    "points": 11.3,
@@ -1126,6 +1215,17 @@
    "flock": 39,
    "josh-hayden": null,
    "kiorkof": null
+  },
+  {
+   "player": "Dontayvion Wicks",
+   "team": "PHI",
+   "points": 11.3,
+   "finish": 29.5,
+   "played": true,
+   "ffr": null,
+   "flock": 36,
+   "josh-hayden": null,
+   "kiorkof": 33
   },
   {
    "player": "Khalil Shakir",
@@ -1194,17 +1294,6 @@
    "kiorkof": 8
   },
   {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "points": 7.7,
-   "finish": 44.0,
-   "played": true,
-   "ffr": null,
-   "flock": 32,
-   "josh-hayden": 32,
-   "kiorkof": 30
-  },
-  {
    "player": "Josh Downs",
    "team": "IND",
    "points": 7.7,
@@ -1214,6 +1303,17 @@
    "flock": 19,
    "josh-hayden": 19,
    "kiorkof": 28
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "points": 7.7,
+   "finish": 44.0,
+   "played": true,
+   "ffr": null,
+   "flock": 32,
+   "josh-hayden": 32,
+   "kiorkof": 30
   },
   {
    "player": "Tre Tucker",
@@ -1425,14 +1525,25 @@
    "kiorkof": null
   },
   {
-   "player": "Marvin Harrison Jr.",
+   "player": "Quentin Johnston",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "ffr": null,
-   "flock": 50,
-   "josh-hayden": 38,
+   "flock": 49,
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "DJ Moore",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 30,
+   "flock": null,
+   "josh-hayden": 35,
    "kiorkof": null
   },
   {
@@ -1445,6 +1556,17 @@
    "flock": 48,
    "josh-hayden": 37,
    "kiorkof": 36
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 50,
+   "josh-hayden": 38,
+   "kiorkof": null
   },
   {
    "player": "Stefon Diggs",
@@ -1466,28 +1588,6 @@
    "ffr": null,
    "flock": 47,
    "josh-hayden": 36,
-   "kiorkof": null
-  },
-  {
-   "player": "Quentin Johnston",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": null,
-   "flock": 49,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
-   "player": "DJ Moore",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 30,
-   "flock": null,
-   "josh-hayden": 35,
    "kiorkof": null
   }
  ]

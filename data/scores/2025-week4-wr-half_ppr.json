@@ -560,7 +560,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 6.66,
+   "gap_total": 230.73,
+   "gap_weight": 34.62,
+   "gap_pool": 41,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 77.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 25.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 7,
+     "finish": 60.0,
+     "gap": 14.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -663,7 +688,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 6.41,
+   "gap_total": 221.93,
+   "gap_weight": 34.62,
+   "gap_pool": 41,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 7,
+     "finish": 98.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 27.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 15,
+     "finish": 77.0,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -766,7 +816,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 6.47,
+   "gap_total": 223.9,
+   "gap_weight": 34.62,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 77.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 27.0,
+     "gap": 16.5
+    },
+    {
+     "player": "George Pickens",
+     "rank": 22,
+     "finish": 2.0,
+     "gap": 15.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -859,7 +934,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 6.95,
+   "gap_total": 240.66,
+   "gap_weight": 34.62,
+   "gap_pool": 41,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 3,
+     "finish": 77.0,
+     "gap": 22.5
+    },
+    {
+     "player": "Ladd McConkey",
+     "rank": 13,
+     "finish": 99.0,
+     "gap": 14.9
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 19,
+     "finish": 98.0,
+     "gap": 12.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1315,17 +1415,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Jameson Williams",
-   "team": "DET",
-   "points": 4.7,
-   "finish": 61.5,
-   "played": true,
-   "josh-hayden": 42,
-   "flock": 35,
-   "ffr": 29,
-   "kiorkof": 32
-  },
-  {
    "player": "Tee Higgins",
    "team": "CIN",
    "points": 4.7,
@@ -1335,6 +1424,17 @@
    "flock": 34,
    "ffr": null,
    "kiorkof": 31
+  },
+  {
+   "player": "Jameson Williams",
+   "team": "DET",
+   "points": 4.7,
+   "finish": 61.5,
+   "played": true,
+   "josh-hayden": 42,
+   "flock": 35,
+   "ffr": 29,
+   "kiorkof": 32
   },
   {
    "player": "Cooper Kupp",

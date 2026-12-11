@@ -14,8 +14,8 @@
   "Trey McBride",
   "Kyle Pitts Sr.",
   "Evan Engram",
-  "Taysom Hill",
   "Cade Otton",
+  "Taysom Hill",
   "Zach Ertz",
   "Mike Gesicki",
   "Dalton Kincaid",
@@ -281,7 +281,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 10.0
-   }
+   },
+   "accuracy_gap": 5.49,
+   "gap_total": 99.8,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 10.1
+    },
+    {
+     "player": "Cade Otton",
+     "rank": 3,
+     "finish": 17.0,
+     "gap": 9.6
+    },
+    {
+     "player": "Mike Gesicki",
+     "rank": 5,
+     "finish": 23.5,
+     "gap": 8.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -384,7 +409,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 5.54,
+   "gap_total": 100.71,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Mark Andrews",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 11.4
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 10.1
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 6,
+     "finish": 27.0,
+     "gap": 8.3
+    }
+   ]
   }
  ],
  "players": [
@@ -479,15 +529,6 @@
    "flock": 5
   },
   {
-   "player": "Taysom Hill",
-   "team": "NO",
-   "points": 6.0,
-   "finish": 17.0,
-   "played": true,
-   "kiorkof": 12,
-   "flock": 13
-  },
-  {
    "player": "Cade Otton",
    "team": "TB",
    "points": 6.0,
@@ -495,6 +536,15 @@
    "played": true,
    "kiorkof": 3,
    "flock": 4
+  },
+  {
+   "player": "Taysom Hill",
+   "team": "NO",
+   "points": 6.0,
+   "finish": 17.0,
+   "played": true,
+   "kiorkof": 12,
+   "flock": 13
   },
   {
    "player": "Zach Ertz",

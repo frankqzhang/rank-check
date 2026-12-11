@@ -436,7 +436,32 @@
     "lean": 1.0,
     "gap": 21.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.6,
+   "gap_total": 268.75,
+   "gap_weight": 35.38,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 4,
+     "finish": 110.5,
+     "gap": 26.8
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 22,
+     "finish": 2.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -532,7 +557,32 @@
     "lean": 4.0,
     "gap": 21.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.87,
+   "gap_total": 278.52,
+   "gap_weight": 35.38,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 2,
+     "finish": 110.5,
+     "gap": 31.8
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 19,
+     "finish": 2.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 18,
+     "finish": 95.0,
+     "gap": 14.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -628,7 +678,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 8.43,
+   "gap_total": 298.36,
+   "gap_weight": 35.38,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 5,
+     "finish": 110.5,
+     "gap": 24.8
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 28,
+     "finish": 2.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Brandon Aiyuk",
+     "rank": 9,
+     "finish": 62.0,
+     "gap": 15.5
+    }
+   ]
   }
  ],
  "players": [
@@ -793,16 +868,6 @@
    "flock": 13
   },
   {
-   "player": "Xavier Worthy",
-   "team": "KC",
-   "points": 16.3,
-   "finish": 22.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 33
-  },
-  {
    "player": "George Pickens",
    "team": "PIT",
    "points": 16.3,
@@ -811,6 +876,16 @@
    "kiorkof": 23,
    "ffr": null,
    "flock": 25
+  },
+  {
+   "player": "Xavier Worthy",
+   "team": "KC",
+   "points": 16.3,
+   "finish": 22.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 33
   },
   {
    "player": "Jameson Williams",
@@ -1103,14 +1178,14 @@
    "flock": 5
   },
   {
-   "player": "Tank Dell",
+   "player": "Davante Adams",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": 45
+   "kiorkof": 39,
+   "ffr": 29,
+   "flock": 44
   },
   {
    "player": "DeVonta Smith",
@@ -1123,14 +1198,14 @@
    "flock": null
   },
   {
-   "player": "Davante Adams",
+   "player": "Tank Dell",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": 39,
-   "ffr": 29,
-   "flock": 44
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": 45
   }
  ]
 }

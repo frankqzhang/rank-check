@@ -201,7 +201,32 @@
     "gap": 16.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.81,
+   "gap_total": 102.62,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Shough",
+     "rank": 11,
+     "finish": 31.0,
+     "gap": 12.5
+    },
+    {
+     "player": "Drake Maye",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 11.2
+    },
+    {
+     "player": "Dak Prescott",
+     "rank": 4,
+     "finish": 17.0,
+     "gap": 10.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -284,7 +309,32 @@
     "gap": 10.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.21,
+   "gap_total": 109.69,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Drake Maye",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Dak Prescott",
+     "rank": 3,
+     "finish": 17.0,
+     "gap": 11.9
+    },
+    {
+     "player": "Tyler Shough",
+     "rank": 16,
+     "finish": 31.0,
+     "gap": 9.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -367,7 +417,32 @@
     "gap": 14.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.99,
+   "gap_total": 105.84,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Dak Prescott",
+     "rank": 2,
+     "finish": 17.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Drake Maye",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Bo Nix",
+     "rank": 11,
+     "finish": 27.0,
+     "gap": 11.8
+    }
+   ]
   }
  ],
  "players": [

@@ -14,8 +14,8 @@
   "Alvin Kamara",
   "Rico Dowdle",
   "Bijan Robinson",
-  "Zach Charbonnet",
   "Rachaad White",
+  "Zach Charbonnet",
   "Kyren Williams",
   "De'Von Achane",
   "Brian Robinson Jr.",
@@ -413,7 +413,32 @@
     "lean": 3.0,
     "gap": 14.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.18,
+   "gap_total": 242.24,
+   "gap_weight": 33.75,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 30.5,
+     "gap": 19.5
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 3,
+     "finish": 36.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 17.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -506,7 +531,32 @@
     "lean": 1.0,
     "gap": 14.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.54,
+   "gap_total": 254.5,
+   "gap_weight": 33.75,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 1,
+     "finish": 36.0,
+     "gap": 25.4
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 30.5,
+     "gap": 19.5
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 3,
+     "finish": 32.0,
+     "gap": 17.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -599,7 +649,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.55,
+   "gap_total": 254.85,
+   "gap_weight": 33.75,
+   "gap_pool": 39,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 30.5,
+     "gap": 24.1
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 3,
+     "finish": 36.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 15.2
+    }
+   ]
   }
  ],
  "players": [
@@ -694,16 +769,6 @@
    "flock": 1
   },
   {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "points": 13.1,
-   "finish": 15.5,
-   "played": true,
-   "kiorkof": 9,
-   "ffr": 6,
-   "flock": 23
-  },
-  {
    "player": "Rachaad White",
    "team": "TB",
    "points": 13.1,
@@ -712,6 +777,16 @@
    "kiorkof": 11,
    "ffr": 24,
    "flock": 25
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "points": 13.1,
+   "finish": 15.5,
+   "played": true,
+   "kiorkof": 9,
+   "ffr": 6,
+   "flock": 23
   },
   {
    "player": "Bucky Irving",

@@ -85,11 +85,13 @@ function standings() {
     ['Busts', r => hmRate(r.bust_calls), r => rateHM(r.bust_calls)],
     ['All surprises', r => r.surprise_accuracy ?? -1, r => rate(r.surprise_accuracy)],
     ['Weeks won', won, won],
+    // lower is better, so the "best" lookup below compares negated gaps, rounded as shown so a shown tie bolds both
+    ['Accuracy gap', r => -Number(r.accuracy_gap.toFixed(1)), r => r.accuracy_gap.toFixed(1) + ' pts', 'Average points off per player, FantasyPros-style. Lower is better.'],
     ['Pair accuracy', r => r.pairwise_accuracy_shared, r => pct(r.pairwise_accuracy_shared)],
     ['Top-12 hits', r => r.top12_hit_rate, r => pct(r.top12_hit_rate, 0)],
     ['Top-12 pts / wk', r => r.avg_top12_points, r => r.avg_top12_points.toFixed(1)]];
   const best = cols.map(([, g]) => Math.max(...lb.map(g)));
-  $('#standings').innerHTML = `<thead><tr><th>Ranker</th>${cols.map(c => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${lb.map(r =>
+  $('#standings').innerHTML = `<thead><tr><th>Ranker</th>${cols.map(c => `<th${c[3] ? ` title="${esc(c[3])}"` : ''}>${c[0]}</th>`).join('')}</tr></thead><tbody>${lb.map(r =>
     `<tr><td class="name" data-l="Ranker">${chip(r.id)} ${esc(C(r.id).name)}</td>${cols.map(([h, g, f], i) =>
       `<td data-l="${h}">${g(r) === best[i] ? `<strong>${f(r)}</strong>` : f(r)}</td>`).join('')}</tr>`).join('')}</tbody>`;
 }
@@ -161,8 +163,9 @@ function summaryWeek() {
     return `<article class="card"><div class="hd">${chip(id)}${esc(C(id).name)}<small>${place(id)}</small></div>
       <div class="big">${rate(sc(r))}<small>${BAL() ? 'balanced' : `${r.breakout_calls[0]} of ${r.breakout_calls[0] + r.breakout_calls[1]} breakouts`}</small></div>
       <dl class="facts"><dt>Breakouts</dt><dt>Busts</dt><dd>${rw(r.breakout_calls)}</dd><dd>${rw(r.bust_calls)}</dd>
-      <dt>Pair accuracy</dt><dt>Top-12 hits</dt><dd>${pct(r.pairwise_accuracy_shared)}</dd><dd>${r.top12_hits} of 12</dd>
-      <dt>Players ranked</dt><dt>Sat out</dt><dd>${r.ranked}</dd><dd>${r.did_not_play.length ? esc(r.did_not_play.join(', ')) : 'None'}</dd></dl>
+      <dt>Accuracy gap</dt><dt>Pair accuracy</dt><dd>${r.accuracy_gap.toFixed(1)} pts</dd><dd>${pct(r.pairwise_accuracy_shared)}</dd>
+      <dt>Top-12 hits</dt><dt>Players ranked</dt><dd>${r.top12_hits} of 12</dd><dd>${r.ranked}</dd>
+      <dt class="full">Sat out</dt><dd class="full">${r.did_not_play.length ? esc(r.did_not_play.join(', ')) : 'None'}</dd></dl>
       <a class="vid" href="${esc(src.video_url)}">${esc(src.title)}</a></article>`; }).join('');
   $('#to-breakouts').textContent = `Week ${week} ${what()} →`;
   $('#to-players').textContent = `Every ranked ${N()[2]}, week ${week} →`;

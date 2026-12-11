@@ -234,7 +234,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 4.65,
+   "gap_total": 89.37,
+   "gap_weight": 19.21,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 3,
+     "finish": 36.5,
+     "gap": 13.4
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 12,
+     "finish": 2.0,
+     "gap": 9.9
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 11,
+     "finish": 82.0,
+     "gap": 8.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -329,7 +354,32 @@
     "lean": 1.0,
     "gap": 11.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.14,
+   "gap_total": 98.78,
+   "gap_weight": 19.21,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 2,
+     "finish": 36.5,
+     "gap": 16.0
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 11,
+     "finish": 2.0,
+     "gap": 9.4
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 10,
+     "finish": 82.0,
+     "gap": 9.4
+    }
+   ]
   }
  ],
  "players": [
@@ -496,6 +546,15 @@
    "kiorkof": 9
   },
   {
+   "player": "Dalton Kincaid",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 19,
+   "kiorkof": null
+  },
+  {
    "player": "George Kittle",
    "team": null,
    "points": null,
@@ -511,15 +570,6 @@
    "finish": null,
    "played": false,
    "josh-hayden": 17,
-   "kiorkof": null
-  },
-  {
-   "player": "Dalton Kincaid",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 19,
    "kiorkof": null
   }
  ]

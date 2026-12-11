@@ -267,7 +267,32 @@
     "lean": 3.3,
     "gap": 12.3
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.93,
+   "gap_total": 121.31,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tucker Kraft",
+     "rank": 2,
+     "finish": 37.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 3,
+     "finish": 26.0,
+     "gap": 13.7
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -360,7 +385,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 7.36,
+   "gap_total": 128.83,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jake Ferguson",
+     "rank": 2,
+     "finish": 24.0,
+     "gap": 15.5
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 3,
+     "finish": 26.0,
+     "gap": 13.7
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 5,
+     "finish": 37.0,
+     "gap": 12.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -453,7 +503,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 7.63,
+   "gap_total": 133.58,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Warren",
+     "rank": 1,
+     "finish": 26.0,
+     "gap": 20.8
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 2,
+     "finish": 37.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Jake Ferguson",
+     "rank": 4,
+     "finish": 24.0,
+     "gap": 11.0
+    }
+   ]
   }
  ],
  "players": [

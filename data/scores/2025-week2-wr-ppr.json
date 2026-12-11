@@ -585,7 +585,32 @@
     "lean": 3.0,
     "gap": 18.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.78,
+   "gap_total": 320.06,
+   "gap_weight": 36.46,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 5,
+     "finish": 75.0,
+     "gap": 21.4
+    },
+    {
+     "player": "Courtland Sutton",
+     "rank": 16,
+     "finish": 111.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 4,
+     "finish": 38.5,
+     "gap": 16.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -688,7 +713,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 8.54,
+   "gap_total": 311.32,
+   "gap_weight": 36.46,
+   "gap_pool": 45,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 75.0,
+     "gap": 20.1
+    },
+    {
+     "player": "Courtland Sutton",
+     "rank": 15,
+     "finish": 111.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -781,7 +831,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 8.92,
+   "gap_total": 325.15,
+   "gap_weight": 36.46,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 8,
+     "finish": 75.0,
+     "gap": 18.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Courtland Sutton",
+     "rank": 16,
+     "finish": 111.0,
+     "gap": 17.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -874,7 +949,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 8.81,
+   "gap_total": 321.28,
+   "gap_weight": 36.46,
+   "gap_pool": 45,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Courtland Sutton",
+     "rank": 12,
+     "finish": 111.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Drake London",
+     "rank": 11,
+     "finish": 75.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 5,
+     "finish": 38.5,
+     "gap": 15.0
+    }
+   ]
   }
  ],
  "players": [
@@ -989,17 +1089,6 @@
    "kiorkof": 7
   },
   {
-   "player": "George Pickens",
-   "team": "DAL",
-   "points": 17.8,
-   "finish": 14.5,
-   "played": true,
-   "josh-hayden": 29,
-   "flock": 30,
-   "ffr": null,
-   "kiorkof": 40
-  },
-  {
    "player": "Jaylen Waddle",
    "team": "MIA",
    "points": 17.8,
@@ -1009,6 +1098,17 @@
    "flock": 39,
    "ffr": null,
    "kiorkof": 39
+  },
+  {
+   "player": "George Pickens",
+   "team": "DAL",
+   "points": 17.8,
+   "finish": 14.5,
+   "played": true,
+   "josh-hayden": 29,
+   "flock": 30,
+   "ffr": null,
+   "kiorkof": 40
   },
   {
    "player": "Deebo Samuel Sr.",
@@ -1143,17 +1243,6 @@
    "kiorkof": 28
   },
   {
-   "player": "Josh Downs",
-   "team": "IND",
-   "points": 11.1,
-   "finish": 38.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 45,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Justin Jefferson",
    "team": "MIN",
    "points": 11.1,
@@ -1163,6 +1252,17 @@
    "flock": 4,
    "ffr": 5,
    "kiorkof": 4
+  },
+  {
+   "player": "Josh Downs",
+   "team": "IND",
+   "points": 11.1,
+   "finish": 38.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 45,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "DK Metcalf",
@@ -1198,17 +1298,6 @@
    "kiorkof": null
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 9.8,
-   "finish": 47.5,
-   "played": true,
-   "josh-hayden": 5,
-   "flock": 13,
-   "ffr": 16,
-   "kiorkof": 10
-  },
-  {
    "player": "Terry McLaurin",
    "team": "WAS",
    "points": 9.8,
@@ -1218,6 +1307,17 @@
    "flock": 24,
    "ffr": 25,
    "kiorkof": 37
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 9.8,
+   "finish": 47.5,
+   "played": true,
+   "josh-hayden": 5,
+   "flock": 13,
+   "ffr": 16,
+   "kiorkof": 10
   },
   {
    "player": "DJ Moore",

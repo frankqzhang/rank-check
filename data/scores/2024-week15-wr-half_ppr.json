@@ -474,7 +474,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 7.05,
+   "gap_total": 248.24,
+   "gap_weight": 35.19,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 22.0,
+     "gap": 19.3
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 18.3
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 10,
+     "finish": 139.0,
+     "gap": 17.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -577,7 +602,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 18.3
-   }
+   },
+   "accuracy_gap": 7.24,
+   "gap_total": 254.93,
+   "gap_weight": 35.19,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 22.0,
+     "gap": 19.3
+    },
+    {
+     "player": "Tyreek Hill",
+     "rank": 4,
+     "finish": 62.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 10,
+     "finish": 139.0,
+     "gap": 17.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -682,7 +732,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 23.3
-   }
+   },
+   "accuracy_gap": 7.37,
+   "gap_total": 259.22,
+   "gap_weight": 35.19,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 22.0,
+     "gap": 19.3
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 11,
+     "finish": 139.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 15.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1077,6 +1152,16 @@
    "flock": null
   },
   {
+   "player": "Jaylen Waddle",
+   "team": "MIA",
+   "points": 0,
+   "finish": 139.0,
+   "played": true,
+   "kiorkof": 26,
+   "ffr": null,
+   "flock": 23
+  },
+  {
    "player": "Darnell Mooney",
    "team": "ATL",
    "points": 0,
@@ -1105,16 +1190,6 @@
    "kiorkof": 37,
    "ffr": null,
    "flock": null
-  },
-  {
-   "player": "Jaylen Waddle",
-   "team": "MIA",
-   "points": 0,
-   "finish": 139.0,
-   "played": true,
-   "kiorkof": 26,
-   "ffr": null,
-   "flock": 23
   },
   {
    "player": "George Pickens",

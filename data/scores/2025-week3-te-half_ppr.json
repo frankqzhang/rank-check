@@ -43,15 +43,15 @@
    ]
   },
   {
-   "player": "Tyler Warren",
-   "consensus": 2.7,
-   "finish": 23.0,
-   "points": 5.3,
+   "player": "Travis Kelce",
+   "consensus": 4.7,
+   "finish": 25.0,
+   "points": 4.6,
    "kind": "bust",
    "ranks": {
-    "flock": 3,
-    "kiorkof": 3,
-    "josh-hayden": 2
+    "flock": 6,
+    "kiorkof": 5,
+    "josh-hayden": 3
    },
    "right": [
     "flock",
@@ -62,15 +62,15 @@
    ]
   },
   {
-   "player": "Travis Kelce",
-   "consensus": 4.7,
-   "finish": 25.0,
-   "points": 4.6,
+   "player": "Tyler Warren",
+   "consensus": 2.7,
+   "finish": 23.0,
+   "points": 5.3,
    "kind": "bust",
    "ranks": {
-    "flock": 6,
-    "kiorkof": 5,
-    "josh-hayden": 3
+    "flock": 3,
+    "kiorkof": 3,
+    "josh-hayden": 2
    },
    "right": [
     "flock",
@@ -213,25 +213,6 @@
    ]
   },
   {
-   "player": "Brock Bowers",
-   "consensus": 2.7,
-   "finish": 14.0,
-   "points": 7.8,
-   "kind": "bust",
-   "ranks": {
-    "flock": 2,
-    "kiorkof": 2,
-    "josh-hayden": 4
-   },
-   "right": [
-    "josh-hayden"
-   ],
-   "wrong": [
-    "flock",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Kyle Pitts Sr.",
    "consensus": 9.7,
    "finish": 21.0,
@@ -248,6 +229,25 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Brock Bowers",
+   "consensus": 2.7,
+   "finish": 14.0,
+   "points": 7.8,
+   "kind": "bust",
+   "ranks": {
+    "flock": 2,
+    "kiorkof": 2,
+    "josh-hayden": 4
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "flock",
+    "kiorkof"
    ]
   }
  ],
@@ -353,7 +353,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 12.0
-   }
+   },
+   "accuracy_gap": 6.16,
+   "gap_total": 118.65,
+   "gap_weight": 19.25,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Warren",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 13.5
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -458,7 +483,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 6.58,
+   "gap_total": 126.58,
+   "gap_weight": 19.25,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Warren",
+     "rank": 3,
+     "finish": 23.0,
+     "gap": 10.9
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 10.8
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 10.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -551,7 +601,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 6.62,
+   "gap_total": 127.47,
+   "gap_weight": 19.25,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Warren",
+     "rank": 3,
+     "finish": 23.0,
+     "gap": 10.9
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 10.5
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 10.2
+    }
+   ]
   }
  ],
  "players": [
@@ -626,16 +701,6 @@
    "josh-hayden": null
   },
   {
-   "player": "Chig Okonkwo",
-   "team": "TEN",
-   "points": 9.1,
-   "finish": 9.0,
-   "played": true,
-   "flock": 19,
-   "kiorkof": null,
-   "josh-hayden": 19
-  },
-  {
    "player": "Brenton Strange",
    "team": "JAX",
    "points": 9.1,
@@ -644,6 +709,16 @@
    "flock": 18,
    "kiorkof": null,
    "josh-hayden": 12
+  },
+  {
+   "player": "Chig Okonkwo",
+   "team": "TEN",
+   "points": 9.1,
+   "finish": 9.0,
+   "played": true,
+   "flock": 19,
+   "kiorkof": null,
+   "josh-hayden": 19
   },
   {
    "player": "Juwan Johnson",

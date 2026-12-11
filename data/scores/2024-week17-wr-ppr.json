@@ -17,8 +17,8 @@
   "Tyreek Hill",
   "Ja'Marr Chase",
   "Jordan Addison",
-  "Garrett Wilson",
   "Drake London",
+  "Garrett Wilson",
   "Justin Jefferson",
   "Courtland Sutton",
   "A.J. Brown",
@@ -185,23 +185,6 @@
    ]
   },
   {
-   "player": "DK Metcalf",
-   "consensus": 29.5,
-   "finish": 59.0,
-   "points": 7.2,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 29,
-    "ffr": 30
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "George Pickens",
    "consensus": 25.5,
    "finish": 55.0,
@@ -216,6 +199,23 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "DK Metcalf",
+   "consensus": 29.5,
+   "finish": 59.0,
+   "points": 7.2,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 29,
+    "ffr": 30
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -475,7 +475,32 @@
     "lean": 3.0,
     "gap": 14.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.41,
+   "gap_total": 300.67,
+   "gap_weight": 35.77,
+   "gap_pool": 43,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 21.0
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 10,
+     "finish": 112.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 26.0,
+     "gap": 18.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -570,7 +595,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 9.11,
+   "gap_total": 325.79,
+   "gap_weight": 35.77,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 21.0
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 9,
+     "finish": 112.0,
+     "gap": 21.0
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 26.0,
+     "gap": 18.6
+    }
+   ]
   }
  ],
  "players": [
@@ -710,15 +760,6 @@
    "ffr": 16
   },
   {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "points": 17.6,
-   "finish": 24.5,
-   "played": true,
-   "kiorkof": 31,
-   "ffr": 17
-  },
-  {
    "player": "Drake London",
    "team": "ATL",
    "points": 17.6,
@@ -726,6 +767,15 @@
    "played": true,
    "kiorkof": 21,
    "ffr": 21
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 17.6,
+   "finish": 24.5,
+   "played": true,
+   "kiorkof": 31,
+   "ffr": 17
   },
   {
    "player": "Justin Jefferson",

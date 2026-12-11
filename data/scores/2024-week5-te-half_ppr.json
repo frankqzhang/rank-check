@@ -266,7 +266,32 @@
     "lean": 1.0,
     "gap": 10.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.49,
+   "gap_total": 102.23,
+   "gap_weight": 18.62,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tucker Kraft",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 13.2
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 15.5,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -361,7 +386,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 10.0
-   }
+   },
+   "accuracy_gap": 5.38,
+   "gap_total": 100.14,
+   "gap_weight": 18.62,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 15.5,
+     "gap": 11.5
+    }
+   ]
   }
  ],
  "players": [

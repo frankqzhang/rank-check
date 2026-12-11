@@ -342,7 +342,32 @@
     "lean": 0.7,
     "gap": 12.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.44,
+   "gap_total": 112.67,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Hunter Henry",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 12.5
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 6,
+     "finish": 32.0,
+     "gap": 10.8
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 8,
+     "finish": 38.5,
+     "gap": 10.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -435,7 +460,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 6.35,
+   "gap_total": 111.05,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Hunter Henry",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 6,
+     "finish": 38.5,
+     "gap": 11.9
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 7,
+     "finish": 34.0,
+     "gap": 10.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -528,7 +578,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 6.8,
+   "gap_total": 118.92,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Hunter Henry",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.1
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 6,
+     "finish": 38.5,
+     "gap": 11.9
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 7,
+     "finish": 34.0,
+     "gap": 10.1
+    }
+   ]
   }
  ],
  "players": [
@@ -623,16 +698,6 @@
    "josh-hayden": 5
   },
   {
-   "player": "Travis Kelce",
-   "team": "KC",
-   "points": 8.4,
-   "finish": 15.5,
-   "played": true,
-   "ffr": 5,
-   "kiorkof": 4,
-   "josh-hayden": 4
-  },
-  {
    "player": "Harold Fannin Jr.",
    "team": "CLE",
    "points": 8.4,
@@ -641,6 +706,16 @@
    "ffr": 13,
    "kiorkof": 16,
    "josh-hayden": null
+  },
+  {
+   "player": "Travis Kelce",
+   "team": "KC",
+   "points": 8.4,
+   "finish": 15.5,
+   "played": true,
+   "ffr": 5,
+   "kiorkof": 4,
+   "josh-hayden": 4
   },
   {
    "player": "Cade Otton",

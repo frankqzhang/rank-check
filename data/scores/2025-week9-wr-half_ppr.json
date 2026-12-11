@@ -370,27 +370,6 @@
    ]
   },
   {
-   "player": "Jaylen Waddle",
-   "consensus": 12.2,
-   "finish": 27.0,
-   "points": 11.2,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 14,
-    "flock": 15,
-    "ffr": 10,
-    "kiorkof": 10
-   },
-   "right": [
-    "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "ffr",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Marvin Harrison Jr.",
    "consensus": 20.8,
    "finish": 6.0,
@@ -409,6 +388,27 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Jaylen Waddle",
+   "consensus": 12.2,
+   "finish": 27.0,
+   "points": 11.2,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 14,
+    "flock": 15,
+    "ffr": 10,
+    "kiorkof": 10
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "kiorkof"
    ]
   },
   {
@@ -558,7 +558,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 7.32,
+   "gap_total": 259.37,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 12,
+     "finish": 122.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 14.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -663,7 +688,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 7.17,
+   "gap_total": 254.19,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 17,
+     "finish": 122.0,
+     "gap": 14.3
+    },
+    {
+     "player": "DK Metcalf",
+     "rank": 12,
+     "finish": 82.5,
+     "gap": 14.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -768,7 +818,32 @@
     "hit": false,
     "lean": 10.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 7.62,
+   "gap_total": 270.13,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 17.0,
+     "gap": 18.1
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 12,
+     "finish": 122.0,
+     "gap": 16.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -832,12 +907,12 @@
    "bust_accuracy": 0.4667,
    "balanced_accuracy": 0.4834,
    "best_call": {
-    "player": "Jaylen Waddle",
-    "rank": 15,
-    "consensus": 12.2,
-    "finish": 27.0,
-    "points": 11.2,
-    "kind": "bust",
+    "player": "Marvin Harrison Jr.",
+    "rank": 18,
+    "consensus": 20.8,
+    "finish": 6.0,
+    "points": 19.1,
+    "kind": "breakout",
     "hit": true,
     "lean": 2.8,
     "gap": 14.8
@@ -874,7 +949,32 @@
     "hit": false,
     "lean": 14.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 7.76,
+   "gap_total": 274.94,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 26.4
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 8,
+     "finish": 122.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 14.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1451,17 +1551,6 @@
    "kiorkof": 12
   },
   {
-   "player": "Travis Hunter",
-   "team": "JAX",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 40,
-   "flock": 50,
-   "ffr": 30,
-   "kiorkof": 40
-  },
-  {
    "player": "Cooper Kupp",
    "team": null,
    "points": null,
@@ -1471,6 +1560,17 @@
    "flock": 51,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 40,
+   "flock": 50,
+   "ffr": 30,
+   "kiorkof": 40
   }
  ]
 }

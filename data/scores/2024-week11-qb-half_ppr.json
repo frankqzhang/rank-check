@@ -76,14 +76,14 @@
    ]
   },
   {
-   "player": "Jalen Hurts",
-   "consensus": 1.5,
-   "finish": 15.0,
-   "points": 18.74,
+   "player": "Russell Wilson",
+   "consensus": 12.5,
+   "finish": 26.0,
+   "points": 7.3,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 1,
-    "flock": 2
+    "kiorkof": 8,
+    "flock": 19
    },
    "right": [
     "flock"
@@ -93,14 +93,14 @@
    ]
   },
   {
-   "player": "Russell Wilson",
-   "consensus": 12.5,
-   "finish": 26.0,
-   "points": 7.3,
+   "player": "Jalen Hurts",
+   "consensus": 1.5,
+   "finish": 15.0,
+   "points": 18.74,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 8,
-    "flock": 19
+    "kiorkof": 1,
+    "flock": 2
    },
    "right": [
     "flock"
@@ -276,7 +276,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 10.5
-   }
+   },
+   "accuracy_gap": 8.01,
+   "gap_total": 146.16,
+   "gap_weight": 18.25,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 1,
+     "finish": 23.0,
+     "gap": 22.7
+    },
+    {
+     "player": "Jayden Daniels",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -379,7 +404,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 8.07,
+   "gap_total": 147.2,
+   "gap_weight": 18.25,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 14.2
+    }
+   ]
   }
  ],
  "players": [

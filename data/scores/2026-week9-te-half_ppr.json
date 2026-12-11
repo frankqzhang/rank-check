@@ -153,25 +153,6 @@
    ]
   },
   {
-   "player": "George Kittle",
-   "consensus": 2.3,
-   "finish": 13.0,
-   "points": 7.8,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 3,
-    "flock": 1,
-    "kiorkof": 3
-   },
-   "right": [
-    "ffr",
-    "kiorkof"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "Tyler Warren",
    "consensus": 9.3,
    "finish": 20.0,
@@ -188,6 +169,25 @@
    "wrong": [
     "flock",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "George Kittle",
+   "consensus": 2.3,
+   "finish": 13.0,
+   "points": 7.8,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 3,
+    "flock": 1,
+    "kiorkof": 3
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
    ]
   },
   {
@@ -330,7 +330,32 @@
     "gap": 20.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.47,
+   "gap_total": 107.61,
+   "gap_weight": 19.67,
+   "gap_pool": 25,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 5,
+     "finish": 30.0,
+     "gap": 10.0
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 8,
+     "finish": 48.0,
+     "gap": 9.8
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 11.0,
+     "gap": 9.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -415,7 +440,32 @@
     "gap": 25.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.72,
+   "gap_total": 112.55,
+   "gap_weight": 19.67,
+   "gap_pool": 25,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tucker Kraft",
+     "rank": 8,
+     "finish": 48.0,
+     "gap": 9.8
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 11.0,
+     "gap": 9.3
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 5,
+     "finish": 24.5,
+     "gap": 8.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -498,7 +548,32 @@
     "gap": 9.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.44,
+   "gap_total": 106.98,
+   "gap_weight": 19.67,
+   "gap_pool": 25,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 6,
+     "finish": 48.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Darren Waller",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 8.6
+    }
+   ]
   }
  ],
  "players": [
@@ -663,16 +738,6 @@
    "kiorkof": 11
   },
   {
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "points": 3.2,
-   "finish": 33.5,
-   "played": true,
-   "ffr": 11,
-   "flock": 15,
-   "kiorkof": 15
-  },
-  {
    "player": "Michael Mayer",
    "team": "LV",
    "points": 3.2,
@@ -681,6 +746,16 @@
    "ffr": null,
    "flock": 18,
    "kiorkof": null
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 3.2,
+   "finish": 33.5,
+   "played": true,
+   "ffr": 11,
+   "flock": 15,
+   "kiorkof": 15
   },
   {
    "player": "Greg Dulcich",

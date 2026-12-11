@@ -214,7 +214,32 @@
     "lean": 0.5,
     "gap": 8.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.94,
+   "gap_total": 111.1,
+   "gap_weight": 18.71,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jayden Daniels",
+     "rank": 4,
+     "finish": 24.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Joe Burrow",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 11.6
+    },
+    {
+     "player": "Sam Darnold",
+     "rank": 6,
+     "finish": 21.0,
+     "gap": 10.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -307,7 +332,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 8.5
-   }
+   },
+   "accuracy_gap": 5.71,
+   "gap_total": 106.84,
+   "gap_weight": 18.71,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jayden Daniels",
+     "rank": 4,
+     "finish": 24.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Joe Burrow",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 9.5
+    },
+    {
+     "player": "Sam Darnold",
+     "rank": 8,
+     "finish": 21.0,
+     "gap": 9.0
+    }
+   ]
   }
  ],
  "players": [

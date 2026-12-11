@@ -316,7 +316,32 @@
     "gap": 32.2
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.64,
+   "gap_total": 120.64,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 4,
+     "finish": 37.5,
+     "gap": 14.5
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 5,
+     "finish": 42.0,
+     "gap": 13.9
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 11.0,
+     "gap": 10.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -399,7 +424,32 @@
     "gap": 61.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.35,
+   "gap_total": 115.44,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 4,
+     "finish": 42.0,
+     "gap": 15.2
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 11.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 5,
+     "finish": 37.5,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -482,7 +532,32 @@
     "gap": 37.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.7,
+   "gap_total": 121.76,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 4,
+     "finish": 42.0,
+     "gap": 15.2
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 11.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Juwan Johnson",
+     "rank": 8,
+     "finish": 50.0,
+     "gap": 11.8
+    }
+   ]
   }
  ],
  "players": [
@@ -507,16 +582,6 @@
    "kiorkof": 6
   },
   {
-   "player": "George Kittle",
-   "team": "SF",
-   "points": 14.8,
-   "finish": 5.5,
-   "played": true,
-   "ffr": 3,
-   "flock": 3,
-   "kiorkof": 1
-  },
-  {
    "player": "Tucker Kraft",
    "team": "GB",
    "points": 14.8,
@@ -525,6 +590,16 @@
    "ffr": 5,
    "flock": 6,
    "kiorkof": 7
+  },
+  {
+   "player": "George Kittle",
+   "team": "SF",
+   "points": 14.8,
+   "finish": 5.5,
+   "played": true,
+   "ffr": 3,
+   "flock": 3,
+   "kiorkof": 1
   },
   {
    "player": "Hunter Henry",

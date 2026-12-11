@@ -658,7 +658,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 24.2
-   }
+   },
+   "accuracy_gap": 7.66,
+   "gap_total": 295.41,
+   "gap_weight": 38.58,
+   "gap_pool": 48,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 52.5,
+     "gap": 26.2
+    },
+    {
+     "player": "Luther Burden III",
+     "rank": 5,
+     "finish": 77.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Jordyn Tyson",
+     "rank": 16,
+     "finish": 85.5,
+     "gap": 12.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -761,7 +786,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 24.2
-   }
+   },
+   "accuracy_gap": 7.53,
+   "gap_total": 290.54,
+   "gap_weight": 38.58,
+   "gap_pool": 48,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 52.5,
+     "gap": 26.2
+    },
+    {
+     "player": "Luther Burden III",
+     "rank": 13,
+     "finish": 77.0,
+     "gap": 13.0
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -864,7 +914,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 7.62,
+   "gap_total": 294.12,
+   "gap_weight": 38.58,
+   "gap_pool": 48,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 52.5,
+     "gap": 26.2
+    },
+    {
+     "player": "Luther Burden III",
+     "rank": 9,
+     "finish": 77.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -967,7 +1042,32 @@
     "hit": false,
     "lean": 8.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 7.78,
+   "gap_total": 300.32,
+   "gap_weight": 38.58,
+   "gap_pool": 48,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 52.5,
+     "gap": 26.2
+    },
+    {
+     "player": "Mike Evans",
+     "rank": null,
+     "finish": 4.0,
+     "gap": 14.8
+    },
+    {
+     "player": "Luther Burden III",
+     "rank": 10,
+     "finish": 77.0,
+     "gap": 14.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1104,17 +1204,6 @@
    "kiorkof": 8
   },
   {
-   "player": "Carnell Tate",
-   "team": "TEN",
-   "points": 12.8,
-   "finish": 19.5,
-   "played": true,
-   "josh-hayden": 11,
-   "flock": 16,
-   "ffr": 26,
-   "kiorkof": 14
-  },
-  {
    "player": "Khalil Shakir",
    "team": "BUF",
    "points": 12.8,
@@ -1124,6 +1213,17 @@
    "flock": 44,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "points": 12.8,
+   "finish": 19.5,
+   "played": true,
+   "josh-hayden": 11,
+   "flock": 16,
+   "ffr": 26,
+   "kiorkof": 14
   },
   {
    "player": "Zay Flowers",
@@ -1291,17 +1391,6 @@
    "kiorkof": null
   },
   {
-   "player": "Malik Washington",
-   "team": "MIA",
-   "points": 5.6,
-   "finish": 52.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 35,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Ja'Marr Chase",
    "team": "CIN",
    "points": 5.6,
@@ -1311,6 +1400,17 @@
    "flock": 1,
    "ffr": 1,
    "kiorkof": 1
+  },
+  {
+   "player": "Malik Washington",
+   "team": "MIA",
+   "points": 5.6,
+   "finish": 52.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 35,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Garrett Wilson",
@@ -1434,17 +1534,6 @@
    "kiorkof": null
   },
   {
-   "player": "Xavier Hutchinson",
-   "team": "HOU",
-   "points": 2.3,
-   "finish": 77.0,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 42,
-   "ffr": null,
-   "kiorkof": 31
-  },
-  {
    "player": "Luther Burden III",
    "team": "CHI",
    "points": 2.3,
@@ -1454,6 +1543,17 @@
    "flock": 13,
    "ffr": 5,
    "kiorkof": 9
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "team": "HOU",
+   "points": 2.3,
+   "finish": 77.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 42,
+   "ffr": null,
+   "kiorkof": 31
   },
   {
    "player": "Ryan Flournoy",
@@ -1489,17 +1589,6 @@
    "kiorkof": null
   },
   {
-   "player": "Dohnte Meyers",
-   "team": "CIN",
-   "points": 0.7,
-   "finish": 94.5,
-   "played": true,
-   "josh-hayden": 39,
-   "flock": null,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "DK Metcalf",
    "team": "PIT",
    "points": 0.7,
@@ -1509,6 +1598,17 @@
    "flock": 26,
    "ffr": 28,
    "kiorkof": 28
+  },
+  {
+   "player": "Dohnte Meyers",
+   "team": "CIN",
+   "points": 0.7,
+   "finish": 94.5,
+   "played": true,
+   "josh-hayden": 39,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Ja'Kobi Lane",

@@ -218,7 +218,32 @@
     "lean": 1.0,
     "gap": 11.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.19,
+   "gap_total": 127.55,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 8,
+     "finish": 24.5,
+     "gap": 11.3
+    },
+    {
+     "player": "Kyler Murray",
+     "rank": 7,
+     "finish": 23.0,
+     "gap": 11.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -313,7 +338,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 6.02,
+   "gap_total": 106.77,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyler Murray",
+     "rank": 4,
+     "finish": 23.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 3,
+     "finish": 15.0,
+     "gap": 11.2
+    },
+    {
+     "player": "Tua Tagovailoa",
+     "rank": 13,
+     "finish": 3.0,
+     "gap": 9.7
+    }
+   ]
   }
  ],
  "players": [

@@ -24,8 +24,8 @@
   "Rhamondre Stevenson",
   "Ashton Jeanty",
   "Bijan Robinson",
-  "Quinshon Judkins",
   "Ollie Gordon II",
+  "Quinshon Judkins",
   "Jonathan Taylor",
   "Javonte Williams",
   "Omarion Hampton",
@@ -445,7 +445,32 @@
     "lean": 2.5,
     "gap": 18.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.81,
+   "gap_total": 265.2,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 30.0,
+     "gap": 18.2
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 2,
+     "finish": 22.5,
+     "gap": 18.2
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 6,
+     "finish": 34.5,
+     "gap": 14.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -552,7 +577,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 22.5
-   }
+   },
+   "accuracy_gap": 7.82,
+   "gap_total": 265.39,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 4,
+     "finish": 34.5,
+     "gap": 17.4
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 3,
+     "finish": 22.5,
+     "gap": 15.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -659,7 +709,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 7.92,
+   "gap_total": 268.86,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 30.0,
+     "gap": 18.2
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 2,
+     "finish": 22.5,
+     "gap": 18.2
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 5,
+     "finish": 34.5,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -764,7 +839,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 18.5
-   }
+   },
+   "accuracy_gap": 7.87,
+   "gap_total": 267.11,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Tony Pollard",
+     "rank": 24,
+     "finish": 3.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 3,
+     "finish": 22.5,
+     "gap": 15.7
+    }
+   ]
   }
  ],
  "players": [
@@ -912,17 +1012,6 @@
    "kiorkof": 16
   },
   {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "points": 14.0,
-   "finish": 16.0,
-   "played": true,
-   "josh-hayden": 6,
-   "flock": 6,
-   "ffr": 6,
-   "kiorkof": 5
-  },
-  {
    "player": "Kenny Gainwell",
    "team": "TB",
    "points": 14.0,
@@ -932,6 +1021,17 @@
    "flock": 35,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "points": 14.0,
+   "finish": 16.0,
+   "played": true,
+   "josh-hayden": 6,
+   "flock": 6,
+   "ffr": 6,
+   "kiorkof": 5
   },
   {
    "player": "Rachaad White",
@@ -1066,17 +1166,6 @@
    "kiorkof": 3
   },
   {
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "points": 6.9,
-   "finish": 32.5,
-   "played": true,
-   "josh-hayden": 24,
-   "flock": 21,
-   "ffr": 18,
-   "kiorkof": 18
-  },
-  {
    "player": "Ollie Gordon II",
    "team": "MIA",
    "points": 6.9,
@@ -1086,6 +1175,17 @@
    "flock": 22,
    "ffr": 17,
    "kiorkof": 15
+  },
+  {
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "points": 6.9,
+   "finish": 32.5,
+   "played": true,
+   "josh-hayden": 24,
+   "flock": 21,
+   "ffr": 18,
+   "kiorkof": 18
   },
   {
    "player": "Jonathan Taylor",
@@ -1242,6 +1342,17 @@
    "kiorkof": 30
   },
   {
+   "player": "Dameon Pierce",
+   "team": "PHI",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": 34
+  },
+  {
    "player": "TreVeyon Henderson",
    "team": null,
    "points": null,
@@ -1251,17 +1362,6 @@
    "flock": 41,
    "ffr": null,
    "kiorkof": null
-  },
-  {
-   "player": "RJ Harvey",
-   "team": "DEN",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 37,
-   "flock": 40,
-   "ffr": null,
-   "kiorkof": 35
   },
   {
    "player": "Breece Hall",
@@ -1275,15 +1375,15 @@
    "kiorkof": 33
   },
   {
-   "player": "Dameon Pierce",
-   "team": "PHI",
+   "player": "RJ Harvey",
+   "team": "DEN",
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": null,
-   "flock": null,
+   "josh-hayden": 37,
+   "flock": 40,
    "ffr": null,
-   "kiorkof": 34
+   "kiorkof": 35
   },
   {
    "player": "Kyle Monangai",

@@ -131,25 +131,6 @@
    ]
   },
   {
-   "player": "Chase Brown",
-   "consensus": 19.7,
-   "finish": 37.0,
-   "points": 7.3,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 15,
-    "ffr": 24,
-    "flock": 20
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Rhamondre Stevenson",
    "consensus": 26.7,
    "finish": 44.0,
@@ -166,6 +147,25 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Chase Brown",
+   "consensus": 19.7,
+   "finish": 37.0,
+   "points": 7.3,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 15,
+    "ffr": 24,
+    "flock": 20
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -283,22 +283,22 @@
    ]
   },
   {
-   "player": "Tony Pollard",
-   "consensus": 17.3,
-   "finish": 31.0,
-   "points": 8.5,
+   "player": "Tyrone Tracy Jr.",
+   "consensus": 25.3,
+   "finish": 39.0,
+   "points": 6.2,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 16,
-    "ffr": 18,
-    "flock": 18
+    "kiorkof": 26,
+    "ffr": 19,
+    "flock": null
    },
    "right": [
-    "ffr",
+    "kiorkof",
     "flock"
    ],
    "wrong": [
-    "kiorkof"
+    "ffr"
    ]
   },
   {
@@ -321,22 +321,22 @@
    ]
   },
   {
-   "player": "Tyrone Tracy Jr.",
-   "consensus": 25.3,
-   "finish": 39.0,
-   "points": 6.2,
+   "player": "Tony Pollard",
+   "consensus": 17.3,
+   "finish": 31.0,
+   "points": 8.5,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 26,
-    "ffr": 19,
-    "flock": null
+    "kiorkof": 16,
+    "ffr": 18,
+    "flock": 18
    },
    "right": [
-    "kiorkof",
+    "ffr",
     "flock"
    ],
    "wrong": [
-    "ffr"
+    "kiorkof"
    ]
   },
   {
@@ -482,7 +482,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 6.27,
+   "gap_total": 209.35,
+   "gap_weight": 33.38,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 31,
+     "finish": 5.5,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -587,7 +612,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 6.3,
+   "gap_total": 210.34,
+   "gap_weight": 33.38,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 15.6
+    },
+    {
+     "player": "James Cook III",
+     "rank": 7,
+     "finish": 29.0,
+     "gap": 11.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -692,7 +742,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 14.3
-   }
+   },
+   "accuracy_gap": 6.36,
+   "gap_total": 212.32,
+   "gap_weight": 33.38,
+   "gap_pool": 38,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Alvin Kamara",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 16.0
+    }
+   ]
   }
  ],
  "players": [
@@ -737,16 +812,6 @@
    "flock": 12
   },
   {
-   "player": "Javonte Williams",
-   "team": "DEN",
-   "points": 26.1,
-   "finish": 5.5,
-   "played": true,
-   "kiorkof": 30,
-   "ffr": null,
-   "flock": 22
-  },
-  {
    "player": "Breece Hall",
    "team": "NYJ",
    "points": 26.1,
@@ -755,6 +820,16 @@
    "kiorkof": 6,
    "ffr": 4,
    "flock": 6
+  },
+  {
+   "player": "Javonte Williams",
+   "team": "DEN",
+   "points": 26.1,
+   "finish": 5.5,
+   "played": true,
+   "kiorkof": 30,
+   "ffr": null,
+   "flock": 22
   },
   {
    "player": "Derrick Henry",

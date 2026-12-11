@@ -25,13 +25,13 @@
   "George Pickens",
   "Christian Watson",
   "Davante Adams",
-  "Garrett Wilson",
   "Ja'Marr Chase",
+  "Garrett Wilson",
   "Josh Downs",
   "DJ Moore",
   "Parker Washington",
-  "Rashee Rice",
-  "Ladd McConkey"
+  "Ladd McConkey",
+  "Rashee Rice"
  ],
  "surprise_spots": 12,
  "surprise_depth": 31,
@@ -619,7 +619,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 8.11,
+   "gap_total": 312.15,
+   "gap_weight": 38.48,
+   "gap_pool": 48,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 35.5,
+     "gap": 23.3
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 71.5,
+     "gap": 21.4
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 28.5,
+     "gap": 16.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -727,7 +752,32 @@
     "hit": false,
     "lean": 5.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 8.17,
+   "gap_total": 314.31,
+   "gap_weight": 38.48,
+   "gap_pool": 48,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 35.5,
+     "gap": 23.3
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 71.5,
+     "gap": 21.4
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 28.5,
+     "gap": 16.8
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -833,7 +883,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 8.52,
+   "gap_total": 327.88,
+   "gap_weight": 38.48,
+   "gap_pool": 48,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 35.5,
+     "gap": 23.3
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 71.5,
+     "gap": 21.4
+    },
+    {
+     "player": "Garrett Wilson",
+     "rank": 6,
+     "finish": 71.5,
+     "gap": 17.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -930,7 +1005,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 13.2
-   }
+   },
+   "accuracy_gap": 8.22,
+   "gap_total": 316.48,
+   "gap_weight": 38.48,
+   "gap_pool": 48,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 71.5,
+     "gap": 23.9
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 35.5,
+     "gap": 23.3
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 20,
+     "finish": 1.0,
+     "gap": 18.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1199,17 +1299,6 @@
    "kiorkof": null
   },
   {
-   "player": "Wan'Dale Robinson",
-   "team": "TEN",
-   "points": 9.5,
-   "finish": 38.5,
-   "played": true,
-   "ffr": null,
-   "flock": 42,
-   "josh-hayden": null,
-   "kiorkof": 33
-  },
-  {
    "player": "Malik Washington",
    "team": "MIA",
    "points": 9.5,
@@ -1219,6 +1308,17 @@
    "flock": null,
    "josh-hayden": 35,
    "kiorkof": null
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "team": "TEN",
+   "points": 9.5,
+   "finish": 38.5,
+   "played": true,
+   "ffr": null,
+   "flock": 42,
+   "josh-hayden": null,
+   "kiorkof": 33
   },
   {
    "player": "Luther Burden III",
@@ -1353,15 +1453,15 @@
    "kiorkof": 29
   },
   {
-   "player": "Makai Lemon",
-   "team": "PHI",
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
    "points": 4.2,
    "finish": 71.5,
    "played": true,
-   "ffr": null,
-   "flock": null,
-   "josh-hayden": 34,
-   "kiorkof": null
+   "ffr": 2,
+   "flock": 3,
+   "josh-hayden": 3,
+   "kiorkof": 3
   },
   {
    "player": "Garrett Wilson",
@@ -1375,15 +1475,15 @@
    "kiorkof": 9
   },
   {
-   "player": "Ja'Marr Chase",
-   "team": "CIN",
+   "player": "Makai Lemon",
+   "team": "PHI",
    "points": 4.2,
    "finish": 71.5,
    "played": true,
-   "ffr": 2,
-   "flock": 3,
-   "josh-hayden": 3,
-   "kiorkof": 3
+   "ffr": null,
+   "flock": null,
+   "josh-hayden": 34,
+   "kiorkof": null
   },
   {
    "player": "Dontayvion Wicks",
@@ -1463,17 +1563,6 @@
    "kiorkof": null
   },
   {
-   "player": "Rashee Rice",
-   "team": "KC",
-   "points": 0,
-   "finish": 134.0,
-   "played": true,
-   "ffr": 19,
-   "flock": 18,
-   "josh-hayden": 23,
-   "kiorkof": 18
-  },
-  {
    "player": "Ladd McConkey",
    "team": "LAC",
    "points": 0,
@@ -1485,6 +1574,17 @@
    "kiorkof": 27
   },
   {
+   "player": "Rashee Rice",
+   "team": "KC",
+   "points": 0,
+   "finish": 134.0,
+   "played": true,
+   "ffr": 19,
+   "flock": 18,
+   "josh-hayden": 23,
+   "kiorkof": 18
+  },
+  {
    "player": "Keenan Allen",
    "team": null,
    "points": null,
@@ -1494,17 +1594,6 @@
    "flock": 50,
    "josh-hayden": 43,
    "kiorkof": 37
-  },
-  {
-   "player": "Terry McLaurin",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": null,
-   "flock": 49,
-   "josh-hayden": 42,
-   "kiorkof": 36
   },
   {
    "player": "Jalen Coker",
@@ -1527,6 +1616,17 @@
    "flock": 47,
    "josh-hayden": null,
    "kiorkof": null
+  },
+  {
+   "player": "Terry McLaurin",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "flock": 49,
+   "josh-hayden": 42,
+   "kiorkof": 36
   },
   {
    "player": "DeVonta Smith",

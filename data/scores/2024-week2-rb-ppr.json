@@ -14,8 +14,8 @@
   "Jahmyr Gibbs",
   "Saquon Barkley",
   "Jordan Mason",
-  "David Montgomery",
   "Rhamondre Stevenson",
+  "David Montgomery",
   "Derrick Henry",
   "Bijan Robinson",
   "Isiah Pacheco",
@@ -302,7 +302,32 @@
     "lean": 3.0,
     "gap": 14.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.89,
+   "gap_total": 195.08,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 1,
+     "finish": 18.5,
+     "gap": 20.9
+    },
+    {
+     "player": "Alvin Kamara",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.2
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 6,
+     "finish": 35.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -408,7 +433,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 5.26,
+   "gap_total": 174.39,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Alvin Kamara",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 9.5,
+     "gap": 15.3
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 4,
+     "finish": 18.5,
+     "gap": 10.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -503,7 +553,32 @@
     "hit": false,
     "lean": 6.3,
     "gap": 15.7
-   }
+   },
+   "accuracy_gap": 6.5,
+   "gap_total": 215.35,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Alvin Kamara",
+     "rank": 16,
+     "finish": 1.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 9.5,
+     "gap": 15.3
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 15.0,
+     "gap": 14.4
+    }
+   ]
   }
  ],
  "players": [
@@ -608,16 +683,6 @@
    "flock": 13
   },
   {
-   "player": "David Montgomery",
-   "team": "DET",
-   "points": 17.0,
-   "finish": 12.5,
-   "played": true,
-   "kiorkof": 13,
-   "ffr": 17,
-   "flock": 17
-  },
-  {
    "player": "Rhamondre Stevenson",
    "team": "NE",
    "points": 17.0,
@@ -626,6 +691,16 @@
    "kiorkof": 18,
    "ffr": 27,
    "flock": 20
+  },
+  {
+   "player": "David Montgomery",
+   "team": "DET",
+   "points": 17.0,
+   "finish": 12.5,
+   "played": true,
+   "kiorkof": 13,
+   "ffr": 17,
+   "flock": 17
   },
   {
    "player": "Derrick Henry",
@@ -738,16 +813,6 @@
    "flock": 37
   },
   {
-   "player": "Javonte Williams",
-   "team": "DEN",
-   "points": 11.5,
-   "finish": 25.5,
-   "played": true,
-   "kiorkof": 33,
-   "ffr": null,
-   "flock": 30
-  },
-  {
    "player": "Austin Ekeler",
    "team": "WAS",
    "points": 11.5,
@@ -756,6 +821,16 @@
    "kiorkof": 30,
    "ffr": null,
    "flock": 31
+  },
+  {
+   "player": "Javonte Williams",
+   "team": "DEN",
+   "points": 11.5,
+   "finish": 25.5,
+   "played": true,
+   "kiorkof": 33,
+   "ffr": null,
+   "flock": 30
   },
   {
    "player": "Rico Dowdle",
@@ -938,16 +1013,6 @@
    "flock": 40
   },
   {
-   "player": "Raheem Mostert",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": null
-  },
-  {
    "player": "Kenneth Walker III",
    "team": null,
    "points": null,
@@ -956,6 +1021,16 @@
    "kiorkof": 39,
    "ffr": 29,
    "flock": 43
+  },
+  {
+   "player": "Raheem Mostert",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": null
   }
  ]
 }

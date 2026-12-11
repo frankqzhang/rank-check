@@ -154,14 +154,14 @@
    ]
   },
   {
-   "player": "Evan Engram",
-   "consensus": 7.5,
-   "finish": 20.0,
-   "points": 7.8,
-   "kind": "bust",
+   "player": "Taysom Hill",
+   "consensus": 13.5,
+   "finish": 1.0,
+   "points": 42.52,
+   "kind": "breakout",
    "ranks": {
-    "kiorkof": 6,
-    "flock": 9
+    "kiorkof": 15,
+    "flock": 12
    },
    "right": [
     "flock"
@@ -171,14 +171,14 @@
    ]
   },
   {
-   "player": "Taysom Hill",
-   "consensus": 13.5,
-   "finish": 1.0,
-   "points": 42.52,
-   "kind": "breakout",
+   "player": "Evan Engram",
+   "consensus": 7.5,
+   "finish": 20.0,
+   "points": 7.8,
+   "kind": "bust",
    "ranks": {
-    "kiorkof": 15,
-    "flock": 12
+    "kiorkof": 6,
+    "flock": 9
    },
    "right": [
     "flock"
@@ -292,12 +292,12 @@
     "gap": 34.5
    },
    "worst_call": {
-    "player": "Evan Engram",
-    "rank": 6,
-    "consensus": 7.5,
-    "finish": 20.0,
-    "points": 7.8,
-    "kind": "bust",
+    "player": "Taysom Hill",
+    "rank": 15,
+    "consensus": 13.5,
+    "finish": 1.0,
+    "points": 42.52,
+    "kind": "breakout",
     "hit": false,
     "lean": 1.5,
     "gap": 12.5
@@ -323,7 +323,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 7.76,
+   "gap_total": 148.32,
+   "gap_weight": 19.12,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 38.0,
+     "gap": 24.0
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 15,
+     "finish": 1.0,
+     "gap": 17.7
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 4,
+     "finish": 34.5,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -386,12 +411,12 @@
    "bust_accuracy": 0.5,
    "balanced_accuracy": 0.5,
    "best_call": {
-    "player": "Evan Engram",
-    "rank": 9,
-    "consensus": 7.5,
-    "finish": 20.0,
-    "points": 7.8,
-    "kind": "bust",
+    "player": "Taysom Hill",
+    "rank": 12,
+    "consensus": 13.5,
+    "finish": 1.0,
+    "points": 42.52,
+    "kind": "breakout",
     "hit": true,
     "lean": 1.5,
     "gap": 12.5
@@ -428,7 +453,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 11.5
-   }
+   },
+   "accuracy_gap": 7.51,
+   "gap_total": 143.67,
+   "gap_weight": 19.12,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 2,
+     "finish": 38.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 16.5
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 4,
+     "finish": 34.5,
+     "gap": 13.7
+    }
+   ]
   }
  ],
  "players": [
@@ -586,15 +636,6 @@
    "flock": 4
   },
   {
-   "player": "Tucker Kraft",
-   "team": "GB",
-   "points": 0,
-   "finish": 72.0,
-   "played": true,
-   "kiorkof": 6,
-   "flock": 7
-  },
-  {
    "player": "Mike Gesicki",
    "team": "CIN",
    "points": 0,
@@ -602,6 +643,15 @@
    "played": true,
    "kiorkof": null,
    "flock": 12
+  },
+  {
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "points": 0,
+   "finish": 72.0,
+   "played": true,
+   "kiorkof": 6,
+   "flock": 7
   },
   {
    "player": "Sam LaPorta",

@@ -169,25 +169,6 @@
    ]
   },
   {
-   "player": "Jordan Mason",
-   "consensus": 13.3,
-   "finish": 30.0,
-   "points": 7.9,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 19,
-    "ffr": 14,
-    "flock": 7
-   },
-   "right": [
-    "kiorkof",
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "J.K. Dobbins",
    "consensus": 12.3,
    "finish": 29.0,
@@ -204,6 +185,25 @@
    "wrong": [
     "kiorkof",
     "ffr"
+   ]
+  },
+  {
+   "player": "Jordan Mason",
+   "consensus": 13.3,
+   "finish": 30.0,
+   "points": 7.9,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 19,
+    "ffr": 14,
+    "flock": 7
+   },
+   "right": [
+    "kiorkof",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
    ]
   },
   {
@@ -321,25 +321,6 @@
    ]
   },
   {
-   "player": "James Cook III",
-   "consensus": 14.3,
-   "finish": 27.0,
-   "points": 9.2,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 24,
-    "ffr": 7,
-    "flock": 12
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr",
-    "flock"
-   ]
-  },
-  {
    "player": "Alexander Mattison",
    "consensus": 30.7,
    "finish": 18.0,
@@ -374,6 +355,25 @@
    ],
    "wrong": [
     "kiorkof",
+    "flock"
+   ]
+  },
+  {
+   "player": "James Cook III",
+   "consensus": 14.3,
+   "finish": 27.0,
+   "points": 9.2,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 24,
+    "ffr": 7,
+    "flock": 12
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
     "flock"
    ]
   }
@@ -482,7 +482,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 22.3
-   }
+   },
+   "accuracy_gap": 5.9,
+   "gap_total": 196.86,
+   "gap_weight": 33.38,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 31,
+     "finish": 6.0,
+     "gap": 10.5
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 10.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -587,7 +612,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 6.0,
+   "gap_total": 200.13,
+   "gap_weight": 33.38,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 14.8
+    },
+    {
+     "player": "Rachaad White",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 10.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -692,7 +742,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 15.3
-   }
+   },
+   "accuracy_gap": 6.02,
+   "gap_total": 201.02,
+   "gap_weight": 33.38,
+   "gap_pool": 38,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Alvin Kamara",
+     "rank": 4,
+     "finish": 38.5,
+     "gap": 16.7
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [

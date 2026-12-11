@@ -30,8 +30,8 @@
   "Cam Skattebo",
   "D'Andre Swift",
   "Bucky Irving",
-  "Jeremiyah Love",
   "Jacory Croskey-Merritt",
+  "Jeremiyah Love",
   "David Montgomery",
   "TreVeyon Henderson",
   "Saquon Barkley"
@@ -390,27 +390,6 @@
    ]
   },
   {
-   "player": "Braelon Allen",
-   "consensus": 20.8,
-   "finish": 33.0,
-   "points": 7.7,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 21,
-    "flock": 20,
-    "ffr": 22,
-    "kiorkof": 20
-   },
-   "right": [
-    "josh-hayden",
-    "ffr"
-   ],
-   "wrong": [
-    "flock",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Derrick Henry",
    "consensus": 4.8,
    "finish": 17.0,
@@ -428,6 +407,27 @@
    ],
    "wrong": [
     "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Braelon Allen",
+   "consensus": 20.8,
+   "finish": 33.0,
+   "points": 7.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 21,
+    "flock": 20,
+    "ffr": 22,
+    "kiorkof": 20
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
     "kiorkof"
    ]
   }
@@ -537,7 +537,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 7.06,
+   "gap_total": 247.84,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 18,
+     "finish": 1.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 19.0,
+     "gap": 13.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -642,7 +667,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 7.17,
+   "gap_total": 251.98,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 12,
+     "finish": 63.0,
+     "gap": 14.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -747,7 +797,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 6.89,
+   "gap_total": 242.08,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Jeremiyah Love",
+     "rank": 8,
+     "finish": 41.5,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -853,7 +928,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 6.94,
+   "gap_total": 243.89,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Jeremiyah Love",
+     "rank": 8,
+     "finish": 41.5,
+     "gap": 13.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1232,17 +1332,6 @@
    "kiorkof": 22
   },
   {
-   "player": "Jeremiyah Love",
-   "team": "ARI",
-   "points": 6.0,
-   "finish": 41.5,
-   "played": true,
-   "josh-hayden": 8,
-   "flock": 11,
-   "ffr": 10,
-   "kiorkof": 8
-  },
-  {
    "player": "Jacory Croskey-Merritt",
    "team": "WAS",
    "points": 6.0,
@@ -1252,6 +1341,17 @@
    "flock": 27,
    "ffr": 26,
    "kiorkof": 24
+  },
+  {
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "points": 6.0,
+   "finish": 41.5,
+   "played": true,
+   "josh-hayden": 8,
+   "flock": 11,
+   "ffr": 10,
+   "kiorkof": 8
   },
   {
    "player": "David Montgomery",
@@ -1320,17 +1420,6 @@
    "kiorkof": null
   },
   {
-   "player": "Jadarian Price",
-   "team": "SEA",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 39,
-   "flock": 39,
-   "ffr": 31,
-   "kiorkof": 36
-  },
-  {
    "player": "Rachaad White",
    "team": null,
    "points": null,
@@ -1340,6 +1429,17 @@
    "flock": 40,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Jadarian Price",
+   "team": "SEA",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 39,
+   "flock": 39,
+   "ffr": 31,
+   "kiorkof": 36
   }
  ]
 }

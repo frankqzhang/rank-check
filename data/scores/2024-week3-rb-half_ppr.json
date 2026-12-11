@@ -15,8 +15,8 @@
   "Zack Moss",
   "Devin Singletary",
   "James Cook III",
-  "Jahmyr Gibbs",
   "Breece Hall",
+  "Jahmyr Gibbs",
   "Alvin Kamara",
   "Bijan Robinson",
   "Najee Harris",
@@ -322,22 +322,22 @@
    ]
   },
   {
-   "player": "Zach Charbonnet",
-   "consensus": 19.7,
-   "finish": 6.0,
-   "points": 24.2,
+   "player": "Kyren Williams",
+   "consensus": 15.7,
+   "finish": 2.0,
+   "points": 30.6,
    "kind": "breakout",
    "ranks": {
-    "kiorkof": null,
-    "ffr": 13,
-    "flock": 15
+    "kiorkof": 20,
+    "ffr": 18,
+    "flock": 9
    },
    "right": [
-    "ffr",
     "flock"
    ],
    "wrong": [
-    "kiorkof"
+    "kiorkof",
+    "ffr"
    ]
   },
   {
@@ -360,22 +360,22 @@
    ]
   },
   {
-   "player": "Kyren Williams",
-   "consensus": 15.7,
-   "finish": 2.0,
-   "points": 30.6,
+   "player": "Zach Charbonnet",
+   "consensus": 19.7,
+   "finish": 6.0,
+   "points": 24.2,
    "kind": "breakout",
    "ranks": {
-    "kiorkof": 20,
-    "ffr": 18,
-    "flock": 9
+    "kiorkof": null,
+    "ffr": 13,
+    "flock": 15
    },
    "right": [
+    "ffr",
     "flock"
    ],
    "wrong": [
-    "kiorkof",
-    "ffr"
+    "kiorkof"
    ]
   }
  ],
@@ -483,7 +483,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 24.0
-   }
+   },
+   "accuracy_gap": 6.92,
+   "gap_total": 236.0,
+   "gap_weight": 34.12,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "James Conner",
+     "rank": 6,
+     "finish": 54.0,
+     "gap": 17.6
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 17,
+     "finish": 81.5,
+     "gap": 12.7
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 2,
+     "finish": 12.5,
+     "gap": 11.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -588,7 +613,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 13.7
-   }
+   },
+   "accuracy_gap": 7.75,
+   "gap_total": 264.54,
+   "gap_weight": 34.12,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Breece Hall",
+     "rank": 1,
+     "finish": 12.5,
+     "gap": 16.5
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 4,
+     "finish": 36.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 6,
+     "finish": 44.0,
+     "gap": 15.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -694,7 +744,32 @@
     "hit": false,
     "lean": 11.3,
     "gap": 13.7
-   }
+   },
+   "accuracy_gap": 7.95,
+   "gap_total": 271.45,
+   "gap_weight": 34.12,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jordan Mason",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 22.5
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 11,
+     "finish": 81.5,
+     "gap": 16.2
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 15.9
+    }
+   ]
   }
  ],
  "players": [
@@ -809,16 +884,6 @@
    "flock": 10
   },
   {
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "points": 16.3,
-   "finish": 12.5,
-   "played": true,
-   "kiorkof": 7,
-   "ffr": 10,
-   "flock": 4
-  },
-  {
    "player": "Breece Hall",
    "team": "NYJ",
    "points": 16.3,
@@ -827,6 +892,16 @@
    "kiorkof": 3,
    "ffr": 1,
    "flock": 2
+  },
+  {
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "points": 16.3,
+   "finish": 12.5,
+   "played": true,
+   "kiorkof": 7,
+   "ffr": 10,
+   "flock": 4
   },
   {
    "player": "Alvin Kamara",
@@ -1039,16 +1114,6 @@
    "flock": 13
   },
   {
-   "player": "Antonio Gibson",
-   "team": "NE",
-   "points": 5.2,
-   "finish": 45.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 49
-  },
-  {
    "player": "D'Andre Swift",
    "team": "CHI",
    "points": 5.2,
@@ -1057,6 +1122,16 @@
    "kiorkof": 25,
    "ffr": null,
    "flock": 25
+  },
+  {
+   "player": "Antonio Gibson",
+   "team": "NE",
+   "points": 5.2,
+   "finish": 45.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 49
   },
   {
    "player": "Tony Pollard",
@@ -1189,16 +1264,6 @@
    "flock": 16
   },
   {
-   "player": "Joe Mixon",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": 50
-  },
-  {
    "player": "Kenneth Walker III",
    "team": null,
    "points": null,
@@ -1207,6 +1272,16 @@
    "kiorkof": 39,
    "ffr": null,
    "flock": null
+  },
+  {
+   "player": "Joe Mixon",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": 50
   }
  ]
 }

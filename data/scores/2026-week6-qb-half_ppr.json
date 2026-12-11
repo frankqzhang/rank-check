@@ -82,6 +82,25 @@
    ]
   },
   {
+   "player": "C.J. Stroud",
+   "consensus": 14.7,
+   "finish": 3.0,
+   "points": 23.98,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 18,
+    "flock": 15,
+    "kiorkof": 12
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
    "player": "Jameis Winston",
    "consensus": 14.3,
    "finish": 26.0,
@@ -101,21 +120,20 @@
    ]
   },
   {
-   "player": "C.J. Stroud",
-   "consensus": 14.7,
-   "finish": 3.0,
-   "points": 23.98,
-   "kind": "breakout",
+   "player": "Matthew Stafford",
+   "consensus": 3.0,
+   "finish": 14.0,
+   "points": 16.88,
+   "kind": "bust",
    "ranks": {
-    "ffr": 18,
-    "flock": 15,
-    "kiorkof": 12
+    "ffr": 4,
+    "flock": 2,
+    "kiorkof": 3
    },
    "right": [
-    "kiorkof"
+    "ffr"
    ],
    "wrong": [
-    "ffr",
     "flock"
    ]
   },
@@ -139,24 +157,6 @@
    ]
   },
   {
-   "player": "Matthew Stafford",
-   "consensus": 3.0,
-   "finish": 14.0,
-   "points": 16.88,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 4,
-    "flock": 2,
-    "kiorkof": 3
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "Josh Allen",
    "consensus": 1.0,
    "finish": 10.0,
@@ -169,6 +169,25 @@
    },
    "right": [],
    "wrong": []
+  },
+  {
+   "player": "Tyler Shough",
+   "consensus": 10.7,
+   "finish": 2.0,
+   "points": 26.96,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 10,
+    "flock": 11,
+    "kiorkof": 11
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "kiorkof"
+   ]
   },
   {
    "player": "Brock Purdy",
@@ -206,25 +225,6 @@
    ],
    "wrong": [
     "flock"
-   ]
-  },
-  {
-   "player": "Tyler Shough",
-   "consensus": 10.7,
-   "finish": 2.0,
-   "points": 26.96,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": 10,
-    "flock": 11,
-    "kiorkof": 11
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock",
-    "kiorkof"
    ]
   }
  ],
@@ -332,7 +332,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 11.7
-   }
+   },
+   "accuracy_gap": 7.26,
+   "gap_total": 120.65,
+   "gap_weight": 16.62,
+   "gap_pool": 19,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Trevor Lawrence",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 7,
+     "finish": 23.0,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -427,7 +452,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 7.15,
+   "gap_total": 118.8,
+   "gap_weight": 16.62,
+   "gap_pool": 19,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trevor Lawrence",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Matthew Stafford",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 12.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -530,7 +580,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 7.31,
+   "gap_total": 121.5,
+   "gap_weight": 16.62,
+   "gap_pool": 19,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Trevor Lawrence",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 7,
+     "finish": 23.0,
+     "gap": 11.5
+    }
+   ]
   }
  ],
  "players": [

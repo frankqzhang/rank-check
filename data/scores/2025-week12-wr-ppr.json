@@ -496,7 +496,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 17.8
-   }
+   },
+   "accuracy_gap": 7.08,
+   "gap_total": 251.39,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jameson Williams",
+     "rank": 12,
+     "finish": 119.5,
+     "gap": 19.5
+    },
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": 23,
+     "finish": 2.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Stefon Diggs",
+     "rank": 9,
+     "finish": 66.5,
+     "gap": 16.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -601,7 +626,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 17.8
-   }
+   },
+   "accuracy_gap": 7.14,
+   "gap_total": 253.47,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jameson Williams",
+     "rank": 11,
+     "finish": 119.5,
+     "gap": 20.1
+    },
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": 24,
+     "finish": 2.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 16.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -707,7 +757,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 7.81,
+   "gap_total": 277.53,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": 24,
+     "finish": 2.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Jameson Williams",
+     "rank": 20,
+     "finish": 119.5,
+     "gap": 15.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -812,7 +887,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 7.55,
+   "gap_total": 268.22,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jameson Williams",
+     "rank": 13,
+     "finish": 119.5,
+     "gap": 18.9
+    },
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 6,
+     "finish": 47.0,
+     "gap": 15.5
+    }
+   ]
   }
  ],
  "players": [

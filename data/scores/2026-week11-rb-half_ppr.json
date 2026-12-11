@@ -433,7 +433,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 20.2
-   }
+   },
+   "accuracy_gap": 5.61,
+   "gap_total": 194.48,
+   "gap_weight": 34.67,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonah Coleman",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.5
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 12,
+     "finish": 40.5,
+     "gap": 10.6
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 17,
+     "finish": 4.0,
+     "gap": 10.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -536,7 +561,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 5.02,
+   "gap_total": 174.06,
+   "gap_weight": 34.67,
+   "gap_pool": 40,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jonah Coleman",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 23,
+     "finish": 4.0,
+     "gap": 13.1
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 13,
+     "finish": 40.5,
+     "gap": 10.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -639,7 +689,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 20.2
-   }
+   },
+   "accuracy_gap": 5.75,
+   "gap_total": 199.38,
+   "gap_weight": 34.67,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonah Coleman",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 15.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 22,
+     "finish": 4.0,
+     "gap": 12.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -732,7 +807,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 18.2
-   }
+   },
+   "accuracy_gap": 5.19,
+   "gap_total": 179.86,
+   "gap_weight": 34.67,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 27,
+     "finish": 4.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 15.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Jonah Coleman",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1034,17 +1134,6 @@
    "kiorkof": 11
   },
   {
-   "player": "Austin Ekeler",
-   "team": "WAS",
-   "points": 5.4,
-   "finish": 30.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": null,
-   "kiorkof": 36
-  },
-  {
    "player": "Rico Dowdle",
    "team": "PIT",
    "points": 5.4,
@@ -1054,6 +1143,17 @@
    "flock": 25,
    "ffr": 33,
    "kiorkof": 25
+  },
+  {
+   "player": "Austin Ekeler",
+   "team": "WAS",
+   "points": 5.4,
+   "finish": 30.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": 36
   },
   {
    "player": "Zonovan Knight",
@@ -1122,17 +1222,6 @@
    "kiorkof": null
   },
   {
-   "player": "Jaylen Warren",
-   "team": "PIT",
-   "points": 3.9,
-   "finish": 40.5,
-   "played": true,
-   "josh-hayden": 13,
-   "flock": 12,
-   "ffr": 10,
-   "kiorkof": 14
-  },
-  {
    "player": "Emari Demercado",
    "team": "HOU",
    "points": 3.9,
@@ -1142,6 +1231,17 @@
    "flock": 33,
    "ffr": 29,
    "kiorkof": null
+  },
+  {
+   "player": "Jaylen Warren",
+   "team": "PIT",
+   "points": 3.9,
+   "finish": 40.5,
+   "played": true,
+   "josh-hayden": 13,
+   "flock": 12,
+   "ffr": 10,
+   "kiorkof": 14
   },
   {
    "player": "Tyler Allgeier",
@@ -1188,17 +1288,6 @@
    "kiorkof": 31
   },
   {
-   "player": "J.K. Dobbins",
-   "team": "DEN",
-   "points": 0,
-   "finish": 77.5,
-   "played": true,
-   "josh-hayden": 31,
-   "flock": 35,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Rachaad White",
    "team": "WAS",
    "points": 0,
@@ -1208,6 +1297,17 @@
    "flock": 24,
    "ffr": 25,
    "kiorkof": 26
+  },
+  {
+   "player": "J.K. Dobbins",
+   "team": "DEN",
+   "points": 0,
+   "finish": 77.5,
+   "played": true,
+   "josh-hayden": 31,
+   "flock": 35,
+   "ffr": null,
+   "kiorkof": null
   }
  ]
 }

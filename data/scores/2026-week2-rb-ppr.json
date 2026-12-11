@@ -326,7 +326,32 @@
     "gap": 14.2
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.53,
+   "gap_total": 186.36,
+   "gap_weight": 33.71,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 8,
+     "finish": 57.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -411,7 +436,32 @@
     "gap": 14.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.58,
+   "gap_total": 187.95,
+   "gap_weight": 33.71,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 9,
+     "finish": 57.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -494,7 +544,32 @@
     "gap": 14.2
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.08,
+   "gap_total": 204.97,
+   "gap_weight": 33.71,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 9,
+     "finish": 57.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -580,7 +655,32 @@
     "gap": 30.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.07,
+   "gap_total": 204.44,
+   "gap_weight": 33.71,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 7,
+     "finish": 57.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 17.0
+    },
+    {
+     "player": "David Montgomery",
+     "rank": 14,
+     "finish": 48.0,
+     "gap": 11.6
+    }
+   ]
   }
  ],
  "players": [
@@ -1025,17 +1125,6 @@
    "kiorkof": null
   },
   {
-   "player": "RJ Harvey",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 41,
-   "flock": 36,
-   "ffr": null,
-   "kiorkof": 40
-  },
-  {
    "player": "Jordan Mason",
    "team": "MIN",
    "points": null,
@@ -1045,6 +1134,17 @@
    "flock": 35,
    "ffr": null,
    "kiorkof": 39
+  },
+  {
+   "player": "RJ Harvey",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 41,
+   "flock": 36,
+   "ffr": null,
+   "kiorkof": 40
   }
  ]
 }

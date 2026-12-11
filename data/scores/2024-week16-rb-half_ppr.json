@@ -420,7 +420,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 5.56,
+   "gap_total": 207.22,
+   "gap_weight": 37.25,
+   "gap_pool": 45,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.5
+    },
+    {
+     "player": "Chuba Hubbard",
+     "rank": 12,
+     "finish": 2.0,
+     "gap": 11.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -525,7 +550,32 @@
     "hit": false,
     "lean": 6.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 5.62,
+   "gap_total": 209.49,
+   "gap_weight": 37.25,
+   "gap_pool": 45,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Chuba Hubbard",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.5
+    }
+   ]
   }
  ],
  "players": [

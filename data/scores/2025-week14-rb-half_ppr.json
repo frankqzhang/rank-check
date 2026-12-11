@@ -9,16 +9,16 @@
   "Travis Etienne Jr.",
   "RJ Harvey",
   "Saquon Barkley",
-  "Chase Brown",
   "De'Von Achane",
+  "Chase Brown",
   "Kyren Williams",
   "Josh Jacobs",
   "Bucky Irving",
   "Devin Neal",
   "Woody Marks",
+  "Javonte Williams",
   "Jaylen Warren",
   "Omarion Hampton",
-  "Javonte Williams",
   "Jonathan Taylor",
   "Derrick Henry",
   "James Cook III",
@@ -382,7 +382,32 @@
     "lean": 3.0,
     "gap": 15.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.5,
+   "gap_total": 181.4,
+   "gap_weight": 32.96,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 29.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 15.6
+    },
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 24.0,
+     "gap": 11.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -475,7 +500,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 6.55,
+   "gap_total": 215.81,
+   "gap_weight": 32.96,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 14.4
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 1,
+     "finish": 7.5,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -568,7 +618,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 14.5
-   }
+   },
+   "accuracy_gap": 6.54,
+   "gap_total": 215.4,
+   "gap_weight": 32.96,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 20.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 10,
+     "finish": 45.0,
+     "gap": 12.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -661,7 +736,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 6.34,
+   "gap_total": 208.99,
+   "gap_weight": 32.96,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 11,
+     "finish": 45.0,
+     "gap": 12.0
+    }
+   ]
   }
  ],
  "players": [
@@ -732,17 +832,6 @@
    "flock": 12
   },
   {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "points": 17.0,
-   "finish": 7.5,
-   "played": true,
-   "josh-hayden": 12,
-   "kiorkof": 10,
-   "ffr": 6,
-   "flock": 10
-  },
-  {
    "player": "De'Von Achane",
    "team": "MIA",
    "points": 17.0,
@@ -752,6 +841,17 @@
    "kiorkof": 1,
    "ffr": 3,
    "flock": 4
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "points": 17.0,
+   "finish": 7.5,
+   "played": true,
+   "josh-hayden": 12,
+   "kiorkof": 10,
+   "ffr": 6,
+   "flock": 10
   },
   {
    "player": "Kyren Williams",
@@ -820,6 +920,17 @@
    "flock": 26
   },
   {
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "points": 13.7,
+   "finish": 17.0,
+   "played": true,
+   "josh-hayden": 9,
+   "kiorkof": 12,
+   "ffr": 12,
+   "flock": 11
+  },
+  {
    "player": "Jaylen Warren",
    "team": "PIT",
    "points": 13.7,
@@ -840,17 +951,6 @@
    "kiorkof": 25,
    "ffr": 23,
    "flock": 18
-  },
-  {
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "points": 13.7,
-   "finish": 17.0,
-   "played": true,
-   "josh-hayden": 9,
-   "kiorkof": 12,
-   "ffr": 12,
-   "flock": 11
   },
   {
    "player": "Kenny Gainwell",
@@ -985,17 +1085,6 @@
    "flock": 31
   },
   {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "points": 7.6,
-   "finish": 34.0,
-   "played": true,
-   "josh-hayden": 21,
-   "kiorkof": 22,
-   "ffr": 25,
-   "flock": 28
-  },
-  {
    "player": "Aaron Jones Sr.",
    "team": "MIN",
    "points": 7.6,
@@ -1005,6 +1094,17 @@
    "kiorkof": 26,
    "ffr": null,
    "flock": null
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "points": 7.6,
+   "finish": 34.0,
+   "played": true,
+   "josh-hayden": 21,
+   "kiorkof": 22,
+   "ffr": 25,
+   "flock": 28
   },
   {
    "player": "Rachaad White",
@@ -1062,17 +1162,6 @@
    "flock": 15
   },
   {
-   "player": "Samaje Perine",
-   "team": "CIN",
-   "points": 4.3,
-   "finish": 45.0,
-   "played": true,
-   "josh-hayden": 36,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Breece Hall",
    "team": "NYJ",
    "points": 4.3,
@@ -1082,6 +1171,17 @@
    "kiorkof": 11,
    "ffr": 10,
    "flock": 13
+  },
+  {
+   "player": "Samaje Perine",
+   "team": "CIN",
+   "points": 4.3,
+   "finish": 45.0,
+   "played": true,
+   "josh-hayden": 36,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Michael Carter",

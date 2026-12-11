@@ -16,8 +16,8 @@
   "Christian McCaffrey",
   "Woody Marks",
   "Travis Etienne Jr.",
-  "Ashton Jeanty",
   "Rico Dowdle",
+  "Ashton Jeanty",
   "Zach Charbonnet",
   "Saquon Barkley",
   "Derrick Henry",
@@ -115,27 +115,6 @@
    ]
   },
   {
-   "player": "Jacory Croskey-Merritt",
-   "consensus": 29.8,
-   "finish": 49.0,
-   "points": 3.0,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 27,
-    "kiorkof": 34,
-    "ffr": null,
-    "flock": 30
-   },
-   "right": [
-    "kiorkof",
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "RJ Harvey",
    "consensus": 27.8,
    "finish": 47.0,
@@ -154,6 +133,27 @@
    "wrong": [
     "kiorkof",
     "ffr"
+   ]
+  },
+  {
+   "player": "Jacory Croskey-Merritt",
+   "consensus": 29.8,
+   "finish": 49.0,
+   "points": 3.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 27,
+    "kiorkof": 34,
+    "ffr": null,
+    "flock": 30
+   },
+   "right": [
+    "kiorkof",
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
    ]
   },
   {
@@ -240,27 +240,6 @@
    ]
   },
   {
-   "player": "J.K. Dobbins",
-   "consensus": 15.8,
-   "finish": 30.0,
-   "points": 9.4,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 20,
-    "kiorkof": 13,
-    "ffr": 14,
-    "flock": 16
-   },
-   "right": [
-    "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof",
-    "ffr"
-   ]
-  },
-  {
    "player": "Woody Marks",
    "consensus": 25.2,
    "finish": 11.0,
@@ -279,6 +258,27 @@
     "josh-hayden",
     "kiorkof",
     "flock"
+   ]
+  },
+  {
+   "player": "J.K. Dobbins",
+   "consensus": 15.8,
+   "finish": 30.0,
+   "points": 9.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 20,
+    "kiorkof": 13,
+    "ffr": 14,
+    "flock": 16
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof",
+    "ffr"
    ]
   },
   {
@@ -426,7 +426,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 6.38,
+   "gap_total": 202.61,
+   "gap_weight": 31.75,
+   "gap_pool": 35,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Monangai",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 15.2
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 22,
+     "finish": 4.0,
+     "gap": 12.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -529,7 +554,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 13.2
-   }
+   },
+   "accuracy_gap": 6.1,
+   "gap_total": 193.82,
+   "gap_weight": 31.75,
+   "gap_pool": 35,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 15.2
+    },
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 25.0,
+     "gap": 13.7
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 11,
+     "finish": 2.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -632,7 +682,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 6.47,
+   "gap_total": 205.31,
+   "gap_weight": 31.75,
+   "gap_pool": 35,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 15.7
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 15.2
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 24,
+     "finish": 4.0,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -739,7 +814,32 @@
     "hit": false,
     "lean": 7.5,
     "gap": 19.5
-   }
+   },
+   "accuracy_gap": 6.31,
+   "gap_total": 200.44,
+   "gap_weight": 31.75,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 15.7
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 31,
+     "finish": 4.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 15.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1217,13 +1317,13 @@
    "flock": null
   },
   {
-   "player": "Bucky Irving",
-   "team": null,
+   "player": "Trey Benson",
+   "team": "ARI",
    "points": null,
    "finish": null,
    "played": false,
    "josh-hayden": null,
-   "kiorkof": 34,
+   "kiorkof": 36,
    "ffr": null,
    "flock": null
   },
@@ -1239,13 +1339,13 @@
    "flock": null
   },
   {
-   "player": "Trey Benson",
-   "team": "ARI",
+   "player": "Bucky Irving",
+   "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "josh-hayden": null,
-   "kiorkof": 36,
+   "kiorkof": 34,
    "ffr": null,
    "flock": null
   }

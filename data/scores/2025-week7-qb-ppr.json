@@ -273,7 +273,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 10.5
-   }
+   },
+   "accuracy_gap": 8.38,
+   "gap_total": 152.95,
+   "gap_weight": 18.25,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jayden Daniels",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Caleb Williams",
+     "rank": 7,
+     "finish": 27.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Bo Nix",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -376,7 +401,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 12.0
-   }
+   },
+   "accuracy_gap": 8.18,
+   "gap_total": 149.29,
+   "gap_weight": 18.25,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Caleb Williams",
+     "rank": 5,
+     "finish": 27.0,
+     "gap": 16.7
+    },
+    {
+     "player": "Jayden Daniels",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Bo Nix",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [

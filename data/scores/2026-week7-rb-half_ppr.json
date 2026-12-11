@@ -12,8 +12,8 @@
   "Christian McCaffrey",
   "Jonathan Taylor",
   "Emanuel Wilson",
-  "Josh Jacobs",
   "Ashton Jeanty",
+  "Josh Jacobs",
   "Kyren Williams",
   "D'Andre Swift",
   "Ollie Gordon II",
@@ -344,27 +344,6 @@
    ]
   },
   {
-   "player": "Jordan Mason",
-   "consensus": 28.0,
-   "finish": 42.0,
-   "points": 6.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 29,
-    "flock": 25,
-    "ffr": null,
-    "kiorkof": 27
-   },
-   "right": [
-    "josh-hayden",
-    "ffr"
-   ],
-   "wrong": [
-    "flock",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Woody Marks",
    "consensus": 16.5,
    "finish": 30.5,
@@ -386,24 +365,24 @@
    ]
   },
   {
-   "player": "Bucky Irving",
-   "consensus": 15.0,
-   "finish": 2.0,
-   "points": 23.5,
-   "kind": "breakout",
+   "player": "Jordan Mason",
+   "consensus": 28.0,
+   "finish": 42.0,
+   "points": 6.8,
+   "kind": "bust",
    "ranks": {
-    "josh-hayden": 18,
-    "flock": 16,
-    "ffr": 14,
-    "kiorkof": 12
+    "josh-hayden": 29,
+    "flock": 25,
+    "ffr": null,
+    "kiorkof": 27
    },
    "right": [
-    "ffr",
-    "kiorkof"
+    "josh-hayden",
+    "ffr"
    ],
    "wrong": [
-    "josh-hayden",
-    "flock"
+    "flock",
+    "kiorkof"
    ]
   },
   {
@@ -424,6 +403,27 @@
     "kiorkof"
    ],
    "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Bucky Irving",
+   "consensus": 15.0,
+   "finish": 2.0,
+   "points": 23.5,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 18,
+    "flock": 16,
+    "ffr": 14,
+    "kiorkof": 12
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
     "flock"
    ]
   }
@@ -533,7 +533,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 7.51,
+   "gap_total": 255.16,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 21.2
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 18.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 3,
+     "finish": 39.0,
+     "gap": 19.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -638,7 +663,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 7.5,
+   "gap_total": 254.54,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 21.2
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 18.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 4,
+     "finish": 39.0,
+     "gap": 17.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -744,7 +794,32 @@
     "hit": false,
     "lean": 7.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 7.55,
+   "gap_total": 256.3,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 25.5
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 2,
+     "finish": 39.0,
+     "gap": 22.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 18.0,
+     "gap": 20.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -851,7 +926,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 20.8
-   }
+   },
+   "accuracy_gap": 8.07,
+   "gap_total": 274.15,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": 26,
+     "finish": 1.0,
+     "gap": 24.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 18.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 44.0,
+     "gap": 18.8
+    }
+   ]
   }
  ],
  "players": [
@@ -955,17 +1055,6 @@
    "kiorkof": 25
   },
   {
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "points": 17.6,
-   "finish": 10.5,
-   "played": true,
-   "josh-hayden": 16,
-   "flock": 17,
-   "ffr": 15,
-   "kiorkof": 21
-  },
-  {
    "player": "Ashton Jeanty",
    "team": "LV",
    "points": 17.6,
@@ -975,6 +1064,17 @@
    "flock": 11,
    "ffr": 13,
    "kiorkof": 15
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "points": 17.6,
+   "finish": 10.5,
+   "played": true,
+   "josh-hayden": 16,
+   "flock": 17,
+   "ffr": 15,
+   "kiorkof": 21
   },
   {
    "player": "Kyren Williams",
@@ -1318,28 +1418,6 @@
    "kiorkof": null
   },
   {
-   "player": "Jeremiyah Love",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 38,
-   "flock": null,
-   "ffr": 29,
-   "kiorkof": 35
-  },
-  {
-   "player": "Zach Charbonnet",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 40,
-   "flock": null,
-   "ffr": 30,
-   "kiorkof": 36
-  },
-  {
    "player": "Brian Robinson Jr.",
    "team": null,
    "points": null,
@@ -1360,6 +1438,28 @@
    "flock": 41,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Jeremiyah Love",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 38,
+   "flock": null,
+   "ffr": 29,
+   "kiorkof": 35
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 40,
+   "flock": null,
+   "ffr": 30,
+   "kiorkof": 36
   }
  ]
 }

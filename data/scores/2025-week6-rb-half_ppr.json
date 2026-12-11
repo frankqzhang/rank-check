@@ -25,12 +25,12 @@
   "Jaylen Warren",
   "David Montgomery",
   "Jahmyr Gibbs",
-  "Javonte Williams",
   "Breece Hall",
+  "Javonte Williams",
   "Tony Pollard",
   "Jacory Croskey-Merritt",
-  "Zach Charbonnet",
   "Kenneth Walker III",
+  "Zach Charbonnet",
   "J.K. Dobbins",
   "Quinshon Judkins",
   "Rhamondre Stevenson"
@@ -425,7 +425,32 @@
     "lean": 1.8,
     "gap": 15.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.35,
+   "gap_total": 213.54,
+   "gap_weight": 33.65,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 14,
+     "finish": 2.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 7,
+     "finish": 32.5,
+     "gap": 12.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -518,7 +543,32 @@
     "lean": 1.8,
     "gap": 15.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.77,
+   "gap_total": 194.24,
+   "gap_weight": 33.65,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 28.5,
+     "gap": 13.3
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 13,
+     "finish": 2.0,
+     "gap": 11.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -621,7 +671,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 16.8
-   }
+   },
+   "accuracy_gap": 6.27,
+   "gap_total": 210.83,
+   "gap_weight": 33.65,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 28.5,
+     "gap": 13.3
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 6,
+     "finish": 32.5,
+     "gap": 13.2
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -716,7 +791,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 12.8
-   }
+   },
+   "accuracy_gap": 6.64,
+   "gap_total": 223.57,
+   "gap_weight": 33.65,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rico Dowdle",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Cam Skattebo",
+     "rank": 22,
+     "finish": 3.0,
+     "gap": 14.0
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 28.5,
+     "gap": 13.3
+    }
+   ]
   }
  ],
  "players": [
@@ -974,17 +1074,6 @@
    "flock": 35
   },
   {
-   "player": "Javonte Williams",
-   "team": "DAL",
-   "points": 5.9,
-   "finish": 32.5,
-   "played": true,
-   "josh-hayden": 6,
-   "kiorkof": 7,
-   "ffr": 6,
-   "flock": 8
-  },
-  {
    "player": "Breece Hall",
    "team": "NYJ",
    "points": 5.9,
@@ -994,6 +1083,17 @@
    "kiorkof": 23,
    "ffr": 26,
    "flock": 12
+  },
+  {
+   "player": "Javonte Williams",
+   "team": "DAL",
+   "points": 5.9,
+   "finish": 32.5,
+   "played": true,
+   "josh-hayden": 6,
+   "kiorkof": 7,
+   "ffr": 6,
+   "flock": 8
   },
   {
    "player": "Tony Pollard",
@@ -1040,17 +1140,6 @@
    "flock": 32
   },
   {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "points": 4.2,
-   "finish": 42.0,
-   "played": true,
-   "josh-hayden": 30,
-   "kiorkof": 30,
-   "ffr": 29,
-   "flock": 31
-  },
-  {
    "player": "Kenneth Walker III",
    "team": "SEA",
    "points": 4.2,
@@ -1060,6 +1149,17 @@
    "kiorkof": 24,
    "ffr": 18,
    "flock": 25
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "points": 4.2,
+   "finish": 42.0,
+   "played": true,
+   "josh-hayden": 30,
+   "kiorkof": 30,
+   "ffr": 29,
+   "flock": 31
   },
   {
    "player": "TreVeyon Henderson",

@@ -18,8 +18,8 @@
   "J.K. Dobbins",
   "De'Von Achane",
   "Ashton Jeanty",
-  "Tony Pollard",
   "Quinshon Judkins",
+  "Tony Pollard",
   "Cam Skattebo",
   "Zach Charbonnet",
   "Jordan Mason",
@@ -368,7 +368,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 25.0
-   }
+   },
+   "accuracy_gap": 5.71,
+   "gap_total": 182.71,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 38.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 12.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -473,7 +498,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 19.2
-   }
+   },
+   "accuracy_gap": 5.9,
+   "gap_total": 188.93,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 16.6
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -579,7 +629,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 5.77,
+   "gap_total": 184.56,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 38.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Jacory Croskey-Merritt",
+     "rank": 28,
+     "finish": 5.0,
+     "gap": 9.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -676,7 +751,32 @@
     "hit": false,
     "lean": 9.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 6.54,
+   "gap_total": 209.32,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 2,
+     "finish": 38.0,
+     "gap": 21.2
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Rachaad White",
+     "rank": 36,
+     "finish": 7.0,
+     "gap": 13.1
+    }
+   ]
   }
  ],
  "players": [
@@ -857,17 +957,6 @@
    "flock": 12
   },
   {
-   "player": "Tony Pollard",
-   "team": "TEN",
-   "points": 13.3,
-   "finish": 18.5,
-   "played": true,
-   "josh-hayden": 23,
-   "kiorkof": 22,
-   "ffr": 22,
-   "flock": 22
-  },
-  {
    "player": "Quinshon Judkins",
    "team": "CLE",
    "points": 13.3,
@@ -877,6 +966,17 @@
    "kiorkof": 7,
    "ffr": 12,
    "flock": 19
+  },
+  {
+   "player": "Tony Pollard",
+   "team": "TEN",
+   "points": 13.3,
+   "finish": 18.5,
+   "played": true,
+   "josh-hayden": 23,
+   "kiorkof": 22,
+   "ffr": 22,
+   "flock": 22
   },
   {
    "player": "Nick Chubb",
@@ -1099,17 +1199,6 @@
    "flock": 34
   },
   {
-   "player": "Tyjae Spears",
-   "team": "TEN",
-   "points": 1.4,
-   "finish": 61.5,
-   "played": true,
-   "josh-hayden": null,
-   "kiorkof": 27,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Sean Tucker",
    "team": "TB",
    "points": 1.4,
@@ -1119,6 +1208,17 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 36
+  },
+  {
+   "player": "Tyjae Spears",
+   "team": "TEN",
+   "points": 1.4,
+   "finish": 61.5,
+   "played": true,
+   "josh-hayden": null,
+   "kiorkof": 27,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Blake Corum",
@@ -1143,17 +1243,6 @@
    "flock": 41
   },
   {
-   "player": "Trey Benson",
-   "team": "ARI",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "kiorkof": 35,
-   "ffr": 30,
-   "flock": null
-  },
-  {
    "player": "Bucky Irving",
    "team": null,
    "points": null,
@@ -1162,6 +1251,17 @@
    "josh-hayden": null,
    "kiorkof": 34,
    "ffr": null,
+   "flock": null
+  },
+  {
+   "player": "Trey Benson",
+   "team": "ARI",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "kiorkof": 35,
+   "ffr": 30,
    "flock": null
   }
  ]

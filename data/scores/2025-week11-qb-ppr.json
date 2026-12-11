@@ -312,7 +312,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 9.4,
+   "gap_total": 175.02,
+   "gap_weight": 18.63,
+   "gap_pool": 23,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 29.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Justin Herbert",
+     "rank": 3,
+     "finish": 31.0,
+     "gap": 23.3
+    },
+    {
+     "player": "Mac Jones",
+     "rank": 10,
+     "finish": 40.0,
+     "gap": 18.3
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -415,7 +440,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 12.0
-   }
+   },
+   "accuracy_gap": 8.72,
+   "gap_total": 162.41,
+   "gap_weight": 18.63,
+   "gap_pool": 23,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 29.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Justin Herbert",
+     "rank": 5,
+     "finish": 31.0,
+     "gap": 20.4
+    },
+    {
+     "player": "Drake Maye",
+     "rank": null,
+     "finish": 12.0,
+     "gap": 12.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -508,7 +558,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 9.41,
+   "gap_total": 175.32,
+   "gap_weight": 18.63,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 3,
+     "finish": 29.0,
+     "gap": 21.6
+    },
+    {
+     "player": "Justin Herbert",
+     "rank": 6,
+     "finish": 31.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Drake Maye",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.7
+    }
+   ]
   }
  ],
  "players": [

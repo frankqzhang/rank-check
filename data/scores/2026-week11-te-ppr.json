@@ -304,7 +304,32 @@
     "lean": 1.7,
     "gap": 9.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.91,
+   "gap_total": 110.86,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 2,
+     "finish": 26.5,
+     "gap": 16.4
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 12.0
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 6,
+     "finish": 34.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -400,7 +425,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 9.7
-   }
+   },
+   "accuracy_gap": 5.69,
+   "gap_total": 106.6,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 3,
+     "finish": 26.5,
+     "gap": 13.8
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 10.9
+    },
+    {
+     "player": "Michael Mayer",
+     "rank": 13,
+     "finish": 53.5,
+     "gap": 8.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -496,7 +546,32 @@
     "hit": false,
     "lean": 1.3,
     "gap": 9.7
-   }
+   },
+   "accuracy_gap": 6.19,
+   "gap_total": 116.02,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 2,
+     "finish": 26.5,
+     "gap": 16.4
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 12.0
+    }
+   ]
   }
  ],
  "players": [
@@ -631,16 +706,6 @@
    "kiorkof": 2
   },
   {
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "points": 3.4,
-   "finish": 31.5,
-   "played": true,
-   "ffr": 12,
-   "flock": 10,
-   "kiorkof": 8
-  },
-  {
    "player": "Gunnar Helm",
    "team": "TEN",
    "points": 3.4,
@@ -649,6 +714,16 @@
    "ffr": null,
    "flock": 15,
    "kiorkof": null
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 3.4,
+   "finish": 31.5,
+   "played": true,
+   "ffr": 12,
+   "flock": 10,
+   "kiorkof": 8
   },
   {
    "player": "Tyler Warren",
@@ -701,16 +776,6 @@
    "kiorkof": 10
   },
   {
-   "player": "Brock Bowers",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 15,
-   "flock": 18,
-   "kiorkof": null
-  },
-  {
    "player": "Dalton Kincaid",
    "team": null,
    "points": null,
@@ -719,6 +784,16 @@
    "ffr": 16,
    "flock": 19,
    "kiorkof": 16
+  },
+  {
+   "player": "Brock Bowers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 15,
+   "flock": 18,
+   "kiorkof": null
   }
  ]
 }

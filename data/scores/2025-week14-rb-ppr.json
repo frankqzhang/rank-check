@@ -20,8 +20,8 @@
   "Omarion Hampton",
   "Javonte Williams",
   "Jonathan Taylor",
-  "Derrick Henry",
   "D'Andre Swift",
+  "Derrick Henry",
   "James Cook III",
   "Bijan Robinson",
   "Quinshon Judkins",
@@ -206,27 +206,6 @@
    ]
   },
   {
-   "player": "Derrick Henry",
-   "consensus": 7.2,
-   "finish": 23.0,
-   "points": 11.2,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 6,
-    "kiorkof": 6,
-    "ffr": 9,
-    "flock": 8
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Chris Rodriguez Jr.",
    "consensus": 28.2,
    "finish": 44.0,
@@ -245,6 +224,27 @@
     "josh-hayden",
     "kiorkof",
     "ffr"
+   ]
+  },
+  {
+   "player": "Derrick Henry",
+   "consensus": 7.2,
+   "finish": 23.0,
+   "points": 11.2,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 6,
+    "kiorkof": 6,
+    "ffr": 9,
+    "flock": 8
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof"
    ]
   },
   {
@@ -403,7 +403,32 @@
     "lean": 3.0,
     "gap": 13.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.77,
+   "gap_total": 192.98,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 20.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 27.5,
+     "gap": 16.5
+    },
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 25.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -496,7 +521,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 6.94,
+   "gap_total": 232.16,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 20.5,
+     "gap": 16.6
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 4,
+     "finish": 27.5,
+     "gap": 14.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -589,7 +639,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 6.84,
+   "gap_total": 228.9,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 20.5,
+     "gap": 21.9
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 4,
+     "finish": 27.5,
+     "gap": 14.6
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 10,
+     "finish": 47.0,
+     "gap": 14.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -682,7 +757,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.72,
+   "gap_total": 224.86,
+   "gap_weight": 33.46,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 4,
+     "finish": 27.5,
+     "gap": 14.6
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 11,
+     "finish": 47.0,
+     "gap": 13.4
+    }
+   ]
   }
  ],
  "players": [
@@ -907,17 +1007,6 @@
    "flock": 2
   },
   {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "points": 11.2,
-   "finish": 23.0,
-   "played": true,
-   "josh-hayden": 6,
-   "kiorkof": 6,
-   "ffr": 9,
-   "flock": 8
-  },
-  {
    "player": "D'Andre Swift",
    "team": "CHI",
    "points": 11.2,
@@ -927,6 +1016,17 @@
    "kiorkof": 20,
    "ffr": 17,
    "flock": 22
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "points": 11.2,
+   "finish": 23.0,
+   "played": true,
+   "josh-hayden": 6,
+   "kiorkof": 6,
+   "ffr": 9,
+   "flock": 8
   },
   {
    "player": "Jordan Mason",
@@ -984,17 +1084,6 @@
    "flock": 27
   },
   {
-   "player": "Tyler Allgeier",
-   "team": "ATL",
-   "points": 8.7,
-   "finish": 31.5,
-   "played": true,
-   "josh-hayden": 34,
-   "kiorkof": 31,
-   "ffr": null,
-   "flock": 31
-  },
-  {
    "player": "Kyle Monangai",
    "team": "CHI",
    "points": 8.7,
@@ -1004,6 +1093,17 @@
    "kiorkof": 21,
    "ffr": 18,
    "flock": 23
+  },
+  {
+   "player": "Tyler Allgeier",
+   "team": "ATL",
+   "points": 8.7,
+   "finish": 31.5,
+   "played": true,
+   "josh-hayden": 34,
+   "kiorkof": 31,
+   "ffr": null,
+   "flock": 31
   },
   {
    "player": "Zach Charbonnet",

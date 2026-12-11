@@ -17,8 +17,8 @@
   "Brock Bowers",
   "Dallas Goedert",
   "Cade Otton",
-  "David Njoku",
-  "Sam LaPorta"
+  "Sam LaPorta",
+  "David Njoku"
  ],
  "surprise_spots": 8,
  "surprise_depth": 16,
@@ -192,7 +192,32 @@
     "gap": 16.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.96,
+   "gap_total": 90.45,
+   "gap_weight": 18.25,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 19.0,
+     "gap": 17.1
+    },
+    {
+     "player": "David Njoku",
+     "rank": 5,
+     "finish": 26.5,
+     "gap": 9.1
+    },
+    {
+     "player": "Noah Gray",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 8.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -275,7 +300,32 @@
     "gap": 11.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.56,
+   "gap_total": 101.52,
+   "gap_weight": 18.25,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 19.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 11.0
+    },
+    {
+     "player": "David Njoku",
+     "rank": 5,
+     "finish": 26.5,
+     "gap": 9.1
+    }
+   ]
   }
  ],
  "players": [
@@ -433,15 +483,6 @@
    "flock": 6
   },
   {
-   "player": "David Njoku",
-   "team": "CLE",
-   "points": 3.4,
-   "finish": 26.5,
-   "played": true,
-   "kiorkof": 5,
-   "flock": 5
-  },
-  {
    "player": "Sam LaPorta",
    "team": "DET",
    "points": 3.4,
@@ -449,6 +490,15 @@
    "played": true,
    "kiorkof": 12,
    "flock": 8
+  },
+  {
+   "player": "David Njoku",
+   "team": "CLE",
+   "points": 3.4,
+   "finish": 26.5,
+   "played": true,
+   "kiorkof": 5,
+   "flock": 5
   }
  ]
 }

@@ -527,7 +527,32 @@
     "lean": 5.8,
     "gap": 14.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.9,
+   "gap_total": 279.88,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Rome Odunze",
+     "rank": 12,
+     "finish": 123.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Drake London",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 18.6
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 16.5
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -622,7 +647,32 @@
     "lean": 4.5,
     "gap": 20.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.89,
+   "gap_total": 279.44,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 17,
+     "finish": 123.0,
+     "gap": 17.0
+    },
+    {
+     "player": "DK Metcalf",
+     "rank": 12,
+     "finish": 78.5,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -728,7 +778,32 @@
     "hit": false,
     "lean": 14.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 8.49,
+   "gap_total": 301.0,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 29.4
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 8,
+     "finish": 123.0,
+     "gap": 22.2
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 16.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -833,7 +908,32 @@
     "hit": false,
     "lean": 10.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 8.22,
+   "gap_total": 291.37,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Tee Higgins",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 12,
+     "finish": 123.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 19.4
+    }
+   ]
   }
  ],
  "players": [
@@ -1388,17 +1488,6 @@
    "kiorkof": null
   },
   {
-   "player": "Kayshon Boutte",
-   "team": "NE",
-   "points": 0,
-   "finish": 123.0,
-   "played": true,
-   "josh-hayden": 39,
-   "flock": 39,
-   "ffr": null,
-   "kiorkof": 34
-  },
-  {
    "player": "Rome Odunze",
    "team": "CHI",
    "points": 0,
@@ -1410,15 +1499,15 @@
    "kiorkof": 12
   },
   {
-   "player": "Cooper Kupp",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 51,
+   "player": "Kayshon Boutte",
+   "team": "NE",
+   "points": 0,
+   "finish": 123.0,
+   "played": true,
+   "josh-hayden": 39,
+   "flock": 39,
    "ffr": null,
-   "kiorkof": null
+   "kiorkof": 34
   },
   {
    "player": "Travis Hunter",
@@ -1430,6 +1519,17 @@
    "flock": 50,
    "ffr": 30,
    "kiorkof": 40
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 51,
+   "ffr": null,
+   "kiorkof": null
   }
  ]
 }

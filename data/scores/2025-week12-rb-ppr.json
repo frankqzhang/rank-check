@@ -471,7 +471,32 @@
     "hit": false,
     "lean": 4.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 5.99,
+   "gap_total": 197.58,
+   "gap_weight": 32.98,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 10,
+     "finish": 38.0,
+     "gap": 11.9
+    },
+    {
+     "player": "Emanuel Wilson",
+     "rank": 15,
+     "finish": 3.0,
+     "gap": 11.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -576,7 +601,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 21.2
-   }
+   },
+   "accuracy_gap": 5.96,
+   "gap_total": 196.6,
+   "gap_weight": 32.98,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 3,
+     "finish": 28.0,
+     "gap": 16.6
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 7,
+     "finish": 38.0,
+     "gap": 14.2
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 5,
+     "finish": 22.5,
+     "gap": 11.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -681,7 +731,32 @@
     "hit": false,
     "lean": 11.2,
     "gap": 16.8
-   }
+   },
+   "accuracy_gap": 5.83,
+   "gap_total": 192.31,
+   "gap_weight": 32.98,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Emanuel Wilson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 3,
+     "finish": 28.0,
+     "gap": 16.6
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 14,
+     "finish": 54.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -786,7 +861,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 16.8
-   }
+   },
+   "accuracy_gap": 5.86,
+   "gap_total": 193.39,
+   "gap_weight": 32.98,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Emanuel Wilson",
+     "rank": 22,
+     "finish": 3.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 9,
+     "finish": 38.0,
+     "gap": 12.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1231,17 +1331,6 @@
    "flock": null
   },
   {
-   "player": "Bucky Irving",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "kiorkof": 36,
-   "ffr": 30,
-   "flock": null
-  },
-  {
    "player": "Josh Jacobs",
    "team": null,
    "points": null,
@@ -1250,6 +1339,17 @@
    "josh-hayden": 36,
    "kiorkof": null,
    "ffr": null,
+   "flock": null
+  },
+  {
+   "player": "Bucky Irving",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "kiorkof": 36,
+   "ffr": 30,
    "flock": null
   }
  ]

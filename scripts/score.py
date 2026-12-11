@@ -26,6 +26,20 @@ Headline metric - surprise calls:
   is cut at the length of the shortest one: a player ranked past that point, or not at all, counts as
   ranked one place past it. Players who did not play are left out.
 
+Accuracy gap (adapted from FantasyPros' draft-accuracy method to weekly boards):
+  Every rank slot is worth the points the player finishing there scores in a typical week: the average over
+  every regular-season week of the three seasons before the one being graded (data/history, from
+  fetch_history.py). A creator's gap on a player is |value of the slot they ranked him - value of the slot he
+  finished|. The graded pool is the consensus top N plus the actual top N, N = the shortest board that week.
+  A pool player missing from a board is ranked one past the end of that board; if he is in the pool only
+  because he finished top N, he gets whichever is worse, that or one past his consensus rank. A player a
+  creator ranked inside the top N who ended up outside the pool adds a penalty: how much worse the creator's
+  gap on him was than the average creator's (nothing if better). Gaps are weighted by consensus rank, full
+  weight down to GAP_WEIGHT[pos][0] and sliding to half weight at GAP_WEIGHT[pos][1].
+    accuracy_gap  weighted gaps plus penalties, divided by the pool's total weight: points off per player.
+                  Lower is better. The season figure pools every week the creator ranked.
+  Players who did not play are left out, as everywhere else.
+
 Other metrics:
   pairwise_accuracy  Of every pair of players a creator ranked, the share they put in the right order
                      (the higher-ranked one scored more). Tied pairs are skipped. Computed on the SHARED
@@ -40,12 +54,16 @@ Other metrics:
 import json
 import re
 import sys
+from functools import lru_cache
 from itertools import combinations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
 SURPRISE_SPOTS = {"WR": 12, "RB": 12, "QB": 8, "TE": 8}  # per position; QB and TE boards are about half as deep
+# accuracy gap weights by consensus rank: full weight through the first number, half weight from the second on
+# (roughly the weekly starters in a 12-team league, then the next tier of streamers)
+GAP_WEIGHT = {"WR": (24, 36), "RB": (24, 36), "QB": (12, 18), "TE": (12, 18)}
 
 
 def key(name):
@@ -176,6 +194,82 @@ def split_rates(breakout, bust):
             "balanced_accuracy": round(sum(both) / len(both), 4) if both else None}
 
 
+@lru_cache(maxsize=None)
+def slot_values(season, pos, fmt):
+    """Points scored by the Nth-best player at the position in a typical week (index 0 = 1st), averaged over
+    every regular-season week of the three seasons before `season`."""
+    weeks = []
+    for s in range(int(season) - 3, int(season)):
+        path = ROOT / "data" / "history" / f"{s}-{pos.lower()}.json"
+        if not path.exists():
+            raise SystemExit(f"missing {path.relative_to(ROOT)}: run python scripts/fetch_history.py {s} {s} {pos}")
+        weeks += [w[fmt] for w in json.loads(path.read_text(encoding="utf-8"))["weeks"].values()]
+    out = []
+    for k in range(max(len(w) for w in weeks)):
+        got = [w[k] for w in weeks if len(w) > k]
+        out.append(sum(got) / len(got))
+    return out
+
+
+def slot_value(values, rank):
+    """Value of a (possibly tied, so fractional) rank slot; ranks past the table take its last value."""
+    if rank >= len(values):
+        return values[-1]
+    lo = int(rank)
+    return values[lo - 1] + (rank - lo) * (values[lo] - values[lo - 1])
+
+
+def accuracy_gaps(board, finish, names, values, pos):
+    """board: {creator: {player_id: board rank}}; finish: actual rank of every player who played.
+
+    Returns ({creator: gap fields}, depth). See the module notes for the method."""
+    ids = list(board)
+    depth = min(len(r) for r in board.values())
+    last = {c: max(board[c].values()) for c in ids}
+    # consensus order of every ranked player who played, from the boards cut at the shortest one
+    ranked = [pid for pid in {p for c in ids for p in board[c]} if pid in finish]
+    cons = {pid: sum(r if (r := board[c].get(pid)) and r <= depth else depth + 1 for c in ids) / len(ids) for pid in ranked}
+    order = dict(zip(ranked, avg_ranks([cons[p] for p in ranked]))) if ranked else {}
+    in_cons = {pid for pid, o in order.items() if o <= depth}
+    pool = in_cons | {pid for pid, f in finish.items() if f <= depth}
+    lo, hi = GAP_WEIGHT[pos]
+
+    def weight(pid):
+        o = order.get(pid)
+        if o is None or o >= hi:
+            return 0.5
+        return 1.0 if o <= lo else 1 - 0.5 * (o - lo) / (hi - lo)
+
+    def predicted(c, pid):
+        r = board[c].get(pid)
+        if r is not None:
+            return r
+        if pid in in_cons:
+            return last[c] + 1
+        return max(last[c] + 1, order.get(pid, len(order) + 1) + 1)
+
+    def gap(c, pid):
+        return abs(slot_value(values, predicted(c, pid)) - slot_value(values, finish[pid]))
+
+    total_weight = sum(weight(p) for p in pool)
+    out = {}
+    for c in ids:
+        misses = [(weight(p) * gap(c, p), p) for p in pool]
+        penalties = []
+        for p, r in board[c].items():
+            if r <= depth and p in finish and p not in pool:
+                avg = sum(gap(o, p) for o in ids) / len(ids)
+                if gap(c, p) > avg:
+                    penalties.append((weight(p) * (gap(c, p) - avg), p))
+        total = sum(m for m, _ in misses) + sum(m for m, _ in penalties)
+        worst = sorted(misses + penalties, key=lambda x: -x[0])[:3]
+        out[c] = {"accuracy_gap": round(total / total_weight, 2), "gap_total": round(total, 2),
+                  "gap_weight": round(total_weight, 2), "gap_pool": len(pool), "gap_penalties": len(penalties),
+                  "biggest_gaps": [{"player": names[p], "rank": board[c].get(p), "finish": finish[p],
+                                    "gap": round(m, 1)} for m, p in worst]}
+    return out, depth
+
+
 HEADLINES = {"balanced": "balanced_accuracy", "breakouts": "breakout_accuracy"}
 
 
@@ -201,6 +295,7 @@ def score_week(season, week, pos, fmt, roster, quiet=False):
             (ids if pid in pts else dnp.setdefault(src["id"], [])).append(pid)
         lists[src["id"]] = ids
     calls, found, depth = surprise_calls(board, finish, pts, names, SURPRISE_SPOTS[pos])
+    gaps_by, _ = accuracy_gaps(board, finish, names, slot_values(season, pos, fmt), pos)
     shared = set.intersection(*(set(v) for v in lists.values()))
 
     scores = []
@@ -232,6 +327,7 @@ def score_week(season, week, pos, fmt, roster, quiet=False):
             "biggest_misses_shared": [{"player": names[i], "ranked_in_pool": r, "finished_in_pool": a,
                                        "points": pts[i]} for _, r, a, i in gaps],
             **calls[src["id"]],
+            **gaps_by[src["id"]],
         })
     scores.sort(key=lambda s: (-(s["balanced_accuracy"] or 0), -s["pairwise_accuracy_shared"]))
 
@@ -276,12 +372,14 @@ def score_season(season, pos, fmt):
         wk = score_week(season, w, pos, fmt, roster, quiet=True)
         surprises += len(wk["surprises"])
         best = max(s["pairwise_accuracy_shared"] for s in wk["scores"])
+        best_gap = min(s["accuracy_gap"] for s in wk["scores"])
         best_by = {m: max((s[f] for s in wk["scores"] if s[f] is not None), default=None) for m, f in HEADLINES.items()}
         for s in wk["scores"]:
             t = tally.setdefault(s["id"], {"id": s["id"], "creator": s["creator"], "weeks": [], "right": 0, "total": 0,
                                            "wins": 0, "top12_hits": 0, "top24_hits": 0, "top12_points": 0.0,
                                            "spearman": [], "weekly": {}, "s_hits": 0, "s_calls": 0, "s_push": 0,
                                            "breakout": [0, 0], "bust": [0, 0],
+                                           "gap_total": 0.0, "gap_weight": 0.0, "gap_wins": 0, "gap_weekly": {},
                                            "wins_by": {m: 0 for m in HEADLINES}, "weekly_by": {m: {} for m in HEADLINES}})
             t["weeks"].append(w)
             t["s_hits"] += s["surprise_calls"][0]
@@ -292,6 +390,10 @@ def score_season(season, pos, fmt):
             for m, f in HEADLINES.items():
                 t["wins_by"][m] += best_by[m] is not None and s[f] == best_by[m]
                 t["weekly_by"][m][w] = s[f]
+            t["gap_total"] += s["gap_total"]
+            t["gap_weight"] += s["gap_weight"]
+            t["gap_wins"] += s["accuracy_gap"] == best_gap
+            t["gap_weekly"][w] = s["accuracy_gap"]
             t["right"] += s["pairwise_shared"][0]
             t["total"] += s["pairwise_shared"][1]
             t["wins"] += s["pairwise_accuracy_shared"] == best
@@ -309,6 +411,8 @@ def score_season(season, pos, fmt):
             "surprise_calls": [t["s_hits"], t["s_calls"]], "surprise_pushes": t["s_push"],
             "breakout_calls": t["breakout"], "bust_calls": t["bust"], **split_rates(t["breakout"], t["bust"]),
             "weeks_won": t["wins_by"]["balanced"], "weeks_won_by": t["wins_by"], "weekly_by": t["weekly_by"],
+            "accuracy_gap": round(t["gap_total"] / t["gap_weight"], 2), "weeks_won_gap": t["gap_wins"],
+            "weekly_gap": t["gap_weekly"],
             "pairwise_accuracy_shared": round(t["right"] / t["total"], 4),
             "pairwise_shared": [t["right"], t["total"]],
             "avg_weekly_accuracy": round(sum(t["weekly"].values()) / n, 4),
@@ -334,6 +438,9 @@ def score_season(season, pos, fmt):
               f"{'%d-%d' % tuple(b['breakout_calls']):>8} {pr(b['breakout_accuracy']):>7} {b['weeks_won_by']['breakouts']:>4} "
               f"{'%d-%d' % tuple(b['bust_calls']):>7} {pr(b['bust_accuracy']):>6} "
               f"{b['surprise_calls'][0]:>4}/{b['surprise_calls'][1]:<4} {pr(b['surprise_accuracy']):>6}")
+    print(f"accuracy gap (points off per player, lower is better; weeks won):")
+    for b in sorted(board, key=lambda b: b["accuracy_gap"]):
+        print(f"  {b['creator']:40} {b['accuracy_gap']:>6.2f} {b['weeks_won_gap']:>4}")
     print(f"{'creator':40} {'weeks':>5} {'pairs ok':>15} {'acc':>6} {'avg wk':>7} {'won':>4} {'rho':>6} {'top12':>6} {'top24':>6} {'top12 pts':>9}")
     for b in board:
         print(f"{b['creator']:40} {b['weeks_scored']:>5} {b['pairwise_shared'][0]:>7}/{b['pairwise_shared'][1]:<7} "

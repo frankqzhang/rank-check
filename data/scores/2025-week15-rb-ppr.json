@@ -375,27 +375,6 @@
    ]
   },
   {
-   "player": "Ashton Jeanty",
-   "consensus": 21.2,
-   "finish": 35.0,
-   "points": 8.2,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 22,
-    "kiorkof": 19,
-    "ffr": 24,
-    "flock": 20
-   },
-   "right": [
-    "josh-hayden",
-    "ffr"
-   ],
-   "wrong": [
-    "kiorkof",
-    "flock"
-   ]
-  },
-  {
    "player": "RJ Harvey",
    "consensus": 13.2,
    "finish": 27.0,
@@ -414,6 +393,27 @@
     "josh-hayden",
     "kiorkof",
     "ffr"
+   ]
+  },
+  {
+   "player": "Ashton Jeanty",
+   "consensus": 21.2,
+   "finish": 35.0,
+   "points": 8.2,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 22,
+    "kiorkof": 19,
+    "ffr": 24,
+    "flock": 20
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof",
+    "flock"
    ]
   },
   {
@@ -526,7 +526,32 @@
     "lean": 4.8,
     "gap": 13.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.01,
+   "gap_total": 234.74,
+   "gap_weight": 33.48,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 20.1
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 15.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -631,7 +656,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 7.58,
+   "gap_total": 253.86,
+   "gap_weight": 33.48,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 20.1
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.7
+    },
+    {
+     "player": "James Cook III",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -734,7 +784,32 @@
     "hit": false,
     "lean": 7.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 7.22,
+   "gap_total": 241.73,
+   "gap_weight": 33.48,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 20.1
+    },
+    {
+     "player": "Travis Etienne Jr.",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 18.7
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -837,7 +912,32 @@
     "hit": false,
     "lean": 6.2,
     "gap": 19.8
-   }
+   },
+   "accuracy_gap": 7.62,
+   "gap_total": 255.03,
+   "gap_weight": 33.48,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Travis Etienne Jr.",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 18.7
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 18.7
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 30.0,
+     "gap": 17.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1249,17 +1349,6 @@
    "flock": 32
   },
   {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "points": 2.9,
-   "finish": 58.5,
-   "played": true,
-   "josh-hayden": 38,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Kenneth Walker III",
    "team": "SEA",
    "points": 2.9,
@@ -1269,6 +1358,17 @@
    "kiorkof": 31,
    "ffr": 27,
    "flock": 25
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "points": 2.9,
+   "finish": 58.5,
+   "played": true,
+   "josh-hayden": 38,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Devin Singletary",

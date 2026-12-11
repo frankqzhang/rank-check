@@ -214,7 +214,32 @@
     "lean": 2.5,
     "gap": 9.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.55,
+   "gap_total": 95.33,
+   "gap_weight": 17.17,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 18.0
+    },
+    {
+     "player": "George Kittle",
+     "rank": 4,
+     "finish": 1.0,
+     "gap": 9.6
+    },
+    {
+     "player": "David Njoku",
+     "rank": 6,
+     "finish": 2.0,
+     "gap": 7.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -310,7 +335,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 5.19,
+   "gap_total": 89.17,
+   "gap_weight": 17.17,
+   "gap_pool": 20,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Juwan Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 8.3
+    },
+    {
+     "player": "George Kittle",
+     "rank": 3,
+     "finish": 1.0,
+     "gap": 7.6
+    }
+   ]
   }
  ],
  "players": [
@@ -477,15 +527,6 @@
    "flock": 16
   },
   {
-   "player": "Dalton Kincaid",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": null,
-   "flock": 18
-  },
-  {
    "player": "Dallas Goedert",
    "team": "PHI",
    "points": null,
@@ -493,6 +534,15 @@
    "played": false,
    "kiorkof": null,
    "flock": 17
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": null,
+   "flock": 18
   }
  ]
 }

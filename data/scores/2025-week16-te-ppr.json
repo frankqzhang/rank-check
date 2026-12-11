@@ -334,7 +334,32 @@
     "lean": 4.0,
     "gap": 9.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.38,
+   "gap_total": 122.24,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 8,
+     "finish": 54.5,
+     "gap": 12.1
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 4,
+     "finish": 23.0,
+     "gap": 10.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -417,7 +442,32 @@
     "gap": 9.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.06,
+   "gap_total": 135.34,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 8,
+     "finish": 83.0,
+     "gap": 12.7
+    },
+    {
+     "player": "Colby Parkinson",
+     "rank": 6,
+     "finish": 37.0,
+     "gap": 11.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -510,7 +560,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 6.89,
+   "gap_total": 132.11,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 4,
+     "finish": 54.5,
+     "gap": 16.4
+    },
+    {
+     "player": "Colby Parkinson",
+     "rank": 7,
+     "finish": 37.0,
+     "gap": 10.7
+    }
+   ]
   }
  ],
  "players": [

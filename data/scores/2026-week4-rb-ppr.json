@@ -411,27 +411,6 @@
    ]
   },
   {
-   "player": "Braelon Allen",
-   "consensus": 20.8,
-   "finish": 33.0,
-   "points": 8.7,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 21,
-    "flock": 20,
-    "ffr": 22,
-    "kiorkof": 20
-   },
-   "right": [
-    "josh-hayden",
-    "ffr"
-   ],
-   "wrong": [
-    "flock",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Kyren Williams",
    "consensus": 13.2,
    "finish": 1.0,
@@ -450,6 +429,27 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Braelon Allen",
+   "consensus": 20.8,
+   "finish": 33.0,
+   "points": 8.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 21,
+    "flock": 20,
+    "ffr": 22,
+    "kiorkof": 20
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "kiorkof"
    ]
   }
  ],
@@ -558,7 +558,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 7.53,
+   "gap_total": 264.38,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 18,
+     "finish": 1.0,
+     "gap": 21.5
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 17.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 20.0,
+     "gap": 14.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -663,7 +688,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 7.64,
+   "gap_total": 268.51,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 17.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 18,
+     "finish": 2.0,
+     "gap": 16.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -769,7 +819,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 15.5
-   }
+   },
+   "accuracy_gap": 7.5,
+   "gap_total": 263.28,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 17.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 15.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -874,7 +949,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 7.34,
+   "gap_total": 257.99,
+   "gap_weight": 35.12,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 17.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 15.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1341,17 +1441,6 @@
    "kiorkof": null
   },
   {
-   "player": "Jadarian Price",
-   "team": "SEA",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 39,
-   "flock": 39,
-   "ffr": 31,
-   "kiorkof": 36
-  },
-  {
    "player": "Rachaad White",
    "team": null,
    "points": null,
@@ -1361,6 +1450,17 @@
    "flock": 40,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Jadarian Price",
+   "team": "SEA",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 39,
+   "flock": 39,
+   "ffr": 31,
+   "kiorkof": 36
   }
  ]
 }

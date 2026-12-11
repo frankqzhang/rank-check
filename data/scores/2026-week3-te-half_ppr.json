@@ -382,7 +382,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 6.85,
+   "gap_total": 138.19,
+   "gap_weight": 20.17,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 12.3
+    },
+    {
+     "player": "George Kittle",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 11.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -485,7 +510,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 6.85,
+   "gap_total": 138.06,
+   "gap_weight": 20.17,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -588,7 +638,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 7.15,
+   "gap_total": 144.1,
+   "gap_weight": 20.17,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 2,
+     "finish": 37.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 11.5
+    }
+   ]
   }
  ],
  "players": [
@@ -793,16 +868,6 @@
    "kiorkof": 10
   },
   {
-   "player": "Hunter Henry",
-   "team": "NE",
-   "points": 1.0,
-   "finish": 56.5,
-   "played": true,
-   "ffr": null,
-   "flock": 18,
-   "kiorkof": null
-  },
-  {
    "player": "Kyle Pitts Sr.",
    "team": "ATL",
    "points": 1.0,
@@ -810,6 +875,16 @@
    "played": true,
    "ffr": 10,
    "flock": 17,
+   "kiorkof": null
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 1.0,
+   "finish": 56.5,
+   "played": true,
+   "ffr": null,
+   "flock": 18,
    "kiorkof": null
   },
   {

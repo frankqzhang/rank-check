@@ -202,7 +202,32 @@
     "gap": 8.7
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.03,
+   "gap_total": 109.58,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Caleb Williams",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 6,
+     "finish": 20.0,
+     "gap": 9.9
+    },
+    {
+     "player": "Michael Penix Jr.",
+     "rank": 16,
+     "finish": 31.0,
+     "gap": 8.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -287,7 +312,32 @@
     "gap": 11.7
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.45,
+   "gap_total": 117.1,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Patrick Mahomes",
+     "rank": 4,
+     "finish": 20.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Caleb Williams",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 10.9
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 9.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -370,7 +420,32 @@
     "gap": 13.7
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.53,
+   "gap_total": 136.74,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": null,
+     "finish": 5.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Jordan Love",
+     "rank": 9,
+     "finish": 26.0,
+     "gap": 11.6
+    }
+   ]
   }
  ],
  "players": [

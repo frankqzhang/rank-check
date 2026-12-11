@@ -25,8 +25,8 @@
   "DK Metcalf",
   "Justin Jefferson",
   "Tetairoa McMillan",
-  "Denzel Boston",
   "Germie Bernard",
+  "Denzel Boston",
   "Garrett Wilson",
   "Nico Collins",
   "Jalen Coker"
@@ -535,7 +535,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 24.2
-   }
+   },
+   "accuracy_gap": 6.24,
+   "gap_total": 225.85,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 8,
+     "finish": 77.5,
+     "gap": 16.0
+    },
+    {
+     "player": "Jalen Coker",
+     "rank": 11,
+     "finish": 80.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -641,7 +666,32 @@
     "hit": false,
     "lean": 8.5,
     "gap": 18.5
-   }
+   },
+   "accuracy_gap": 6.46,
+   "gap_total": 233.91,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 12,
+     "finish": 77.5,
+     "gap": 13.6
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -747,7 +797,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 21.2
-   }
+   },
+   "accuracy_gap": 6.91,
+   "gap_total": 250.34,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Jameson Williams",
+     "rank": 29,
+     "finish": 4.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 15,
+     "finish": 77.5,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -854,7 +929,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 6.63,
+   "gap_total": 240.2,
+   "gap_weight": 36.21,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 11,
+     "finish": 77.5,
+     "gap": 14.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1167,17 +1267,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "points": 6.0,
-   "finish": 39.5,
-   "played": true,
-   "ffr": null,
-   "flock": 43,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Tetairoa McMillan",
    "team": "CAR",
    "points": 6.0,
@@ -1187,6 +1276,17 @@
    "flock": 14,
    "josh-hayden": 14,
    "kiorkof": 17
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "points": 6.0,
+   "finish": 39.5,
+   "played": true,
+   "ffr": null,
+   "flock": 43,
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Malik Washington",
@@ -1222,17 +1322,6 @@
    "kiorkof": 30
   },
   {
-   "player": "Denzel Boston",
-   "team": "CLE",
-   "points": 4.2,
-   "finish": 48.5,
-   "played": true,
-   "ffr": 29,
-   "flock": 28,
-   "josh-hayden": 26,
-   "kiorkof": 28
-  },
-  {
    "player": "Germie Bernard",
    "team": "PIT",
    "points": 4.2,
@@ -1242,6 +1331,17 @@
    "flock": 23,
    "josh-hayden": 23,
    "kiorkof": 22
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "points": 4.2,
+   "finish": 48.5,
+   "played": true,
+   "ffr": 29,
+   "flock": 28,
+   "josh-hayden": 26,
+   "kiorkof": 28
   },
   {
    "player": "Ja'Kobi Lane",
@@ -1365,17 +1465,6 @@
    "kiorkof": 33
   },
   {
-   "player": "Kalif Raymond",
-   "team": "CHI",
-   "points": 0,
-   "finish": 117.0,
-   "played": true,
-   "ffr": null,
-   "flock": 46,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Christian Kirk",
    "team": "SF",
    "points": 0,
@@ -1384,6 +1473,17 @@
    "ffr": null,
    "flock": null,
    "josh-hayden": 37,
+   "kiorkof": null
+  },
+  {
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "points": 0,
+   "finish": 117.0,
+   "played": true,
+   "ffr": null,
+   "flock": 46,
+   "josh-hayden": null,
    "kiorkof": null
   },
   {

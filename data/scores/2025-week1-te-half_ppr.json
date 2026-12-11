@@ -264,7 +264,32 @@
     "lean": 2.5,
     "gap": 14.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.09,
+   "gap_total": 95.41,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Mark Andrews",
+     "rank": 4,
+     "finish": 50.5,
+     "gap": 13.3
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 10.2
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 8,
+     "finish": 34.0,
+     "gap": 7.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -357,19 +382,35 @@
     "hit": false,
     "lean": 2.5,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 5.38,
+   "gap_total": 100.92,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 7,
+     "finish": 50.5,
+     "gap": 10.3
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 6,
+     "finish": 34.0,
+     "gap": 9.5
+    }
+   ]
   }
  ],
  "players": [
-  {
-   "player": "Brock Bowers",
-   "team": "LV",
-   "points": 12.8,
-   "finish": 1.5,
-   "played": true,
-   "flock": 1,
-   "kiorkof": 2
-  },
   {
    "player": "Dalton Kincaid",
    "team": "BUF",
@@ -378,6 +419,15 @@
    "played": true,
    "flock": 13,
    "kiorkof": null
+  },
+  {
+   "player": "Brock Bowers",
+   "team": "LV",
+   "points": 12.8,
+   "finish": 1.5,
+   "played": true,
+   "flock": 1,
+   "kiorkof": 2
   },
   {
    "player": "Travis Kelce",
@@ -470,15 +520,6 @@
    "kiorkof": 15
   },
   {
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "points": 7.9,
-   "finish": 17.5,
-   "played": true,
-   "flock": 12,
-   "kiorkof": 17
-  },
-  {
    "player": "Brenton Strange",
    "team": "JAX",
    "points": 7.9,
@@ -486,6 +527,15 @@
    "played": true,
    "flock": 20,
    "kiorkof": null
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "points": 7.9,
+   "finish": 17.5,
+   "played": true,
+   "flock": 12,
+   "kiorkof": 17
   },
   {
    "player": "David Njoku",

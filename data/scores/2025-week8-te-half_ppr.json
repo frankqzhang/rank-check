@@ -289,7 +289,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 8.3
-   }
+   },
+   "accuracy_gap": 5.4,
+   "gap_total": 97.26,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jake Ferguson",
+     "rank": 3,
+     "finish": 64.5,
+     "gap": 15.7
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 1,
+     "finish": 13.5,
+     "gap": 14.4
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 4,
+     "finish": 1.0,
+     "gap": 8.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -392,7 +417,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 6.24,
+   "gap_total": 112.39,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jake Ferguson",
+     "rank": 2,
+     "finish": 64.5,
+     "gap": 18.3
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 1,
+     "finish": 13.5,
+     "gap": 14.4
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 11.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -485,7 +535,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 4.98,
+   "gap_total": 89.66,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jake Ferguson",
+     "rank": 2,
+     "finish": 64.5,
+     "gap": 18.3
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 1,
+     "finish": 13.5,
+     "gap": 14.4
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 7,
+     "finish": 2.0,
+     "gap": 7.2
+    }
+   ]
   }
  ],
  "players": [

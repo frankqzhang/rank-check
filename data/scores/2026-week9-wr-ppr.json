@@ -18,8 +18,8 @@
   "Denzel Boston",
   "Tetairoa McMillan",
   "Nico Collins",
-  "Jaxon Smith-Njigba",
   "Makai Lemon",
+  "Jaxon Smith-Njigba",
   "Drake London",
   "Rashee Rice",
   "Malik Nabers",
@@ -519,7 +519,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 6.76,
+   "gap_total": 254.58,
+   "gap_weight": 37.67,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 30.5,
+     "gap": 24.6
+    },
+    {
+     "player": "Drake London",
+     "rank": 5,
+     "finish": 34.0,
+     "gap": 13.9
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 10,
+     "finish": 41.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -625,7 +650,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 21.8
-   }
+   },
+   "accuracy_gap": 7.08,
+   "gap_total": 266.51,
+   "gap_weight": 37.67,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 30.5,
+     "gap": 24.6
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 34.0,
+     "gap": 12.8
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 8,
+     "finish": 41.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -732,7 +782,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 21.8
-   }
+   },
+   "accuracy_gap": 6.75,
+   "gap_total": 254.17,
+   "gap_weight": 37.67,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 30.5,
+     "gap": 24.6
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 7,
+     "finish": 41.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Adonai Mitchell",
+     "rank": 29,
+     "finish": 128.5,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -839,7 +914,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.82,
+   "gap_total": 257.07,
+   "gap_weight": 37.67,
+   "gap_pool": 46,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 30.5,
+     "gap": 19.4
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 34.0,
+     "gap": 12.8
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 9,
+     "finish": 41.0,
+     "gap": 11.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1207,17 +1307,6 @@
    "kiorkof": 24
   },
   {
-   "player": "Keenan Allen",
-   "team": "IND",
-   "points": 6.6,
-   "finish": 52.0,
-   "played": true,
-   "ffr": null,
-   "flock": 26,
-   "josh-hayden": 31,
-   "kiorkof": 33
-  },
-  {
    "player": "Jalen Coker",
    "team": "CAR",
    "points": 6.6,
@@ -1238,6 +1327,17 @@
    "flock": 21,
    "josh-hayden": 18,
    "kiorkof": 19
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "IND",
+   "points": 6.6,
+   "finish": 52.0,
+   "played": true,
+   "ffr": null,
+   "flock": 26,
+   "josh-hayden": 31,
+   "kiorkof": 33
   },
   {
    "player": "Antonio Williams",
@@ -1295,17 +1395,6 @@
    "kiorkof": null
   },
   {
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "points": 4.8,
-   "finish": 65.5,
-   "played": true,
-   "ffr": null,
-   "flock": 41,
-   "josh-hayden": 36,
-   "kiorkof": null
-  },
-  {
    "player": "Chris Godwin Jr.",
    "team": "TB",
    "points": 4.8,
@@ -1314,6 +1403,17 @@
    "ffr": null,
    "flock": 48,
    "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "points": 4.8,
+   "finish": 65.5,
+   "played": true,
+   "ffr": null,
+   "flock": 41,
+   "josh-hayden": 36,
    "kiorkof": null
   },
   {
@@ -1383,17 +1483,6 @@
    "kiorkof": 27
   },
   {
-   "player": "Garrett Wilson",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 30,
-   "flock": 50,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "George Pickens",
    "team": null,
    "points": null,
@@ -1405,15 +1494,15 @@
    "kiorkof": 39
   },
   {
-   "player": "Mike Evans",
+   "player": "Garrett Wilson",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "ffr": 29,
-   "flock": null,
+   "ffr": 30,
+   "flock": 50,
    "josh-hayden": null,
-   "kiorkof": 38
+   "kiorkof": null
   },
   {
    "player": "Ladd McConkey",
@@ -1425,6 +1514,17 @@
    "flock": 51,
    "josh-hayden": 40,
    "kiorkof": 40
+  },
+  {
+   "player": "Mike Evans",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 29,
+   "flock": null,
+   "josh-hayden": null,
+   "kiorkof": 38
   }
  ]
 }

@@ -459,26 +459,6 @@
    ]
   },
   {
-   "player": "Malik Nabers",
-   "consensus": 6.0,
-   "finish": 28.0,
-   "points": 9.6,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 5,
-    "flock": 6,
-    "ffr": 9,
-    "kiorkof": 4
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Emeka Egbuka",
    "consensus": 25.0,
    "finish": 3.0,
@@ -496,6 +476,26 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Malik Nabers",
+   "consensus": 6.0,
+   "finish": 28.0,
+   "points": 9.6,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 5,
+    "flock": 6,
+    "ffr": 9,
+    "kiorkof": 4
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof"
    ]
   },
   {
@@ -706,7 +706,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 23.5
-   }
+   },
+   "accuracy_gap": 9.26,
+   "gap_total": 351.73,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 77.0,
+     "gap": 24.8
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 5,
+     "finish": 100.5,
+     "gap": 20.8
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 25,
+     "finish": 1.0,
+     "gap": 20.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -812,7 +837,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 24.0
-   }
+   },
+   "accuracy_gap": 9.64,
+   "gap_total": 366.28,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 77.0,
+     "gap": 29.6
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 24,
+     "finish": 1.0,
+     "gap": 20.4
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 4,
+     "finish": 69.5,
+     "gap": 19.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -917,7 +967,32 @@
     "hit": false,
     "lean": 6.0,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 9.36,
+   "gap_total": 355.62,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 77.0,
+     "gap": 29.6
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 23,
+     "finish": 1.0,
+     "gap": 20.1
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 5,
+     "finish": 69.5,
+     "gap": 18.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -1010,7 +1085,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 21.5
-   }
+   },
+   "accuracy_gap": 9.37,
+   "gap_total": 356.16,
+   "gap_weight": 38.0,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 77.0,
+     "gap": 29.6
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 26,
+     "finish": 1.0,
+     "gap": 21.0
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 8,
+     "finish": 100.5,
+     "gap": 18.0
+    }
+   ]
   }
  ],
  "players": [

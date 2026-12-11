@@ -25,8 +25,8 @@
   "Ladd McConkey",
   "Ja'Marr Chase",
   "Romeo Doubs",
-  "Keon Coleman",
   "A.J. Brown",
+  "Keon Coleman",
   "Marvin Harrison Jr.",
   "Michael Pittman Jr.",
   "Chris Olave",
@@ -542,7 +542,32 @@
     "hit": false,
     "lean": 5.7,
     "gap": 19.3
-   }
+   },
+   "accuracy_gap": 7.89,
+   "gap_total": 286.63,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 24.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 39.0,
+     "gap": 19.7
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 4,
+     "finish": 61.0,
+     "gap": 18.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -649,7 +674,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 24.0
-   }
+   },
+   "accuracy_gap": 8.14,
+   "gap_total": 295.79,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 4,
+     "finish": 61.0,
+     "gap": 18.7
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 7,
+     "finish": 89.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 39.0,
+     "gap": 17.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -756,7 +806,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 14.3
-   }
+   },
+   "accuracy_gap": 8.12,
+   "gap_total": 295.14,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 3,
+     "finish": 61.0,
+     "gap": 20.7
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 24.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 39.0,
+     "gap": 19.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1091,16 +1166,6 @@
    "flock": 35
   },
   {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "points": 4.6,
-   "finish": 61.0,
-   "played": true,
-   "kiorkof": 32,
-   "ffr": 24,
-   "flock": 32
-  },
-  {
    "player": "A.J. Brown",
    "team": "PHI",
    "points": 4.6,
@@ -1109,6 +1174,16 @@
    "kiorkof": 4,
    "ffr": 3,
    "flock": 4
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "points": 4.6,
+   "finish": 61.0,
+   "played": true,
+   "kiorkof": 32,
+   "ffr": 24,
+   "flock": 32
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -1161,6 +1236,16 @@
    "flock": 27
   },
   {
+   "player": "DK Metcalf",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 38,
+   "ffr": 28,
+   "flock": 38
+  },
+  {
    "player": "Tee Higgins",
    "team": null,
    "points": null,
@@ -1169,16 +1254,6 @@
    "kiorkof": 39,
    "ffr": 30,
    "flock": 39
-  },
-  {
-   "player": "Gabe Davis",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 41
   },
   {
    "player": "Jalen McMillan",
@@ -1191,6 +1266,16 @@
    "flock": 42
   },
   {
+   "player": "Gabe Davis",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 41
+  },
+  {
    "player": "Amari Cooper",
    "team": null,
    "points": null,
@@ -1199,16 +1284,6 @@
    "kiorkof": 40,
    "ffr": 29,
    "flock": 40
-  },
-  {
-   "player": "DK Metcalf",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 38,
-   "ffr": 28,
-   "flock": 38
   }
  ]
 }

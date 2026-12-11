@@ -578,7 +578,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 8.95,
+   "gap_total": 327.9,
+   "gap_weight": 36.62,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 3,
+     "finish": 51.0,
+     "gap": 21.7
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 11.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Mike Evans",
+     "rank": 13,
+     "finish": 84.5,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -681,7 +706,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 8.89,
+   "gap_total": 325.75,
+   "gap_weight": 36.62,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 2,
+     "finish": 51.0,
+     "gap": 24.5
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 6,
+     "finish": 53.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Rashid Shaheed",
+     "rank": 21,
+     "finish": 143.0,
+     "gap": 15.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -786,7 +836,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 22.3
-   }
+   },
+   "accuracy_gap": 9.1,
+   "gap_total": 333.27,
+   "gap_weight": 36.62,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 51.0,
+     "gap": 28.5
+    },
+    {
+     "player": "Mike Evans",
+     "rank": 7,
+     "finish": 84.5,
+     "gap": 20.1
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 18.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1101,16 +1176,6 @@
    "flock": 35
   },
   {
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "points": 8.7,
-   "finish": 51.0,
-   "played": true,
-   "kiorkof": 2,
-   "ffr": 1,
-   "flock": 3
-  },
-  {
    "player": "Jerry Jeudy",
    "team": "CLE",
    "points": 8.7,
@@ -1129,6 +1194,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 48
+  },
+  {
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "points": 8.7,
+   "finish": 51.0,
+   "played": true,
+   "kiorkof": 2,
+   "ffr": 1,
+   "flock": 3
   },
   {
    "player": "Davante Adams",

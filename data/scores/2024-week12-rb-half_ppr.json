@@ -18,13 +18,13 @@
   "Derrick Henry",
   "Jaylen Warren",
   "Kenneth Walker III",
-  "Rachaad White",
   "Kyren Williams",
+  "Rachaad White",
   "Rico Dowdle",
   "D'Andre Swift",
   "Roschon Johnson",
-  "James Conner",
   "J.K. Dobbins",
+  "James Conner",
   "Tyrone Tracy Jr.",
   "Joe Mixon",
   "Najee Harris",
@@ -389,7 +389,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 6.75,
+   "gap_total": 223.02,
+   "gap_weight": 33.04,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 31.0,
+     "gap": 24.2
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 3,
+     "finish": 28.5,
+     "gap": 16.0
+    },
+    {
+     "player": "Tony Pollard",
+     "rank": 23,
+     "finish": 5.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -494,7 +519,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 17.7
-   }
+   },
+   "accuracy_gap": 6.53,
+   "gap_total": 215.79,
+   "gap_weight": 33.04,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Joe Mixon",
+     "rank": 1,
+     "finish": 28.5,
+     "gap": 23.5
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 23,
+     "finish": 3.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 6,
+     "finish": 31.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -589,7 +639,32 @@
     "hit": false,
     "lean": 4.3,
     "gap": 17.7
-   }
+   },
+   "accuracy_gap": 6.44,
+   "gap_total": 212.76,
+   "gap_weight": 33.04,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 31.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 25,
+     "finish": 3.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 4,
+     "finish": 28.5,
+     "gap": 14.2
+    }
+   ]
   }
  ],
  "players": [
@@ -744,16 +819,6 @@
    "flock": 8
   },
   {
-   "player": "Rachaad White",
-   "team": "TB",
-   "points": 11.2,
-   "finish": 16.5,
-   "played": true,
-   "kiorkof": 21,
-   "ffr": 17,
-   "flock": 19
-  },
-  {
    "player": "Kyren Williams",
    "team": "LAR",
    "points": 11.2,
@@ -762,6 +827,16 @@
    "kiorkof": 9,
    "ffr": 8,
    "flock": 6
+  },
+  {
+   "player": "Rachaad White",
+   "team": "TB",
+   "points": 11.2,
+   "finish": 16.5,
+   "played": true,
+   "kiorkof": 21,
+   "ffr": 17,
+   "flock": 19
   },
   {
    "player": "Kareem Hunt",
@@ -804,16 +879,6 @@
    "flock": 33
   },
   {
-   "player": "James Conner",
-   "team": "ARI",
-   "points": 7.4,
-   "finish": 25.5,
-   "played": true,
-   "kiorkof": 6,
-   "ffr": 9,
-   "flock": 10
-  },
-  {
    "player": "J.K. Dobbins",
    "team": "LAC",
    "points": 7.4,
@@ -822,6 +887,16 @@
    "kiorkof": 16,
    "ffr": 14,
    "flock": 14
+  },
+  {
+   "player": "James Conner",
+   "team": "ARI",
+   "points": 7.4,
+   "finish": 25.5,
+   "played": true,
+   "kiorkof": 6,
+   "ffr": 9,
+   "flock": 10
   },
   {
    "player": "Gus Edwards",

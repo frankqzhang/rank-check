@@ -249,7 +249,32 @@
     "lean": 1.0,
     "gap": 9.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.84,
+   "gap_total": 139.13,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 15.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Justin Herbert",
+     "rank": 3,
+     "finish": 17.0,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -342,7 +367,32 @@
     "lean": 1.0,
     "gap": 9.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.28,
+   "gap_total": 129.28,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 17.7
+    },
+    {
+     "player": "Davis Mills",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 11.9
+    },
+    {
+     "player": "Bo Nix",
+     "rank": 9,
+     "finish": 25.0,
+     "gap": 9.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -435,7 +485,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 7.2,
+   "gap_total": 127.88,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 15.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 4,
+     "finish": 19.0,
+     "gap": 12.0
+    }
+   ]
   }
  ],
  "players": [

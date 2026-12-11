@@ -468,7 +468,32 @@
     "hit": false,
     "lean": 4.3,
     "gap": 27.7
-   }
+   },
+   "accuracy_gap": 6.15,
+   "gap_total": 238.12,
+   "gap_weight": 38.75,
+   "gap_pool": 48,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 33,
+     "finish": 1.0,
+     "gap": 21.5
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 17.2
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 8,
+     "finish": 54.0,
+     "gap": 15.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -574,7 +599,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 14.7
-   }
+   },
+   "accuracy_gap": 6.33,
+   "gap_total": 245.4,
+   "gap_weight": 38.75,
+   "gap_pool": 48,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 25,
+     "finish": 1.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 9,
+     "finish": 54.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 8,
+     "finish": 41.0,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -680,7 +730,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 25.3
-   }
+   },
+   "accuracy_gap": 6.64,
+   "gap_total": 257.41,
+   "gap_weight": 38.75,
+   "gap_pool": 48,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 28,
+     "finish": 1.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 7,
+     "finish": 54.0,
+     "gap": 16.8
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 12,
+     "finish": 61.5,
+     "gap": 13.9
+    }
+   ]
   }
  ],
  "players": [
@@ -835,16 +910,6 @@
    "flock": 15
   },
   {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "points": 15.4,
-   "finish": 17.5,
-   "played": true,
-   "josh-hayden": null,
-   "kiorkof": null,
-   "flock": 35
-  },
-  {
    "player": "Jonathan Taylor",
    "team": "IND",
    "points": 15.4,
@@ -853,6 +918,16 @@
    "josh-hayden": 6,
    "kiorkof": 9,
    "flock": 6
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "points": 15.4,
+   "finish": 17.5,
+   "played": true,
+   "josh-hayden": null,
+   "kiorkof": null,
+   "flock": 35
   },
   {
    "player": "Travis Etienne Jr.",
@@ -1025,22 +1100,22 @@
    "flock": 11
   },
   {
-   "player": "Devin Singletary",
-   "team": "NYG",
-   "points": 5.1,
-   "finish": 48.0,
-   "played": true,
-   "josh-hayden": 36,
-   "kiorkof": null,
-   "flock": null
-  },
-  {
    "player": "Audric Estime",
    "team": "NO",
    "points": 5.1,
    "finish": 48.0,
    "played": true,
    "josh-hayden": 33,
+   "kiorkof": null,
+   "flock": null
+  },
+  {
+   "player": "Devin Singletary",
+   "team": "NYG",
+   "points": 5.1,
+   "finish": 48.0,
+   "played": true,
+   "josh-hayden": 36,
    "kiorkof": null,
    "flock": null
   },
@@ -1105,16 +1180,6 @@
    "flock": null
   },
   {
-   "player": "Woody Marks",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 39,
-   "kiorkof": 35,
-   "flock": 39
-  },
-  {
    "player": "Devin Neal",
    "team": "NO",
    "points": null,
@@ -1133,6 +1198,16 @@
    "josh-hayden": null,
    "kiorkof": 36,
    "flock": null
+  },
+  {
+   "player": "Woody Marks",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 39,
+   "kiorkof": 35,
+   "flock": 39
   }
  ]
 }

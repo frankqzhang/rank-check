@@ -517,7 +517,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 18.2
-   }
+   },
+   "accuracy_gap": 6.13,
+   "gap_total": 233.87,
+   "gap_weight": 38.17,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 34.5,
+     "gap": 23.0
+    },
+    {
+     "player": "Drake London",
+     "rank": 5,
+     "finish": 31.0,
+     "gap": 11.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 10,
+     "finish": 44.0,
+     "gap": 10.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -624,7 +649,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 21.8
-   }
+   },
+   "accuracy_gap": 6.13,
+   "gap_total": 234.15,
+   "gap_weight": 38.17,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 34.5,
+     "gap": 23.0
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 7,
+     "finish": 44.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Adonai Mitchell",
+     "rank": 29,
+     "finish": 127.5,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -731,7 +781,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 18.2
-   }
+   },
+   "accuracy_gap": 6.39,
+   "gap_total": 243.82,
+   "gap_weight": 38.17,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 34.5,
+     "gap": 18.4
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 9,
+     "finish": 44.0,
+     "gap": 11.0
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 31.0,
+     "gap": 10.5
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -837,7 +912,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 21.8
-   }
+   },
+   "accuracy_gap": 6.54,
+   "gap_total": 249.42,
+   "gap_weight": 38.17,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 34.5,
+     "gap": 23.0
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 8,
+     "finish": 44.0,
+     "gap": 11.7
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 31.0,
+     "gap": 10.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1106,17 +1206,6 @@
    "kiorkof": null
   },
   {
-   "player": "Khalil Shakir",
-   "team": "BUF",
-   "points": 7.8,
-   "finish": 38.5,
-   "played": true,
-   "ffr": null,
-   "flock": 38,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Xavier Worthy",
    "team": "KC",
    "points": 7.8,
@@ -1124,6 +1213,17 @@
    "played": true,
    "ffr": null,
    "flock": 45,
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "points": 7.8,
+   "finish": 38.5,
+   "played": true,
+   "ffr": null,
+   "flock": 38,
    "josh-hayden": null,
    "kiorkof": null
   },
@@ -1271,6 +1371,17 @@
    "kiorkof": null
   },
   {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 3.8,
+   "finish": 63.0,
+   "played": true,
+   "ffr": 22,
+   "flock": 20,
+   "josh-hayden": null,
+   "kiorkof": 25
+  },
+  {
    "player": "Chris Godwin Jr.",
    "team": "TB",
    "points": 3.8,
@@ -1291,17 +1402,6 @@
    "flock": 41,
    "josh-hayden": 36,
    "kiorkof": null
-  },
-  {
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "points": 3.8,
-   "finish": 63.0,
-   "played": true,
-   "ffr": 22,
-   "flock": 20,
-   "josh-hayden": null,
-   "kiorkof": 25
   },
   {
    "player": "Keon Coleman",
@@ -1326,17 +1426,6 @@
    "kiorkof": 36
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "team": "HOU",
-   "points": 3.0,
-   "finish": 73.5,
-   "played": true,
-   "ffr": null,
-   "flock": 44,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Jordyn Tyson",
    "team": "NO",
    "points": 3.0,
@@ -1348,13 +1437,13 @@
    "kiorkof": null
   },
   {
-   "player": "Devaughn Vele",
-   "team": "NO",
-   "points": 2.7,
-   "finish": 78.5,
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "points": 3.0,
+   "finish": 73.5,
    "played": true,
    "ffr": null,
-   "flock": 42,
+   "flock": 44,
    "josh-hayden": null,
    "kiorkof": null
   },
@@ -1368,6 +1457,17 @@
    "flock": 24,
    "josh-hayden": 23,
    "kiorkof": 23
+  },
+  {
+   "player": "Devaughn Vele",
+   "team": "NO",
+   "points": 2.7,
+   "finish": 78.5,
+   "played": true,
+   "ffr": null,
+   "flock": 42,
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Adonai Mitchell",
@@ -1392,6 +1492,17 @@
    "kiorkof": 40
   },
   {
+   "player": "George Pickens",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 31,
+   "flock": 49,
+   "josh-hayden": 39,
+   "kiorkof": 39
+  },
+  {
    "player": "Mike Evans",
    "team": null,
    "points": null,
@@ -1412,17 +1523,6 @@
    "flock": 50,
    "josh-hayden": null,
    "kiorkof": null
-  },
-  {
-   "player": "George Pickens",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 31,
-   "flock": 49,
-   "josh-hayden": 39,
-   "kiorkof": 39
   }
  ]
 }

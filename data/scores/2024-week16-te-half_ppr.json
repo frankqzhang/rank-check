@@ -15,8 +15,8 @@
   "Jake Ferguson",
   "Travis Kelce",
   "T.J. Hockenson",
-  "Dalton Kincaid",
   "Trey McBride",
+  "Dalton Kincaid",
   "Pat Freiermuth",
   "Brenton Strange"
  ],
@@ -219,7 +219,32 @@
     "gap": 35.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.85,
+   "gap_total": 93.04,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 29.5,
+     "gap": 19.8
+    },
+    {
+     "player": "Brenton Strange",
+     "rank": 8,
+     "finish": 45.5,
+     "gap": 9.2
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 9,
+     "finish": 29.5,
+     "gap": 6.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -304,7 +329,32 @@
     "gap": 17.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.19,
+   "gap_total": 99.45,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 29.5,
+     "gap": 19.8
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 6,
+     "finish": 26.5,
+     "gap": 8.2
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 5,
+     "finish": 21.0,
+     "gap": 7.6
+    }
+   ]
   }
  ],
  "players": [
@@ -435,15 +485,6 @@
    "flock": 6
   },
   {
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "points": 3.5,
-   "finish": 29.5,
-   "played": true,
-   "kiorkof": 9,
-   "flock": 9
-  },
-  {
    "player": "Trey McBride",
    "team": "ARI",
    "points": 3.5,
@@ -451,6 +492,15 @@
    "played": true,
    "kiorkof": 1,
    "flock": 1
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 3.5,
+   "finish": 29.5,
+   "played": true,
+   "kiorkof": 9,
+   "flock": 9
   },
   {
    "player": "Pat Freiermuth",
@@ -462,15 +512,6 @@
    "flock": 13
   },
   {
-   "player": "Kyle Pitts Sr.",
-   "team": "ATL",
-   "points": 1.2,
-   "finish": 45.5,
-   "played": true,
-   "kiorkof": null,
-   "flock": 15
-  },
-  {
    "player": "Brenton Strange",
    "team": "JAX",
    "points": 1.2,
@@ -478,6 +519,15 @@
    "played": true,
    "kiorkof": 8,
    "flock": 11
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 1.2,
+   "finish": 45.5,
+   "played": true,
+   "kiorkof": null,
+   "flock": 15
   },
   {
    "player": "Cade Otton",

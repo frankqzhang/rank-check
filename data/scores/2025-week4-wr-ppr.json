@@ -12,8 +12,8 @@
   "Quentin Johnston",
   "Justin Jefferson",
   "Garrett Wilson",
-  "Emeka Egbuka",
   "Deebo Samuel Sr.",
+  "Emeka Egbuka",
   "Courtland Sutton",
   "Xavier Worthy",
   "Rome Odunze",
@@ -351,27 +351,6 @@
    ]
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "consensus": 30.8,
-   "finish": 14.0,
-   "points": 18.6,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": null,
-    "flock": 30,
-    "ffr": null,
-    "kiorkof": 34
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "ffr",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Quentin Johnston",
    "consensus": 22.8,
    "finish": 6.0,
@@ -390,6 +369,27 @@
    "wrong": [
     "josh-hayden",
     "flock"
+   ]
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "consensus": 30.8,
+   "finish": 14.0,
+   "points": 18.6,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": null,
+    "flock": 30,
+    "ffr": null,
+    "kiorkof": 34
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "ffr",
+    "kiorkof"
    ]
   },
   {
@@ -518,7 +518,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 16.8
-   }
+   },
+   "accuracy_gap": 7.43,
+   "gap_total": 249.75,
+   "gap_weight": 33.62,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 77.5,
+     "gap": 21.7
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 25.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 7,
+     "finish": 53.0,
+     "gap": 15.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -621,7 +646,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 7.25,
+   "gap_total": 243.88,
+   "gap_weight": 33.62,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 7,
+     "finish": 93.0,
+     "gap": 21.1
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 18.8
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 15,
+     "finish": 77.5,
+     "gap": 14.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -724,7 +774,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 7.16,
+   "gap_total": 240.78,
+   "gap_weight": 33.62,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 77.5,
+     "gap": 21.7
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 18.8
+    },
+    {
+     "player": "George Pickens",
+     "rank": 22,
+     "finish": 2.0,
+     "gap": 16.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -817,7 +892,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 7.72,
+   "gap_total": 259.59,
+   "gap_weight": 33.62,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 3,
+     "finish": 77.5,
+     "gap": 25.7
+    },
+    {
+     "player": "Ladd McConkey",
+     "rank": 13,
+     "finish": 99.0,
+     "gap": 17.5
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 19,
+     "finish": 93.0,
+     "gap": 14.2
+    }
+   ]
   }
  ],
  "players": [
@@ -921,17 +1021,6 @@
    "kiorkof": 10
   },
   {
-   "player": "Emeka Egbuka",
-   "team": "TB",
-   "points": 20.1,
-   "finish": 11.5,
-   "played": true,
-   "josh-hayden": 15,
-   "flock": 12,
-   "ffr": 5,
-   "kiorkof": 13
-  },
-  {
    "player": "Deebo Samuel Sr.",
    "team": "WAS",
    "points": 20.1,
@@ -941,6 +1030,17 @@
    "flock": 22,
    "ffr": 18,
    "kiorkof": 20
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "points": 20.1,
+   "finish": 11.5,
+   "played": true,
+   "josh-hayden": 15,
+   "flock": 12,
+   "ffr": 5,
+   "kiorkof": 13
   },
   {
    "player": "Courtland Sutton",
@@ -1174,15 +1274,15 @@
    "kiorkof": 16
   },
   {
-   "player": "DJ Moore",
-   "team": "CHI",
+   "player": "Jaylen Waddle",
+   "team": "MIA",
    "points": 7.8,
    "finish": 48.0,
    "played": true,
-   "josh-hayden": 29,
-   "flock": 29,
+   "josh-hayden": 35,
+   "flock": 31,
    "ffr": null,
-   "kiorkof": 35
+   "kiorkof": 28
   },
   {
    "player": "Jerry Jeudy",
@@ -1196,15 +1296,15 @@
    "kiorkof": null
   },
   {
-   "player": "Jaylen Waddle",
-   "team": "MIA",
+   "player": "DJ Moore",
+   "team": "CHI",
    "points": 7.8,
    "finish": 48.0,
    "played": true,
-   "josh-hayden": 35,
-   "flock": 31,
+   "josh-hayden": 29,
+   "flock": 29,
    "ffr": null,
-   "kiorkof": 28
+   "kiorkof": 35
   },
   {
    "player": "Keon Coleman",
@@ -1262,17 +1362,6 @@
    "kiorkof": null
   },
   {
-   "player": "Josh Downs",
-   "team": "IND",
-   "points": 6.4,
-   "finish": 59.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 44,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Jauan Jennings",
    "team": "SF",
    "points": 6.4,
@@ -1281,6 +1370,17 @@
    "josh-hayden": null,
    "flock": 32,
    "ffr": 28,
+   "kiorkof": null
+  },
+  {
+   "player": "Josh Downs",
+   "team": "IND",
+   "points": 6.4,
+   "finish": 59.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 44,
+   "ffr": null,
    "kiorkof": null
   },
   {

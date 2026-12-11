@@ -17,8 +17,8 @@
   "Chris Olave",
   "Ladd McConkey",
   "Puka Nacua",
-  "Tetairoa McMillan",
   "Quentin Johnston",
+  "Tetairoa McMillan",
   "Wan'Dale Robinson",
   "DeVonta Smith",
   "Emeka Egbuka",
@@ -247,27 +247,6 @@
    ]
   },
   {
-   "player": "Brian Thomas Jr.",
-   "consensus": 28.0,
-   "finish": 66.5,
-   "points": 4.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 27,
-    "flock": 23,
-    "ffr": null,
-    "kiorkof": null
-   },
-   "right": [
-    "ffr",
-    "kiorkof"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "flock"
-   ]
-  },
-  {
    "player": "Jaylen Waddle",
    "consensus": 10.5,
    "finish": 49.0,
@@ -286,6 +265,27 @@
    "wrong": [
     "josh-hayden",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Brian Thomas Jr.",
+   "consensus": 28.0,
+   "finish": 66.5,
+   "points": 4.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 27,
+    "flock": 23,
+    "ffr": null,
+    "kiorkof": null
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
    ]
   },
   {
@@ -643,7 +643,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 9.08,
+   "gap_total": 333.67,
+   "gap_weight": 36.75,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 7,
+     "finish": 132.5,
+     "gap": 23.2
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 4,
+     "finish": 71.0,
+     "gap": 22.6
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 15,
+     "finish": 1.0,
+     "gap": 19.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -748,7 +773,32 @@
     "hit": false,
     "lean": 6.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 9.59,
+   "gap_total": 352.45,
+   "gap_weight": 36.75,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 71.0,
+     "gap": 27.4
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 6,
+     "finish": 132.5,
+     "gap": 24.2
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 24,
+     "finish": 1.0,
+     "gap": 22.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -851,7 +901,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 9.23,
+   "gap_total": 339.35,
+   "gap_weight": 36.75,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 71.0,
+     "gap": 27.4
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 5,
+     "finish": 132.5,
+     "gap": 25.5
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 18.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -954,7 +1029,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 20.8
-   }
+   },
+   "accuracy_gap": 9.65,
+   "gap_total": 354.58,
+   "gap_weight": 36.75,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 71.0,
+     "gap": 32.5
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 4,
+     "finish": 132.5,
+     "gap": 27.2
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 21,
+     "finish": 1.0,
+     "gap": 21.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1102,17 +1202,6 @@
    "kiorkof": 11
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 13.9,
-   "finish": 20.5,
-   "played": true,
-   "josh-hayden": 12,
-   "flock": 20,
-   "ffr": 13,
-   "kiorkof": 13
-  },
-  {
    "player": "Jauan Jennings",
    "team": "SF",
    "points": 13.9,
@@ -1122,6 +1211,17 @@
    "flock": 36,
    "ffr": null,
    "kiorkof": 32
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 13.9,
+   "finish": 20.5,
+   "played": true,
+   "josh-hayden": 12,
+   "flock": 20,
+   "ffr": 13,
+   "kiorkof": 13
   },
   {
    "player": "Kayshon Boutte",
@@ -1190,17 +1290,6 @@
    "kiorkof": 29
   },
   {
-   "player": "Tetairoa McMillan",
-   "team": "CAR",
-   "points": 11.3,
-   "finish": 29.5,
-   "played": true,
-   "josh-hayden": 11,
-   "flock": 14,
-   "ffr": 17,
-   "kiorkof": 27
-  },
-  {
    "player": "Quentin Johnston",
    "team": "LAC",
    "points": 11.3,
@@ -1210,6 +1299,17 @@
    "flock": 38,
    "ffr": 25,
    "kiorkof": 36
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "points": 11.3,
+   "finish": 29.5,
+   "played": true,
+   "josh-hayden": 11,
+   "flock": 14,
+   "ffr": 17,
+   "kiorkof": 27
   },
   {
    "player": "Deebo Samuel Sr.",
@@ -1278,17 +1378,6 @@
    "kiorkof": 18
   },
   {
-   "player": "Keenan Allen",
-   "team": "LAC",
-   "points": 7.0,
-   "finish": 49.0,
-   "played": true,
-   "josh-hayden": 37,
-   "flock": 40,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Jaylen Waddle",
    "team": "MIA",
    "points": 7.0,
@@ -1298,6 +1387,17 @@
    "flock": 11,
    "ffr": 11,
    "kiorkof": 10
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "LAC",
+   "points": 7.0,
+   "finish": 49.0,
+   "played": true,
+   "josh-hayden": 37,
+   "flock": 40,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Michael Wilson",

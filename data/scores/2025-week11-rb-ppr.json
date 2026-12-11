@@ -205,27 +205,6 @@
    ]
   },
   {
-   "player": "Javonte Williams",
-   "consensus": 7.5,
-   "finish": 26.0,
-   "points": 10.3,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 7,
-    "kiorkof": 8,
-    "ffr": 8,
-    "flock": 7
-   },
-   "right": [
-    "kiorkof",
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "flock"
-   ]
-  },
-  {
    "player": "Kenneth Walker III",
    "consensus": 27.5,
    "finish": 9.0,
@@ -243,6 +222,27 @@
    "wrong": [
     "josh-hayden",
     "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "Javonte Williams",
+   "consensus": 7.5,
+   "finish": 26.0,
+   "points": 10.3,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 7,
+    "kiorkof": 8,
+    "ffr": 8,
+    "flock": 7
+   },
+   "right": [
+    "kiorkof",
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
     "flock"
    ]
   },
@@ -477,7 +477,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 28.8
-   }
+   },
+   "accuracy_gap": 6.06,
+   "gap_total": 210.95,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 3,
+     "finish": 49.5,
+     "gap": 22.2
+    },
+    {
+     "player": "Sean Tucker",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Kimani Vidal",
+     "rank": 17,
+     "finish": 55.0,
+     "gap": 11.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -580,7 +605,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 18.5
-   }
+   },
+   "accuracy_gap": 6.39,
+   "gap_total": 222.32,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 6,
+     "finish": 49.5,
+     "gap": 18.0
+    },
+    {
+     "player": "Sean Tucker",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 15.2
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 7,
+     "finish": 26.0,
+     "gap": 10.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -683,7 +733,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 6.46,
+   "gap_total": 224.68,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 4,
+     "finish": 49.5,
+     "gap": 20.3
+    },
+    {
+     "player": "Sean Tucker",
+     "rank": 30,
+     "finish": 2.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Quinshon Judkins",
+     "rank": 13,
+     "finish": 43.0,
+     "gap": 10.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -776,7 +851,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 6.41,
+   "gap_total": 223.04,
+   "gap_weight": 34.79,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 3,
+     "finish": 49.5,
+     "gap": 22.2
+    },
+    {
+     "player": "Sean Tucker",
+     "rank": 34,
+     "finish": 2.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 8,
+     "finish": 32.0,
+     "gap": 11.6
+    }
+   ]
   }
  ],
  "players": [

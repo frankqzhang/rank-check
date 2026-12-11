@@ -114,7 +114,32 @@
    },
    "worst_call": null,
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 3.57,
+   "gap_total": 59.43,
+   "gap_weight": 16.67,
+   "gap_pool": 19,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Sam Darnold",
+     "rank": 12,
+     "finish": 2.0,
+     "gap": 11.7
+    },
+    {
+     "player": "Jordan Love",
+     "rank": 6,
+     "finish": 16.0,
+     "gap": 7.4
+    },
+    {
+     "player": "Kyler Murray",
+     "rank": 4,
+     "finish": 10.0,
+     "gap": 6.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -187,7 +212,32 @@
     "gap": 9.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 2.77,
+   "gap_total": 46.12,
+   "gap_weight": 16.67,
+   "gap_pool": 19,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jared Goff",
+     "rank": 12,
+     "finish": 6.0,
+     "gap": 4.7
+    },
+    {
+     "player": "Sam Darnold",
+     "rank": 4,
+     "finish": 2.0,
+     "gap": 4.2
+    },
+    {
+     "player": "Caleb Williams",
+     "rank": 11,
+     "finish": 18.0,
+     "gap": 4.0
+    }
+   ]
   }
  ],
  "players": [

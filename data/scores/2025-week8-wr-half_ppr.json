@@ -512,7 +512,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 6.4,
+   "gap_total": 231.08,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 3,
+     "finish": 26.5,
+     "gap": 14.0
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 9,
+     "finish": 55.0,
+     "gap": 12.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -619,7 +644,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 7.02,
+   "gap_total": 253.57,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 26.5,
+     "gap": 16.4
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 6,
+     "finish": 55.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -726,7 +776,32 @@
     "hit": false,
     "lean": 2.8,
     "gap": 12.8
-   }
+   },
+   "accuracy_gap": 6.92,
+   "gap_total": 249.96,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Emeka Egbuka",
+     "rank": 4,
+     "finish": 55.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 26.5,
+     "gap": 16.4
+    },
+    {
+     "player": "Quentin Johnston",
+     "rank": 17,
+     "finish": 115.5,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -832,7 +907,32 @@
     "hit": false,
     "lean": 2.8,
     "gap": 12.8
-   }
+   },
+   "accuracy_gap": 6.95,
+   "gap_total": 251.15,
+   "gap_weight": 36.12,
+   "gap_pool": 44,
+   "gap_penalties": 4,
+   "biggest_gaps": [
+    {
+     "player": "Emeka Egbuka",
+     "rank": 2,
+     "finish": 55.0,
+     "gap": 22.1
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Ladd McConkey",
+     "rank": null,
+     "finish": 5.5,
+     "gap": 13.2
+    }
+   ]
   }
  ],
  "players": [
@@ -969,17 +1069,6 @@
    "kiorkof": 25
   },
   {
-   "player": "Josh Downs",
-   "team": "IND",
-   "points": 11.4,
-   "finish": 21.0,
-   "played": true,
-   "josh-hayden": 37,
-   "flock": null,
-   "ffr": null,
-   "kiorkof": 36
-  },
-  {
    "player": "Jayden Higgins",
    "team": "HOU",
    "points": 11.4,
@@ -989,6 +1078,17 @@
    "flock": null,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Josh Downs",
+   "team": "IND",
+   "points": 11.4,
+   "finish": 21.0,
+   "played": true,
+   "josh-hayden": 37,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": 36
   },
   {
    "player": "DeVonta Smith",
@@ -1024,17 +1124,6 @@
    "kiorkof": 3
   },
   {
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "points": 10.9,
-   "finish": 26.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 2,
-   "ffr": 3,
-   "kiorkof": 2
-  },
-  {
    "player": "Tee Higgins",
    "team": "CIN",
    "points": 10.9,
@@ -1044,6 +1133,17 @@
    "flock": 19,
    "ffr": 26,
    "kiorkof": 12
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": 10.9,
+   "finish": 26.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 2,
+   "ffr": 3,
+   "kiorkof": 2
   },
   {
    "player": "Zay Flowers",
@@ -1376,17 +1476,6 @@
    "kiorkof": 38
   },
   {
-   "player": "Chris Godwin Jr.",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 29,
-   "kiorkof": null
-  },
-  {
    "player": "Christian Kirk",
    "team": null,
    "points": null,
@@ -1395,6 +1484,17 @@
    "josh-hayden": null,
    "flock": 43,
    "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": 29,
    "kiorkof": null
   }
  ]

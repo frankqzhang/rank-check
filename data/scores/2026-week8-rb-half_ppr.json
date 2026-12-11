@@ -16,8 +16,8 @@
   "Jonah Coleman",
   "James Cook III",
   "Blake Corum",
-  "Rachaad White",
   "Derrick Henry",
+  "Rachaad White",
   "Kyren Williams",
   "Chase Brown",
   "Rhamondre Stevenson",
@@ -403,7 +403,32 @@
     "lean": 2.5,
     "gap": 18.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.4,
+   "gap_total": 246.24,
+   "gap_weight": 33.29,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kenneth Walker III",
+     "rank": 2,
+     "finish": 24.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 28.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Tyler Allgeier",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -510,7 +535,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 23.5
-   }
+   },
+   "accuracy_gap": 7.62,
+   "gap_total": 253.63,
+   "gap_weight": 33.29,
+   "gap_pool": 38,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 19.4
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 15.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -615,7 +665,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 18.5
-   }
+   },
+   "accuracy_gap": 7.53,
+   "gap_total": 250.84,
+   "gap_weight": 33.29,
+   "gap_pool": 38,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 19.4
+    },
+    {
+     "player": "Tony Pollard",
+     "rank": 24,
+     "finish": 3.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 15.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -722,7 +797,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 7.54,
+   "gap_total": 250.86,
+   "gap_weight": 33.29,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kenneth Walker III",
+     "rank": 2,
+     "finish": 24.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 28.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Tony Pollard",
+     "rank": 23,
+     "finish": 3.0,
+     "gap": 15.2
+    }
+   ]
   }
  ],
  "players": [
@@ -881,17 +981,6 @@
    "kiorkof": 22
   },
   {
-   "player": "Rachaad White",
-   "team": "WAS",
-   "points": 13.0,
-   "finish": 16.5,
-   "played": true,
-   "josh-hayden": 25,
-   "flock": 23,
-   "ffr": 25,
-   "kiorkof": 23
-  },
-  {
    "player": "Derrick Henry",
    "team": "BAL",
    "points": 13.0,
@@ -901,6 +990,17 @@
    "flock": 6,
    "ffr": 6,
    "kiorkof": 5
+  },
+  {
+   "player": "Rachaad White",
+   "team": "WAS",
+   "points": 13.0,
+   "finish": 16.5,
+   "played": true,
+   "josh-hayden": 25,
+   "flock": 23,
+   "ffr": 25,
+   "kiorkof": 23
   },
   {
    "player": "Kyren Williams",
@@ -1068,17 +1168,6 @@
    "kiorkof": 29
   },
   {
-   "player": "Jadarian Price",
-   "team": "SEA",
-   "points": 4.7,
-   "finish": 38.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 29,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Jonathan Taylor",
    "team": "IND",
    "points": 4.7,
@@ -1088,6 +1177,17 @@
    "flock": 15,
    "ffr": 7,
    "kiorkof": 12
+  },
+  {
+   "player": "Jadarian Price",
+   "team": "SEA",
+   "points": 4.7,
+   "finish": 38.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 29,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Zach Charbonnet",

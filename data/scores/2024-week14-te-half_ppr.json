@@ -122,23 +122,6 @@
    ]
   },
   {
-   "player": "Jake Ferguson",
-   "consensus": 13.0,
-   "finish": 22.0,
-   "points": 4.7,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 9,
-    "flock": null
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Mike Gesicki",
    "consensus": 16.0,
    "finish": 25.0,
@@ -153,6 +136,23 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Jake Ferguson",
+   "consensus": 13.0,
+   "finish": 22.0,
+   "points": 4.7,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 9,
+    "flock": null
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -265,7 +265,32 @@
     "lean": 2.5,
     "gap": 10.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.11,
+   "gap_total": 90.33,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 16.1
+    },
+    {
+     "player": "George Kittle",
+     "rank": 4,
+     "finish": 1.0,
+     "gap": 8.7
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 7.0,
+     "gap": 7.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -361,7 +386,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 10.5
-   }
+   },
+   "accuracy_gap": 4.97,
+   "gap_total": 87.84,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 7.0,
+     "gap": 7.7
+    },
+    {
+     "player": "Juwan Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 7.3
+    }
+   ]
   }
  ],
  "players": [
@@ -528,15 +578,6 @@
    "flock": 16
   },
   {
-   "player": "Dalton Kincaid",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": null,
-   "flock": 18
-  },
-  {
    "player": "Dallas Goedert",
    "team": "PHI",
    "points": null,
@@ -544,6 +585,15 @@
    "played": false,
    "kiorkof": null,
    "flock": 17
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": null,
+   "flock": 18
   }
  ]
 }

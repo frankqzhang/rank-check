@@ -613,7 +613,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 7.93,
+   "gap_total": 294.54,
+   "gap_weight": 37.12,
+   "gap_pool": 46,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 2,
+     "finish": 51.0,
+     "gap": 21.7
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 6,
+     "finish": 54.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Jameson Williams",
+     "rank": 20,
+     "finish": 115.0,
+     "gap": 13.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -718,7 +743,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 8.06,
+   "gap_total": 299.05,
+   "gap_weight": 37.12,
+   "gap_pool": 46,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 3,
+     "finish": 51.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 16.7
+    },
+    {
+     "player": "Mike Evans",
+     "rank": 13,
+     "finish": 85.5,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -823,7 +873,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 23.3
-   }
+   },
+   "accuracy_gap": 8.16,
+   "gap_total": 302.78,
+   "gap_weight": 37.12,
+   "gap_pool": 46,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 51.0,
+     "gap": 25.6
+    },
+    {
+     "player": "Mike Evans",
+     "rank": 7,
+     "finish": 85.5,
+     "gap": 17.5
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 35.5,
+     "gap": 16.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1068,16 +1143,6 @@
    "flock": 40
   },
   {
-   "player": "Jayden Reed",
-   "team": "GB",
-   "points": 8.9,
-   "finish": 41.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": 19,
-   "flock": 47
-  },
-  {
    "player": "Keon Coleman",
    "team": "BUF",
    "points": 8.9,
@@ -1086,6 +1151,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 35
+  },
+  {
+   "player": "Jayden Reed",
+   "team": "GB",
+   "points": 8.9,
+   "finish": 41.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": 19,
+   "flock": 47
   },
   {
    "player": "Tank Dell",

@@ -12,8 +12,8 @@
   "Emmett Johnson",
   "Javonte Williams",
   "Derrick Henry",
-  "Breece Hall",
   "Bucky Irving",
+  "Breece Hall",
   "James Cook III",
   "David Montgomery",
   "Christian McCaffrey",
@@ -454,7 +454,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 20.2
-   }
+   },
+   "accuracy_gap": 5.84,
+   "gap_total": 199.34,
+   "gap_weight": 34.15,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 15.5
+    },
+    {
+     "player": "Jonah Coleman",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 12,
+     "finish": 36.5,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -557,7 +582,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 23.0
-   }
+   },
+   "accuracy_gap": 5.23,
+   "gap_total": 178.69,
+   "gap_weight": 34.15,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 23,
+     "finish": 2.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Jonah Coleman",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 13,
+     "finish": 36.5,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -660,7 +710,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 20.2
-   }
+   },
+   "accuracy_gap": 6.1,
+   "gap_total": 208.3,
+   "gap_weight": 34.15,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 22,
+     "finish": 2.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Jonah Coleman",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -753,7 +828,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 20.2
-   }
+   },
+   "accuracy_gap": 5.5,
+   "gap_total": 187.65,
+   "gap_weight": 34.15,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 27,
+     "finish": 2.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Jonah Coleman",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 12.9
+    }
+   ]
   }
  ],
  "players": [
@@ -835,17 +935,6 @@
    "kiorkof": 9
   },
   {
-   "player": "Breece Hall",
-   "team": "NYJ",
-   "points": 19.0,
-   "finish": 8.5,
-   "played": true,
-   "josh-hayden": 19,
-   "flock": 19,
-   "ffr": 17,
-   "kiorkof": 20
-  },
-  {
    "player": "Bucky Irving",
    "team": "TB",
    "points": 19.0,
@@ -855,6 +944,17 @@
    "flock": 15,
    "ffr": 9,
    "kiorkof": 7
+  },
+  {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "points": 19.0,
+   "finish": 8.5,
+   "played": true,
+   "josh-hayden": 19,
+   "flock": 19,
+   "ffr": 17,
+   "kiorkof": 20
   },
   {
    "player": "Justice Hill",
@@ -1209,17 +1309,6 @@
    "kiorkof": 28
   },
   {
-   "player": "Rachaad White",
-   "team": "WAS",
-   "points": 0,
-   "finish": 77.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 24,
-   "ffr": 25,
-   "kiorkof": 26
-  },
-  {
    "player": "J.K. Dobbins",
    "team": "DEN",
    "points": 0,
@@ -1229,6 +1318,17 @@
    "flock": 35,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Rachaad White",
+   "team": "WAS",
+   "points": 0,
+   "finish": 77.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 24,
+   "ffr": 25,
+   "kiorkof": 26
   }
  ]
 }

@@ -539,7 +539,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 22.2
-   }
+   },
+   "accuracy_gap": 8.91,
+   "gap_total": 325.39,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 143.5,
+     "gap": 37.1
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 88.5,
+     "gap": 23.0
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 41.0,
+     "gap": 19.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -645,7 +670,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 22.2
-   }
+   },
+   "accuracy_gap": 9.05,
+   "gap_total": 330.4,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 143.5,
+     "gap": 37.1
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 2,
+     "finish": 88.5,
+     "gap": 29.5
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 8,
+     "finish": 88.5,
+     "gap": 19.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -751,7 +801,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 9.36,
+   "gap_total": 341.67,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 2,
+     "finish": 143.5,
+     "gap": 32.1
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 6,
+     "finish": 88.5,
+     "gap": 21.6
+    },
+    {
+     "player": "Garrett Wilson",
+     "rank": 26,
+     "finish": 2.0,
+     "gap": 18.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -856,7 +931,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 9.13,
+   "gap_total": 333.37,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 143.5,
+     "gap": 37.1
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 4,
+     "finish": 88.5,
+     "gap": 24.7
+    },
+    {
+     "player": "Garrett Wilson",
+     "rank": 26,
+     "finish": 2.0,
+     "gap": 18.2
+    }
+   ]
   }
  ],
  "players": [

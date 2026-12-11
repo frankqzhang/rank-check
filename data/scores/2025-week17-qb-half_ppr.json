@@ -233,7 +233,32 @@
     "lean": 2.0,
     "gap": 9.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.43,
+   "gap_total": 110.95,
+   "gap_weight": 17.25,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 7,
+     "finish": 25.0,
+     "gap": 12.5
+    },
+    {
+     "player": "Joe Burrow",
+     "rank": 2,
+     "finish": 11.0,
+     "gap": 11.1
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 10.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -328,7 +353,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 6.2,
+   "gap_total": 107.01,
+   "gap_weight": 17.25,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Joe Burrow",
+     "rank": 1,
+     "finish": 11.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Malik Willis",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 11.7
+    }
+   ]
   }
  ],
  "players": [
@@ -468,15 +518,6 @@
    "josh-hayden": 17
   },
   {
-   "player": "C.J. Stroud",
-   "team": "HOU",
-   "points": 15.76,
-   "finish": 16.5,
-   "played": true,
-   "kiorkof": 15,
-   "josh-hayden": 18
-  },
-  {
    "player": "Matthew Stafford",
    "team": "LAR",
    "points": 15.76,
@@ -484,6 +525,15 @@
    "played": true,
    "kiorkof": 6,
    "josh-hayden": 4
+  },
+  {
+   "player": "C.J. Stroud",
+   "team": "HOU",
+   "points": 15.76,
+   "finish": 16.5,
+   "played": true,
+   "kiorkof": 15,
+   "josh-hayden": 18
   },
   {
    "player": "Quinn Ewers",
@@ -522,15 +572,6 @@
    "josh-hayden": 20
   },
   {
-   "player": "Geno Smith",
-   "team": "LV",
-   "points": 9.14,
-   "finish": 22.5,
-   "played": true,
-   "kiorkof": null,
-   "josh-hayden": 21
-  },
-  {
    "player": "Kirk Cousins",
    "team": "ATL",
    "points": 9.14,
@@ -538,6 +579,15 @@
    "played": true,
    "kiorkof": null,
    "josh-hayden": 19
+  },
+  {
+   "player": "Geno Smith",
+   "team": "LV",
+   "points": 9.14,
+   "finish": 22.5,
+   "played": true,
+   "kiorkof": null,
+   "josh-hayden": 21
   },
   {
    "player": "Josh Johnson",

@@ -296,7 +296,32 @@
     "gap": 27.2
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.74,
+   "gap_total": 122.49,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 5,
+     "finish": 52.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 14.0
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 8,
+     "finish": 38.5,
+     "gap": 10.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -379,7 +404,32 @@
     "gap": 13.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.44,
+   "gap_total": 135.19,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Dalton Kincaid",
+     "rank": 5,
+     "finish": 52.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 14.0
+    },
+    {
+     "player": "Kenyon Sadiq",
+     "rank": 9,
+     "finish": 82.5,
+     "gap": 12.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -462,7 +512,32 @@
     "gap": 71.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.67,
+   "gap_total": 139.28,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 19.0,
+     "gap": 18.2
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 3,
+     "finish": 52.0,
+     "gap": 18.1
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 4,
+     "finish": 32.5,
+     "gap": 13.5
+    }
+   ]
   }
  ],
  "players": [
@@ -507,16 +582,6 @@
    "kiorkof": 3
   },
   {
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "points": 16.5,
-   "finish": 5.5,
-   "played": true,
-   "ffr": null,
-   "flock": 21,
-   "kiorkof": null
-  },
-  {
    "player": "Tucker Kraft",
    "team": "GB",
    "points": 16.5,
@@ -525,6 +590,16 @@
    "ffr": 11,
    "flock": 12,
    "kiorkof": 12
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 16.5,
+   "finish": 5.5,
+   "played": true,
+   "ffr": null,
+   "flock": 21,
+   "kiorkof": null
   },
   {
    "player": "Mark Andrews",
@@ -557,16 +632,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Tyler Higbee",
-   "team": "LAR",
-   "points": 11.7,
-   "finish": 13.5,
-   "played": true,
-   "ffr": null,
-   "flock": 18,
-   "kiorkof": 15
-  },
-  {
    "player": "Harold Fannin Jr.",
    "team": "CLE",
    "points": 11.7,
@@ -575,6 +640,16 @@
    "ffr": 8,
    "flock": 11,
    "kiorkof": 11
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LAR",
+   "points": 11.7,
+   "finish": 13.5,
+   "played": true,
+   "ffr": null,
+   "flock": 18,
+   "kiorkof": 15
   },
   {
    "player": "Colston Loveland",

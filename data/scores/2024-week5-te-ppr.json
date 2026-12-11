@@ -138,14 +138,14 @@
    ]
   },
   {
-   "player": "Cole Kmet",
-   "consensus": 11.0,
-   "finish": 20.0,
-   "points": 8.7,
+   "player": "Pat Freiermuth",
+   "consensus": 10.0,
+   "finish": 19.0,
+   "points": 9.2,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 13,
-    "flock": 9
+    "kiorkof": 12,
+    "flock": 8
    },
    "right": [
     "kiorkof"
@@ -155,14 +155,14 @@
    ]
   },
   {
-   "player": "Pat Freiermuth",
-   "consensus": 10.0,
-   "finish": 19.0,
-   "points": 9.2,
+   "player": "Cole Kmet",
+   "consensus": 11.0,
+   "finish": 20.0,
+   "points": 8.7,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 12,
-    "flock": 8
+    "kiorkof": 13,
+    "flock": 9
    },
    "right": [
     "kiorkof"
@@ -266,7 +266,32 @@
     "lean": 1.0,
     "gap": 10.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.81,
+   "gap_total": 108.28,
+   "gap_weight": 18.62,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tucker Kraft",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.8
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -361,7 +386,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 10.0
-   }
+   },
+   "accuracy_gap": 5.75,
+   "gap_total": 107.09,
+   "gap_weight": 18.62,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tucker Kraft",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 11.2
+    }
+   ]
   }
  ],
  "players": [
@@ -483,15 +533,6 @@
    "flock": 9
   },
   {
-   "player": "Cade Otton",
-   "team": "TB",
-   "points": 7.4,
-   "finish": 22.5,
-   "played": true,
-   "kiorkof": 9,
-   "flock": null
-  },
-  {
    "player": "Dalton Schultz",
    "team": "HOU",
    "points": 7.4,
@@ -501,13 +542,13 @@
    "flock": 12
   },
   {
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "points": 5.4,
-   "finish": 25.5,
+   "player": "Cade Otton",
+   "team": "TB",
+   "points": 7.4,
+   "finish": 22.5,
    "played": true,
-   "kiorkof": 6,
-   "flock": 5
+   "kiorkof": 9,
+   "flock": null
   },
   {
    "player": "Noah Fant",
@@ -517,6 +558,15 @@
    "played": true,
    "kiorkof": null,
    "flock": 19
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 5.4,
+   "finish": 25.5,
+   "played": true,
+   "kiorkof": 6,
+   "flock": 5
   },
   {
    "player": "Hunter Henry",

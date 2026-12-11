@@ -340,7 +340,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 6.75,
+   "gap_total": 129.12,
+   "gap_weight": 19.12,
+   "gap_pool": 24,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 38.5,
+     "gap": 21.1
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 15,
+     "finish": 1.0,
+     "gap": 15.8
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 4,
+     "finish": 36.5,
+     "gap": 12.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -445,7 +470,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 10.0
-   }
+   },
+   "accuracy_gap": 6.64,
+   "gap_total": 126.94,
+   "gap_weight": 19.12,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 2,
+     "finish": 38.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 14.7
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 4,
+     "finish": 36.5,
+     "gap": 12.1
+    }
+   ]
   }
  ],
  "players": [
@@ -621,15 +671,6 @@
    "flock": 12
   },
   {
-   "player": "Sam LaPorta",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 16,
-   "flock": null
-  },
-  {
    "player": "George Kittle",
    "team": null,
    "points": null,
@@ -637,6 +678,15 @@
    "played": false,
    "kiorkof": 15,
    "flock": 18
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 16,
+   "flock": null
   }
  ]
 }

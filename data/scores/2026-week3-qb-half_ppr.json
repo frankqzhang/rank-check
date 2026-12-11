@@ -64,20 +64,6 @@
    ]
   },
   {
-   "player": "Josh Allen",
-   "consensus": 1.0,
-   "finish": 18.0,
-   "points": 18.96,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 1,
-    "flock": 1,
-    "kiorkof": 1
-   },
-   "right": [],
-   "wrong": []
-  },
-  {
    "player": "Patrick Mahomes",
    "consensus": 3.0,
    "finish": 20.0,
@@ -94,6 +80,20 @@
    "wrong": [
     "ffr"
    ]
+  },
+  {
+   "player": "Josh Allen",
+   "consensus": 1.0,
+   "finish": 18.0,
+   "points": 18.96,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 1,
+    "flock": 1,
+    "kiorkof": 1
+   },
+   "right": [],
+   "wrong": []
   },
   {
    "player": "Dak Prescott",
@@ -291,7 +291,32 @@
     "gap": 10.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.04,
+   "gap_total": 158.53,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 18.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 2,
+     "finish": 20.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Drake Maye",
+     "rank": 14,
+     "finish": 32.0,
+     "gap": 12.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -374,7 +399,32 @@
     "gap": 18.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.4,
+   "gap_total": 165.56,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 18.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Drake Maye",
+     "rank": 12,
+     "finish": 32.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 6,
+     "finish": 24.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -457,7 +507,32 @@
     "gap": 10.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.91,
+   "gap_total": 155.93,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 18.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 3,
+     "finish": 20.0,
+     "gap": 14.1
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 5,
+     "finish": 24.0,
+     "gap": 14.0
+    }
+   ]
   }
  ],
  "players": [

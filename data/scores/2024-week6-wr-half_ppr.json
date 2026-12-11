@@ -511,7 +511,32 @@
     "lean": 2.0,
     "gap": 14.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.79,
+   "gap_total": 282.75,
+   "gap_weight": 36.31,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 32.0,
+     "gap": 21.9
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 9,
+     "finish": 119.0,
+     "gap": 18.1
+    },
+    {
+     "player": "Chris Godwin Jr.",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 15.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -607,7 +632,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.74,
+   "gap_total": 280.91,
+   "gap_weight": 36.31,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 32.0,
+     "gap": 21.9
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 2,
+     "finish": 24.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Chris Godwin Jr.",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 13.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -703,7 +753,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.86,
+   "gap_total": 285.38,
+   "gap_weight": 36.31,
+   "gap_pool": 44,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 24.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 32.0,
+     "gap": 18.1
+    },
+    {
+     "player": "Chris Godwin Jr.",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 14.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1018,16 +1093,6 @@
    "flock": 34
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 6.3,
-   "finish": 49.0,
-   "played": true,
-   "kiorkof": 28,
-   "ffr": null,
-   "flock": 36
-  },
-  {
    "player": "DK Metcalf",
    "team": "SEA",
    "points": 6.3,
@@ -1036,6 +1101,16 @@
    "kiorkof": 10,
    "ffr": 7,
    "flock": 11
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 6.3,
+   "finish": 49.0,
+   "played": true,
+   "kiorkof": 28,
+   "ffr": null,
+   "flock": 36
   },
   {
    "player": "Amari Cooper",
@@ -1198,16 +1273,6 @@
    "flock": 29
   },
   {
-   "player": "Jakobi Meyers",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": 49
-  },
-  {
    "player": "Malik Nabers",
    "team": null,
    "points": null,
@@ -1216,6 +1281,16 @@
    "kiorkof": 39,
    "ffr": 29,
    "flock": 48
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": 49
   }
  ]
 }

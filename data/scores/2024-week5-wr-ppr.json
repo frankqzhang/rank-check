@@ -28,8 +28,8 @@
   "DK Metcalf",
   "Jordan Addison",
   "Diontae Johnson",
-  "Marvin Harrison Jr.",
   "George Pickens",
+  "Marvin Harrison Jr.",
   "Deebo Samuel Sr.",
   "Chris Olave"
  ],
@@ -376,25 +376,6 @@
    ]
   },
   {
-   "player": "Zay Flowers",
-   "consensus": 27.3,
-   "finish": 14.0,
-   "points": 19.0,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 33,
-    "ffr": 27,
-    "flock": 24
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Rashid Shaheed",
    "consensus": 28.3,
    "finish": 15.0,
@@ -414,22 +395,22 @@
    ]
   },
   {
-   "player": "Xavier Worthy",
-   "consensus": 26.0,
-   "finish": 38.5,
-   "points": 11.8,
-   "kind": "bust",
+   "player": "Zay Flowers",
+   "consensus": 27.3,
+   "finish": 14.0,
+   "points": 19.0,
+   "kind": "breakout",
    "ranks": {
-    "kiorkof": 28,
-    "ffr": 25,
-    "flock": 25
+    "kiorkof": 33,
+    "ffr": 27,
+    "flock": 24
    },
    "right": [
-    "kiorkof"
-   ],
-   "wrong": [
     "ffr",
     "flock"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -448,6 +429,25 @@
     "ffr"
    ],
    "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Xavier Worthy",
+   "consensus": 26.0,
+   "finish": 38.5,
+   "points": 11.8,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 28,
+    "ffr": 25,
+    "flock": 25
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
     "flock"
    ]
   },
@@ -596,7 +596,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 9.1,
+   "gap_total": 330.52,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 42.0,
+     "gap": 26.8
+    },
+    {
+     "player": "DK Metcalf",
+     "rank": 5,
+     "finish": 50.0,
+     "gap": 17.3
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 10,
+     "finish": 79.0,
+     "gap": 17.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -703,7 +728,32 @@
     "hit": false,
     "lean": 6.0,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 9.12,
+   "gap_total": 331.24,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 42.0,
+     "gap": 26.8
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 6,
+     "finish": 79.0,
+     "gap": 20.4
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 19.5,
+     "gap": 16.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -809,7 +859,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 15.7
-   }
+   },
+   "accuracy_gap": 9.28,
+   "gap_total": 337.03,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Nico Collins",
+     "rank": 1,
+     "finish": 19.5,
+     "gap": 20.4
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 9,
+     "finish": 79.0,
+     "gap": 17.8
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 4,
+     "finish": 42.0,
+     "gap": 17.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1184,16 +1259,6 @@
    "flock": 13
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "team": "ARI",
-   "points": 5.6,
-   "finish": 61.0,
-   "played": true,
-   "kiorkof": 13,
-   "ffr": 9,
-   "flock": 7
-  },
-  {
    "player": "George Pickens",
    "team": "PIT",
    "points": 5.6,
@@ -1202,6 +1267,16 @@
    "kiorkof": 21,
    "ffr": 23,
    "flock": 22
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "ARI",
+   "points": 5.6,
+   "finish": 61.0,
+   "played": true,
+   "kiorkof": 13,
+   "ffr": 9,
+   "flock": 7
   },
   {
    "player": "Courtland Sutton",
@@ -1294,16 +1369,6 @@
    "flock": 32
   },
   {
-   "player": "Khalil Shakir",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 42,
-   "ffr": 30,
-   "flock": 49
-  },
-  {
    "player": "Romeo Doubs",
    "team": "GB",
    "points": null,
@@ -1322,6 +1387,16 @@
    "kiorkof": 41,
    "ffr": 29,
    "flock": 48
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 42,
+   "ffr": 30,
+   "flock": 49
   }
  ]
 }

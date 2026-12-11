@@ -29,8 +29,8 @@
   "Tony Pollard",
   "Breece Hall",
   "Jacory Croskey-Merritt",
-  "Zach Charbonnet",
   "Kenneth Walker III",
+  "Zach Charbonnet",
   "J.K. Dobbins",
   "Quinshon Judkins",
   "Rhamondre Stevenson"
@@ -228,27 +228,6 @@
    ]
   },
   {
-   "player": "Saquon Barkley",
-   "consensus": 7.2,
-   "finish": 24.0,
-   "points": 8.7,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 9,
-    "kiorkof": 6,
-    "ffr": 4,
-    "flock": 10
-   },
-   "right": [
-    "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof",
-    "ffr"
-   ]
-  },
-  {
    "player": "D'Andre Swift",
    "consensus": 22.8,
    "finish": 6.0,
@@ -266,6 +245,27 @@
    ],
    "wrong": [
     "josh-hayden",
+    "ffr"
+   ]
+  },
+  {
+   "player": "Saquon Barkley",
+   "consensus": 7.2,
+   "finish": 24.0,
+   "points": 8.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 9,
+    "kiorkof": 6,
+    "ffr": 4,
+    "flock": 10
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof",
     "ffr"
    ]
   },
@@ -467,7 +467,32 @@
     "lean": 1.8,
     "gap": 14.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.87,
+   "gap_total": 234.75,
+   "gap_weight": 34.17,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 14,
+     "finish": 2.0,
+     "gap": 13.3
+    },
+    {
+     "player": "J.K. Dobbins",
+     "rank": 12,
+     "finish": 50.0,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -560,7 +585,32 @@
     "lean": 1.8,
     "gap": 14.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.3,
+   "gap_total": 215.41,
+   "gap_weight": 34.17,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 33.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 13,
+     "finish": 2.0,
+     "gap": 12.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -663,7 +713,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 16.8
-   }
+   },
+   "accuracy_gap": 6.65,
+   "gap_total": 227.07,
+   "gap_weight": 34.17,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 33.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 6,
+     "finish": 27.5,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -758,7 +833,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 12.8
-   }
+   },
+   "accuracy_gap": 7.19,
+   "gap_total": 245.55,
+   "gap_weight": 34.17,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rico Dowdle",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 33.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    }
+   ]
   }
  ],
  "players": [
@@ -1082,17 +1182,6 @@
    "flock": 23
   },
   {
-   "player": "Zach Charbonnet",
-   "team": "SEA",
-   "points": 4.7,
-   "finish": 44.5,
-   "played": true,
-   "josh-hayden": 30,
-   "kiorkof": 30,
-   "ffr": 29,
-   "flock": 31
-  },
-  {
    "player": "Kenneth Walker III",
    "team": "SEA",
    "points": 4.7,
@@ -1102,6 +1191,17 @@
    "kiorkof": 24,
    "ffr": 18,
    "flock": 25
+  },
+  {
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "points": 4.7,
+   "finish": 44.5,
+   "played": true,
+   "josh-hayden": 30,
+   "kiorkof": 30,
+   "ffr": 29,
+   "flock": 31
   },
   {
    "player": "TreVeyon Henderson",

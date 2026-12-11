@@ -17,8 +17,8 @@
   "Chase Brown",
   "De'Von Achane",
   "Jonathan Taylor",
-  "Alvin Kamara",
   "David Montgomery",
+  "Alvin Kamara",
   "Tyrone Tracy Jr.",
   "Derrick Henry",
   "Rhamondre Stevenson",
@@ -26,8 +26,8 @@
   "Jahmyr Gibbs",
   "D'Andre Swift",
   "Jaylen Warren",
-  "Aaron Jones Sr.",
   "Rachaad White",
+  "Aaron Jones Sr.",
   "Christian McCaffrey",
   "Tony Pollard",
   "Breece Hall",
@@ -405,7 +405,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 6.06,
+   "gap_total": 201.59,
+   "gap_weight": 33.27,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 9,
+     "finish": 44.0,
+     "gap": 13.2
+    },
+    {
+     "player": "Najee Harris",
+     "rank": 27,
+     "finish": 3.0,
+     "gap": 12.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -508,7 +533,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 6.09,
+   "gap_total": 202.49,
+   "gap_weight": 33.27,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 26.0,
+     "gap": 18.2
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 5,
+     "finish": 45.5,
+     "gap": 17.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -613,7 +663,32 @@
     "hit": false,
     "lean": 4.3,
     "gap": 19.7
-   }
+   },
+   "accuracy_gap": 6.68,
+   "gap_total": 222.2,
+   "gap_weight": 33.27,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 21,
+     "finish": 1.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Najee Harris",
+     "rank": 30,
+     "finish": 3.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 29,
+     "finish": 5.0,
+     "gap": 12.9
+    }
+   ]
   }
  ],
  "players": [
@@ -758,16 +833,6 @@
    "flock": null
   },
   {
-   "player": "Alvin Kamara",
-   "team": "NO",
-   "points": 13.9,
-   "finish": 15.5,
-   "played": true,
-   "kiorkof": 17,
-   "ffr": 12,
-   "flock": 4
-  },
-  {
    "player": "David Montgomery",
    "team": "DET",
    "points": 13.9,
@@ -776,6 +841,16 @@
    "kiorkof": 15,
    "ffr": 14,
    "flock": 14
+  },
+  {
+   "player": "Alvin Kamara",
+   "team": "NO",
+   "points": 13.9,
+   "finish": 15.5,
+   "played": true,
+   "kiorkof": 17,
+   "ffr": 12,
+   "flock": 4
   },
   {
    "player": "Tyrone Tracy Jr.",
@@ -858,16 +933,6 @@
    "flock": 34
   },
   {
-   "player": "Aaron Jones Sr.",
-   "team": "MIN",
-   "points": 8.3,
-   "finish": 30.5,
-   "played": true,
-   "kiorkof": 18,
-   "ffr": 20,
-   "flock": 18
-  },
-  {
    "player": "Rachaad White",
    "team": "TB",
    "points": 8.3,
@@ -876,6 +941,16 @@
    "kiorkof": 21,
    "ffr": 28,
    "flock": 28
+  },
+  {
+   "player": "Aaron Jones Sr.",
+   "team": "MIN",
+   "points": 8.3,
+   "finish": 30.5,
+   "played": true,
+   "kiorkof": 18,
+   "ffr": 20,
+   "flock": 18
   },
   {
    "player": "Christian McCaffrey",

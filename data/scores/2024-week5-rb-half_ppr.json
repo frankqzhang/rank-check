@@ -341,25 +341,6 @@
    ]
   },
   {
-   "player": "Travis Etienne Jr.",
-   "consensus": 16.3,
-   "finish": 30.0,
-   "points": 9.0,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 17,
-    "ffr": 15,
-    "flock": 17
-   },
-   "right": [
-    "kiorkof",
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Rhamondre Stevenson",
    "consensus": 18.7,
    "finish": 5.0,
@@ -376,6 +357,25 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Travis Etienne Jr.",
+   "consensus": 16.3,
+   "finish": 30.0,
+   "points": 9.0,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 17,
+    "ffr": 15,
+    "flock": 17
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -523,7 +523,32 @@
     "hit": false,
     "lean": 6.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 7.32,
+   "gap_total": 255.71,
+   "gap_weight": 34.92,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jordan Mason",
+     "rank": 1,
+     "finish": 33.0,
+     "gap": 24.7
+    },
+    {
+     "player": "Alvin Kamara",
+     "rank": 3,
+     "finish": 26.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Aaron Jones Sr.",
+     "rank": 7,
+     "finish": 42.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -630,7 +655,32 @@
     "hit": false,
     "lean": 8.3,
     "gap": 13.7
-   }
+   },
+   "accuracy_gap": 8.11,
+   "gap_total": 283.19,
+   "gap_weight": 34.92,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jordan Mason",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 1,
+     "finish": 11.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 6,
+     "finish": 43.0,
+     "gap": 15.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -736,7 +786,32 @@
     "hit": false,
     "lean": 8.3,
     "gap": 18.7
-   }
+   },
+   "accuracy_gap": 7.59,
+   "gap_total": 265.18,
+   "gap_weight": 34.92,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "D'Andre Swift",
+     "rank": 29,
+     "finish": 2.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Alvin Kamara",
+     "rank": 2,
+     "finish": 26.0,
+     "gap": 18.2
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 6,
+     "finish": 43.0,
+     "gap": 15.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1121,26 +1196,6 @@
    "flock": 36
   },
   {
-   "player": "Nick Chubb",
-   "team": "CLE",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 41,
-   "ffr": null,
-   "flock": null
-  },
-  {
-   "player": "Zamir White",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 40
-  },
-  {
    "player": "Devin Singletary",
    "team": null,
    "points": null,
@@ -1151,6 +1206,16 @@
    "flock": 39
   },
   {
+   "player": "Nick Chubb",
+   "team": "CLE",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 41,
+   "ffr": null,
+   "flock": null
+  },
+  {
    "player": "Joe Mixon",
    "team": null,
    "points": null,
@@ -1159,6 +1224,16 @@
    "kiorkof": 39,
    "ffr": 29,
    "flock": 38
+  },
+  {
+   "player": "Zamir White",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 40
   }
  ]
 }

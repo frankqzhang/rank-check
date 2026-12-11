@@ -358,25 +358,6 @@
    ]
   },
   {
-   "player": "Deebo Samuel Sr.",
-   "consensus": 24.0,
-   "finish": 40.5,
-   "points": 12.6,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": null,
-    "ffr": 10,
-    "flock": null
-   },
-   "right": [
-    "kiorkof",
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Romeo Doubs",
    "consensus": 29.0,
    "finish": 45.5,
@@ -393,6 +374,25 @@
    ],
    "wrong": [
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Deebo Samuel Sr.",
+   "consensus": 24.0,
+   "finish": 40.5,
+   "points": 12.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "ffr": 10,
+    "flock": null
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -434,15 +434,15 @@
    ]
   },
   {
-   "player": "Ricky Pearsall",
-   "consensus": 29.7,
-   "finish": 43.0,
-   "points": 11.7,
-   "kind": "bust",
+   "player": "DeVonta Smith",
+   "consensus": 20.3,
+   "finish": 7.0,
+   "points": 20.5,
+   "kind": "breakout",
    "ranks": {
-    "kiorkof": 27,
-    "ffr": null,
-    "flock": null
+    "kiorkof": 23,
+    "ffr": 19,
+    "flock": 19
    },
    "right": [
     "ffr",
@@ -453,15 +453,15 @@
    ]
   },
   {
-   "player": "DeVonta Smith",
-   "consensus": 20.3,
-   "finish": 7.0,
-   "points": 20.5,
-   "kind": "breakout",
+   "player": "Ricky Pearsall",
+   "consensus": 29.7,
+   "finish": 43.0,
+   "points": 11.7,
+   "kind": "bust",
    "ranks": {
-    "kiorkof": 23,
-    "ffr": 19,
-    "flock": 19
+    "kiorkof": 27,
+    "ffr": null,
+    "flock": null
    },
    "right": [
     "ffr",
@@ -616,7 +616,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 14.3
-   }
+   },
+   "accuracy_gap": 9.71,
+   "gap_total": 358.24,
+   "gap_weight": 36.88,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 51.0,
+     "gap": 28.5
+    },
+    {
+     "player": "Amari Cooper",
+     "rank": 13,
+     "finish": 110.5,
+     "gap": 18.4
+    },
+    {
+     "player": "Drake London",
+     "rank": 7,
+     "finish": 62.5,
+     "gap": 17.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -722,7 +747,32 @@
     "hit": false,
     "lean": 6.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 9.68,
+   "gap_total": 356.88,
+   "gap_weight": 36.88,
+   "gap_pool": 46,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 2,
+     "finish": 33.5,
+     "gap": 20.7
+    },
+    {
+     "player": "Drake London",
+     "rank": 5,
+     "finish": 62.5,
+     "gap": 19.5
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 4,
+     "finish": 51.0,
+     "gap": 19.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -828,7 +878,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 14.3
-   }
+   },
+   "accuracy_gap": 10.0,
+   "gap_total": 368.92,
+   "gap_weight": 36.88,
+   "gap_pool": 46,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 3,
+     "finish": 35.5,
+     "gap": 18.5
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 62.5,
+     "gap": 18.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 5,
+     "finish": 51.0,
+     "gap": 17.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1053,16 +1128,6 @@
    "flock": 4
   },
   {
-   "player": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "points": 12.9,
-   "finish": 37.5,
-   "played": true,
-   "kiorkof": 27,
-   "ffr": 23,
-   "flock": 20
-  },
-  {
    "player": "Jerry Jeudy",
    "team": "CLE",
    "points": 12.9,
@@ -1071,6 +1136,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 35
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "points": 12.9,
+   "finish": 37.5,
+   "played": true,
+   "kiorkof": 27,
+   "ffr": 23,
+   "flock": 20
   },
   {
    "player": "Stefon Diggs",
@@ -1213,16 +1288,6 @@
    "flock": 16
   },
   {
-   "player": "Jalen Tolbert",
-   "team": "DAL",
-   "points": 7.4,
-   "finish": 62.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 42
-  },
-  {
    "player": "Drake London",
    "team": "ATL",
    "points": 7.4,
@@ -1231,6 +1296,16 @@
    "kiorkof": 5,
    "ffr": 6,
    "flock": 7
+  },
+  {
+   "player": "Jalen Tolbert",
+   "team": "DAL",
+   "points": 7.4,
+   "finish": 62.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 42
   },
   {
    "player": "Keenan Allen",
@@ -1343,14 +1418,14 @@
    "flock": 13
   },
   {
-   "player": "Jauan Jennings",
+   "player": "Diontae Johnson",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": 41,
-   "ffr": 30,
-   "flock": 50
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 49
   },
   {
    "player": "Tee Higgins",
@@ -1363,14 +1438,14 @@
    "flock": 48
   },
   {
-   "player": "Diontae Johnson",
+   "player": "Jauan Jennings",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 49
+   "kiorkof": 41,
+   "ffr": 30,
+   "flock": 50
   }
  ]
 }

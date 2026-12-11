@@ -18,8 +18,8 @@
   "Dallas Goedert",
   "Sam LaPorta",
   "Michael Mayer",
-  "Darren Waller",
-  "George Kittle"
+  "George Kittle",
+  "Darren Waller"
  ],
  "surprise_spots": 8,
  "surprise_depth": 16,
@@ -277,7 +277,32 @@
     "gap": 12.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.49,
+   "gap_total": 131.33,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 4,
+     "finish": 74.5,
+     "gap": 17.0
+    },
+    {
+     "player": "Darren Waller",
+     "rank": 12,
+     "finish": 74.5,
+     "gap": 10.4
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 7,
+     "finish": 32.0,
+     "gap": 9.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -360,7 +385,32 @@
     "gap": 23.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.57,
+   "gap_total": 133.0,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 7,
+     "finish": 74.5,
+     "gap": 13.6
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 4,
+     "finish": 32.0,
+     "gap": 13.2
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 5,
+     "finish": 31.0,
+     "gap": 11.6
+    }
+   ]
   }
  ],
  "players": [
@@ -536,15 +586,6 @@
    "josh-hayden": null
   },
   {
-   "player": "Darren Waller",
-   "team": "MIA",
-   "points": 0,
-   "finish": 74.5,
-   "played": true,
-   "kiorkof": 11,
-   "josh-hayden": 12
-  },
-  {
    "player": "George Kittle",
    "team": "SF",
    "points": 0,
@@ -552,6 +593,15 @@
    "played": true,
    "kiorkof": 7,
    "josh-hayden": 4
+  },
+  {
+   "player": "Darren Waller",
+   "team": "MIA",
+   "points": 0,
+   "finish": 74.5,
+   "played": true,
+   "kiorkof": 11,
+   "josh-hayden": 12
   }
  ]
 }

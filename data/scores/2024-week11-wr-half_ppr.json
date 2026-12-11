@@ -259,15 +259,15 @@
    ]
   },
   {
-   "player": "Jayden Reed",
-   "consensus": 14.3,
-   "finish": 38.0,
-   "points": 8.8,
+   "player": "Jakobi Meyers",
+   "consensus": 24.3,
+   "finish": 48.0,
+   "points": 6.8,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 14,
-    "ffr": 12,
-    "flock": 17
+    "kiorkof": 20,
+    "ffr": 22,
+    "flock": 33
    },
    "right": [
     "flock"
@@ -278,15 +278,15 @@
    ]
   },
   {
-   "player": "Jakobi Meyers",
-   "consensus": 24.3,
-   "finish": 48.0,
-   "points": 6.8,
+   "player": "Jayden Reed",
+   "consensus": 14.3,
+   "finish": 38.0,
+   "points": 8.8,
    "kind": "bust",
    "ranks": {
-    "kiorkof": 20,
-    "ffr": 22,
-    "flock": 33
+    "kiorkof": 14,
+    "ffr": 12,
+    "flock": 17
    },
    "right": [
     "flock"
@@ -587,7 +587,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 26.7
-   }
+   },
+   "accuracy_gap": 7.61,
+   "gap_total": 290.18,
+   "gap_weight": 38.13,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 2,
+     "finish": 36.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 7,
+     "finish": 90.5,
+     "gap": 17.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -690,7 +715,32 @@
     "hit": false,
     "lean": 8.7,
     "gap": 19.3
-   }
+   },
+   "accuracy_gap": 8.08,
+   "gap_total": 308.2,
+   "gap_weight": 38.13,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 28.5,
+     "gap": 17.3
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 16.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -793,7 +843,32 @@
     "hit": false,
     "lean": 4.7,
     "gap": 18.3
-   }
+   },
+   "accuracy_gap": 7.59,
+   "gap_total": 289.29,
+   "gap_weight": 38.13,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 28.5,
+     "gap": 17.3
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 11,
+     "finish": 90.5,
+     "gap": 15.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1078,16 +1153,6 @@
    "flock": 17
   },
   {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "points": 7.8,
-   "finish": 42.5,
-   "played": true,
-   "kiorkof": 26,
-   "ffr": null,
-   "flock": 36
-  },
-  {
    "player": "Calvin Ridley",
    "team": "TEN",
    "points": 7.8,
@@ -1096,6 +1161,16 @@
    "kiorkof": 28,
    "ffr": 27,
    "flock": 26
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "points": 7.8,
+   "finish": 42.5,
+   "played": true,
+   "kiorkof": 26,
+   "ffr": null,
+   "flock": 36
   },
   {
    "player": "Drake London",
@@ -1238,16 +1313,6 @@
    "flock": 11
   },
   {
-   "player": "Diontae Johnson",
-   "team": "BAL",
-   "points": 0,
-   "finish": 124.0,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 44
-  },
-  {
    "player": "Ricky Pearsall",
    "team": "SF",
    "points": 0,
@@ -1256,6 +1321,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 40
+  },
+  {
+   "player": "Diontae Johnson",
+   "team": "BAL",
+   "points": 0,
+   "finish": 124.0,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 44
   }
  ]
 }

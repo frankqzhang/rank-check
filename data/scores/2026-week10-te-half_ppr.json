@@ -15,8 +15,8 @@
   "Travis Kelce",
   "Brock Bowers",
   "Tucker Kraft",
-  "Colby Parkinson",
   "Sam LaPorta",
+  "Colby Parkinson",
   "Tyler Warren"
  ],
  "surprise_spots": 8,
@@ -300,7 +300,32 @@
     "lean": 0.7,
     "gap": 10.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.21,
+   "gap_total": 125.68,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 28.5,
+     "gap": 18.3
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 11.2
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 8,
+     "finish": 39.5,
+     "gap": 8.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -395,7 +420,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 10.7
-   }
+   },
+   "accuracy_gap": 6.55,
+   "gap_total": 132.55,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 4,
+     "finish": 39.5,
+     "gap": 12.6
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 3,
+     "finish": 28.5,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -490,7 +540,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 10.7
-   }
+   },
+   "accuracy_gap": 6.79,
+   "gap_total": 137.42,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 28.5,
+     "gap": 14.8
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 4,
+     "finish": 39.5,
+     "gap": 12.6
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 10.6
+    }
+   ]
   }
  ],
  "players": [
@@ -655,16 +730,6 @@
    "kiorkof": 11
   },
   {
-   "player": "Colby Parkinson",
-   "team": "LAR",
-   "points": 2.1,
-   "finish": 34.0,
-   "played": true,
-   "ffr": 14,
-   "flock": 16,
-   "kiorkof": 14
-  },
-  {
    "player": "Sam LaPorta",
    "team": "DET",
    "points": 2.1,
@@ -675,14 +740,14 @@
    "kiorkof": 8
   },
   {
-   "player": "Tyler Warren",
-   "team": "IND",
-   "points": 1.4,
-   "finish": 39.5,
+   "player": "Colby Parkinson",
+   "team": "LAR",
+   "points": 2.1,
+   "finish": 34.0,
    "played": true,
-   "ffr": 8,
-   "flock": 4,
-   "kiorkof": 4
+   "ffr": 14,
+   "flock": 16,
+   "kiorkof": 14
   },
   {
    "player": "Mike Gesicki",
@@ -693,6 +758,16 @@
    "ffr": null,
    "flock": null,
    "kiorkof": 13
+  },
+  {
+   "player": "Tyler Warren",
+   "team": "IND",
+   "points": 1.4,
+   "finish": 39.5,
+   "played": true,
+   "ffr": 8,
+   "flock": 4,
+   "kiorkof": 4
   },
   {
    "player": "Greg Dulcich",

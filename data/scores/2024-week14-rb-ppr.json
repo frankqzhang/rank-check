@@ -14,8 +14,8 @@
   "Chuba Hubbard",
   "Bijan Robinson",
   "David Montgomery",
-  "Tyrone Tracy Jr.",
   "Jahmyr Gibbs",
+  "Tyrone Tracy Jr.",
   "De'Von Achane",
   "Aaron Jones Sr.",
   "Rico Dowdle",
@@ -201,24 +201,6 @@
    ]
   },
   {
-   "player": "Chuba Hubbard",
-   "consensus": 21.0,
-   "finish": 8.0,
-   "points": 20.7,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 21,
-    "ffr": 18,
-    "flock": 24
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "Isaac Guerendo",
    "consensus": 15.0,
    "finish": 2.0,
@@ -228,6 +210,24 @@
     "kiorkof": 15,
     "ffr": 12,
     "flock": 18
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Chuba Hubbard",
+   "consensus": 21.0,
+   "finish": 8.0,
+   "points": 20.7,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 21,
+    "ffr": 18,
+    "flock": 24
    },
    "right": [
     "ffr"
@@ -333,7 +333,32 @@
     "lean": 1.3,
     "gap": 20.3
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.15,
+   "gap_total": 204.39,
+   "gap_weight": 33.25,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 17.5,
+     "gap": 20.4
+    },
+    {
+     "player": "Alvin Kamara",
+     "rank": 2,
+     "finish": 21.0,
+     "gap": 17.3
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 7,
+     "finish": 51.0,
+     "gap": 17.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -398,11 +423,11 @@
    "bust_accuracy": 0.4286,
    "balanced_accuracy": 0.7143,
    "best_call": {
-    "player": "Chuba Hubbard",
-    "rank": 18,
-    "consensus": 21.0,
-    "finish": 8.0,
-    "points": 20.7,
+    "player": "Isaac Guerendo",
+    "rank": 12,
+    "consensus": 15.0,
+    "finish": 2.0,
+    "points": 26.8,
     "kind": "breakout",
     "hit": true,
     "lean": 3.0,
@@ -420,17 +445,42 @@
     "gap": 15.3
    },
    "best_breakout_call": {
-    "player": "Chuba Hubbard",
-    "rank": 18,
-    "consensus": 21.0,
-    "finish": 8.0,
-    "points": 20.7,
+    "player": "Isaac Guerendo",
+    "rank": 12,
+    "consensus": 15.0,
+    "finish": 2.0,
+    "points": 26.8,
     "kind": "breakout",
     "hit": true,
     "lean": 3.0,
     "gap": 13.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.28,
+   "gap_total": 208.73,
+   "gap_weight": 33.25,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 17.5,
+     "gap": 20.4
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 9,
+     "finish": 51.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Zach Charbonnet",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 15.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -505,11 +555,11 @@
     "gap": 42.3
    },
    "worst_call": {
-    "player": "Chuba Hubbard",
-    "rank": 24,
-    "consensus": 21.0,
-    "finish": 8.0,
-    "points": 20.7,
+    "player": "Isaac Guerendo",
+    "rank": 18,
+    "consensus": 15.0,
+    "finish": 2.0,
+    "points": 26.8,
     "kind": "breakout",
     "hit": false,
     "lean": 3.0,
@@ -517,16 +567,41 @@
    },
    "best_breakout_call": null,
    "worst_breakout_call": {
-    "player": "Chuba Hubbard",
-    "rank": 24,
-    "consensus": 21.0,
-    "finish": 8.0,
-    "points": 20.7,
+    "player": "Isaac Guerendo",
+    "rank": 18,
+    "consensus": 15.0,
+    "finish": 2.0,
+    "points": 26.8,
     "kind": "breakout",
     "hit": false,
     "lean": 3.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.6,
+   "gap_total": 219.44,
+   "gap_weight": 33.25,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 17.5,
+     "gap": 20.4
+    },
+    {
+     "player": "Isaac Guerendo",
+     "rank": 18,
+     "finish": 2.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Rachaad White",
+     "rank": 25,
+     "finish": 3.0,
+     "gap": 15.5
+    }
+   ]
   }
  ],
  "players": [
@@ -631,16 +706,6 @@
    "flock": 11
   },
   {
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "points": 19.3,
-   "finish": 11.5,
-   "played": true,
-   "kiorkof": 21,
-   "ffr": 17,
-   "flock": 20
-  },
-  {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "points": 19.3,
@@ -649,6 +714,16 @@
    "kiorkof": 8,
    "ffr": 4,
    "flock": 6
+  },
+  {
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "points": 19.3,
+   "finish": 11.5,
+   "played": true,
+   "kiorkof": 21,
+   "ffr": 17,
+   "flock": 20
   },
   {
    "player": "De'Von Achane",

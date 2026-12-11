@@ -276,7 +276,32 @@
     "gap": 9.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.89,
+   "gap_total": 91.69,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 3,
+     "finish": 23.0,
+     "gap": 11.0
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 6,
+     "finish": 1.0,
+     "gap": 9.5
+    },
+    {
+     "player": "Michael Mayer",
+     "rank": 13,
+     "finish": 53.5,
+     "gap": 7.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -361,7 +386,32 @@
     "gap": 21.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.17,
+   "gap_total": 96.99,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 13.5
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 10.6
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 6,
+     "finish": 31.0,
+     "gap": 9.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -447,7 +497,32 @@
     "gap": 21.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.38,
+   "gap_total": 100.91,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 2,
+     "finish": 23.0,
+     "gap": 13.5
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 10.6
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 6,
+     "finish": 31.0,
+     "gap": 9.3
+    }
+   ]
   }
  ],
  "players": [
@@ -592,16 +667,6 @@
    "kiorkof": 6
   },
   {
-   "player": "Mark Andrews",
-   "team": "BAL",
-   "points": 2.4,
-   "finish": 33.0,
-   "played": true,
-   "ffr": 12,
-   "flock": 10,
-   "kiorkof": 8
-  },
-  {
    "player": "Gunnar Helm",
    "team": "TEN",
    "points": 2.4,
@@ -610,6 +675,16 @@
    "ffr": null,
    "flock": 15,
    "kiorkof": null
+  },
+  {
+   "player": "Mark Andrews",
+   "team": "BAL",
+   "points": 2.4,
+   "finish": 33.0,
+   "played": true,
+   "ffr": 12,
+   "flock": 10,
+   "kiorkof": 8
   },
   {
    "player": "Tommy Tremble",

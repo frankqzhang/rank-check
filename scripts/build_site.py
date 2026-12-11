@@ -26,7 +26,7 @@ WEEK_FIELDS = ["pairwise_accuracy_shared", "pairwise_shared", "spearman_shared",
                "top12_hits", "top24_hits", "top12_points", "ranked", "did_not_play", "shared_pool_size",
                "biggest_misses_shared", "surprise_accuracy", "surprise_calls", "surprise_pushes", "breakout_calls",
                "bust_calls", "best_call", "worst_call", "breakout_accuracy", "bust_accuracy", "balanced_accuracy",
-               "best_breakout_call", "worst_breakout_call"]
+               "best_breakout_call", "worst_breakout_call", "accuracy_gap"]
 POSITIONS = ["WR", "RB", "QB", "TE"]
 
 

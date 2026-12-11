@@ -316,7 +316,32 @@
     "gap": 35.2
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.04,
+   "gap_total": 109.77,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 4,
+     "finish": 40.5,
+     "gap": 12.7
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 5,
+     "finish": 38.0,
+     "gap": 11.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -399,7 +424,32 @@
     "gap": 61.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.8,
+   "gap_total": 105.33,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 5,
+     "finish": 40.5,
+     "gap": 11.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -482,7 +532,32 @@
     "gap": 37.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.06,
+   "gap_total": 110.06,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Juwan Johnson",
+     "rank": 8,
+     "finish": 50.0,
+     "gap": 10.0
+    }
+   ]
   }
  ],
  "players": [
@@ -577,16 +652,6 @@
    "kiorkof": 15
   },
   {
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "points": 7.3,
-   "finish": 16.5,
-   "played": true,
-   "ffr": 6,
-   "flock": 9,
-   "kiorkof": 10
-  },
-  {
    "player": "Colby Parkinson",
    "team": "LAR",
    "points": 7.3,
@@ -595,6 +660,16 @@
    "ffr": 17,
    "flock": null,
    "kiorkof": null
+  },
+  {
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "points": 7.3,
+   "finish": 16.5,
+   "played": true,
+   "ffr": 6,
+   "flock": 9,
+   "kiorkof": 10
   },
   {
    "player": "Travis Kelce",

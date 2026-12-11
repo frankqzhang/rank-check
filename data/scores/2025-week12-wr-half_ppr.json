@@ -21,8 +21,8 @@
   "CeeDee Lamb",
   "Zay Flowers",
   "Christian Watson",
-  "Justin Jefferson",
   "Rome Odunze",
+  "Justin Jefferson",
   "Tee Higgins",
   "Emeka Egbuka",
   "Romeo Doubs",
@@ -538,7 +538,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.46,
+   "gap_total": 229.62,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jameson Williams",
+     "rank": 12,
+     "finish": 119.5,
+     "gap": 16.4
+    },
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": 23,
+     "finish": 2.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Stefon Diggs",
+     "rank": 9,
+     "finish": 67.0,
+     "gap": 14.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -643,7 +668,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.48,
+   "gap_total": 230.33,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jameson Williams",
+     "rank": 11,
+     "finish": 119.5,
+     "gap": 17.0
+    },
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": 24,
+     "finish": 2.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 4,
+     "finish": 37.0,
+     "gap": 14.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -749,7 +799,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 7.14,
+   "gap_total": 253.67,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 17.7
+    },
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": 24,
+     "finish": 2.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Jameson Williams",
+     "rank": 20,
+     "finish": 119.5,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -854,7 +929,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 6.91,
+   "gap_total": 245.31,
+   "gap_weight": 35.52,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Wan'Dale Robinson",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 16.8
+    },
+    {
+     "player": "Jameson Williams",
+     "rank": 13,
+     "finish": 119.5,
+     "gap": 16.0
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 6,
+     "finish": 51.0,
+     "gap": 14.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1002,17 +1102,6 @@
    "kiorkof": 3
   },
   {
-   "player": "Khalil Shakir",
-   "team": "BUF",
-   "points": 13.0,
-   "finish": 17.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 30,
-   "ffr": 29,
-   "kiorkof": 31
-  },
-  {
    "player": "Jakobi Meyers",
    "team": "JAX",
    "points": 13.0,
@@ -1022,6 +1111,17 @@
    "flock": 34,
    "ffr": 28,
    "kiorkof": null
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "points": 13.0,
+   "finish": 17.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 30,
+   "ffr": 29,
+   "kiorkof": 31
   },
   {
    "player": "Jauan Jennings",
@@ -1189,17 +1289,6 @@
    "kiorkof": 4
   },
   {
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "points": 6.8,
-   "finish": 39.0,
-   "played": true,
-   "josh-hayden": 20,
-   "flock": 11,
-   "ffr": 16,
-   "kiorkof": 18
-  },
-  {
    "player": "Rome Odunze",
    "team": "CHI",
    "points": 6.8,
@@ -1209,6 +1298,17 @@
    "flock": 16,
    "ffr": 10,
    "kiorkof": 13
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": 6.8,
+   "finish": 39.0,
+   "played": true,
+   "josh-hayden": 20,
+   "flock": 11,
+   "ffr": 16,
+   "kiorkof": 18
   },
   {
    "player": "Tee Higgins",
@@ -1365,17 +1465,6 @@
    "kiorkof": null
   },
   {
-   "player": "Jameson Williams",
-   "team": "DET",
-   "points": 0,
-   "finish": 119.5,
-   "played": true,
-   "josh-hayden": 12,
-   "flock": 19,
-   "ffr": 13,
-   "kiorkof": 11
-  },
-  {
    "player": "Jordan Addison",
    "team": "MIN",
    "points": 0,
@@ -1385,6 +1474,17 @@
    "flock": 32,
    "ffr": null,
    "kiorkof": 33
+  },
+  {
+   "player": "Jameson Williams",
+   "team": "DET",
+   "points": 0,
+   "finish": 119.5,
+   "played": true,
+   "josh-hayden": 12,
+   "flock": 19,
+   "ffr": 13,
+   "kiorkof": 11
   },
   {
    "player": "Matthew Golden",

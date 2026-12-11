@@ -23,8 +23,8 @@
   "Kendre Miller",
   "Tony Pollard",
   "Bijan Robinson",
-  "Bucky Irving",
   "Omarion Hampton",
+  "Bucky Irving",
   "Emanuel Wilson",
   "Derrick Henry",
   "Rhamondre Stevenson",
@@ -404,7 +404,32 @@
     "lean": 4.8,
     "gap": 12.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.51,
+   "gap_total": 224.4,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 31.0,
+     "gap": 25.5
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 8,
+     "finish": 44.0,
+     "gap": 14.3
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 7,
+     "finish": 40.0,
+     "gap": 14.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -512,7 +537,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 6.47,
+   "gap_total": 222.95,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 31.0,
+     "gap": 25.5
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Cam Skattebo",
+     "rank": 18,
+     "finish": 80.5,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -619,7 +669,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 6.26,
+   "gap_total": 215.77,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 31.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Cam Skattebo",
+     "rank": 17,
+     "finish": 80.5,
+     "gap": 12.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -716,7 +791,32 @@
     "hit": false,
     "lean": 4.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 6.12,
+   "gap_total": 210.83,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 31.0,
+     "gap": 17.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 7,
+     "finish": 40.0,
+     "gap": 14.1
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 10,
+     "finish": 44.0,
+     "gap": 12.5
+    }
+   ]
   }
  ],
  "players": [
@@ -996,17 +1096,6 @@
    "kiorkof": 2
   },
   {
-   "player": "Bucky Irving",
-   "team": "TB",
-   "points": 5.9,
-   "finish": 32.5,
-   "played": true,
-   "josh-hayden": 17,
-   "flock": 14,
-   "ffr": 15,
-   "kiorkof": 13
-  },
-  {
    "player": "Omarion Hampton",
    "team": "LAC",
    "points": 5.9,
@@ -1016,6 +1105,17 @@
    "flock": 26,
    "ffr": 18,
    "kiorkof": 26
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "points": 5.9,
+   "finish": 32.5,
+   "played": true,
+   "josh-hayden": 17,
+   "flock": 14,
+   "ffr": 15,
+   "kiorkof": 13
   },
   {
    "player": "Chris Rodriguez Jr.",
@@ -1139,15 +1239,15 @@
    "kiorkof": 17
   },
   {
-   "player": "Jeremiyah Love",
-   "team": null,
+   "player": "Dylan Sampson",
+   "team": "CLE",
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": 34,
-   "flock": 35,
-   "ffr": 29,
-   "kiorkof": 34
+   "josh-hayden": null,
+   "flock": 38,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Saquon Barkley",
@@ -1161,28 +1261,6 @@
    "kiorkof": null
   },
   {
-   "player": "Breece Hall",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 28,
-   "kiorkof": null
-  },
-  {
-   "player": "Dylan Sampson",
-   "team": "CLE",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 38,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Jacory Croskey-Merritt",
    "team": "WAS",
    "points": null,
@@ -1192,6 +1270,28 @@
    "flock": 37,
    "ffr": 30,
    "kiorkof": 36
+  },
+  {
+   "player": "Jeremiyah Love",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 34,
+   "flock": 35,
+   "ffr": 29,
+   "kiorkof": 34
+  },
+  {
+   "player": "Breece Hall",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": 28,
+   "kiorkof": null
   },
   {
    "player": "Quinshon Judkins",

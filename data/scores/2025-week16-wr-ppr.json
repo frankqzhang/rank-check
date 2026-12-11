@@ -516,7 +516,32 @@
     "hit": false,
     "lean": 5.7,
     "gap": 17.3
-   }
+   },
+   "accuracy_gap": 7.79,
+   "gap_total": 270.26,
+   "gap_weight": 34.69,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 39.5,
+     "gap": 21.8
+    },
+    {
+     "player": "Drake London",
+     "rank": 8,
+     "finish": 67.5,
+     "gap": 17.2
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 14,
+     "finish": 2.0,
+     "gap": 13.5
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -619,7 +644,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 19.3
-   }
+   },
+   "accuracy_gap": 8.8,
+   "gap_total": 305.31,
+   "gap_weight": 34.69,
+   "gap_pool": 41,
+   "gap_penalties": 4,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 26.9
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 39.5,
+     "gap": 26.8
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 36.0,
+     "gap": 18.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -714,7 +764,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 17.3
-   }
+   },
+   "accuracy_gap": 7.43,
+   "gap_total": 257.84,
+   "gap_weight": 34.69,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 4,
+     "finish": 39.5,
+     "gap": 17.0
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 5,
+     "finish": 36.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 21,
+     "finish": 95.0,
+     "gap": 13.3
+    }
+   ]
   }
  ],
  "players": [
@@ -869,16 +944,6 @@
    "kiorkof": 24
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 14.3,
-   "finish": 21.5,
-   "played": true,
-   "josh-hayden": 20,
-   "ffr": 15,
-   "kiorkof": 23
-  },
-  {
    "player": "Tee Higgins",
    "team": "CIN",
    "points": 14.3,
@@ -887,6 +952,16 @@
    "josh-hayden": null,
    "ffr": 7,
    "kiorkof": 15
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 14.3,
+   "finish": 21.5,
+   "played": true,
+   "josh-hayden": 20,
+   "ffr": 15,
+   "kiorkof": 23
   },
   {
    "player": "Mike Evans",
@@ -1189,16 +1264,6 @@
    "kiorkof": 37
   },
   {
-   "player": "Luther Burden III",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "ffr": 30,
-   "kiorkof": null
-  },
-  {
    "player": "Rashee Rice",
    "team": null,
    "points": null,
@@ -1207,6 +1272,16 @@
    "josh-hayden": null,
    "ffr": 29,
    "kiorkof": 40
+  },
+  {
+   "player": "Luther Burden III",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "ffr": 30,
+   "kiorkof": null
   }
  ]
 }

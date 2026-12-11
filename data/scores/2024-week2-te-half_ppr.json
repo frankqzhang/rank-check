@@ -289,7 +289,32 @@
     "gap": 16.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.52,
+   "gap_total": 120.64,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 1,
+     "finish": 32.5,
+     "gap": 20.3
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 2,
+     "finish": 47.0,
+     "gap": 17.5
+    },
+    {
+     "player": "George Kittle",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 10.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -374,7 +399,32 @@
     "gap": 62.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.56,
+   "gap_total": 102.85,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 1,
+     "finish": 32.5,
+     "gap": 20.3
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 5,
+     "finish": 47.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Colby Parkinson",
+     "rank": 6,
+     "finish": 38.5,
+     "gap": 10.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -459,7 +509,32 @@
     "gap": 16.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.18,
+   "gap_total": 114.31,
+   "gap_weight": 18.5,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 1,
+     "finish": 32.5,
+     "gap": 20.3
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 3,
+     "finish": 47.0,
+     "gap": 15.1
+    },
+    {
+     "player": "George Kittle",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 10.1
+    }
+   ]
   }
  ],
  "players": [

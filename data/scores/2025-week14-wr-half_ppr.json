@@ -546,7 +546,32 @@
     "lean": 12.2,
     "gap": 17.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.92,
+   "gap_total": 247.28,
+   "gap_weight": 35.73,
+   "gap_pool": 43,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 2,
+     "finish": 45.5,
+     "gap": 20.5
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 5,
+     "finish": 48.5,
+     "gap": 15.2
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 10,
+     "finish": 79.5,
+     "gap": 15.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -652,7 +677,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 17.8
-   }
+   },
+   "accuracy_gap": 7.57,
+   "gap_total": 270.41,
+   "gap_weight": 35.73,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rashee Rice",
+     "rank": 2,
+     "finish": 45.5,
+     "gap": 20.5
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 35.5,
+     "gap": 16.3
+    },
+    {
+     "player": "George Pickens",
+     "rank": 5,
+     "finish": 40.0,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -759,7 +809,32 @@
     "hit": false,
     "lean": 8.8,
     "gap": 17.2
-   }
+   },
+   "accuracy_gap": 7.37,
+   "gap_total": 263.19,
+   "gap_weight": 35.73,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 35.5,
+     "gap": 23.4
+    },
+    {
+     "player": "Michael Wilson",
+     "rank": 28,
+     "finish": 2.0,
+     "gap": 16.8
+    },
+    {
+     "player": "George Pickens",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 15.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -856,7 +931,32 @@
     "hit": false,
     "lean": 11.8,
     "gap": 17.2
-   }
+   },
+   "accuracy_gap": 7.76,
+   "gap_total": 277.42,
+   "gap_weight": 35.73,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 35.5,
+     "gap": 18.6
+    },
+    {
+     "player": "Michael Wilson",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 17.5
+    },
+    {
+     "player": "George Pickens",
+     "rank": 3,
+     "finish": 40.0,
+     "gap": 17.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1092,17 +1192,6 @@
    "kiorkof": 18
   },
   {
-   "player": "Luther Burden III",
-   "team": "CHI",
-   "points": 9.0,
-   "finish": 28.0,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 48,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Isaac TeSlaa",
    "team": "DET",
    "points": 9.0,
@@ -1112,6 +1201,17 @@
    "flock": null,
    "ffr": null,
    "kiorkof": 27
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "points": 9.0,
+   "finish": 28.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 48,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Khalil Shakir",
@@ -1213,17 +1313,6 @@
    "kiorkof": 34
   },
   {
-   "player": "John Metchie III",
-   "team": "NYJ",
-   "points": 5.4,
-   "finish": 45.5,
-   "played": true,
-   "josh-hayden": 37,
-   "flock": 37,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Rashee Rice",
    "team": "KC",
    "points": 5.4,
@@ -1233,6 +1322,17 @@
    "flock": 6,
    "ffr": 9,
    "kiorkof": 2
+  },
+  {
+   "player": "John Metchie III",
+   "team": "NYJ",
+   "points": 5.4,
+   "finish": 45.5,
+   "played": true,
+   "josh-hayden": 37,
+   "flock": 37,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Pat Bryant",
@@ -1246,17 +1346,6 @@
    "kiorkof": null
   },
   {
-   "player": "Davante Adams",
-   "team": "LAR",
-   "points": 4.9,
-   "finish": 48.5,
-   "played": true,
-   "josh-hayden": 5,
-   "flock": 8,
-   "ffr": 4,
-   "kiorkof": 9
-  },
-  {
    "player": "Jayden Higgins",
    "team": "HOU",
    "points": 4.9,
@@ -1266,6 +1355,17 @@
    "flock": 36,
    "ffr": null,
    "kiorkof": 33
+  },
+  {
+   "player": "Davante Adams",
+   "team": "LAR",
+   "points": 4.9,
+   "finish": 48.5,
+   "played": true,
+   "josh-hayden": 5,
+   "flock": 8,
+   "ffr": 4,
+   "kiorkof": 9
   },
   {
    "player": "Deebo Samuel Sr.",
@@ -1433,17 +1533,6 @@
    "kiorkof": null
   },
   {
-   "player": "Drake London",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 51,
-   "ffr": 28,
-   "kiorkof": null
-  },
-  {
    "player": "Greg Dortch",
    "team": "ARI",
    "points": null,
@@ -1453,6 +1542,17 @@
    "flock": null,
    "ffr": null,
    "kiorkof": 40
+  },
+  {
+   "player": "Rome Odunze",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 40,
+   "flock": 53,
+   "ffr": 30,
+   "kiorkof": 39
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -1466,15 +1566,15 @@
    "kiorkof": null
   },
   {
-   "player": "Rome Odunze",
+   "player": "Drake London",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": 40,
-   "flock": 53,
-   "ffr": 30,
-   "kiorkof": 39
+   "josh-hayden": null,
+   "flock": 51,
+   "ffr": 28,
+   "kiorkof": null
   }
  ]
 }

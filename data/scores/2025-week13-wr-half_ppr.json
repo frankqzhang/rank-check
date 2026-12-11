@@ -643,7 +643,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 8.1,
+   "gap_total": 297.2,
+   "gap_weight": 36.71,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 4,
+     "finish": 71.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 7,
+     "finish": 131.5,
+     "gap": 19.8
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 17.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -748,7 +773,32 @@
     "hit": false,
     "lean": 6.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 8.54,
+   "gap_total": 313.53,
+   "gap_weight": 36.71,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 71.0,
+     "gap": 24.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 6,
+     "finish": 131.5,
+     "gap": 20.5
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 24,
+     "finish": 1.0,
+     "gap": 20.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -851,7 +901,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 20.8
-   }
+   },
+   "accuracy_gap": 8.65,
+   "gap_total": 317.53,
+   "gap_weight": 36.71,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 71.0,
+     "gap": 28.9
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 4,
+     "finish": 131.5,
+     "gap": 23.4
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 21,
+     "finish": 1.0,
+     "gap": 19.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -954,7 +1029,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 8.42,
+   "gap_total": 308.94,
+   "gap_weight": 36.71,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 71.0,
+     "gap": 24.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 5,
+     "finish": 131.5,
+     "gap": 21.8
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 17.7
+    }
+   ]
   }
  ],
  "players": [

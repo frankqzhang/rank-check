@@ -535,7 +535,32 @@
     "hit": false,
     "lean": 5.7,
     "gap": 18.3
-   }
+   },
+   "accuracy_gap": 6.9,
+   "gap_total": 239.35,
+   "gap_weight": 34.69,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 40.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Drake London",
+     "rank": 8,
+     "finish": 70.0,
+     "gap": 15.4
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 5,
+     "finish": 37.0,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -638,7 +663,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 22.3
-   }
+   },
+   "accuracy_gap": 7.92,
+   "gap_total": 274.58,
+   "gap_weight": 34.69,
+   "gap_pool": 41,
+   "gap_penalties": 4,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 40.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 38.0,
+     "gap": 16.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -733,7 +783,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 18.3
-   }
+   },
+   "accuracy_gap": 6.59,
+   "gap_total": 228.42,
+   "gap_weight": 34.69,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 5,
+     "finish": 38.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 21,
+     "finish": 96.0,
+     "gap": 11.4
+    }
+   ]
   }
  ],
  "players": [

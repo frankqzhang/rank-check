@@ -354,7 +354,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 9.3
-   }
+   },
+   "accuracy_gap": 6.34,
+   "gap_total": 125.01,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 3,
+     "finish": 87.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 4,
+     "finish": 87.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "rank": 7,
+     "finish": 32.0,
+     "gap": 9.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -457,7 +482,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 9.3
-   }
+   },
+   "accuracy_gap": 7.78,
+   "gap_total": 153.33,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 2,
+     "finish": 87.0,
+     "gap": 21.8
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 5,
+     "finish": 87.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -552,7 +602,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 9.3
-   }
+   },
+   "accuracy_gap": 6.83,
+   "gap_total": 134.59,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 3,
+     "finish": 87.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 5,
+     "finish": 87.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 15.3
+    }
+   ]
   }
  ],
  "players": [
@@ -607,16 +682,6 @@
    "kiorkof": 9
   },
   {
-   "player": "Brenton Strange",
-   "team": "JAX",
-   "points": 10.3,
-   "finish": 14.5,
-   "played": true,
-   "ffr": 14,
-   "flock": null,
-   "kiorkof": 16
-  },
-  {
    "player": "Tyler Warren",
    "team": "IND",
    "points": 10.3,
@@ -625,6 +690,16 @@
    "ffr": 5,
    "flock": 3,
    "kiorkof": 3
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "points": 10.3,
+   "finish": 14.5,
+   "played": true,
+   "ffr": 14,
+   "flock": null,
+   "kiorkof": 16
   },
   {
    "player": "Travis Kelce",

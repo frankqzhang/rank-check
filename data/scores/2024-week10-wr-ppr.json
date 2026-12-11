@@ -23,8 +23,8 @@
   "Malik Nabers",
   "Justin Jefferson",
   "DeAndre Hopkins",
-  "Garrett Wilson",
   "Davante Adams",
+  "Garrett Wilson",
   "Tank Dell",
   "Zay Flowers",
   "Ladd McConkey",
@@ -478,7 +478,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 22.3
-   }
+   },
+   "accuracy_gap": 6.82,
+   "gap_total": 239.55,
+   "gap_weight": 35.12,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 32.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Calvin Ridley",
+     "rank": 27,
+     "finish": 3.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Brian Thomas Jr.",
+     "rank": 18,
+     "finish": 75.0,
+     "gap": 12.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -585,7 +610,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 7.3,
+   "gap_total": 256.52,
+   "gap_weight": 35.12,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 32.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 3,
+     "finish": 27.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Calvin Ridley",
+     "rank": 28,
+     "finish": 3.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -682,7 +732,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 22.3
-   }
+   },
+   "accuracy_gap": 7.31,
+   "gap_total": 256.6,
+   "gap_weight": 35.12,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 32.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Calvin Ridley",
+     "rank": 31,
+     "finish": 3.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 4,
+     "finish": 27.0,
+     "gap": 13.9
+    }
+   ]
   }
  ],
  "players": [
@@ -917,16 +992,6 @@
    "flock": 35
   },
   {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "points": 9.1,
-   "finish": 35.5,
-   "played": true,
-   "kiorkof": 7,
-   "ffr": 11,
-   "flock": 7
-  },
-  {
    "player": "Davante Adams",
    "team": "NYJ",
    "points": 9.1,
@@ -935,6 +1000,16 @@
    "kiorkof": 14,
    "ffr": 22,
    "flock": 12
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 9.1,
+   "finish": 35.5,
+   "played": true,
+   "kiorkof": 7,
+   "ffr": 11,
+   "flock": 7
   },
   {
    "player": "Jaylen Waddle",
@@ -957,16 +1032,6 @@
    "flock": 13
   },
   {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "points": 8.3,
-   "finish": 41.5,
-   "played": true,
-   "kiorkof": 20,
-   "ffr": 20,
-   "flock": 24
-  },
-  {
    "player": "Jameson Williams",
    "team": "DET",
    "points": 8.3,
@@ -975,6 +1040,16 @@
    "kiorkof": 32,
    "ffr": null,
    "flock": 34
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "points": 8.3,
+   "finish": 41.5,
+   "played": true,
+   "kiorkof": 20,
+   "ffr": 20,
+   "flock": 24
   },
   {
    "player": "Zay Flowers",
@@ -1087,16 +1162,6 @@
    "flock": 33
   },
   {
-   "player": "Tee Higgins",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": null,
-   "ffr": 28,
-   "flock": null
-  },
-  {
    "player": "Nico Collins",
    "team": null,
    "points": null,
@@ -1107,16 +1172,6 @@
    "flock": 38
   },
   {
-   "player": "Amari Cooper",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 39,
-   "ffr": 29,
-   "flock": 39
-  },
-  {
    "player": "Michael Pittman Jr.",
    "team": null,
    "points": null,
@@ -1125,6 +1180,26 @@
    "kiorkof": 40,
    "ffr": 30,
    "flock": 40
+  },
+  {
+   "player": "Tee Higgins",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": null,
+   "ffr": 28,
+   "flock": null
+  },
+  {
+   "player": "Amari Cooper",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 39,
+   "ffr": 29,
+   "flock": 39
   }
  ]
 }

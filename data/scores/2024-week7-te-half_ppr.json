@@ -250,7 +250,32 @@
     "lean": 0.5,
     "gap": 13.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.88,
+   "gap_total": 107.05,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 15.4
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 6,
+     "finish": 34.0,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -333,7 +358,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 6.11,
+   "gap_total": 111.24,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 6,
+     "finish": 34.0,
+     "gap": 9.5
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 3,
+     "finish": 16.5,
+     "gap": 9.4
+    }
+   ]
   }
  ],
  "players": [

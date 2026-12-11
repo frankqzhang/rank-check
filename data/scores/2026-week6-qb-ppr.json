@@ -171,6 +171,25 @@
    "wrong": []
   },
   {
+   "player": "Brock Purdy",
+   "consensus": 2.3,
+   "finish": 11.0,
+   "points": 17.36,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 2,
+    "flock": 3,
+    "kiorkof": 2
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "kiorkof"
+   ]
+  },
+  {
    "player": "Trevor Lawrence",
    "consensus": 9.7,
    "finish": 1.0,
@@ -205,25 +224,6 @@
    ],
    "wrong": [
     "flock",
-    "kiorkof"
-   ]
-  },
-  {
-   "player": "Brock Purdy",
-   "consensus": 2.3,
-   "finish": 11.0,
-   "points": 17.36,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 2,
-    "flock": 3,
-    "kiorkof": 2
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "ffr",
     "kiorkof"
    ]
   }
@@ -332,7 +332,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 11.7
-   }
+   },
+   "accuracy_gap": 7.31,
+   "gap_total": 121.61,
+   "gap_weight": 16.62,
+   "gap_pool": 19,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Trevor Lawrence",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 7,
+     "finish": 23.0,
+     "gap": 11.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -427,7 +452,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 7.19,
+   "gap_total": 119.53,
+   "gap_weight": 16.62,
+   "gap_pool": 19,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trevor Lawrence",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Matthew Stafford",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 12.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -530,7 +580,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 7.35,
+   "gap_total": 122.21,
+   "gap_weight": 16.62,
+   "gap_pool": 19,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Trevor Lawrence",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 7,
+     "finish": 23.0,
+     "gap": 11.5
+    }
+   ]
   }
  ],
  "players": [

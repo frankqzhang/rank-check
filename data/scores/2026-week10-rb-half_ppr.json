@@ -392,7 +392,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 5.36,
+   "gap_total": 190.74,
+   "gap_weight": 35.58,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 6,
+     "finish": 42.5,
+     "gap": 15.9
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 10.2
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 13.0,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -498,7 +523,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 5.2,
+   "gap_total": 185.03,
+   "gap_weight": 35.58,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 10,
+     "finish": 42.5,
+     "gap": 12.2
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 7,
+     "finish": 28.5,
+     "gap": 11.1
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -593,7 +643,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 5.36,
+   "gap_total": 190.77,
+   "gap_weight": 35.58,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaylen Warren",
+     "rank": 8,
+     "finish": 31.0,
+     "gap": 11.1
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 12,
+     "finish": 42.5,
+     "gap": 11.0
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -688,7 +763,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 5.32,
+   "gap_total": 189.15,
+   "gap_weight": 35.58,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 6,
+     "finish": 42.5,
+     "gap": 15.9
+    },
+    {
+     "player": "Cam Skattebo",
+     "rank": 22,
+     "finish": 5.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": 8,
+     "finish": 28.5,
+     "gap": 10.3
+    }
+   ]
   }
  ],
  "players": [
@@ -1023,17 +1123,6 @@
    "kiorkof": 24
   },
   {
-   "player": "Rachaad White",
-   "team": "WAS",
-   "points": 5.7,
-   "finish": 34.5,
-   "played": true,
-   "josh-hayden": 23,
-   "flock": 23,
-   "ffr": 20,
-   "kiorkof": 25
-  },
-  {
    "player": "Dylan Sampson",
    "team": "CLE",
    "points": 5.7,
@@ -1043,6 +1132,17 @@
    "flock": 32,
    "ffr": null,
    "kiorkof": 28
+  },
+  {
+   "player": "Rachaad White",
+   "team": "WAS",
+   "points": 5.7,
+   "finish": 34.5,
+   "played": true,
+   "josh-hayden": 23,
+   "flock": 23,
+   "ffr": 20,
+   "kiorkof": 25
   },
   {
    "player": "Braelon Allen",
@@ -1177,17 +1277,6 @@
    "kiorkof": null
   },
   {
-   "player": "TreVeyon Henderson",
-   "team": "NE",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 38,
-   "flock": null,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Kenneth Walker III",
    "team": null,
    "points": null,
@@ -1197,6 +1286,17 @@
    "flock": 41,
    "ffr": 32,
    "kiorkof": 36
+  },
+  {
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 38,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": null
   }
  ]
 }

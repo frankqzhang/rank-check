@@ -92,14 +92,14 @@
    ]
   },
   {
-   "player": "Dak Prescott",
-   "consensus": 13.0,
-   "finish": 3.0,
-   "points": 28.06,
-   "kind": "breakout",
+   "player": "Josh Allen",
+   "consensus": 12.0,
+   "finish": 22.0,
+   "points": 10.12,
+   "kind": "bust",
    "ranks": {
-    "ffr": 15,
-    "josh-hayden": 11
+    "ffr": 7,
+    "josh-hayden": null
    },
    "right": [
     "josh-hayden"
@@ -109,14 +109,14 @@
    ]
   },
   {
-   "player": "Josh Allen",
-   "consensus": 12.0,
-   "finish": 22.0,
-   "points": 10.12,
-   "kind": "bust",
+   "player": "Dak Prescott",
+   "consensus": 13.0,
+   "finish": 3.0,
+   "points": 28.06,
+   "kind": "breakout",
    "ranks": {
-    "ffr": 7,
-    "josh-hayden": null
+    "ffr": 15,
+    "josh-hayden": 11
    },
    "right": [
     "josh-hayden"
@@ -254,7 +254,32 @@
     "lean": 2.0,
     "gap": 10.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.76,
+   "gap_total": 119.35,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Drake Maye",
+     "rank": 2,
+     "finish": 12.0,
+     "gap": 11.7
+    },
+    {
+     "player": "Jameis Winston",
+     "rank": 20,
+     "finish": 1.0,
+     "gap": 10.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -349,7 +374,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 10.0
-   }
+   },
+   "accuracy_gap": 7.84,
+   "gap_total": 138.56,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Lamar Jackson",
+     "rank": 2,
+     "finish": 25.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Drake Maye",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.7
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 4,
+     "finish": 20.0,
+     "gap": 12.6
+    }
+   ]
   }
  ],
  "players": [
@@ -588,15 +638,6 @@
    "josh-hayden": 22
   },
   {
-   "player": "Aaron Rodgers",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": null,
-   "josh-hayden": 26
-  },
-  {
    "player": "Jaxson Dart",
    "team": null,
    "points": null,
@@ -604,6 +645,15 @@
    "played": false,
    "ffr": 16,
    "josh-hayden": null
+  },
+  {
+   "player": "Aaron Rodgers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": null,
+   "josh-hayden": 26
   }
  ]
 }

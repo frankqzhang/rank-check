@@ -26,8 +26,8 @@
   "Puka Nacua",
   "Nico Collins",
   "Mike Evans",
-  "Garrett Wilson",
   "Drake London",
+  "Garrett Wilson",
   "DeVonta Smith",
   "Courtland Sutton",
   "Jauan Jennings",
@@ -266,25 +266,6 @@
    ]
   },
   {
-   "player": "Garrett Wilson",
-   "consensus": 20.7,
-   "finish": 46.0,
-   "points": 8.4,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 24,
-    "ffr": 21,
-    "flock": 17
-   },
-   "right": [
-    "kiorkof",
-    "ffr"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "Jameson Williams",
    "consensus": 29.3,
    "finish": 4.0,
@@ -301,6 +282,25 @@
    ],
    "wrong": [
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Garrett Wilson",
+   "consensus": 20.7,
+   "finish": 46.0,
+   "points": 8.4,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 24,
+    "ffr": 21,
+    "flock": 17
+   },
+   "right": [
+    "kiorkof",
+    "ffr"
+   ],
+   "wrong": [
+    "flock"
    ]
   },
   {
@@ -463,7 +463,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 27.0
-   }
+   },
+   "accuracy_gap": 7.06,
+   "gap_total": 258.3,
+   "gap_weight": 36.6,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 37.0,
+     "gap": 19.2
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 3,
+     "finish": 35.5,
+     "gap": 16.3
+    },
+    {
+     "player": "Jerry Jeudy",
+     "rank": 11,
+     "finish": 85.5,
+     "gap": 14.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -566,7 +591,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 27.0
-   }
+   },
+   "accuracy_gap": 7.01,
+   "gap_total": 256.54,
+   "gap_weight": 36.6,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 2,
+     "finish": 35.5,
+     "gap": 18.9
+    },
+    {
+     "player": "Keenan Allen",
+     "rank": 35,
+     "finish": 2.0,
+     "gap": 14.1
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 13.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -671,7 +721,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 25.3
-   }
+   },
+   "accuracy_gap": 7.17,
+   "gap_total": 262.53,
+   "gap_weight": 36.6,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 2,
+     "finish": 35.5,
+     "gap": 18.9
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 16.7
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 13.6
+    }
+   ]
   }
  ],
  "players": [
@@ -836,16 +911,6 @@
    "flock": 31
   },
   {
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "points": 12.8,
-   "finish": 24.0,
-   "played": true,
-   "kiorkof": 32,
-   "ffr": 27,
-   "flock": 24
-  },
-  {
    "player": "Adam Thielen",
    "team": "CAR",
    "points": 12.8,
@@ -854,6 +919,16 @@
    "kiorkof": 30,
    "ffr": null,
    "flock": 29
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 12.8,
+   "finish": 24.0,
+   "played": true,
+   "kiorkof": 32,
+   "ffr": 27,
+   "flock": 24
   },
   {
    "player": "Jordan Addison",
@@ -916,16 +991,6 @@
    "flock": 22
   },
   {
-   "player": "Jayden Reed",
-   "team": "GB",
-   "points": 9.6,
-   "finish": 35.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 36
-  },
-  {
    "player": "Puka Nacua",
    "team": "LAR",
    "points": 9.6,
@@ -934,6 +999,16 @@
    "kiorkof": 2,
    "ffr": 3,
    "flock": 2
+  },
+  {
+   "player": "Jayden Reed",
+   "team": "GB",
+   "points": 9.6,
+   "finish": 35.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 36
   },
   {
    "player": "Nico Collins",
@@ -956,16 +1031,6 @@
    "flock": 7
   },
   {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "points": 8.4,
-   "finish": 46.0,
-   "played": true,
-   "kiorkof": 24,
-   "ffr": 21,
-   "flock": 17
-  },
-  {
    "player": "Drake London",
    "team": "ATL",
    "points": 8.4,
@@ -974,6 +1039,16 @@
    "kiorkof": 23,
    "ffr": 22,
    "flock": 8
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 8.4,
+   "finish": 46.0,
+   "played": true,
+   "kiorkof": 24,
+   "ffr": 21,
+   "flock": 17
   },
   {
    "player": "DeVonta Smith",

@@ -29,8 +29,8 @@
   "Ladd McConkey",
   "Marvin Harrison Jr.",
   "Deebo Samuel Sr.",
-  "Malik Nabers",
   "Zay Flowers",
+  "Malik Nabers",
   "CeeDee Lamb"
  ],
  "surprise_spots": 12,
@@ -539,7 +539,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 23.2
-   }
+   },
+   "accuracy_gap": 8.0,
+   "gap_total": 290.32,
+   "gap_weight": 36.29,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 143.5,
+     "gap": 32.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 88.5,
+     "gap": 19.9
+    },
+    {
+     "player": "Courtland Sutton",
+     "rank": 36,
+     "finish": 2.0,
+     "gap": 17.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -645,7 +670,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 23.2
-   }
+   },
+   "accuracy_gap": 8.19,
+   "gap_total": 297.19,
+   "gap_weight": 36.29,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 143.5,
+     "gap": 32.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 2,
+     "finish": 88.5,
+     "gap": 25.8
+    },
+    {
+     "player": "Zay Flowers",
+     "rank": 8,
+     "finish": 88.5,
+     "gap": 17.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -751,7 +801,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 8.34,
+   "gap_total": 302.85,
+   "gap_weight": 36.29,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 2,
+     "finish": 143.5,
+     "gap": 27.7
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 6,
+     "finish": 88.5,
+     "gap": 18.7
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 5,
+     "finish": 43.5,
+     "gap": 14.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -856,7 +931,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 8.17,
+   "gap_total": 296.5,
+   "gap_weight": 36.29,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 143.5,
+     "gap": 32.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 4,
+     "finish": 88.5,
+     "gap": 21.5
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 3,
+     "finish": 32.5,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [
@@ -1169,17 +1269,6 @@
    "kiorkof": 16
   },
   {
-   "player": "Ja'Marr Chase",
-   "team": "CIN",
-   "points": 6.4,
-   "finish": 43.5,
-   "played": true,
-   "josh-hayden": 6,
-   "flock": 9,
-   "ffr": 5,
-   "kiorkof": 3
-  },
-  {
    "player": "Darnell Mooney",
    "team": "ATL",
    "points": 6.4,
@@ -1189,6 +1278,17 @@
    "flock": 48,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Ja'Marr Chase",
+   "team": "CIN",
+   "points": 6.4,
+   "finish": 43.5,
+   "played": true,
+   "josh-hayden": 6,
+   "flock": 9,
+   "ffr": 5,
+   "kiorkof": 3
   },
   {
    "player": "Tetairoa McMillan",
@@ -1202,17 +1302,6 @@
    "kiorkof": 24
   },
   {
-   "player": "Marquise Brown",
-   "team": "KC",
-   "points": 6.2,
-   "finish": 47.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 43,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Rashid Shaheed",
    "team": "NO",
    "points": 6.2,
@@ -1220,6 +1309,17 @@
    "played": true,
    "josh-hayden": null,
    "flock": 49,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Marquise Brown",
+   "team": "KC",
+   "points": 6.2,
+   "finish": 47.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 43,
    "ffr": null,
    "kiorkof": null
   },
@@ -1356,17 +1456,6 @@
    "kiorkof": null
   },
   {
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "points": 2.3,
-   "finish": 88.5,
-   "played": true,
-   "josh-hayden": 2,
-   "flock": 4,
-   "ffr": 6,
-   "kiorkof": 5
-  },
-  {
    "player": "Zay Flowers",
    "team": "BAL",
    "points": 2.3,
@@ -1376,6 +1465,17 @@
    "flock": 11,
    "ffr": 13,
    "kiorkof": 11
+  },
+  {
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "points": 2.3,
+   "finish": 88.5,
+   "played": true,
+   "josh-hayden": 2,
+   "flock": 4,
+   "ffr": 6,
+   "kiorkof": 5
   },
   {
    "player": "Jerry Jeudy",
@@ -1422,17 +1522,6 @@
    "kiorkof": 1
   },
   {
-   "player": "Jauan Jennings",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 43,
-   "flock": 50,
-   "ffr": 30,
-   "kiorkof": 40
-  },
-  {
    "player": "Xavier Worthy",
    "team": null,
    "points": null,
@@ -1442,6 +1531,17 @@
    "flock": null,
    "ffr": 29,
    "kiorkof": 39
+  },
+  {
+   "player": "Jauan Jennings",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 43,
+   "flock": 50,
+   "ffr": 30,
+   "kiorkof": 40
   }
  ]
 }

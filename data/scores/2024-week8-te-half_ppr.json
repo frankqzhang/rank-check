@@ -188,7 +188,32 @@
     "gap": 16.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.2,
+   "gap_total": 74.27,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Cade Otton",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 7,
+     "finish": 2.0,
+     "gap": 7.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -273,7 +298,32 @@
     "gap": 22.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.52,
+   "gap_total": 79.88,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Cade Otton",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Jake Ferguson",
+     "rank": 5,
+     "finish": 29.0,
+     "gap": 9.6
+    }
+   ]
   }
  ],
  "players": [

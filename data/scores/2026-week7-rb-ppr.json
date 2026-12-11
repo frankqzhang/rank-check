@@ -512,7 +512,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 7.74,
+   "gap_total": 262.98,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 21.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 15.5,
+     "gap": 20.2
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 3,
+     "finish": 32.0,
+     "gap": 18.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -617,7 +642,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 7.73,
+   "gap_total": 262.35,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 21.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 15.5,
+     "gap": 20.2
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 6,
+     "finish": 46.0,
+     "gap": 17.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -723,7 +773,32 @@
     "hit": false,
     "lean": 7.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 7.93,
+   "gap_total": 269.43,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 26.4
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 2,
+     "finish": 32.0,
+     "gap": 21.3
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 46.0,
+     "gap": 20.3
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -820,7 +895,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 20.8
-   }
+   },
+   "accuracy_gap": 8.21,
+   "gap_total": 278.76,
+   "gap_weight": 33.96,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tony Pollard",
+     "rank": 26,
+     "finish": 1.0,
+     "gap": 24.8
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 46.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 15.5,
+     "gap": 20.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1287,6 +1387,17 @@
    "kiorkof": null
   },
   {
+   "player": "Tyjae Spears",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 41,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
    "player": "Zach Charbonnet",
    "team": null,
    "points": null,
@@ -1307,17 +1418,6 @@
    "flock": null,
    "ffr": 29,
    "kiorkof": 35
-  },
-  {
-   "player": "Tyjae Spears",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 41,
-   "ffr": null,
-   "kiorkof": null
   },
   {
    "player": "Brian Robinson Jr.",

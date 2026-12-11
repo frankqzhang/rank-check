@@ -558,7 +558,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 26.0
-   }
+   },
+   "accuracy_gap": 6.47,
+   "gap_total": 228.5,
+   "gap_weight": 35.31,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 16.5,
+     "gap": 17.9
+    },
+    {
+     "player": "Garrett Wilson",
+     "rank": 13,
+     "finish": 118.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Jameson Williams",
+     "rank": 31,
+     "finish": 2.5,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -661,7 +686,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 6.93,
+   "gap_total": 244.59,
+   "gap_weight": 35.31,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Garrett Wilson",
+     "rank": 6,
+     "finish": 118.0,
+     "gap": 20.4
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 2,
+     "finish": 16.5,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -766,7 +816,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 6.81,
+   "gap_total": 240.37,
+   "gap_weight": 35.31,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Garrett Wilson",
+     "rank": 8,
+     "finish": 118.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 5,
+     "finish": 44.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -869,7 +944,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 26.0
-   }
+   },
+   "accuracy_gap": 7.0,
+   "gap_total": 247.34,
+   "gap_weight": 35.31,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 16.5,
+     "gap": 17.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 4,
+     "finish": 44.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Michael Pittman Jr.",
+     "rank": 8,
+     "finish": 64.0,
+     "gap": 14.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1006,17 +1106,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Parker Washington",
-   "team": "JAX",
-   "points": 16.4,
-   "finish": 14.5,
-   "played": true,
-   "josh-hayden": 29,
-   "flock": null,
-   "ffr": null,
-   "kiorkof": 37
-  },
-  {
    "player": "Alec Pierce",
    "team": "IND",
    "points": 16.4,
@@ -1026,6 +1115,17 @@
    "flock": 30,
    "ffr": null,
    "kiorkof": 31
+  },
+  {
+   "player": "Parker Washington",
+   "team": "JAX",
+   "points": 16.4,
+   "finish": 14.5,
+   "played": true,
+   "josh-hayden": 29,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": 37
   },
   {
    "player": "Puka Nacua",
@@ -1336,17 +1436,6 @@
    "kiorkof": 36
   },
   {
-   "player": "Kendrick Bourne",
-   "team": "SF",
-   "points": 2.4,
-   "finish": 70.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 47,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Calvin Austin III",
    "team": "PIT",
    "points": 2.4,
@@ -1354,6 +1443,17 @@
    "played": true,
    "josh-hayden": null,
    "flock": 45,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Kendrick Bourne",
+   "team": "SF",
+   "points": 2.4,
+   "finish": 70.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 47,
    "ffr": null,
    "kiorkof": null
   },
@@ -1380,17 +1480,6 @@
    "kiorkof": null
   },
   {
-   "player": "Olamide Zaccheaus",
-   "team": "CHI",
-   "points": 1.0,
-   "finish": 87.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 46,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Romeo Doubs",
    "team": "GB",
    "points": 1.0,
@@ -1400,6 +1489,17 @@
    "flock": 23,
    "ffr": 26,
    "kiorkof": 26
+  },
+  {
+   "player": "Olamide Zaccheaus",
+   "team": "CHI",
+   "points": 1.0,
+   "finish": 87.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 46,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Josh Downs",
@@ -1424,17 +1524,6 @@
    "kiorkof": null
   },
   {
-   "player": "DJ Moore",
-   "team": "CHI",
-   "points": 0,
-   "finish": 118.0,
-   "played": true,
-   "josh-hayden": 34,
-   "flock": 29,
-   "ffr": null,
-   "kiorkof": 27
-  },
-  {
    "player": "Garrett Wilson",
    "team": "NYJ",
    "points": 0,
@@ -1455,6 +1544,17 @@
    "flock": 48,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "DJ Moore",
+   "team": "CHI",
+   "points": 0,
+   "finish": 118.0,
+   "played": true,
+   "josh-hayden": 34,
+   "flock": 29,
+   "ffr": null,
+   "kiorkof": 27
   },
   {
    "player": "Brian Thomas Jr.",

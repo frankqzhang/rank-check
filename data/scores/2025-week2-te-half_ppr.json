@@ -12,8 +12,8 @@
   "Travis Kelce",
   "Harold Fannin Jr.",
   "David Njoku",
-  "Dalton Kincaid",
   "Kyle Pitts Sr.",
+  "Dalton Kincaid",
   "Sam LaPorta",
   "Brenton Strange",
   "T.J. Hockenson",
@@ -288,7 +288,32 @@
     "lean": 6.0,
     "gap": 12.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.51,
+   "gap_total": 128.51,
+   "gap_weight": 19.75,
+   "gap_pool": 25,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Sam LaPorta",
+     "rank": 3,
+     "finish": 31.5,
+     "gap": 12.8
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 6,
+     "finish": 54.0,
+     "gap": 11.7
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 11.3
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -381,7 +406,32 @@
     "hit": false,
     "lean": 6.0,
     "gap": 12.0
-   }
+   },
+   "accuracy_gap": 6.56,
+   "gap_total": 129.47,
+   "gap_weight": 19.75,
+   "gap_pool": 25,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Tucker Kraft",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 4,
+     "finish": 54.0,
+     "gap": 13.7
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 5,
+     "finish": 31.5,
+     "gap": 10.1
+    }
+   ]
   }
  ],
  "players": [
@@ -485,15 +535,6 @@
    "josh-hayden": 15
   },
   {
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "points": 5.7,
-   "finish": 19.0,
-   "played": true,
-   "kiorkof": 17,
-   "josh-hayden": 11
-  },
-  {
    "player": "Kyle Pitts Sr.",
    "team": "ATL",
    "points": 5.7,
@@ -501,6 +542,15 @@
    "played": true,
    "kiorkof": 16,
    "josh-hayden": 10
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 5.7,
+   "finish": 19.0,
+   "played": true,
+   "kiorkof": 17,
+   "josh-hayden": 11
   },
   {
    "player": "Chig Okonkwo",

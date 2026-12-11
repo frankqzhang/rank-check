@@ -338,25 +338,6 @@
    ]
   },
   {
-   "player": "Stefon Diggs",
-   "consensus": 13.7,
-   "finish": 29.0,
-   "points": 11.2,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 13,
-    "ffr": 13,
-    "flock": 15
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof",
-    "ffr"
-   ]
-  },
-  {
    "player": "Rashid Shaheed",
    "consensus": 28.3,
    "finish": 13.0,
@@ -373,6 +354,25 @@
    "wrong": [
     "ffr",
     "flock"
+   ]
+  },
+  {
+   "player": "Stefon Diggs",
+   "consensus": 13.7,
+   "finish": 29.0,
+   "points": 11.2,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 13,
+    "ffr": 13,
+    "flock": 15
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof",
+    "ffr"
    ]
   },
   {
@@ -558,7 +558,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 15.3
-   }
+   },
+   "accuracy_gap": 8.08,
+   "gap_total": 293.57,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 41.5,
+     "gap": 24.0
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 6,
+     "finish": 76.5,
+     "gap": 17.4
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 8,
+     "finish": 59.0,
+     "gap": 13.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -665,7 +690,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 8.04,
+   "gap_total": 291.98,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 41.5,
+     "gap": 24.0
+    },
+    {
+     "player": "DK Metcalf",
+     "rank": 5,
+     "finish": 53.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 10,
+     "finish": 76.5,
+     "gap": 14.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -771,7 +821,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 14.7
-   }
+   },
+   "accuracy_gap": 8.2,
+   "gap_total": 297.97,
+   "gap_weight": 36.33,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Nico Collins",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 17.1
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 4,
+     "finish": 41.5,
+     "gap": 15.6
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 22.5,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [
@@ -936,16 +1011,6 @@
    "flock": 12
   },
   {
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "points": 11.4,
-   "finish": 26.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 44
-  },
-  {
    "player": "Josh Downs",
    "team": "IND",
    "points": 11.4,
@@ -954,6 +1019,16 @@
    "kiorkof": 26,
    "ffr": null,
    "flock": 41
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "points": 11.4,
+   "finish": 26.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 44
   },
   {
    "player": "Terry McLaurin",
@@ -1026,16 +1101,6 @@
    "flock": 11
   },
   {
-   "player": "Tutu Atwell",
-   "team": "LAR",
-   "points": 9.5,
-   "finish": 38.5,
-   "played": true,
-   "kiorkof": 40,
-   "ffr": 27,
-   "flock": null
-  },
-  {
    "player": "Tyler Lockett",
    "team": "SEA",
    "points": 9.5,
@@ -1044,6 +1109,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 45
+  },
+  {
+   "player": "Tutu Atwell",
+   "team": "LAR",
+   "points": 9.5,
+   "finish": 38.5,
+   "played": true,
+   "kiorkof": 40,
+   "ffr": 27,
+   "flock": null
   },
   {
    "player": "Chris Godwin Jr.",
@@ -1146,16 +1221,6 @@
    "flock": 7
   },
   {
-   "player": "Diontae Johnson",
-   "team": "CAR",
-   "points": 4.4,
-   "finish": 61.0,
-   "played": true,
-   "kiorkof": 8,
-   "ffr": 10,
-   "flock": 13
-  },
-  {
    "player": "Andrei Iosivas",
    "team": "CIN",
    "points": 4.4,
@@ -1164,6 +1229,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 46
+  },
+  {
+   "player": "Diontae Johnson",
+   "team": "CAR",
+   "points": 4.4,
+   "finish": 61.0,
+   "played": true,
+   "kiorkof": 8,
+   "ffr": 10,
+   "flock": 13
   },
   {
    "player": "Courtland Sutton",
@@ -1256,14 +1331,14 @@
    "flock": 32
   },
   {
-   "player": "Romeo Doubs",
-   "team": "GB",
+   "player": "Khalil Shakir",
+   "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": 43,
-   "ffr": null,
-   "flock": 50
+   "kiorkof": 42,
+   "ffr": 30,
+   "flock": 49
   },
   {
    "player": "Malik Nabers",
@@ -1276,14 +1351,14 @@
    "flock": 48
   },
   {
-   "player": "Khalil Shakir",
-   "team": null,
+   "player": "Romeo Doubs",
+   "team": "GB",
    "points": null,
    "finish": null,
    "played": false,
-   "kiorkof": 42,
-   "ffr": 30,
-   "flock": 49
+   "kiorkof": 43,
+   "ffr": null,
+   "flock": 50
   }
  ]
 }

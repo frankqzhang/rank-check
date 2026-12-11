@@ -12,8 +12,8 @@
   "Harold Fannin Jr.",
   "Isaiah Likely",
   "Juwan Johnson",
-  "Tyler Warren",
   "Trey McBride",
+  "Tyler Warren",
   "Darren Waller",
   "Travis Kelce",
   "Dalton Schultz",
@@ -296,7 +296,32 @@
     "gap": 29.7
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.96,
+   "gap_total": 114.24,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 21.5,
+     "gap": 13.1
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 5,
+     "finish": 52.0,
+     "gap": 12.7
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 4,
+     "finish": 21.5,
+     "gap": 9.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -379,7 +404,32 @@
     "gap": 13.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.42,
+   "gap_total": 123.04,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 21.5,
+     "gap": 13.1
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 5,
+     "finish": 52.0,
+     "gap": 12.7
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 10,
+     "finish": 1.5,
+     "gap": 10.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -462,20 +512,35 @@
     "gap": 71.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.69,
+   "gap_total": 128.26,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 21.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 3,
+     "finish": 52.0,
+     "gap": 15.2
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 4,
+     "finish": 33.5,
+     "gap": 11.7
+    }
+   ]
   }
  ],
  "players": [
-  {
-   "player": "T.J. Hockenson",
-   "team": "MIN",
-   "points": 18.4,
-   "finish": 1.5,
-   "played": true,
-   "ffr": null,
-   "flock": 20,
-   "kiorkof": null
-  },
   {
    "player": "Sam LaPorta",
    "team": "DET",
@@ -485,6 +550,16 @@
    "ffr": 10,
    "flock": 6,
    "kiorkof": 10
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "points": 18.4,
+   "finish": 1.5,
+   "played": true,
+   "ffr": null,
+   "flock": 20,
+   "kiorkof": null
   },
   {
    "player": "Brock Bowers",
@@ -587,16 +662,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Hunter Henry",
-   "team": "NE",
-   "points": 8.7,
-   "finish": 18.5,
-   "played": true,
-   "ffr": null,
-   "flock": 19,
-   "kiorkof": null
-  },
-  {
    "player": "Colston Loveland",
    "team": "CHI",
    "points": 8.7,
@@ -604,6 +669,16 @@
    "played": true,
    "ffr": 13,
    "flock": 13,
+   "kiorkof": null
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "points": 8.7,
+   "finish": 18.5,
+   "played": true,
+   "ffr": null,
+   "flock": 19,
    "kiorkof": null
   },
   {

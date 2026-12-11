@@ -321,7 +321,32 @@
     "lean": 1.7,
     "gap": 9.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.67,
+   "gap_total": 138.09,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 22.5,
+     "gap": 18.2
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 5,
+     "finish": 75.0,
+     "gap": 13.0
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 6,
+     "finish": 75.0,
+     "gap": 12.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -424,7 +449,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 6.9,
+   "gap_total": 124.26,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Taysom Hill",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 1,
+     "finish": 6.5,
+     "gap": 11.6
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 2,
+     "finish": 15.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -527,7 +577,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 9.7
-   }
+   },
+   "accuracy_gap": 6.71,
+   "gap_total": 120.75,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 22.5,
+     "gap": 13.7
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 11.0
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 8,
+     "finish": 75.0,
+     "gap": 10.5
+    }
+   ]
   }
  ],
  "players": [
@@ -722,16 +797,6 @@
    "flock": 18
   },
   {
-   "player": "Kyle Pitts Sr.",
-   "team": "ATL",
-   "points": 0,
-   "finish": 75.0,
-   "played": true,
-   "kiorkof": 8,
-   "ffr": 8,
-   "flock": 5
-  },
-  {
    "player": "Mark Andrews",
    "team": "BAL",
    "points": 0,
@@ -740,6 +805,16 @@
    "kiorkof": 12,
    "ffr": null,
    "flock": 6
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 0,
+   "finish": 75.0,
+   "played": true,
+   "kiorkof": 8,
+   "ffr": 8,
+   "flock": 5
   },
   {
    "player": "Mike Gesicki",

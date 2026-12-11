@@ -304,27 +304,6 @@
    ]
   },
   {
-   "player": "J.K. Dobbins",
-   "consensus": 18.8,
-   "finish": 31.0,
-   "points": 6.4,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 21,
-    "kiorkof": 20,
-    "ffr": 16,
-    "flock": 18
-   },
-   "right": [
-    "josh-hayden",
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr",
-    "flock"
-   ]
-  },
-  {
    "player": "Zach Charbonnet",
    "consensus": 24.8,
    "finish": 37.0,
@@ -343,6 +322,27 @@
    "wrong": [
     "josh-hayden",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "J.K. Dobbins",
+   "consensus": 18.8,
+   "finish": 31.0,
+   "points": 6.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 21,
+    "kiorkof": 20,
+    "ffr": 16,
+    "flock": 18
+   },
+   "right": [
+    "josh-hayden",
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
    ]
   }
  ],
@@ -451,7 +451,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 27.8
-   }
+   },
+   "accuracy_gap": 6.57,
+   "gap_total": 233.5,
+   "gap_weight": 35.56,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 40.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -557,7 +582,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 6.45,
+   "gap_total": 229.44,
+   "gap_weight": 35.56,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 25,
+     "finish": 2.0,
+     "gap": 17.6
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 6,
+     "finish": 40.0,
+     "gap": 15.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -653,7 +703,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 21.5
-   }
+   },
+   "accuracy_gap": 6.32,
+   "gap_total": 224.9,
+   "gap_weight": 35.56,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 4,
+     "finish": 40.0,
+     "gap": 17.2
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -750,7 +825,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 6.67,
+   "gap_total": 237.33,
+   "gap_weight": 35.56,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 40.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 22,
+     "finish": 2.0,
+     "gap": 16.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1173,15 +1273,15 @@
    "flock": 23
   },
   {
-   "player": "Isiah Pacheco",
+   "player": "D'Andre Swift",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": null,
-   "kiorkof": 37,
-   "ffr": null,
-   "flock": null
+   "josh-hayden": 38,
+   "kiorkof": 35,
+   "ffr": 29,
+   "flock": 37
   },
   {
    "player": "Rhamondre Stevenson",
@@ -1195,15 +1295,15 @@
    "flock": 38
   },
   {
-   "player": "D'Andre Swift",
+   "player": "Isiah Pacheco",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": 38,
-   "kiorkof": 35,
-   "ffr": 29,
-   "flock": 37
+   "josh-hayden": null,
+   "kiorkof": 37,
+   "ffr": null,
+   "flock": null
   }
  ]
 }

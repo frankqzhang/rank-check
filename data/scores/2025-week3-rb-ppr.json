@@ -186,27 +186,6 @@
    ]
   },
   {
-   "player": "Saquon Barkley",
-   "consensus": 10.5,
-   "finish": 30.0,
-   "points": 9.5,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 7,
-    "kiorkof": 1,
-    "ffr": null,
-    "flock": 3
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "kiorkof",
-    "flock"
-   ]
-  },
-  {
    "player": "Derrick Henry",
    "consensus": 5.5,
    "finish": 25.0,
@@ -225,6 +204,27 @@
    "wrong": [
     "josh-hayden",
     "ffr"
+   ]
+  },
+  {
+   "player": "Saquon Barkley",
+   "consensus": 10.5,
+   "finish": 30.0,
+   "points": 9.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 7,
+    "kiorkof": 1,
+    "ffr": null,
+    "flock": 3
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "kiorkof",
+    "flock"
    ]
   },
   {
@@ -395,7 +395,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 23.0
-   }
+   },
+   "accuracy_gap": 6.78,
+   "gap_total": 223.58,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 12.5,
+     "gap": 17.6
+    },
+    {
+     "player": "David Montgomery",
+     "rank": 27,
+     "finish": 2.0,
+     "gap": 14.8
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 25.0,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -500,7 +525,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 6.9,
+   "gap_total": 227.55,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 3,
+     "finish": 30.0,
+     "gap": 17.2
+    },
+    {
+     "player": "David Montgomery",
+     "rank": 30,
+     "finish": 2.0,
+     "gap": 15.5
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 12.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -605,7 +655,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 6.8,
+   "gap_total": 224.24,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 25.4
+    },
+    {
+     "player": "David Montgomery",
+     "rank": 29,
+     "finish": 2.0,
+     "gap": 15.2
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 12.5,
+     "gap": 12.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -708,7 +783,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 27.2
-   }
+   },
+   "accuracy_gap": 6.85,
+   "gap_total": 226.0,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 12.5,
+     "gap": 17.6
+    },
+    {
+     "player": "David Montgomery",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 15.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [
@@ -867,17 +967,6 @@
    "flock": 27
   },
   {
-   "player": "Bucky Irving",
-   "team": "TB",
-   "points": 13.9,
-   "finish": 15.5,
-   "played": true,
-   "josh-hayden": 10,
-   "kiorkof": 10,
-   "ffr": 8,
-   "flock": 8
-  },
-  {
    "player": "Tony Pollard",
    "team": "TEN",
    "points": 13.9,
@@ -887,6 +976,17 @@
    "kiorkof": 22,
    "ffr": 16,
    "flock": 20
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "points": 13.9,
+   "finish": 15.5,
+   "played": true,
+   "josh-hayden": 10,
+   "kiorkof": 10,
+   "ffr": 8,
+   "flock": 8
   },
   {
    "player": "Jaylen Warren",
@@ -1010,17 +1110,6 @@
    "flock": 18
   },
   {
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "points": 8.1,
-   "finish": 33.5,
-   "played": true,
-   "josh-hayden": 35,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 40
-  },
-  {
    "player": "Trey Benson",
    "team": "ARI",
    "points": 8.1,
@@ -1030,6 +1119,17 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 37
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "points": 8.1,
+   "finish": 33.5,
+   "played": true,
+   "josh-hayden": 35,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 40
   },
   {
    "player": "TreVeyon Henderson",
@@ -1120,17 +1220,6 @@
    "flock": 36
   },
   {
-   "player": "Rhamondre Stevenson",
-   "team": "NE",
-   "points": 4.6,
-   "finish": 51.0,
-   "played": true,
-   "josh-hayden": 30,
-   "kiorkof": 26,
-   "ffr": 23,
-   "flock": 28
-  },
-  {
    "player": "RJ Harvey",
    "team": "DEN",
    "points": 4.6,
@@ -1140,6 +1229,17 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 35
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "points": 4.6,
+   "finish": 51.0,
+   "played": true,
+   "josh-hayden": 30,
+   "kiorkof": 26,
+   "ffr": 23,
+   "flock": 28
   },
   {
    "player": "Najee Harris",

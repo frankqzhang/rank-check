@@ -261,7 +261,32 @@
     "lean": 2.0,
     "gap": 11.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.3,
+   "gap_total": 136.81,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Trevor Lawrence",
+     "rank": 5,
+     "finish": 23.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Tyler Shough",
+     "rank": 3,
+     "finish": 15.0,
+     "gap": 10.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -354,7 +379,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 7.71,
+   "gap_total": 144.58,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trevor Lawrence",
+     "rank": 4,
+     "finish": 23.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Matthew Stafford",
+     "rank": 9,
+     "finish": 26.0,
+     "gap": 12.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -449,7 +499,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 7.2,
+   "gap_total": 135.06,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trevor Lawrence",
+     "rank": 3,
+     "finish": 23.0,
+     "gap": 16.1
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Tyler Shough",
+     "rank": 2,
+     "finish": 15.0,
+     "gap": 12.9
+    }
+   ]
   }
  ],
  "players": [

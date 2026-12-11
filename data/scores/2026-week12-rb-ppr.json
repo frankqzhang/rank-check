@@ -380,7 +380,32 @@
     "lean": 6.8,
     "gap": 19.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.22,
+   "gap_total": 205.29,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonah Coleman",
+     "rank": 3,
+     "finish": 20.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 13,
+     "finish": 59.5,
+     "gap": 14.4
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 24,
+     "finish": 3.0,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -483,7 +508,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 5.96,
+   "gap_total": 196.67,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 14,
+     "finish": 72.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": 2,
+     "finish": 12.0,
+     "gap": 12.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -588,7 +638,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 5.82,
+   "gap_total": 192.22,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 26,
+     "finish": 3.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 14,
+     "finish": 59.5,
+     "gap": 13.6
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 17,
+     "finish": 72.0,
+     "gap": 13.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -684,7 +759,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 6.07,
+   "gap_total": 200.32,
+   "gap_weight": 33.0,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 29,
+     "finish": 3.0,
+     "gap": 15.7
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 16,
+     "finish": 72.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 13.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1052,17 +1152,6 @@
    "kiorkof": 26
   },
   {
-   "player": "Rico Dowdle",
-   "team": "PIT",
-   "points": 6.4,
-   "finish": 38.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 40,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Samaje Perine",
    "team": "CIN",
    "points": 6.4,
@@ -1070,6 +1159,17 @@
    "played": true,
    "josh-hayden": 34,
    "flock": 37,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Rico Dowdle",
+   "team": "PIT",
+   "points": 6.4,
+   "finish": 38.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 40,
    "ffr": null,
    "kiorkof": null
   },

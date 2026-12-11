@@ -13,8 +13,8 @@
   "Bijan Robinson",
   "Kyren Williams",
   "Jaylen Warren",
-  "De'Von Achane",
   "RJ Harvey",
+  "De'Von Achane",
   "Travis Etienne Jr.",
   "James Cook III",
   "Derrick Henry",
@@ -24,8 +24,8 @@
   "Jonathan Taylor",
   "Javonte Williams",
   "J.K. Dobbins",
-  "Tyrone Tracy Jr.",
   "Zonovan Knight",
+  "Tyrone Tracy Jr.",
   "Jahmyr Gibbs",
   "Zach Charbonnet",
   "Jacory Croskey-Merritt",
@@ -451,7 +451,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 27.8
-   }
+   },
+   "accuracy_gap": 6.64,
+   "gap_total": 239.54,
+   "gap_weight": 36.06,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 29.0,
+     "gap": 25.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 36.5,
+     "gap": 16.1
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -557,7 +582,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 6.65,
+   "gap_total": 239.89,
+   "gap_weight": 36.06,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 29.0,
+     "gap": 25.1
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 25,
+     "finish": 2.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 6,
+     "finish": 36.5,
+     "gap": 15.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -653,7 +703,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 6.41,
+   "gap_total": 231.3,
+   "gap_weight": 36.06,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 29.0,
+     "gap": 25.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 4,
+     "finish": 36.5,
+     "gap": 17.2
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 16.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -750,7 +825,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 6.77,
+   "gap_total": 244.26,
+   "gap_weight": 36.06,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 1,
+     "finish": 29.0,
+     "gap": 25.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 36.5,
+     "gap": 19.1
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": 22,
+     "finish": 2.0,
+     "gap": 17.3
+    }
+   ]
   }
  ],
  "players": [
@@ -854,17 +954,6 @@
    "flock": 15
   },
   {
-   "player": "De'Von Achane",
-   "team": "MIA",
-   "points": 16.6,
-   "finish": 10.5,
-   "played": true,
-   "josh-hayden": 7,
-   "kiorkof": 5,
-   "ffr": 8,
-   "flock": 5
-  },
-  {
    "player": "RJ Harvey",
    "team": "DEN",
    "points": 16.6,
@@ -874,6 +963,17 @@
    "kiorkof": 32,
    "ffr": 27,
    "flock": 33
+  },
+  {
+   "player": "De'Von Achane",
+   "team": "MIA",
+   "points": 16.6,
+   "finish": 10.5,
+   "played": true,
+   "josh-hayden": 7,
+   "kiorkof": 5,
+   "ffr": 8,
+   "flock": 5
   },
   {
    "player": "Travis Etienne Jr.",
@@ -1019,17 +1119,6 @@
    "flock": 17
   },
   {
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "points": 6.7,
-   "finish": 34.5,
-   "played": true,
-   "josh-hayden": 14,
-   "kiorkof": 14,
-   "ffr": 17,
-   "flock": 16
-  },
-  {
    "player": "Zonovan Knight",
    "team": "ARI",
    "points": 6.7,
@@ -1041,15 +1130,15 @@
    "flock": 29
   },
   {
-   "player": "Blake Corum",
-   "team": "LAR",
-   "points": 5.8,
-   "finish": 36.5,
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "points": 6.7,
+   "finish": 34.5,
    "played": true,
-   "josh-hayden": 35,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": null
+   "josh-hayden": 14,
+   "kiorkof": 14,
+   "ffr": 17,
+   "flock": 16
   },
   {
    "player": "Jahmyr Gibbs",
@@ -1061,6 +1150,17 @@
    "kiorkof": 3,
    "ffr": 5,
    "flock": 4
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "points": 5.8,
+   "finish": 36.5,
+   "played": true,
+   "josh-hayden": 35,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Zach Charbonnet",

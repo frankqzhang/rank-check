@@ -10,8 +10,8 @@
   "Malik Nabers",
   "Nico Collins",
   "Davante Adams",
-  "Chris Godwin Jr.",
   "Calvin Ridley",
+  "Chris Godwin Jr.",
   "Justin Jefferson",
   "Amon-Ra St. Brown",
   "Zay Flowers",
@@ -25,8 +25,8 @@
   "Garrett Wilson",
   "Jaylen Waddle",
   "Brandon Aiyuk",
-  "Cooper Kupp",
   "Stefon Diggs",
+  "Cooper Kupp",
   "Ja'Marr Chase",
   "Mike Evans",
   "Tyreek Hill",
@@ -536,7 +536,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 8.9,
+   "gap_total": 317.15,
+   "gap_weight": 35.62,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 1,
+     "finish": 53.5,
+     "gap": 28.9
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 2,
+     "finish": 44.5,
+     "gap": 23.2
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 24,
+     "finish": 1.0,
+     "gap": 22.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -644,7 +669,32 @@
     "hit": false,
     "lean": 4.3,
     "gap": 17.7
-   }
+   },
+   "accuracy_gap": 9.22,
+   "gap_total": 328.53,
+   "gap_weight": 35.62,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 1,
+     "finish": 53.5,
+     "gap": 28.9
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 3,
+     "finish": 44.5,
+     "gap": 20.5
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 20.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -750,7 +800,32 @@
     "hit": false,
     "lean": 6.7,
     "gap": 16.8
-   }
+   },
+   "accuracy_gap": 9.12,
+   "gap_total": 324.79,
+   "gap_weight": 35.62,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyreek Hill",
+     "rank": 1,
+     "finish": 53.5,
+     "gap": 28.9
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 20,
+     "finish": 1.0,
+     "gap": 20.6
+    },
+    {
+     "player": "Cooper Kupp",
+     "rank": 3,
+     "finish": 44.5,
+     "gap": 20.5
+    }
+   ]
   }
  ],
  "players": [
@@ -805,16 +880,6 @@
    "flock": 20
   },
   {
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "points": 24.7,
-   "finish": 6.5,
-   "played": true,
-   "kiorkof": 17,
-   "ffr": 28,
-   "flock": 21
-  },
-  {
    "player": "Calvin Ridley",
    "team": "TEN",
    "points": 24.7,
@@ -823,6 +888,16 @@
    "kiorkof": 38,
    "ffr": 26,
    "flock": 30
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "points": 24.7,
+   "finish": 6.5,
+   "played": true,
+   "kiorkof": 17,
+   "ffr": 28,
+   "flock": 21
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -1005,16 +1080,6 @@
    "flock": 29
   },
   {
-   "player": "Cooper Kupp",
-   "team": "LAR",
-   "points": 7.7,
-   "finish": 44.5,
-   "played": true,
-   "kiorkof": 2,
-   "ffr": 3,
-   "flock": 3
-  },
-  {
    "player": "Stefon Diggs",
    "team": "HOU",
    "points": 7.7,
@@ -1023,6 +1088,16 @@
    "kiorkof": 19,
    "ffr": 17,
    "flock": 17
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": "LAR",
+   "points": 7.7,
+   "finish": 44.5,
+   "played": true,
+   "kiorkof": 2,
+   "ffr": 3,
+   "flock": 3
   },
   {
    "player": "Ja'Marr Chase",
@@ -1055,16 +1130,6 @@
    "flock": null
   },
   {
-   "player": "Jayden Reed",
-   "team": "GB",
-   "points": 6.6,
-   "finish": 53.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 38
-  },
-  {
    "player": "Tyreek Hill",
    "team": "MIA",
    "points": 6.6,
@@ -1073,6 +1138,16 @@
    "kiorkof": 1,
    "ffr": 1,
    "flock": 1
+  },
+  {
+   "player": "Jayden Reed",
+   "team": "GB",
+   "points": 6.6,
+   "finish": 53.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 38
   },
   {
    "player": "Michael Pittman Jr.",
@@ -1145,16 +1220,6 @@
    "flock": 43
   },
   {
-   "player": "Courtland Sutton",
-   "team": "DEN",
-   "points": 3.6,
-   "finish": 79.0,
-   "played": true,
-   "kiorkof": 31,
-   "ffr": null,
-   "flock": 40
-  },
-  {
    "player": "Brandin Cooks",
    "team": "DAL",
    "points": 3.6,
@@ -1163,6 +1228,16 @@
    "kiorkof": 30,
    "ffr": null,
    "flock": 44
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "points": 3.6,
+   "finish": 79.0,
+   "played": true,
+   "kiorkof": 31,
+   "ffr": null,
+   "flock": 40
   },
   {
    "player": "Tyler Lockett",
@@ -1225,16 +1300,6 @@
    "flock": 39
   },
   {
-   "player": "Tee Higgins",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 49
-  },
-  {
    "player": "Keenan Allen",
    "team": null,
    "points": null,
@@ -1253,6 +1318,16 @@
    "kiorkof": 39,
    "ffr": 29,
    "flock": 47
+  },
+  {
+   "player": "Tee Higgins",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 49
   },
   {
    "player": "Jordan Addison",

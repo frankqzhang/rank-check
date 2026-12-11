@@ -291,7 +291,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 14.7
-   }
+   },
+   "accuracy_gap": 9.15,
+   "gap_total": 170.43,
+   "gap_weight": 18.62,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 27.0,
+     "gap": 26.3
+    },
+    {
+     "player": "Lamar Jackson",
+     "rank": 3,
+     "finish": 29.0,
+     "gap": 21.6
+    },
+    {
+     "player": "Jaxson Dart",
+     "rank": 13,
+     "finish": 36.0,
+     "gap": 17.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -394,7 +419,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 8.3
-   }
+   },
+   "accuracy_gap": 9.81,
+   "gap_total": 182.8,
+   "gap_weight": 18.62,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 27.0,
+     "gap": 26.3
+    },
+    {
+     "player": "Jaxson Dart",
+     "rank": 9,
+     "finish": 36.0,
+     "gap": 20.1
+    },
+    {
+     "player": "Lamar Jackson",
+     "rank": 7,
+     "finish": 29.0,
+     "gap": 16.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -487,7 +537,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 8.3
-   }
+   },
+   "accuracy_gap": 9.57,
+   "gap_total": 178.26,
+   "gap_weight": 18.62,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 27.0,
+     "gap": 26.3
+    },
+    {
+     "player": "Jaxson Dart",
+     "rank": 12,
+     "finish": 36.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Lamar Jackson",
+     "rank": 8,
+     "finish": 29.0,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [

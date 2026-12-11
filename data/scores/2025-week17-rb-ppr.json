@@ -28,11 +28,11 @@
   "Bucky Irving",
   "Kyle Monangai",
   "Kenneth Walker III",
-  "Saquon Barkley",
   "Kenny Gainwell",
+  "Saquon Barkley",
   "Tyrone Tracy Jr.",
-  "Jaylen Warren",
   "Jahmyr Gibbs",
+  "Jaylen Warren",
   "Michael Carter",
   "Isiah Pacheco",
   "Blake Corum",
@@ -251,23 +251,6 @@
    "wrong": []
   },
   {
-   "player": "Kenny Gainwell",
-   "consensus": 20.5,
-   "finish": 34.5,
-   "points": 6.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 21,
-    "kiorkof": 20
-   },
-   "right": [
-    "josh-hayden"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Travis Etienne Jr.",
    "consensus": 6.0,
    "finish": 20.0,
@@ -282,6 +265,23 @@
    ],
    "wrong": [
     "josh-hayden"
+   ]
+  },
+  {
+   "player": "Kenny Gainwell",
+   "consensus": 20.5,
+   "finish": 34.5,
+   "points": 6.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 21,
+    "kiorkof": 20
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -423,7 +423,32 @@
     "hit": false,
     "lean": 7.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 7.04,
+   "gap_total": 255.29,
+   "gap_weight": 36.25,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 37.5,
+     "gap": 22.2
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.3
+    },
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 26.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -528,7 +553,32 @@
     "hit": false,
     "lean": 4.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 6.65,
+   "gap_total": 240.96,
+   "gap_weight": 36.25,
+   "gap_pool": 43,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 37.5,
+     "gap": 22.2
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 18.0
+    },
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 26.0,
+     "gap": 14.0
+    }
+   ]
   }
  ],
  "players": [
@@ -767,15 +817,6 @@
    "kiorkof": 21
   },
   {
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "points": 6.8,
-   "finish": 34.5,
-   "played": true,
-   "josh-hayden": 11,
-   "kiorkof": 8
-  },
-  {
    "player": "Kenny Gainwell",
    "team": "PIT",
    "points": 6.8,
@@ -783,6 +824,15 @@
    "played": true,
    "josh-hayden": 21,
    "kiorkof": 20
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "points": 6.8,
+   "finish": 34.5,
+   "played": true,
+   "josh-hayden": 11,
+   "kiorkof": 8
   },
   {
    "player": "Tyrone Tracy Jr.",
@@ -794,15 +844,6 @@
    "kiorkof": 24
   },
   {
-   "player": "Jaylen Warren",
-   "team": "PIT",
-   "points": 6.4,
-   "finish": 37.5,
-   "played": true,
-   "josh-hayden": 22,
-   "kiorkof": 18
-  },
-  {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "points": 6.4,
@@ -810,6 +851,15 @@
    "played": true,
    "josh-hayden": 2,
    "kiorkof": 2
+  },
+  {
+   "player": "Jaylen Warren",
+   "team": "PIT",
+   "points": 6.4,
+   "finish": 37.5,
+   "played": true,
+   "josh-hayden": 22,
+   "kiorkof": 18
   },
   {
    "player": "Michael Carter",

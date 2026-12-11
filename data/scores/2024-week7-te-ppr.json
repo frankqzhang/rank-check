@@ -166,14 +166,14 @@
    ]
   },
   {
-   "player": "Hunter Henry",
-   "consensus": 14.5,
-   "finish": 6.0,
-   "points": 17.2,
+   "player": "David Njoku",
+   "consensus": 9.5,
+   "finish": 1.0,
+   "points": 23.6,
    "kind": "breakout",
    "ranks": {
-    "kiorkof": 14,
-    "flock": 15
+    "kiorkof": 9,
+    "flock": 10
    },
    "right": [
     "kiorkof"
@@ -183,14 +183,14 @@
    ]
   },
   {
-   "player": "David Njoku",
-   "consensus": 9.5,
-   "finish": 1.0,
-   "points": 23.6,
+   "player": "Hunter Henry",
+   "consensus": 14.5,
+   "finish": 6.0,
+   "points": 17.2,
    "kind": "breakout",
    "ranks": {
-    "kiorkof": 9,
-    "flock": 10
+    "kiorkof": 14,
+    "flock": 15
    },
    "right": [
     "kiorkof"
@@ -284,7 +284,32 @@
     "lean": 0.5,
     "gap": 13.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.93,
+   "gap_total": 126.12,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 2,
+     "finish": 29.0,
+     "gap": 17.2
+    },
+    {
+     "player": "David Njoku",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.8
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -367,7 +392,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 7.18,
+   "gap_total": 130.65,
+   "gap_weight": 18.21,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Travis Kelce",
+     "rank": 1,
+     "finish": 29.0,
+     "gap": 22.2
+    },
+    {
+     "player": "David Njoku",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Sam LaPorta",
+     "rank": 6,
+     "finish": 37.0,
+     "gap": 11.5
+    }
+   ]
   }
  ],
  "players": [

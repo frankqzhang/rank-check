@@ -319,7 +319,32 @@
     "lean": 2.7,
     "gap": 8.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.49,
+   "gap_total": 107.96,
+   "gap_weight": 19.67,
+   "gap_pool": 25,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 7.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -412,7 +437,32 @@
     "lean": 0.7,
     "gap": 8.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.73,
+   "gap_total": 112.66,
+   "gap_weight": 19.67,
+   "gap_pool": 25,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 8.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -505,7 +555,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 8.7
-   }
+   },
+   "accuracy_gap": 5.93,
+   "gap_total": 116.53,
+   "gap_weight": 19.67,
+   "gap_pool": 25,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 12.4
+    },
+    {
+     "player": "Juwan Johnson",
+     "rank": 4,
+     "finish": 28.0,
+     "gap": 10.6
+    },
+    {
+     "player": "Jake Ferguson",
+     "rank": 1,
+     "finish": 5.0,
+     "gap": 9.3
+    }
+   ]
   }
  ],
  "players": [

@@ -587,7 +587,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 25.7
-   }
+   },
+   "accuracy_gap": 8.44,
+   "gap_total": 317.59,
+   "gap_weight": 37.62,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 2,
+     "finish": 36.0,
+     "gap": 21.4
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 7,
+     "finish": 90.5,
+     "gap": 20.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -690,7 +715,32 @@
     "hit": false,
     "lean": 8.7,
     "gap": 20.3
-   }
+   },
+   "accuracy_gap": 8.92,
+   "gap_total": 335.47,
+   "gap_weight": 37.62,
+   "gap_pool": 46,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tee Higgins",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 21.6
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 27.0,
+     "gap": 18.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -793,7 +843,32 @@
     "hit": false,
     "lean": 4.7,
     "gap": 19.3
-   }
+   },
+   "accuracy_gap": 8.31,
+   "gap_total": 312.59,
+   "gap_weight": 37.62,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 46.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 27.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 11,
+     "finish": 90.5,
+     "gap": 17.9
+    }
+   ]
   }
  ],
  "players": [

@@ -26,8 +26,8 @@
   "J.K. Dobbins",
   "Alvin Kamara",
   "Tony Pollard",
-  "Kyren Williams",
   "Trey Benson",
+  "Kyren Williams",
   "Jordan Mason",
   "Chase Brown",
   "Chuba Hubbard",
@@ -363,7 +363,32 @@
     "lean": 3.2,
     "gap": 15.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.76,
+   "gap_total": 223.81,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 21.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -468,7 +493,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 7.11,
+   "gap_total": 235.64,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 15,
+     "finish": 1.0,
+     "gap": 19.3
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -573,7 +623,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 7.18,
+   "gap_total": 237.67,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 20,
+     "finish": 1.0,
+     "gap": 21.7
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 21.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 8,
+     "finish": 43.0,
+     "gap": 14.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -668,7 +743,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.96,
+   "gap_total": 230.62,
+   "gap_weight": 33.12,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ashton Jeanty",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 20.3
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 2,
+     "finish": 21.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    }
+   ]
   }
  ],
  "players": [
@@ -970,17 +1070,6 @@
    "flock": 25
   },
   {
-   "player": "Kyren Williams",
-   "team": "LAR",
-   "points": 10.4,
-   "finish": 33.5,
-   "played": true,
-   "josh-hayden": 11,
-   "kiorkof": 14,
-   "ffr": 9,
-   "flock": 9
-  },
-  {
    "player": "Trey Benson",
    "team": "ARI",
    "points": 10.4,
@@ -990,6 +1079,17 @@
    "kiorkof": 13,
    "ffr": 21,
    "flock": 20
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "points": 10.4,
+   "finish": 33.5,
+   "played": true,
+   "josh-hayden": 11,
+   "kiorkof": 14,
+   "ffr": 9,
+   "flock": 9
   },
   {
    "player": "Jordan Mason",

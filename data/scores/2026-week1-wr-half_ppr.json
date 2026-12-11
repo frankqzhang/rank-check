@@ -31,8 +31,8 @@
   "DK Metcalf",
   "Drake London",
   "George Pickens",
-  "A.J. Brown",
   "Davante Adams",
+  "A.J. Brown",
   "Quentin Johnston",
   "Ja'Marr Chase",
   "Jaylen Waddle"
@@ -604,6 +604,25 @@
    ]
   },
   {
+   "player": "CeeDee Lamb",
+   "consensus": 5.0,
+   "finish": 18.5,
+   "points": 12.9,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 3,
+    "flock": 5,
+    "josh-hayden": 7,
+    "kiorkof": 5
+   },
+   "right": [
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
+   ]
+  },
+  {
    "player": "Chris Godwin Jr.",
    "consensus": 34.5,
    "finish": 48.0,
@@ -622,25 +641,6 @@
    "wrong": [
     "flock",
     "kiorkof"
-   ]
-  },
-  {
-   "player": "CeeDee Lamb",
-   "consensus": 5.0,
-   "finish": 18.5,
-   "points": 12.9,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 3,
-    "flock": 5,
-    "josh-hayden": 7,
-    "kiorkof": 5
-   },
-   "right": [
-    "josh-hayden"
-   ],
-   "wrong": [
-    "ffr"
    ]
   },
   {
@@ -767,7 +767,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 7.21,
+   "gap_total": 297.38,
+   "gap_weight": 41.25,
+   "gap_pool": 53,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 88.5,
+     "gap": 25.4
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 28.0,
+     "gap": 21.4
+    },
+    {
+     "player": "George Pickens",
+     "rank": 8,
+     "finish": 66.0,
+     "gap": 14.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -870,7 +895,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 7.56,
+   "gap_total": 311.89,
+   "gap_weight": 41.25,
+   "gap_pool": 53,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 88.5,
+     "gap": 30.1
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 16.7
+    },
+    {
+     "player": "George Pickens",
+     "rank": 7,
+     "finish": 66.0,
+     "gap": 15.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -973,7 +1023,32 @@
     "hit": false,
     "lean": 6.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 7.51,
+   "gap_total": 309.62,
+   "gap_weight": 41.25,
+   "gap_pool": 53,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 88.5,
+     "gap": 30.1
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 16.7
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 8,
+     "finish": 69.0,
+     "gap": 15.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -1076,7 +1151,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 23.2
-   }
+   },
+   "accuracy_gap": 7.52,
+   "gap_total": 310.37,
+   "gap_weight": 41.25,
+   "gap_pool": 53,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 28.0,
+     "gap": 21.4
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 5,
+     "finish": 88.5,
+     "gap": 19.5
+    },
+    {
+     "player": "George Pickens",
+     "rank": 4,
+     "finish": 66.0,
+     "gap": 19.0
+    }
+   ]
   }
  ],
  "players": [
@@ -1312,17 +1412,6 @@
    "kiorkof": 22
   },
   {
-   "player": "Alec Pierce",
-   "team": "IND",
-   "points": 8.1,
-   "finish": 34.5,
-   "played": true,
-   "ffr": 36,
-   "flock": 47,
-   "josh-hayden": 38,
-   "kiorkof": 36
-  },
-  {
    "player": "Michael Wilson",
    "team": "ARI",
    "points": 8.1,
@@ -1332,6 +1421,17 @@
    "flock": 43,
    "josh-hayden": 37,
    "kiorkof": null
+  },
+  {
+   "player": "Alec Pierce",
+   "team": "IND",
+   "points": 8.1,
+   "finish": 34.5,
+   "played": true,
+   "ffr": 36,
+   "flock": 47,
+   "josh-hayden": 38,
+   "kiorkof": 36
   },
   {
    "player": "Tetairoa McMillan",
@@ -1400,17 +1500,6 @@
    "kiorkof": 19
   },
   {
-   "player": "Wan'Dale Robinson",
-   "team": "TEN",
-   "points": 6.3,
-   "finish": 48.0,
-   "played": true,
-   "ffr": 35,
-   "flock": 41,
-   "josh-hayden": 39,
-   "kiorkof": null
-  },
-  {
    "player": "Chris Godwin Jr.",
    "team": "TB",
    "points": 6.3,
@@ -1420,6 +1509,17 @@
    "flock": 30,
    "josh-hayden": 40,
    "kiorkof": 34
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "team": "TEN",
+   "points": 6.3,
+   "finish": 48.0,
+   "played": true,
+   "ffr": 35,
+   "flock": 41,
+   "josh-hayden": 39,
+   "kiorkof": null
   },
   {
    "player": "Rome Odunze",
@@ -1499,17 +1599,6 @@
    "kiorkof": 7
   },
   {
-   "player": "A.J. Brown",
-   "team": "NE",
-   "points": 4.1,
-   "finish": 69.0,
-   "played": true,
-   "ffr": 6,
-   "flock": 8,
-   "josh-hayden": 10,
-   "kiorkof": 14
-  },
-  {
    "player": "Davante Adams",
    "team": "LAR",
    "points": 4.1,
@@ -1519,6 +1608,17 @@
    "flock": 21,
    "josh-hayden": 25,
    "kiorkof": 20
+  },
+  {
+   "player": "A.J. Brown",
+   "team": "NE",
+   "points": 4.1,
+   "finish": 69.0,
+   "played": true,
+   "ffr": 6,
+   "flock": 8,
+   "josh-hayden": 10,
+   "kiorkof": 14
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -1631,6 +1731,17 @@
    "kiorkof": 26
   },
   {
+   "player": "De'Zhaun Stribling",
+   "team": "SF",
+   "points": 0,
+   "finish": 137.5,
+   "played": true,
+   "ffr": null,
+   "flock": 49,
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
    "player": "Romeo Doubs",
    "team": "NE",
    "points": 0,
@@ -1650,17 +1761,6 @@
    "ffr": null,
    "flock": 36,
    "josh-hayden": 36,
-   "kiorkof": null
-  },
-  {
-   "player": "De'Zhaun Stribling",
-   "team": "SF",
-   "points": 0,
-   "finish": 137.5,
-   "played": true,
-   "ffr": null,
-   "flock": 49,
-   "josh-hayden": null,
    "kiorkof": null
   }
  ]

@@ -562,7 +562,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 7.6,
+   "gap_total": 286.64,
+   "gap_weight": 37.71,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 82.5,
+     "gap": 25.5
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Matthew Golden",
+     "rank": 9,
+     "finish": 65.0,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -669,7 +694,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 21.8
-   }
+   },
+   "accuracy_gap": 7.6,
+   "gap_total": 286.59,
+   "gap_weight": 37.71,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 82.5,
+     "gap": 33.6
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 16,
+     "finish": 1.0,
+     "gap": 19.4
+    },
+    {
+     "player": "Matthew Golden",
+     "rank": 12,
+     "finish": 65.0,
+     "gap": 14.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -776,7 +826,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 7.98,
+   "gap_total": 300.97,
+   "gap_weight": 37.71,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 82.5,
+     "gap": 28.3
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 22,
+     "finish": 1.0,
+     "gap": 21.9
+    },
+    {
+     "player": "Matthew Golden",
+     "rank": 9,
+     "finish": 65.0,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -883,7 +958,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 21.5
-   }
+   },
+   "accuracy_gap": 7.88,
+   "gap_total": 296.96,
+   "gap_weight": 37.71,
+   "gap_pool": 46,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 82.5,
+     "gap": 33.6
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 20.8
+    },
+    {
+     "player": "Matthew Golden",
+     "rank": 11,
+     "finish": 65.0,
+     "gap": 14.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1328,17 +1428,6 @@
    "kiorkof": null
   },
   {
-   "player": "Keenan Allen",
-   "team": "SF",
-   "points": 3.3,
-   "finish": 74.0,
-   "played": true,
-   "ffr": null,
-   "flock": 46,
-   "josh-hayden": null,
-   "kiorkof": null
-  },
-  {
    "player": "Malik Washington",
    "team": "MIA",
    "points": 3.3,
@@ -1346,6 +1435,17 @@
    "played": true,
    "ffr": null,
    "flock": 37,
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "SF",
+   "points": 3.3,
+   "finish": 74.0,
+   "played": true,
+   "ffr": null,
+   "flock": 46,
    "josh-hayden": null,
    "kiorkof": null
   },
@@ -1383,6 +1483,17 @@
    "kiorkof": null
   },
   {
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "points": 0,
+   "finish": 133.5,
+   "played": true,
+   "ffr": null,
+   "flock": 41,
+   "josh-hayden": null,
+   "kiorkof": null
+  },
+  {
    "player": "Ryan Flournoy",
    "team": "DAL",
    "points": 0,
@@ -1394,15 +1505,15 @@
    "kiorkof": null
   },
   {
-   "player": "Rashod Bateman",
-   "team": "BAL",
-   "points": 0,
-   "finish": 133.5,
-   "played": true,
-   "ffr": null,
-   "flock": 41,
-   "josh-hayden": null,
-   "kiorkof": null
+   "player": "Parker Washington",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 32,
+   "flock": 48,
+   "josh-hayden": 39,
+   "kiorkof": 34
   },
   {
    "player": "Denzel Boston",
@@ -1425,17 +1536,6 @@
    "flock": 49,
    "josh-hayden": 40,
    "kiorkof": 35
-  },
-  {
-   "player": "Parker Washington",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 32,
-   "flock": 48,
-   "josh-hayden": 39,
-   "kiorkof": 34
   }
  ]
 }

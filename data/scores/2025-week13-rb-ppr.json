@@ -12,8 +12,8 @@
   "Kyle Monangai",
   "James Cook III",
   "Chase Brown",
-  "Christian McCaffrey",
   "Derrick Henry",
+  "Christian McCaffrey",
   "Javonte Williams",
   "Bucky Irving",
   "Quinshon Judkins",
@@ -22,13 +22,13 @@
   "Kyren Williams",
   "Jaylen Warren",
   "Ashton Jeanty",
-  "TreVeyon Henderson",
   "Jahmyr Gibbs",
+  "TreVeyon Henderson",
   "Zach Charbonnet",
   "Kenneth Walker III",
   "Josh Jacobs",
-  "Devin Neal",
   "Rico Dowdle",
+  "Devin Neal",
   "Kareem Hunt",
   "Woody Marks",
   "Saquon Barkley",
@@ -457,7 +457,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 22.2
-   }
+   },
+   "accuracy_gap": 6.93,
+   "gap_total": 238.62,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "RJ Harvey",
+     "rank": 19,
+     "finish": 2.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 6,
+     "finish": 34.5,
+     "gap": 14.4
+    },
+    {
+     "player": "Kimani Vidal",
+     "rank": null,
+     "finish": 4.0,
+     "gap": 14.3
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -560,7 +585,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 21.8
-   }
+   },
+   "accuracy_gap": 7.65,
+   "gap_total": 263.58,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "RJ Harvey",
+     "rank": 20,
+     "finish": 2.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Travis Etienne Jr.",
+     "rank": 9,
+     "finish": 52.0,
+     "gap": 15.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 25.5,
+     "gap": 15.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -665,7 +715,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 7.58,
+   "gap_total": 261.07,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Travis Etienne Jr.",
+     "rank": 9,
+     "finish": 52.0,
+     "gap": 15.8
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 25.5,
+     "gap": 15.8
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 31,
+     "finish": 3.0,
+     "gap": 15.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -761,7 +836,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 22.2
-   }
+   },
+   "accuracy_gap": 7.47,
+   "gap_total": 257.49,
+   "gap_weight": 34.46,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 11.5,
+     "gap": 16.9
+    },
+    {
+     "player": "RJ Harvey",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Kimani Vidal",
+     "rank": null,
+     "finish": 4.0,
+     "gap": 16.4
+    }
+   ]
   }
  ],
  "players": [
@@ -865,17 +965,6 @@
    "flock": 14
   },
   {
-   "player": "Christian McCaffrey",
-   "team": "SF",
-   "points": 17.4,
-   "finish": 11.5,
-   "played": true,
-   "josh-hayden": 2,
-   "kiorkof": 2,
-   "ffr": 3,
-   "flock": 1
-  },
-  {
    "player": "Derrick Henry",
    "team": "BAL",
    "points": 17.4,
@@ -885,6 +974,17 @@
    "kiorkof": 4,
    "ffr": 8,
    "flock": 6
+  },
+  {
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "points": 17.4,
+   "finish": 11.5,
+   "played": true,
+   "josh-hayden": 2,
+   "kiorkof": 2,
+   "ffr": 3,
+   "flock": 1
   },
   {
    "player": "Javonte Williams",
@@ -997,17 +1097,6 @@
    "flock": 18
   },
   {
-   "player": "TreVeyon Henderson",
-   "team": "NE",
-   "points": 11.6,
-   "finish": 25.5,
-   "played": true,
-   "josh-hayden": 16,
-   "kiorkof": 12,
-   "ffr": 15,
-   "flock": 13
-  },
-  {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "points": 11.6,
@@ -1017,6 +1106,17 @@
    "kiorkof": 3,
    "ffr": 5,
    "flock": 3
+  },
+  {
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "points": 11.6,
+   "finish": 25.5,
+   "played": true,
+   "josh-hayden": 16,
+   "kiorkof": 12,
+   "ffr": 15,
+   "flock": 13
   },
   {
    "player": "Zach Charbonnet",
@@ -1052,17 +1152,6 @@
    "flock": 23
   },
   {
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "points": 10.1,
-   "finish": 34.5,
-   "played": true,
-   "josh-hayden": 10,
-   "kiorkof": 7,
-   "ffr": 6,
-   "flock": 8
-  },
-  {
    "player": "Chris Rodriguez Jr.",
    "team": "WAS",
    "points": 10.1,
@@ -1074,15 +1163,15 @@
    "flock": 36
   },
   {
-   "player": "Devin Neal",
-   "team": "NO",
-   "points": 9.9,
-   "finish": 36.5,
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "points": 10.1,
+   "finish": 34.5,
    "played": true,
-   "josh-hayden": 28,
-   "kiorkof": 27,
-   "ffr": 29,
-   "flock": 25
+   "josh-hayden": 10,
+   "kiorkof": 7,
+   "ffr": 6,
+   "flock": 8
   },
   {
    "player": "Rico Dowdle",
@@ -1094,6 +1183,17 @@
    "kiorkof": 20,
    "ffr": 13,
    "flock": 12
+  },
+  {
+   "player": "Devin Neal",
+   "team": "NO",
+   "points": 9.9,
+   "finish": 36.5,
+   "played": true,
+   "josh-hayden": 28,
+   "kiorkof": 27,
+   "ffr": 29,
+   "flock": 25
   },
   {
    "player": "Kareem Hunt",
@@ -1195,17 +1295,6 @@
    "flock": null
   },
   {
-   "player": "Omarion Hampton",
-   "team": "LAC",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "kiorkof": null,
-   "ffr": 30,
-   "flock": 37
-  },
-  {
    "player": "Trey Benson",
    "team": "ARI",
    "points": null,
@@ -1215,6 +1304,17 @@
    "kiorkof": 36,
    "ffr": null,
    "flock": 38
+  },
+  {
+   "player": "Omarion Hampton",
+   "team": "LAC",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "kiorkof": null,
+   "ffr": 30,
+   "flock": 37
   }
  ]
 }

@@ -14,8 +14,8 @@
   "David Njoku",
   "Kyle Pitts Sr.",
   "Sam LaPorta",
-  "Tyler Warren",
   "Zach Ertz",
+  "Tyler Warren",
   "Travis Kelce",
   "Tucker Kraft",
   "Harold Fannin Jr."
@@ -372,7 +372,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 11.0
-   }
+   },
+   "accuracy_gap": 6.96,
+   "gap_total": 130.49,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Warren",
+     "rank": 2,
+     "finish": 23.5,
+     "gap": 15.3
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -477,7 +502,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 7.37,
+   "gap_total": 138.15,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Warren",
+     "rank": 3,
+     "finish": 23.5,
+     "gap": 12.8
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 4,
+     "finish": 26.0,
+     "gap": 11.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -570,7 +620,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 7.43,
+   "gap_total": 139.24,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Tyler Warren",
+     "rank": 3,
+     "finish": 23.5,
+     "gap": 12.8
+    },
+    {
+     "player": "Tucker Kraft",
+     "rank": 4,
+     "finish": 26.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 11.4
+    }
+   ]
   }
  ],
  "players": [

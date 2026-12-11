@@ -165,27 +165,6 @@
    ]
   },
   {
-   "player": "Josh Jacobs",
-   "consensus": 7.8,
-   "finish": 31.0,
-   "points": 9.6,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 10,
-    "kiorkof": 7,
-    "ffr": 6,
-    "flock": 8
-   },
-   "right": [
-    "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof",
-    "ffr"
-   ]
-  },
-  {
    "player": "Kimani Vidal",
    "consensus": 26.2,
    "finish": 3.0,
@@ -204,6 +183,27 @@
    "wrong": [
     "ffr",
     "flock"
+   ]
+  },
+  {
+   "player": "Josh Jacobs",
+   "consensus": 7.8,
+   "finish": 31.0,
+   "points": 9.6,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 10,
+    "kiorkof": 7,
+    "ffr": 6,
+    "flock": 8
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof",
+    "ffr"
    ]
   },
   {
@@ -290,27 +290,6 @@
    ]
   },
   {
-   "player": "RJ Harvey",
-   "consensus": 18.8,
-   "finish": 4.0,
-   "points": 19.7,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": 20,
-    "kiorkof": 15,
-    "ffr": 19,
-    "flock": 21
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "ffr",
-    "flock"
-   ]
-  },
-  {
    "player": "Kenneth Walker III",
    "consensus": 21.2,
    "finish": 36.0,
@@ -348,6 +327,27 @@
     "kiorkof"
    ],
    "wrong": [
+    "ffr",
+    "flock"
+   ]
+  },
+  {
+   "player": "RJ Harvey",
+   "consensus": 18.8,
+   "finish": 4.0,
+   "points": 19.7,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 20,
+    "kiorkof": 15,
+    "ffr": 19,
+    "flock": 21
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
     "ffr",
     "flock"
    ]
@@ -520,7 +520,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 23.2
-   }
+   },
+   "accuracy_gap": 6.69,
+   "gap_total": 233.9,
+   "gap_weight": 34.96,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kimani Vidal",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 15.4
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 25,
+     "finish": 2.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 5,
+     "finish": 28.5,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -623,7 +648,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 7.16,
+   "gap_total": 250.3,
+   "gap_weight": 34.96,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 28.5,
+     "gap": 16.1
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 27,
+     "finish": 2.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Travis Etienne Jr.",
+     "rank": 9,
+     "finish": 48.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -728,7 +778,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 25.8
-   }
+   },
+   "accuracy_gap": 7.3,
+   "gap_total": 255.05,
+   "gap_weight": 34.96,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "D'Andre Swift",
+     "rank": 31,
+     "finish": 2.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 28.5,
+     "gap": 16.1
+    },
+    {
+     "player": "Travis Etienne Jr.",
+     "rank": 9,
+     "finish": 48.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -824,7 +899,32 @@
     "hit": false,
     "lean": 4.8,
     "gap": 23.2
-   }
+   },
+   "accuracy_gap": 7.09,
+   "gap_total": 247.74,
+   "gap_weight": 34.96,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kimani Vidal",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 17.3
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 16.6
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 28,
+     "finish": 2.0,
+     "gap": 16.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1060,17 +1160,6 @@
    "flock": 32
   },
   {
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "points": 10.1,
-   "finish": 28.5,
-   "played": true,
-   "josh-hayden": 3,
-   "kiorkof": 3,
-   "ffr": 5,
-   "flock": 3
-  },
-  {
    "player": "Chris Rodriguez Jr.",
    "team": "WAS",
    "points": 10.1,
@@ -1080,6 +1169,17 @@
    "kiorkof": 33,
    "ffr": null,
    "flock": 36
+  },
+  {
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "points": 10.1,
+   "finish": 28.5,
+   "played": true,
+   "josh-hayden": 3,
+   "kiorkof": 3,
+   "ffr": 5,
+   "flock": 3
   },
   {
    "player": "TreVeyon Henderson",
@@ -1258,17 +1358,6 @@
    "flock": null
   },
   {
-   "player": "Omarion Hampton",
-   "team": "LAC",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "kiorkof": null,
-   "ffr": 30,
-   "flock": 37
-  },
-  {
    "player": "Trey Benson",
    "team": "ARI",
    "points": null,
@@ -1278,6 +1367,17 @@
    "kiorkof": 36,
    "ffr": null,
    "flock": 38
+  },
+  {
+   "player": "Omarion Hampton",
+   "team": "LAC",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "kiorkof": null,
+   "ffr": 30,
+   "flock": 37
   }
  ]
 }

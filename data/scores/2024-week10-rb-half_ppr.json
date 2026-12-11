@@ -11,8 +11,8 @@
   "Chase Brown",
   "Austin Ekeler",
   "Bucky Irving",
-  "Rachaad White",
   "Joe Mixon",
+  "Rachaad White",
   "James Cook III",
   "Tyrone Tracy Jr.",
   "Derrick Henry",
@@ -25,13 +25,13 @@
   "Aaron Jones Sr.",
   "Breece Hall",
   "Kyren Williams",
-  "Saquon Barkley",
   "Tony Pollard",
+  "Saquon Barkley",
   "Rhamondre Stevenson",
   "De'Von Achane",
   "Rico Dowdle",
-  "D'Andre Swift",
   "J.K. Dobbins",
+  "D'Andre Swift",
   "Travis Etienne Jr.",
   "Raheem Mostert"
  ],
@@ -386,7 +386,32 @@
     "hit": false,
     "lean": 5.3,
     "gap": 12.7
-   }
+   },
+   "accuracy_gap": 6.63,
+   "gap_total": 197.99,
+   "gap_weight": 29.88,
+   "gap_pool": 32,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 24.5,
+     "gap": 17.7
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Chuba Hubbard",
+     "rank": 19,
+     "finish": 2.0,
+     "gap": 15.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -492,7 +517,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 19.8
-   }
+   },
+   "accuracy_gap": 6.77,
+   "gap_total": 202.3,
+   "gap_weight": 29.88,
+   "gap_pool": 32,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 24.5,
+     "gap": 22.3
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 2,
+     "finish": 28.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Chuba Hubbard",
+     "rank": 24,
+     "finish": 2.0,
+     "gap": 17.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -598,7 +648,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 7.14,
+   "gap_total": 213.43,
+   "gap_weight": 29.88,
+   "gap_pool": 32,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 24.5,
+     "gap": 22.3
+    },
+    {
+     "player": "Chuba Hubbard",
+     "rank": 25,
+     "finish": 2.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Kyren Williams",
+     "rank": 3,
+     "finish": 22.0,
+     "gap": 13.8
+    }
+   ]
   }
  ],
  "players": [
@@ -663,16 +738,6 @@
    "flock": 30
   },
   {
-   "player": "Rachaad White",
-   "team": "TB",
-   "points": 16.0,
-   "finish": 7.5,
-   "played": true,
-   "kiorkof": 28,
-   "ffr": 26,
-   "flock": 26
-  },
-  {
    "player": "Joe Mixon",
    "team": "HOU",
    "points": 16.0,
@@ -681,6 +746,16 @@
    "kiorkof": 3,
    "ffr": 6,
    "flock": 8
+  },
+  {
+   "player": "Rachaad White",
+   "team": "TB",
+   "points": 16.0,
+   "finish": 7.5,
+   "played": true,
+   "kiorkof": 28,
+   "ffr": 26,
+   "flock": 26
   },
   {
    "player": "James Cook III",
@@ -823,16 +898,6 @@
    "flock": null
   },
   {
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "points": 8.3,
-   "finish": 24.5,
-   "played": true,
-   "kiorkof": 1,
-   "ffr": 2,
-   "flock": 1
-  },
-  {
    "player": "Tony Pollard",
    "team": "TEN",
    "points": 8.3,
@@ -841,6 +906,16 @@
    "kiorkof": 20,
    "ffr": 21,
    "flock": 21
+  },
+  {
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "points": 8.3,
+   "finish": 24.5,
+   "played": true,
+   "kiorkof": 1,
+   "ffr": 2,
+   "flock": 1
   },
   {
    "player": "Rhamondre Stevenson",
@@ -873,16 +948,6 @@
    "flock": 25
   },
   {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "points": 7.0,
-   "finish": 30.5,
-   "played": true,
-   "kiorkof": 10,
-   "ffr": 18,
-   "flock": 16
-  },
-  {
    "player": "J.K. Dobbins",
    "team": "LAC",
    "points": 7.0,
@@ -891,6 +956,16 @@
    "kiorkof": 19,
    "ffr": 13,
    "flock": 14
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "points": 7.0,
+   "finish": 30.5,
+   "played": true,
+   "kiorkof": 10,
+   "ffr": 18,
+   "flock": 16
   },
   {
    "player": "Tyjae Spears",
@@ -953,16 +1028,6 @@
    "flock": 27
   },
   {
-   "player": "Ray Davis",
-   "team": "BUF",
-   "points": 0.6,
-   "finish": 61.5,
-   "played": true,
-   "kiorkof": 35,
-   "ffr": null,
-   "flock": 34
-  },
-  {
    "player": "Roschon Johnson",
    "team": "CHI",
    "points": 0.6,
@@ -971,6 +1036,16 @@
    "kiorkof": 37,
    "ffr": null,
    "flock": 35
+  },
+  {
+   "player": "Ray Davis",
+   "team": "BUF",
+   "points": 0.6,
+   "finish": 61.5,
+   "played": true,
+   "kiorkof": 35,
+   "ffr": null,
+   "flock": 34
   },
   {
    "player": "Jordan Mason",
@@ -1003,16 +1078,6 @@
    "flock": null
   },
   {
-   "player": "Jonathon Brooks",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 40,
-   "ffr": null,
-   "flock": 39
-  },
-  {
    "player": "Brian Robinson Jr.",
    "team": null,
    "points": null,
@@ -1021,6 +1086,16 @@
    "kiorkof": 39,
    "ffr": null,
    "flock": 38
+  },
+  {
+   "player": "Jonathon Brooks",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 40,
+   "ffr": null,
+   "flock": 39
   }
  ]
 }

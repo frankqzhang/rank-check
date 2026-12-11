@@ -25,8 +25,8 @@
   "Breece Hall",
   "Chase Brown",
   "Kenneth Walker III",
-  "Aaron Jones Sr.",
   "Rhamondre Stevenson",
+  "Aaron Jones Sr.",
   "Rachaad White",
   "D'Andre Swift",
   "Joe Mixon",
@@ -420,7 +420,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 5.98,
+   "gap_total": 219.72,
+   "gap_weight": 36.75,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 8,
+     "finish": 38.5,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -525,7 +550,32 @@
     "hit": false,
     "lean": 6.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 5.98,
+   "gap_total": 219.71,
+   "gap_weight": 36.75,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.2
+    },
+    {
+     "player": "Chuba Hubbard",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 13.4
+    }
+   ]
   }
  ],
  "players": [
@@ -728,13 +778,13 @@
    "flock": 26
   },
   {
-   "player": "Javonte Williams",
-   "team": "DEN",
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
    "points": 12.3,
    "finish": 26.0,
    "played": true,
-   "kiorkof": null,
-   "flock": 34
+   "kiorkof": 30,
+   "flock": 24
   },
   {
    "player": "Aaron Jones Sr.",
@@ -746,13 +796,13 @@
    "flock": 16
   },
   {
-   "player": "Rhamondre Stevenson",
-   "team": "NE",
+   "player": "Javonte Williams",
+   "team": "DEN",
    "points": 12.3,
    "finish": 26.0,
    "played": true,
-   "kiorkof": 30,
-   "flock": 24
+   "kiorkof": null,
+   "flock": 34
   },
   {
    "player": "Rachaad White",

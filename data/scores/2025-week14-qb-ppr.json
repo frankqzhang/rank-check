@@ -246,7 +246,32 @@
     "lean": 2.3,
     "gap": 10.3
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.31,
+   "gap_total": 111.95,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 9,
+     "finish": 28.0,
+     "gap": 13.7
+    },
+    {
+     "player": "Shedeur Sanders",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 10.5
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 10,
+     "finish": 22.0,
+     "gap": 7.8
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -339,7 +364,32 @@
     "lean": 0.3,
     "gap": 10.3
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.64,
+   "gap_total": 135.55,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 4,
+     "finish": 28.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 3,
+     "finish": 22.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Jayden Daniels",
+     "rank": 6,
+     "finish": 29.0,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -432,7 +482,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 10.3
-   }
+   },
+   "accuracy_gap": 6.61,
+   "gap_total": 117.32,
+   "gap_weight": 17.75,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Patrick Mahomes",
+     "rank": 3,
+     "finish": 22.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 8,
+     "finish": 28.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Shedeur Sanders",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 10.5
+    }
+   ]
   }
  ],
  "players": [

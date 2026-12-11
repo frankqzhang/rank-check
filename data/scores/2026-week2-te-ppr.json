@@ -156,25 +156,6 @@
    ]
   },
   {
-   "player": "Travis Kelce",
-   "consensus": 12.7,
-   "finish": 2.0,
-   "points": 25.1,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": null,
-    "flock": 12,
-    "kiorkof": 10
-   },
-   "right": [
-    "flock",
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Michael Mayer",
    "consensus": 14.3,
    "finish": 25.0,
@@ -191,6 +172,25 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Travis Kelce",
+   "consensus": 12.7,
+   "finish": 2.0,
+   "points": 25.1,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": 12,
+    "kiorkof": 10
+   },
+   "right": [
+    "flock",
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr"
    ]
   }
  ],
@@ -296,7 +296,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 6.9,
+   "gap_total": 117.38,
+   "gap_weight": 17.0,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 3,
+     "finish": 55.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 8,
+     "finish": 53.0,
+     "gap": 12.1
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 16,
+     "finish": 1.0,
+     "gap": 12.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -399,7 +424,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 10.7
-   }
+   },
+   "accuracy_gap": 7.36,
+   "gap_total": 125.19,
+   "gap_weight": 17.0,
+   "gap_pool": 20,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Dallas Goedert",
+     "rank": 3,
+     "finish": 53.0,
+     "gap": 18.2
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 5,
+     "finish": 55.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -502,7 +552,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 7.27,
+   "gap_total": 123.63,
+   "gap_weight": 17.0,
+   "gap_pool": 20,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 2,
+     "finish": 55.0,
+     "gap": 21.1
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 6,
+     "finish": 53.0,
+     "gap": 14.1
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 15,
+     "finish": 1.0,
+     "gap": 11.7
+    }
+   ]
   }
  ],
  "players": [

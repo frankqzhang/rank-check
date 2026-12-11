@@ -378,15 +378,15 @@
    ]
   },
   {
-   "player": "CeeDee Lamb",
-   "consensus": 3.0,
-   "finish": 19.0,
-   "points": 16.1,
-   "kind": "bust",
+   "player": "Josh Downs",
+   "consensus": 30.0,
+   "finish": 14.0,
+   "points": 19.5,
+   "kind": "breakout",
    "ranks": {
-    "kiorkof": 2,
-    "ffr": 6,
-    "flock": 1
+    "kiorkof": null,
+    "ffr": 28,
+    "flock": 33
    },
    "right": [
     "ffr"
@@ -397,15 +397,15 @@
    ]
   },
   {
-   "player": "Josh Downs",
-   "consensus": 30.0,
-   "finish": 14.0,
-   "points": 19.5,
-   "kind": "breakout",
+   "player": "CeeDee Lamb",
+   "consensus": 3.0,
+   "finish": 19.0,
+   "points": 16.1,
+   "kind": "bust",
    "ranks": {
-    "kiorkof": null,
-    "ffr": 28,
-    "flock": 33
+    "kiorkof": 2,
+    "ffr": 6,
+    "flock": 1
    },
    "right": [
     "ffr"
@@ -559,7 +559,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 8.83,
+   "gap_total": 320.67,
+   "gap_weight": 36.31,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 29.0,
+     "gap": 23.5
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 21,
+     "finish": 120.0,
+     "gap": 15.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -665,7 +690,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 8.93,
+   "gap_total": 324.41,
+   "gap_weight": 36.31,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 29.0,
+     "gap": 23.5
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 9,
+     "finish": 120.0,
+     "gap": 21.3
+    },
+    {
+     "player": "Chris Godwin Jr.",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 16.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -761,7 +811,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 8.97,
+   "gap_total": 325.81,
+   "gap_weight": 36.31,
+   "gap_pool": 44,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "CeeDee Lamb",
+     "rank": 1,
+     "finish": 19.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 29.0,
+     "gap": 19.4
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "rank": 17,
+     "finish": 120.0,
+     "gap": 16.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1046,16 +1121,6 @@
    "flock": 35
   },
   {
-   "player": "Jalen Tolbert",
-   "team": "DAL",
-   "points": 8.3,
-   "finish": 45.5,
-   "played": true,
-   "kiorkof": 36,
-   "ffr": null,
-   "flock": 34
-  },
-  {
    "player": "Ladd McConkey",
    "team": "LAC",
    "points": 8.3,
@@ -1084,6 +1149,16 @@
    "kiorkof": 25,
    "ffr": null,
    "flock": 39
+  },
+  {
+   "player": "Jalen Tolbert",
+   "team": "DAL",
+   "points": 8.3,
+   "finish": 45.5,
+   "played": true,
+   "kiorkof": 36,
+   "ffr": null,
+   "flock": 34
   },
   {
    "player": "Amari Cooper",
@@ -1256,16 +1331,6 @@
    "flock": 29
   },
   {
-   "player": "Jakobi Meyers",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 40,
-   "ffr": 30,
-   "flock": 49
-  },
-  {
    "player": "Malik Nabers",
    "team": null,
    "points": null,
@@ -1274,6 +1339,16 @@
    "kiorkof": 39,
    "ffr": 29,
    "flock": 48
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 40,
+   "ffr": 30,
+   "flock": 49
   }
  ]
 }

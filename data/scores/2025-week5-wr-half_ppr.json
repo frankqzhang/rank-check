@@ -13,12 +13,12 @@
   "Garrett Wilson",
   "Justin Jefferson",
   "DeVonta Smith",
-  "Nico Collins",
   "Amon-Ra St. Brown",
+  "Nico Collins",
   "Courtland Sutton",
   "George Pickens",
-  "Ladd McConkey",
   "Michael Pittman Jr.",
+  "Ladd McConkey",
   "Marvin Harrison Jr.",
   "Tetairoa McMillan",
   "Brian Thomas Jr.",
@@ -117,27 +117,6 @@
    ]
   },
   {
-   "player": "Chris Godwin Jr.",
-   "consensus": 25.8,
-   "finish": 68.0,
-   "points": 4.1,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 31,
-    "flock": 30,
-    "ffr": 19,
-    "kiorkof": 23
-   },
-   "right": [
-    "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "ffr",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Elic Ayomanor",
    "consensus": 30.8,
    "finish": 73.0,
@@ -156,6 +135,27 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "consensus": 25.8,
+   "finish": 68.0,
+   "points": 4.1,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 31,
+    "flock": 30,
+    "ffr": 19,
+    "kiorkof": 23
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "ffr",
+    "kiorkof"
    ]
   },
   {
@@ -534,7 +534,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.57,
+   "gap_total": 222.55,
+   "gap_weight": 33.9,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Quentin Johnston",
+     "rank": 8,
+     "finish": 63.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 16.5,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -637,7 +662,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 21.5
-   }
+   },
+   "accuracy_gap": 6.84,
+   "gap_total": 232.0,
+   "gap_weight": 33.9,
+   "gap_pool": 39,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 16.5,
+     "gap": 17.9
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 16.5,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -743,7 +793,32 @@
     "hit": false,
     "lean": 3.8,
     "gap": 21.8
-   }
+   },
+   "accuracy_gap": 6.47,
+   "gap_total": 219.3,
+   "gap_weight": 33.9,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Emeka Egbuka",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 16.5,
+     "gap": 13.1
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 7.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -846,7 +921,32 @@
     "hit": false,
     "lean": 8.8,
     "gap": 13.2
-   }
+   },
+   "accuracy_gap": 6.89,
+   "gap_total": 233.56,
+   "gap_weight": 33.9,
+   "gap_pool": 39,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Quentin Johnston",
+     "rank": 7,
+     "finish": 63.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 9,
+     "finish": 1.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 16.5,
+     "gap": 13.1
+    }
+   ]
   }
  ],
  "players": [
@@ -994,17 +1094,6 @@
    "kiorkof": 35
   },
   {
-   "player": "Nico Collins",
-   "team": "HOU",
-   "points": 14.0,
-   "finish": 16.5,
-   "played": true,
-   "josh-hayden": 2,
-   "flock": 5,
-   "ffr": 4,
-   "kiorkof": 7
-  },
-  {
    "player": "Amon-Ra St. Brown",
    "team": "DET",
    "points": 14.0,
@@ -1014,6 +1103,17 @@
    "flock": 2,
    "ffr": 2,
    "kiorkof": 2
+  },
+  {
+   "player": "Nico Collins",
+   "team": "HOU",
+   "points": 14.0,
+   "finish": 16.5,
+   "played": true,
+   "josh-hayden": 2,
+   "flock": 5,
+   "ffr": 4,
+   "kiorkof": 7
   },
   {
    "player": "Courtland Sutton",
@@ -1049,17 +1149,6 @@
    "kiorkof": 27
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 12.4,
-   "finish": 21.5,
-   "played": true,
-   "josh-hayden": 14,
-   "flock": 21,
-   "ffr": 20,
-   "kiorkof": 29
-  },
-  {
    "player": "Michael Pittman Jr.",
    "team": "IND",
    "points": 12.4,
@@ -1069,6 +1158,17 @@
    "flock": 20,
    "ffr": 13,
    "kiorkof": 13
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 12.4,
+   "finish": 21.5,
+   "played": true,
+   "josh-hayden": 14,
+   "flock": 21,
+   "ffr": 20,
+   "kiorkof": 29
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -1126,17 +1226,6 @@
    "kiorkof": 28
   },
   {
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "points": 9.7,
-   "finish": 32.5,
-   "played": true,
-   "josh-hayden": 29,
-   "flock": 26,
-   "ffr": 24,
-   "kiorkof": 24
-  },
-  {
    "player": "Tee Higgins",
    "team": "CIN",
    "points": 9.7,
@@ -1146,6 +1235,17 @@
    "flock": 31,
    "ffr": null,
    "kiorkof": 34
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 9.7,
+   "finish": 32.5,
+   "played": true,
+   "josh-hayden": 29,
+   "flock": 26,
+   "ffr": 24,
+   "kiorkof": 24
   },
   {
    "player": "Chris Olave",
@@ -1269,17 +1369,6 @@
    "kiorkof": null
   },
   {
-   "player": "A.J. Brown",
-   "team": "PHI",
-   "points": 6.8,
-   "finish": 51.5,
-   "played": true,
-   "josh-hayden": 24,
-   "flock": 17,
-   "ffr": null,
-   "kiorkof": 18
-  },
-  {
    "player": "Marquise Brown",
    "team": "KC",
    "points": 6.8,
@@ -1289,6 +1378,17 @@
    "flock": 42,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "A.J. Brown",
+   "team": "PHI",
+   "points": 6.8,
+   "finish": 51.5,
+   "played": true,
+   "josh-hayden": 24,
+   "flock": 17,
+   "ffr": null,
+   "kiorkof": 18
   },
   {
    "player": "Wan'Dale Robinson",
@@ -1401,17 +1501,6 @@
    "kiorkof": null
   },
   {
-   "player": "Ricky Pearsall",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 50,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Terry McLaurin",
    "team": null,
    "points": null,
@@ -1421,6 +1510,17 @@
    "flock": null,
    "ffr": null,
    "kiorkof": 36
+  },
+  {
+   "player": "Ricky Pearsall",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 50,
+   "ffr": null,
+   "kiorkof": null
   }
  ]
 }

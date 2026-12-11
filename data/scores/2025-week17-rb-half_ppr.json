@@ -32,8 +32,8 @@
   "Kyle Monangai",
   "Bucky Irving",
   "Jahmyr Gibbs",
-  "Kenny Gainwell",
   "Michael Carter",
+  "Kenny Gainwell",
   "Isiah Pacheco",
   "Blake Corum",
   "Josh Jacobs"
@@ -157,19 +157,6 @@
    ]
   },
   {
-   "player": "James Cook III",
-   "consensus": 4.0,
-   "finish": 24.5,
-   "points": 8.2,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 4,
-    "kiorkof": 4
-   },
-   "right": [],
-   "wrong": []
-  },
-  {
    "player": "Saquon Barkley",
    "consensus": 9.5,
    "finish": 30.0,
@@ -185,6 +172,19 @@
    "wrong": [
     "kiorkof"
    ]
+  },
+  {
+   "player": "James Cook III",
+   "consensus": 4.0,
+   "finish": 24.5,
+   "points": 8.2,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 4,
+    "kiorkof": 4
+   },
+   "right": [],
+   "wrong": []
   },
   {
    "player": "Kenny Gainwell",
@@ -204,14 +204,14 @@
    ]
   },
   {
-   "player": "Travis Etienne Jr.",
-   "consensus": 6.0,
-   "finish": 21.0,
-   "points": 10.2,
+   "player": "Bucky Irving",
+   "consensus": 21.0,
+   "finish": 36.0,
+   "points": 5.8,
    "kind": "bust",
    "ranks": {
-    "josh-hayden": 5,
-    "kiorkof": 7
+    "josh-hayden": 19,
+    "kiorkof": 23
    },
    "right": [
     "kiorkof"
@@ -221,14 +221,14 @@
    ]
   },
   {
-   "player": "Bucky Irving",
-   "consensus": 21.0,
-   "finish": 36.0,
-   "points": 5.8,
+   "player": "Travis Etienne Jr.",
+   "consensus": 6.0,
+   "finish": 21.0,
+   "points": 10.2,
    "kind": "bust",
    "ranks": {
-    "josh-hayden": 19,
-    "kiorkof": 23
+    "josh-hayden": 5,
+    "kiorkof": 7
    },
    "right": [
     "kiorkof"
@@ -251,23 +251,6 @@
    "wrong": []
   },
   {
-   "player": "Isiah Pacheco",
-   "consensus": 36.5,
-   "finish": 50.0,
-   "points": 3.2,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 37,
-    "kiorkof": 36
-   },
-   "right": [
-    "josh-hayden"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Jawhar Jordan",
    "consensus": 34.0,
    "finish": 47.5,
@@ -285,20 +268,20 @@
    ]
   },
   {
-   "player": "Rhamondre Stevenson",
-   "consensus": 18.5,
-   "finish": 6.0,
-   "points": 24.7,
-   "kind": "breakout",
+   "player": "Isiah Pacheco",
+   "consensus": 36.5,
+   "finish": 50.0,
+   "points": 3.2,
+   "kind": "bust",
    "ranks": {
-    "josh-hayden": 26,
-    "kiorkof": 11
+    "josh-hayden": 37,
+    "kiorkof": 36
    },
    "right": [
-    "kiorkof"
+    "josh-hayden"
    ],
    "wrong": [
-    "josh-hayden"
+    "kiorkof"
    ]
   },
   {
@@ -316,6 +299,23 @@
    ],
    "wrong": [
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "consensus": 18.5,
+   "finish": 6.0,
+   "points": 24.7,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": 26,
+    "kiorkof": 11
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
    ]
   }
  ],
@@ -423,7 +423,32 @@
     "hit": false,
     "lean": 7.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 6.46,
+   "gap_total": 234.26,
+   "gap_weight": 36.25,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 38.0,
+     "gap": 21.2
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 16.6
+    },
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 24.5,
+     "gap": 13.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -528,7 +553,32 @@
     "hit": false,
     "lean": 4.5,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 6.21,
+   "gap_total": 225.1,
+   "gap_weight": 36.25,
+   "gap_pool": 43,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 38.0,
+     "gap": 21.2
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 17.2
+    },
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 24.5,
+     "gap": 13.0
+    }
+   ]
   }
  ],
  "players": [
@@ -704,15 +754,6 @@
    "kiorkof": 9
   },
   {
-   "player": "James Cook III",
-   "team": "BUF",
-   "points": 8.2,
-   "finish": 24.5,
-   "played": true,
-   "josh-hayden": 4,
-   "kiorkof": 4
-  },
-  {
    "player": "TreVeyon Henderson",
    "team": "NE",
    "points": 8.2,
@@ -720,6 +761,15 @@
    "played": true,
    "josh-hayden": 13,
    "kiorkof": null
+  },
+  {
+   "player": "James Cook III",
+   "team": "BUF",
+   "points": 8.2,
+   "finish": 24.5,
+   "played": true,
+   "josh-hayden": 4,
+   "kiorkof": 4
   },
   {
    "player": "Woody Marks",
@@ -839,21 +889,21 @@
    "kiorkof": 34
   },
   {
-   "player": "Jawhar Jordan",
-   "team": "HOU",
-   "points": 3.6,
-   "finish": 47.5,
-   "played": true,
-   "josh-hayden": 30,
-   "kiorkof": null
-  },
-  {
    "player": "Raheim Sanders",
    "team": "CLE",
    "points": 3.6,
    "finish": 47.5,
    "played": true,
    "josh-hayden": 37,
+   "kiorkof": null
+  },
+  {
+   "player": "Jawhar Jordan",
+   "team": "HOU",
+   "points": 3.6,
+   "finish": 47.5,
+   "played": true,
+   "josh-hayden": 30,
    "kiorkof": null
   },
   {

@@ -14,15 +14,15 @@
   "Chris Olave",
   "Jauan Jennings",
   "Jaxon Smith-Njigba",
-  "Brian Thomas Jr.",
   "CeeDee Lamb",
+  "Brian Thomas Jr.",
   "Wan'Dale Robinson",
   "Terry McLaurin",
   "Zay Flowers",
   "DK Metcalf",
-  "Jakobi Meyers",
-  "A.J. Brown",
   "Rashee Rice",
+  "A.J. Brown",
+  "Jakobi Meyers",
   "Davante Adams",
   "Jayden Reed",
   "DeVonta Smith",
@@ -516,7 +516,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 7.13,
+   "gap_total": 252.61,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 8,
+     "finish": 58.5,
+     "gap": 15.8
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 14,
+     "finish": 73.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Davante Adams",
+     "rank": 7,
+     "finish": 35.0,
+     "gap": 12.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -619,7 +644,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 13.2
-   }
+   },
+   "accuracy_gap": 7.82,
+   "gap_total": 277.22,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Jaylen Waddle",
+     "rank": 12,
+     "finish": 72.0,
+     "gap": 15.2
+    },
+    {
+     "player": "George Pickens",
+     "rank": 10,
+     "finish": 58.5,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -724,7 +774,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 14.0
-   }
+   },
+   "accuracy_gap": 7.8,
+   "gap_total": 276.25,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 11,
+     "finish": 75.0,
+     "gap": 16.2
+    },
+    {
+     "player": "George Pickens",
+     "rank": 8,
+     "finish": 58.5,
+     "gap": 15.8
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 14,
+     "finish": 73.0,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -817,7 +892,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 8.41,
+   "gap_total": 298.04,
+   "gap_weight": 35.44,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 7,
+     "finish": 58.5,
+     "gap": 16.7
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 10,
+     "finish": 73.0,
+     "gap": 16.6
+    },
+    {
+     "player": "Ladd McConkey",
+     "rank": 11,
+     "finish": 77.5,
+     "gap": 16.5
+    }
+   ]
   }
  ],
  "players": [
@@ -954,17 +1054,6 @@
    "kiorkof": null
   },
   {
-   "player": "Brian Thomas Jr.",
-   "team": "JAX",
-   "points": 17.1,
-   "finish": 15.5,
-   "played": true,
-   "josh-hayden": 26,
-   "flock": 31,
-   "ffr": 29,
-   "kiorkof": 29
-  },
-  {
    "player": "CeeDee Lamb",
    "team": "DAL",
    "points": 17.1,
@@ -976,15 +1065,15 @@
    "kiorkof": 9
   },
   {
-   "player": "Wan'Dale Robinson",
-   "team": "NYG",
-   "points": 16.4,
-   "finish": 17.5,
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "points": 17.1,
+   "finish": 15.5,
    "played": true,
-   "josh-hayden": 18,
-   "flock": 17,
-   "ffr": 23,
-   "kiorkof": 22
+   "josh-hayden": 26,
+   "flock": 31,
+   "ffr": 29,
+   "kiorkof": 29
   },
   {
    "player": "Michael Wilson",
@@ -996,6 +1085,17 @@
    "flock": 12,
    "ffr": null,
    "kiorkof": 13
+  },
+  {
+   "player": "Wan'Dale Robinson",
+   "team": "NYG",
+   "points": 16.4,
+   "finish": 17.5,
+   "played": true,
+   "josh-hayden": 18,
+   "flock": 17,
+   "ffr": 23,
+   "kiorkof": 22
   },
   {
    "player": "Terry McLaurin",
@@ -1064,15 +1164,15 @@
    "kiorkof": null
   },
   {
-   "player": "Jakobi Meyers",
-   "team": "JAX",
+   "player": "Rashee Rice",
+   "team": "KC",
    "points": 12.1,
    "finish": 29.5,
    "played": true,
-   "josh-hayden": 13,
-   "flock": 25,
-   "ffr": 17,
-   "kiorkof": 15
+   "josh-hayden": 11,
+   "flock": 5,
+   "ffr": 4,
+   "kiorkof": 5
   },
   {
    "player": "Rashid Shaheed",
@@ -1097,15 +1197,15 @@
    "kiorkof": 8
   },
   {
-   "player": "Rashee Rice",
-   "team": "KC",
+   "player": "Jakobi Meyers",
+   "team": "JAX",
    "points": 12.1,
    "finish": 29.5,
    "played": true,
-   "josh-hayden": 11,
-   "flock": 5,
-   "ffr": 4,
-   "kiorkof": 5
+   "josh-hayden": 13,
+   "flock": 25,
+   "ffr": 17,
+   "kiorkof": 15
   },
   {
    "player": "Devaughn Vele",
@@ -1174,17 +1274,6 @@
    "kiorkof": null
   },
   {
-   "player": "Keenan Allen",
-   "team": "LAC",
-   "points": 8.6,
-   "finish": 45.0,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 43,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Jordan Addison",
    "team": "MIN",
    "points": 8.6,
@@ -1194,6 +1283,17 @@
    "flock": 30,
    "ffr": null,
    "kiorkof": 39
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "LAC",
+   "points": 8.6,
+   "finish": 45.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 43,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Deebo Samuel Sr.",
@@ -1262,15 +1362,15 @@
    "kiorkof": 20
   },
   {
-   "player": "Romeo Doubs",
-   "team": "GB",
+   "player": "Stefon Diggs",
+   "team": "NE",
    "points": 5.6,
    "finish": 65.5,
    "played": true,
-   "josh-hayden": null,
-   "flock": 41,
+   "josh-hayden": 28,
+   "flock": 20,
    "ffr": null,
-   "kiorkof": null
+   "kiorkof": 23
   },
   {
    "player": "Michael Pittman Jr.",
@@ -1284,15 +1384,15 @@
    "kiorkof": 30
   },
   {
-   "player": "Stefon Diggs",
-   "team": "NE",
+   "player": "Romeo Doubs",
+   "team": "GB",
    "points": 5.6,
    "finish": 65.5,
    "played": true,
-   "josh-hayden": 28,
-   "flock": 20,
+   "josh-hayden": null,
+   "flock": 41,
    "ffr": null,
-   "kiorkof": 23
+   "kiorkof": null
   },
   {
    "player": "Xavier Worthy",
@@ -1339,17 +1439,6 @@
    "kiorkof": 17
   },
   {
-   "player": "Justin Jefferson",
-   "team": "MIN",
-   "points": 4.2,
-   "finish": 75.0,
-   "played": true,
-   "josh-hayden": 24,
-   "flock": 11,
-   "ffr": 27,
-   "kiorkof": 18
-  },
-  {
    "player": "Jerry Jeudy",
    "team": "CLE",
    "points": 4.2,
@@ -1359,6 +1448,17 @@
    "flock": null,
    "ffr": null,
    "kiorkof": 34
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "points": 4.2,
+   "finish": 75.0,
+   "played": true,
+   "josh-hayden": 24,
+   "flock": 11,
+   "ffr": 27,
+   "kiorkof": 18
   },
   {
    "player": "Ladd McConkey",

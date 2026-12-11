@@ -27,11 +27,11 @@
   "Tyrone Tracy Jr.",
   "Ashton Jeanty",
   "TreVeyon Henderson",
-  "Jordan Mason",
   "Breece Hall",
+  "Jordan Mason",
   "Omarion Hampton",
-  "Aaron Jones Sr.",
   "Derrick Henry",
+  "Aaron Jones Sr.",
   "Jacory Croskey-Merritt",
   "Zach Charbonnet"
  ],
@@ -291,26 +291,6 @@
    ]
   },
   {
-   "player": "Jordan Mason",
-   "consensus": 28.0,
-   "finish": 43.5,
-   "points": 4.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 22,
-    "kiorkof": 32,
-    "ffr": 28,
-    "flock": 32
-   },
-   "right": [
-    "kiorkof",
-    "flock"
-   ],
-   "wrong": [
-    "josh-hayden"
-   ]
-  },
-  {
    "player": "Jaylen Warren",
    "consensus": 28.5,
    "finish": 13.0,
@@ -329,6 +309,26 @@
    "wrong": [
     "ffr",
     "flock"
+   ]
+  },
+  {
+   "player": "Jordan Mason",
+   "consensus": 28.0,
+   "finish": 43.5,
+   "points": 4.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 22,
+    "kiorkof": 32,
+    "ffr": 28,
+    "flock": 32
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "josh-hayden"
    ]
   },
   {
@@ -445,7 +445,32 @@
     "lean": 3.2,
     "gap": 20.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.67,
+   "gap_total": 229.52,
+   "gap_weight": 34.4,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 2,
+     "finish": 59.5,
+     "gap": 25.0
+    },
+    {
+     "player": "James Cook III",
+     "rank": 13,
+     "finish": 2.0,
+     "gap": 11.9
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 8,
+     "finish": 34.0,
+     "gap": 11.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -548,7 +573,32 @@
     "hit": false,
     "lean": 2.8,
     "gap": 20.8
-   }
+   },
+   "accuracy_gap": 7.15,
+   "gap_total": 245.9,
+   "gap_weight": 34.4,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 1,
+     "finish": 59.5,
+     "gap": 30.3
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.0
+    },
+    {
+     "player": "James Cook III",
+     "rank": 14,
+     "finish": 2.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -651,7 +701,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 15.5
-   }
+   },
+   "accuracy_gap": 7.21,
+   "gap_total": 247.88,
+   "gap_weight": 34.4,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 1,
+     "finish": 59.5,
+     "gap": 30.3
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 6,
+     "finish": 34.0,
+     "gap": 13.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -744,7 +819,32 @@
     "hit": false,
     "lean": 8.2,
     "gap": 18.8
-   }
+   },
+   "accuracy_gap": 7.39,
+   "gap_total": 254.31,
+   "gap_weight": 34.4,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 2,
+     "finish": 59.5,
+     "gap": 25.0
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Javonte Williams",
+     "rank": null,
+     "finish": 4.0,
+     "gap": 14.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1090,17 +1190,6 @@
    "flock": 25
   },
   {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "points": 4.8,
-   "finish": 43.5,
-   "played": true,
-   "josh-hayden": 22,
-   "kiorkof": 32,
-   "ffr": 28,
-   "flock": 32
-  },
-  {
    "player": "Breece Hall",
    "team": "NYJ",
    "points": 4.8,
@@ -1110,6 +1199,17 @@
    "kiorkof": 15,
    "ffr": 22,
    "flock": 19
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "points": 4.8,
+   "finish": 43.5,
+   "played": true,
+   "josh-hayden": 22,
+   "kiorkof": 32,
+   "ffr": 28,
+   "flock": 32
   },
   {
    "player": "Austin Ekeler",
@@ -1156,17 +1256,6 @@
    "flock": 35
   },
   {
-   "player": "Aaron Jones Sr.",
-   "team": "MIN",
-   "points": 2.3,
-   "finish": 59.5,
-   "played": true,
-   "josh-hayden": 27,
-   "kiorkof": 29,
-   "ffr": 27,
-   "flock": 33
-  },
-  {
    "player": "Derrick Henry",
    "team": "BAL",
    "points": 2.3,
@@ -1176,6 +1265,17 @@
    "kiorkof": 1,
    "ffr": 2,
    "flock": 1
+  },
+  {
+   "player": "Aaron Jones Sr.",
+   "team": "MIN",
+   "points": 2.3,
+   "finish": 59.5,
+   "played": true,
+   "josh-hayden": 27,
+   "kiorkof": 29,
+   "ffr": 27,
+   "flock": 33
   },
   {
    "player": "Jacory Croskey-Merritt",

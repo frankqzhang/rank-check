@@ -26,8 +26,8 @@
   "Mike Evans",
   "DJ Moore",
   "Amon-Ra St. Brown",
-  "Marvin Harrison Jr.",
   "DK Metcalf",
+  "Marvin Harrison Jr.",
   "A.J. Brown",
   "Keenan Allen",
   "Tee Higgins",
@@ -481,7 +481,32 @@
     "hit": false,
     "lean": 1.3,
     "gap": 15.7
-   }
+   },
+   "accuracy_gap": 5.65,
+   "gap_total": 203.31,
+   "gap_weight": 35.98,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 38.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 5,
+     "finish": 60.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 14,
+     "finish": 109.0,
+     "gap": 15.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -588,7 +613,32 @@
     "hit": false,
     "lean": 8.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 5.71,
+   "gap_total": 205.5,
+   "gap_weight": 35.98,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "A.J. Brown",
+     "rank": 2,
+     "finish": 46.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 20,
+     "finish": 109.0,
+     "gap": 12.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -694,7 +744,32 @@
     "hit": false,
     "lean": 4.7,
     "gap": 15.3
-   }
+   },
+   "accuracy_gap": 5.91,
+   "gap_total": 212.51,
+   "gap_weight": 35.98,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 2,
+     "finish": 38.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 7,
+     "finish": 60.0,
+     "gap": 14.8
+    },
+    {
+     "player": "A.J. Brown",
+     "rank": 5,
+     "finish": 46.0,
+     "gap": 14.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1009,16 +1084,6 @@
    "flock": 38
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "team": "ARI",
-   "points": 6.9,
-   "finish": 43.0,
-   "played": true,
-   "kiorkof": 21,
-   "ffr": 19,
-   "flock": 21
-  },
-  {
    "player": "DK Metcalf",
    "team": "SEA",
    "points": 6.9,
@@ -1027,6 +1092,16 @@
    "kiorkof": 22,
    "ffr": 13,
    "flock": 14
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "ARI",
+   "points": 6.9,
+   "finish": 43.0,
+   "played": true,
+   "kiorkof": 21,
+   "ffr": 19,
+   "flock": 21
   },
   {
    "player": "A.J. Brown",
@@ -1099,16 +1174,6 @@
    "flock": 18
   },
   {
-   "player": "George Pickens",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 38,
-   "ffr": 30,
-   "flock": 40
-  },
-  {
    "player": "Cedric Tillman",
    "team": null,
    "points": null,
@@ -1117,6 +1182,16 @@
    "kiorkof": 40,
    "ffr": null,
    "flock": 42
+  },
+  {
+   "player": "George Pickens",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 38,
+   "ffr": 30,
+   "flock": 40
   },
   {
    "player": "Ladd McConkey",

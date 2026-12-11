@@ -145,23 +145,6 @@
    ]
   },
   {
-   "player": "Sam LaPorta",
-   "consensus": 13.0,
-   "finish": 4.0,
-   "points": 15.6,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 15,
-    "flock": 11
-   },
-   "right": [
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Mark Andrews",
    "consensus": 11.0,
    "finish": 2.0,
@@ -176,6 +159,23 @@
    ],
    "wrong": [
     "flock"
+   ]
+  },
+  {
+   "player": "Sam LaPorta",
+   "consensus": 13.0,
+   "finish": 4.0,
+   "points": 15.6,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 15,
+    "flock": 11
+   },
+   "right": [
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   }
  ],
@@ -281,7 +281,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 5.98,
+   "gap_total": 108.69,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Mark Andrews",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 12.6
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 6,
+     "finish": 27.0,
+     "gap": 9.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -384,7 +409,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 9.0
-   }
+   },
+   "accuracy_gap": 5.89,
+   "gap_total": 107.05,
+   "gap_weight": 18.17,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Cade Otton",
+     "rank": 3,
+     "finish": 16.0,
+     "gap": 10.5
+    },
+    {
+     "player": "Hunter Henry",
+     "rank": 8,
+     "finish": 37.5,
+     "gap": 9.8
+    }
+   ]
   }
  ],
  "players": [
@@ -515,15 +565,6 @@
    "flock": 8
   },
   {
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "points": 4.4,
-   "finish": 27.0,
-   "played": true,
-   "kiorkof": 9,
-   "flock": 6
-  },
-  {
    "player": "Jake Ferguson",
    "team": "DAL",
    "points": 4.4,
@@ -531,6 +572,15 @@
    "played": true,
    "kiorkof": 13,
    "flock": 10
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "points": 4.4,
+   "finish": 27.0,
+   "played": true,
+   "kiorkof": 9,
+   "flock": 6
   },
   {
    "player": "Cole Kmet",

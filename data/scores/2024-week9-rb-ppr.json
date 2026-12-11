@@ -171,25 +171,6 @@
    ]
   },
   {
-   "player": "Chase Brown",
-   "consensus": 22.7,
-   "finish": 4.0,
-   "points": 26.7,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 24,
-    "ffr": 22,
-    "flock": 22
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Nick Chubb",
    "consensus": 29.3,
    "finish": 48.0,
@@ -206,6 +187,25 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Chase Brown",
+   "consensus": 22.7,
+   "finish": 4.0,
+   "points": 26.7,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 24,
+    "ffr": 22,
+    "flock": 22
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -447,7 +447,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 13.3
-   }
+   },
+   "accuracy_gap": 6.29,
+   "gap_total": 198.94,
+   "gap_weight": 31.62,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 3,
+     "finish": 28.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 22,
+     "finish": 4.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 6,
+     "finish": 28.5,
+     "gap": 12.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -554,7 +579,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 13.7
-   }
+   },
+   "accuracy_gap": 6.46,
+   "gap_total": 204.32,
+   "gap_weight": 31.62,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 2,
+     "finish": 28.5,
+     "gap": 20.2
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 24,
+     "finish": 4.0,
+     "gap": 13.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -659,7 +709,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 7.18,
+   "gap_total": 227.19,
+   "gap_weight": 31.62,
+   "gap_pool": 35,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Kyren Williams",
+     "rank": 2,
+     "finish": 28.5,
+     "gap": 20.2
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 19.1
+    },
+    {
+     "player": "De'Von Achane",
+     "rank": 16,
+     "finish": 2.0,
+     "gap": 14.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1044,16 +1119,6 @@
    "flock": null
   },
   {
-   "player": "Tyjae Spears",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 39,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Brian Robinson Jr.",
    "team": null,
    "points": null,
@@ -1062,6 +1127,16 @@
    "kiorkof": 38,
    "ffr": 30,
    "flock": 34
+  },
+  {
+   "player": "Tyjae Spears",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 39,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Zack Moss",

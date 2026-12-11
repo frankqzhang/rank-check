@@ -8,8 +8,8 @@
   "Bijan Robinson",
   "Derrick Henry",
   "Tyrone Tracy Jr.",
-  "Breece Hall",
   "D'Andre Swift",
+  "Breece Hall",
   "David Montgomery",
   "Kenneth Walker III",
   "Najee Harris",
@@ -239,25 +239,6 @@
    ]
   },
   {
-   "player": "Bucky Irving",
-   "consensus": 28.7,
-   "finish": 12.0,
-   "points": 18.5,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 34,
-    "ffr": 24,
-    "flock": 31
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "kiorkof",
-    "flock"
-   ]
-  },
-  {
    "player": "Jahmyr Gibbs",
    "consensus": 5.3,
    "finish": 22.0,
@@ -273,6 +254,25 @@
     "ffr"
    ],
    "wrong": [
+    "flock"
+   ]
+  },
+  {
+   "player": "Bucky Irving",
+   "consensus": 28.7,
+   "finish": 12.0,
+   "points": 18.5,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 34,
+    "ffr": 24,
+    "flock": 31
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof",
     "flock"
    ]
   },
@@ -295,25 +295,6 @@
    ]
   },
   {
-   "player": "Javonte Williams",
-   "consensus": 26.3,
-   "finish": 41.0,
-   "points": 4.6,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 22,
-    "ffr": 28,
-    "flock": 29
-   },
-   "right": [
-    "ffr",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Alexander Mattison",
    "consensus": 30.7,
    "finish": 16.0,
@@ -330,6 +311,25 @@
    "wrong": [
     "kiorkof",
     "ffr"
+   ]
+  },
+  {
+   "player": "Javonte Williams",
+   "consensus": 26.3,
+   "finish": 41.0,
+   "points": 4.6,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 22,
+    "ffr": 28,
+    "flock": 29
+   },
+   "right": [
+    "ffr",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -498,7 +498,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 7.29,
+   "gap_total": 254.16,
+   "gap_weight": 34.88,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 33.0,
+     "gap": 26.2
+    },
+    {
+     "player": "Jordan Mason",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 15.7
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 3,
+     "finish": 22.0,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -606,7 +631,32 @@
     "hit": false,
     "lean": 6.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 7.43,
+   "gap_total": 259.26,
+   "gap_weight": 34.88,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 21.5
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 20.9
+    },
+    {
+     "player": "Jordan Mason",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 15.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -714,7 +764,32 @@
     "hit": false,
     "lean": 5.7,
     "gap": 23.3
-   }
+   },
+   "accuracy_gap": 7.65,
+   "gap_total": 266.7,
+   "gap_weight": 34.88,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 33.0,
+     "gap": 26.2
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 23.5
+    },
+    {
+     "player": "Jordan Mason",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 15.7
+    }
+   ]
   }
  ],
  "players": [
@@ -759,16 +834,6 @@
    "flock": 22
   },
   {
-   "player": "Breece Hall",
-   "team": "NYJ",
-   "points": 21.9,
-   "finish": 6.5,
-   "played": true,
-   "kiorkof": 13,
-   "ffr": 8,
-   "flock": 8
-  },
-  {
    "player": "D'Andre Swift",
    "team": "CHI",
    "points": 21.9,
@@ -777,6 +842,16 @@
    "kiorkof": 14,
    "ffr": 12,
    "flock": 15
+  },
+  {
+   "player": "Breece Hall",
+   "team": "NYJ",
+   "points": 21.9,
+   "finish": 6.5,
+   "played": true,
+   "kiorkof": 13,
+   "ffr": 8,
+   "flock": 8
   },
   {
    "player": "David Montgomery",
@@ -999,16 +1074,6 @@
    "flock": 24
   },
   {
-   "player": "Jaleel McLaughlin",
-   "team": "DEN",
-   "points": 4.5,
-   "finish": 42.5,
-   "played": true,
-   "kiorkof": 36,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Zach Charbonnet",
    "team": "SEA",
    "points": 4.5,
@@ -1017,6 +1082,16 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 29
+  },
+  {
+   "player": "Jaleel McLaughlin",
+   "team": "DEN",
+   "points": 4.5,
+   "finish": 42.5,
+   "played": true,
+   "kiorkof": 36,
+   "ffr": null,
+   "flock": null
   },
   {
    "player": "Trey Sermon",
@@ -1109,6 +1184,26 @@
    "flock": 20
   },
   {
+   "player": "James Cook III",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 37,
+   "ffr": 27,
+   "flock": 36
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 39,
+   "ffr": 29,
+   "flock": 39
+  },
+  {
    "player": "Brian Robinson Jr.",
    "team": null,
    "points": null,
@@ -1137,26 +1232,6 @@
    "kiorkof": 40,
    "ffr": 30,
    "flock": 38
-  },
-  {
-   "player": "James Cook III",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 37,
-   "ffr": 27,
-   "flock": 36
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 39,
-   "ffr": 29,
-   "flock": 39
   }
  ]
 }

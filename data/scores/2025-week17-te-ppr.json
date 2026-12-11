@@ -134,6 +134,23 @@
    "wrong": []
   },
   {
+   "player": "Jake Ferguson",
+   "consensus": 13.5,
+   "finish": 23.0,
+   "points": 7.6,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 10,
+    "kiorkof": null
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden"
+   ]
+  },
+  {
    "player": "Colston Loveland",
    "consensus": 11.5,
    "finish": 2.0,
@@ -165,23 +182,6 @@
    ],
    "wrong": [
     "kiorkof"
-   ]
-  },
-  {
-   "player": "Jake Ferguson",
-   "consensus": 13.5,
-   "finish": 23.0,
-   "points": 7.6,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 10,
-    "kiorkof": null
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "josh-hayden"
    ]
   }
  ],
@@ -279,7 +279,32 @@
     "lean": 1.0,
     "gap": 12.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.02,
+   "gap_total": 112.56,
+   "gap_weight": 18.71,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 2,
+     "finish": 36.5,
+     "gap": 18.4
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 10,
+     "finish": 82.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Dalton Schultz",
+     "rank": 6,
+     "finish": 31.0,
+     "gap": 10.6
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -376,7 +401,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 12.0
-   }
+   },
+   "accuracy_gap": 5.66,
+   "gap_total": 105.81,
+   "gap_weight": 18.71,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 3,
+     "finish": 36.5,
+     "gap": 15.9
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 12,
+     "finish": 2.0,
+     "gap": 11.1
+    },
+    {
+     "player": "Taysom Hill",
+     "rank": 11,
+     "finish": 82.0,
+     "gap": 10.9
+    }
+   ]
   }
  ],
  "players": [
@@ -543,6 +593,15 @@
    "kiorkof": 9
   },
   {
+   "player": "George Kittle",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 18,
+   "kiorkof": 16
+  },
+  {
    "player": "Dalton Kincaid",
    "team": null,
    "points": null,
@@ -559,15 +618,6 @@
    "played": false,
    "josh-hayden": 17,
    "kiorkof": null
-  },
-  {
-   "player": "George Kittle",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 18,
-   "kiorkof": 16
   }
  ]
 }

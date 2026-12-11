@@ -389,7 +389,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 25.0
-   }
+   },
+   "accuracy_gap": 5.68,
+   "gap_total": 181.78,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 42.5,
+     "gap": 17.6
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 12.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -494,7 +519,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 21.2
-   }
+   },
+   "accuracy_gap": 5.88,
+   "gap_total": 188.18,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 42.5,
+     "gap": 18.7
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 14.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -600,7 +650,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 5.85,
+   "gap_total": 187.1,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 42.5,
+     "gap": 17.6
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Jacory Croskey-Merritt",
+     "rank": 28,
+     "finish": 5.0,
+     "gap": 10.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -697,7 +772,32 @@
     "hit": false,
     "lean": 9.8,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 6.57,
+   "gap_total": 210.19,
+   "gap_weight": 32.0,
+   "gap_pool": 35,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 2,
+     "finish": 42.5,
+     "gap": 23.5
+    },
+    {
+     "player": "Rico Dowdle",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Rachaad White",
+     "rank": 36,
+     "finish": 7.0,
+     "gap": 13.8
+    }
+   ]
   }
  ],
  "players": [
@@ -1153,6 +1253,17 @@
    "flock": 37
   },
   {
+   "player": "Trey Benson",
+   "team": "ARI",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "kiorkof": 35,
+   "ffr": 30,
+   "flock": null
+  },
+  {
    "player": "Bucky Irving",
    "team": null,
    "points": null,
@@ -1173,17 +1284,6 @@
    "kiorkof": 36,
    "ffr": 29,
    "flock": 41
-  },
-  {
-   "player": "Trey Benson",
-   "team": "ARI",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "kiorkof": 35,
-   "ffr": 30,
-   "flock": null
   }
  ]
 }

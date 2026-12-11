@@ -7,8 +7,8 @@
  "shared_pool": [
   "James Conner",
   "Jahmyr Gibbs",
-  "Chase Brown",
   "James Cook III",
+  "Chase Brown",
   "Josh Jacobs",
   "Aaron Jones Sr.",
   "Alvin Kamara",
@@ -29,8 +29,8 @@
   "David Montgomery",
   "Derrick Henry",
   "Isiah Pacheco",
-  "Tyrone Tracy Jr.",
   "Sincere McCormick",
+  "Tyrone Tracy Jr.",
   "Najee Harris"
  ],
  "surprise_spots": 12,
@@ -414,7 +414,32 @@
     "lean": 3.0,
     "gap": 12.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.45,
+   "gap_total": 251.5,
+   "gap_weight": 33.75,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 18.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -507,7 +532,32 @@
     "lean": 1.0,
     "gap": 12.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.78,
+   "gap_total": 262.58,
+   "gap_weight": 33.75,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Derrick Henry",
+     "rank": 1,
+     "finish": 37.0,
+     "gap": 27.2
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 20.7
+    },
+    {
+     "player": "James Conner",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -600,7 +650,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 12.5
-   }
+   },
+   "accuracy_gap": 7.79,
+   "gap_total": 263.0,
+   "gap_weight": 33.75,
+   "gap_pool": 39,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 30.0,
+     "gap": 25.4
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 3,
+     "finish": 37.0,
+     "gap": 18.9
+    },
+    {
+     "player": "James Conner",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [
@@ -625,16 +700,6 @@
    "flock": 7
   },
   {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "points": 26.3,
-   "finish": 4.5,
-   "played": true,
-   "kiorkof": 6,
-   "ffr": 9,
-   "flock": 6
-  },
-  {
    "player": "James Cook III",
    "team": "BUF",
    "points": 26.3,
@@ -643,6 +708,16 @@
    "kiorkof": 21,
    "ffr": 16,
    "flock": 14
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "points": 26.3,
+   "finish": 4.5,
+   "played": true,
+   "kiorkof": 6,
+   "ffr": 9,
+   "flock": 6
   },
   {
    "player": "Josh Jacobs",
@@ -885,16 +960,6 @@
    "flock": 18
   },
   {
-   "player": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "points": 4.5,
-   "finish": 45.5,
-   "played": true,
-   "kiorkof": 27,
-   "ffr": 28,
-   "flock": 29
-  },
-  {
    "player": "Sincere McCormick",
    "team": "LV",
    "points": 4.5,
@@ -903,6 +968,16 @@
    "kiorkof": 29,
    "ffr": 29,
    "flock": 34
+  },
+  {
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "points": 4.5,
+   "finish": 45.5,
+   "played": true,
+   "kiorkof": 27,
+   "ffr": 28,
+   "flock": 29
   },
   {
    "player": "Javonte Williams",

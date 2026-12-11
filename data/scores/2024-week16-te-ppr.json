@@ -219,7 +219,32 @@
     "gap": 30.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.35,
+   "gap_total": 99.92,
+   "gap_weight": 18.67,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 28.0,
+     "gap": 22.0
+    },
+    {
+     "player": "Brenton Strange",
+     "rank": 8,
+     "finish": 40.0,
+     "gap": 10.1
+    },
+    {
+     "player": "Chig Okonkwo",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 7.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -304,7 +329,32 @@
     "gap": 20.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.92,
+   "gap_total": 110.48,
+   "gap_weight": 18.67,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 28.0,
+     "gap": 22.0
+    },
+    {
+     "player": "T.J. Hockenson",
+     "rank": 6,
+     "finish": 29.5,
+     "gap": 10.1
+    },
+    {
+     "player": "David Njoku",
+     "rank": null,
+     "finish": 5.0,
+     "gap": 8.4
+    }
+   ]
   }
  ],
  "players": [

@@ -494,7 +494,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 5.97,
+   "gap_total": 212.03,
+   "gap_weight": 35.5,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 23,
+     "finish": 3.0,
+     "gap": 15.2
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 25.0,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -599,7 +624,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 6.49,
+   "gap_total": 230.36,
+   "gap_weight": 35.5,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -704,7 +754,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 6.59,
+   "gap_total": 233.96,
+   "gap_weight": 35.5,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 21,
+     "finish": 3.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 4,
+     "finish": 25.0,
+     "gap": 13.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -799,7 +874,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 6.46,
+   "gap_total": 229.32,
+   "gap_weight": 35.5,
+   "gap_pool": 42,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 27,
+     "finish": 3.0,
+     "gap": 16.6
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 15.4
+    }
+   ]
   }
  ],
  "players": [
@@ -1178,6 +1278,17 @@
    "kiorkof": 20
   },
   {
+   "player": "Brian Robinson Jr.",
+   "team": "ATL",
+   "points": 1.6,
+   "finish": 60.0,
+   "played": true,
+   "josh-hayden": 30,
+   "flock": null,
+   "ffr": null,
+   "kiorkof": 34
+  },
+  {
    "player": "Alvin Kamara",
    "team": "NO",
    "points": 1.6,
@@ -1198,17 +1309,6 @@
    "flock": null,
    "ffr": null,
    "kiorkof": 35
-  },
-  {
-   "player": "Brian Robinson Jr.",
-   "team": "ATL",
-   "points": 1.6,
-   "finish": 60.0,
-   "played": true,
-   "josh-hayden": 30,
-   "flock": null,
-   "ffr": null,
-   "kiorkof": 34
   },
   {
    "player": "Mike Washington Jr.",

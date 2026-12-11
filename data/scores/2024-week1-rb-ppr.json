@@ -190,15 +190,15 @@
    ]
   },
   {
-   "player": "Travis Etienne Jr.",
-   "consensus": 8.3,
-   "finish": 28.0,
-   "points": 11.9,
-   "kind": "bust",
+   "player": "Rhamondre Stevenson",
+   "consensus": 26.7,
+   "finish": 7.0,
+   "points": 21.6,
+   "kind": "breakout",
    "ranks": {
-    "kiorkof": 9,
-    "ffr": 7,
-    "flock": 9
+    "kiorkof": 26,
+    "ffr": null,
+    "flock": 23
    },
    "right": [
     "kiorkof",
@@ -209,15 +209,15 @@
    ]
   },
   {
-   "player": "Rhamondre Stevenson",
-   "consensus": 26.7,
-   "finish": 7.0,
-   "points": 21.6,
-   "kind": "breakout",
+   "player": "Travis Etienne Jr.",
+   "consensus": 8.3,
+   "finish": 28.0,
+   "points": 11.9,
+   "kind": "bust",
    "ranks": {
-    "kiorkof": 26,
-    "ffr": null,
-    "flock": 23
+    "kiorkof": 9,
+    "ffr": 7,
+    "flock": 9
    },
    "right": [
     "kiorkof",
@@ -285,25 +285,6 @@
    ]
   },
   {
-   "player": "Joe Mixon",
-   "consensus": 17.7,
-   "finish": 2.0,
-   "points": 26.8,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 15,
-    "ffr": 21,
-    "flock": 17
-   },
-   "right": [
-    "kiorkof",
-    "flock"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Bijan Robinson",
    "consensus": 3.3,
    "finish": 19.0,
@@ -320,6 +301,25 @@
    "wrong": [
     "kiorkof",
     "flock"
+   ]
+  },
+  {
+   "player": "Joe Mixon",
+   "consensus": 17.7,
+   "finish": 2.0,
+   "points": 26.8,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 15,
+    "ffr": 21,
+    "flock": 17
+   },
+   "right": [
+    "kiorkof",
+    "flock"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -503,7 +503,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 7.52,
+   "gap_total": 249.92,
+   "gap_weight": 33.23,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 16.3
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 17,
+     "finish": 2.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 5,
+     "finish": 30.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -608,7 +633,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 7.46,
+   "gap_total": 247.89,
+   "gap_weight": 33.23,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 4,
+     "finish": 30.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Joe Mixon",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 13.2
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -713,7 +763,32 @@
     "hit": false,
     "lean": 7.3,
     "gap": 13.7
-   }
+   },
+   "accuracy_gap": 7.34,
+   "gap_total": 243.85,
+   "gap_weight": 33.23,
+   "gap_pool": 38,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Joe Mixon",
+     "rank": 21,
+     "finish": 2.0,
+     "gap": 17.3
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 13.2
+    },
+    {
+     "player": "Travis Etienne Jr.",
+     "rank": 7,
+     "finish": 28.0,
+     "gap": 11.5
+    }
+   ]
   }
  ],
  "players": [

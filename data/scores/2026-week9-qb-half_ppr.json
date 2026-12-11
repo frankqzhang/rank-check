@@ -260,7 +260,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 10.3
-   }
+   },
+   "accuracy_gap": 6.65,
+   "gap_total": 114.79,
+   "gap_weight": 17.25,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "C.J. Stroud",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 13.7
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 10,
+     "finish": 28.0,
+     "gap": 13.5
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 3,
+     "finish": 16.0,
+     "gap": 11.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -363,7 +388,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 10.3
-   }
+   },
+   "accuracy_gap": 6.83,
+   "gap_total": 117.76,
+   "gap_weight": 17.25,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 8,
+     "finish": 28.0,
+     "gap": 15.1
+    },
+    {
+     "player": "C.J. Stroud",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -466,7 +516,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 11.3
-   }
+   },
+   "accuracy_gap": 6.58,
+   "gap_total": 113.47,
+   "gap_weight": 17.25,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 17.8
+    },
+    {
+     "player": "C.J. Stroud",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 15.7
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 8,
+     "finish": 28.0,
+     "gap": 15.1
+    }
+   ]
   }
  ],
  "players": [

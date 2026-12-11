@@ -467,7 +467,32 @@
     "lean": 5.3,
     "gap": 21.3
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.62,
+   "gap_total": 232.57,
+   "gap_weight": 35.12,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 18.3
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 3,
+     "finish": 30.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Calvin Ridley",
+     "rank": 28,
+     "finish": 3.0,
+     "gap": 12.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -575,7 +600,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 21.3
-   }
+   },
+   "accuracy_gap": 6.23,
+   "gap_total": 218.71,
+   "gap_weight": 35.12,
+   "gap_pool": 42,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 18.3
+    },
+    {
+     "player": "Calvin Ridley",
+     "rank": 27,
+     "finish": 3.0,
+     "gap": 12.2
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 30.0,
+     "gap": 11.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -672,7 +722,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 21.3
-   }
+   },
+   "accuracy_gap": 6.66,
+   "gap_total": 233.87,
+   "gap_weight": 35.12,
+   "gap_pool": 42,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 18.3
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 4,
+     "finish": 30.0,
+     "gap": 13.1
+    },
+    {
+     "player": "Calvin Ridley",
+     "rank": 31,
+     "finish": 3.0,
+     "gap": 13.0
+    }
+   ]
   }
  ],
  "players": [
@@ -977,16 +1052,6 @@
    "flock": null
   },
   {
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "points": 5.4,
-   "finish": 50.5,
-   "played": true,
-   "kiorkof": 10,
-   "ffr": 12,
-   "flock": 21
-  },
-  {
    "player": "CeeDee Lamb",
    "team": "DAL",
    "points": 5.4,
@@ -995,6 +1060,16 @@
    "kiorkof": 15,
    "ffr": null,
    "flock": 13
+  },
+  {
+   "player": "Zay Flowers",
+   "team": "BAL",
+   "points": 5.4,
+   "finish": 50.5,
+   "played": true,
+   "kiorkof": 10,
+   "ffr": 12,
+   "flock": 21
   },
   {
    "player": "DJ Moore",
@@ -1097,16 +1172,6 @@
    "flock": 38
   },
   {
-   "player": "Amari Cooper",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "kiorkof": 39,
-   "ffr": 29,
-   "flock": 39
-  },
-  {
    "player": "Michael Pittman Jr.",
    "team": null,
    "points": null,
@@ -1115,6 +1180,16 @@
    "kiorkof": 40,
    "ffr": 30,
    "flock": 40
+  },
+  {
+   "player": "Amari Cooper",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "kiorkof": 39,
+   "ffr": 29,
+   "flock": 39
   }
  ]
 }

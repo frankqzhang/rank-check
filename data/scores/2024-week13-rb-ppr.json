@@ -13,8 +13,8 @@
   "Rico Dowdle",
   "De'Von Achane",
   "Saquon Barkley",
-  "Chase Brown",
   "James Cook III",
+  "Chase Brown",
   "Kyren Williams",
   "Jonathan Taylor",
   "Alvin Kamara",
@@ -27,8 +27,8 @@
   "Jahmyr Gibbs",
   "Aaron Jones Sr.",
   "D'Andre Swift",
-  "Tony Pollard",
   "Rachaad White",
+  "Tony Pollard",
   "Christian McCaffrey",
   "Kenneth Walker III",
   "Breece Hall",
@@ -387,7 +387,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 6.23,
+   "gap_total": 207.32,
+   "gap_weight": 33.27,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 9,
+     "finish": 47.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -492,7 +517,32 @@
     "hit": false,
     "lean": 4.3,
     "gap": 18.7
-   }
+   },
+   "accuracy_gap": 6.94,
+   "gap_total": 230.78,
+   "gap_weight": 33.27,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 21,
+     "finish": 1.0,
+     "gap": 22.0
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 10,
+     "finish": 47.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -595,7 +645,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 6.23,
+   "gap_total": 207.13,
+   "gap_weight": 33.27,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 21.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 2,
+     "finish": 26.5,
+     "gap": 19.6
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": 5,
+     "finish": 44.0,
+     "gap": 17.7
+    }
+   ]
   }
  ],
  "players": [
@@ -680,16 +755,6 @@
    "flock": 1
   },
   {
-   "player": "Chase Brown",
-   "team": "CIN",
-   "points": 19.0,
-   "finish": 9.5,
-   "played": true,
-   "kiorkof": 8,
-   "ffr": 10,
-   "flock": 11
-  },
-  {
    "player": "James Cook III",
    "team": "BUF",
    "points": 19.0,
@@ -698,6 +763,16 @@
    "kiorkof": 13,
    "ffr": 9,
    "flock": 13
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "points": 19.0,
+   "finish": 9.5,
+   "played": true,
+   "kiorkof": 8,
+   "ffr": 10,
+   "flock": 11
   },
   {
    "player": "Kyren Williams",
@@ -850,6 +925,16 @@
    "flock": 24
   },
   {
+   "player": "Rachaad White",
+   "team": "TB",
+   "points": 8.8,
+   "finish": 32.0,
+   "played": true,
+   "kiorkof": 21,
+   "ffr": 28,
+   "flock": 28
+  },
+  {
    "player": "Tony Pollard",
    "team": "TEN",
    "points": 8.8,
@@ -868,16 +953,6 @@
    "kiorkof": 37,
    "ffr": null,
    "flock": 33
-  },
-  {
-   "player": "Rachaad White",
-   "team": "TB",
-   "points": 8.8,
-   "finish": 32.0,
-   "played": true,
-   "kiorkof": 21,
-   "ffr": 28,
-   "flock": 28
   },
   {
    "player": "Christian McCaffrey",

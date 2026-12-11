@@ -30,8 +30,8 @@
   "A.J. Brown",
   "Drake London",
   "Keon Coleman",
-  "Travis Hunter",
   "Marvin Harrison Jr.",
+  "Travis Hunter",
   "Courtland Sutton"
  ],
  "surprise_spots": 12,
@@ -627,7 +627,32 @@
     "lean": 3.0,
     "gap": 20.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.12,
+   "gap_total": 300.04,
+   "gap_weight": 36.96,
+   "gap_pool": 46,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 5,
+     "finish": 76.0,
+     "gap": 18.8
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Brian Thomas Jr.",
+     "rank": 8,
+     "finish": 62.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -730,7 +755,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 7.82,
+   "gap_total": 289.0,
+   "gap_weight": 36.96,
+   "gap_pool": 46,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 76.0,
+     "gap": 17.6
+    },
+    {
+     "player": "Ladd McConkey",
+     "rank": 5,
+     "finish": 53.5,
+     "gap": 16.0
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 15.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -823,7 +873,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 8.19,
+   "gap_total": 302.51,
+   "gap_weight": 36.96,
+   "gap_pool": 46,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Courtland Sutton",
+     "rank": 12,
+     "finish": 112.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Drake London",
+     "rank": 11,
+     "finish": 76.0,
+     "gap": 14.1
+    },
+    {
+     "player": "Brian Thomas Jr.",
+     "rank": 9,
+     "finish": 62.0,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -916,7 +991,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 8.19,
+   "gap_total": 302.73,
+   "gap_weight": 36.96,
+   "gap_pool": 46,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 8,
+     "finish": 76.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 14.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1218,17 +1318,6 @@
    "kiorkof": 28
   },
   {
-   "player": "Josh Downs",
-   "team": "IND",
-   "points": 8.1,
-   "finish": 48.0,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 45,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Kayshon Boutte",
    "team": "NE",
    "points": 8.1,
@@ -1236,6 +1325,17 @@
    "played": true,
    "josh-hayden": null,
    "flock": 51,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Josh Downs",
+   "team": "IND",
+   "points": 8.1,
+   "finish": 48.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 45,
    "ffr": null,
    "kiorkof": null
   },
@@ -1262,17 +1362,6 @@
    "kiorkof": 37
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 7.3,
-   "finish": 53.5,
-   "played": true,
-   "josh-hayden": 5,
-   "flock": 13,
-   "ffr": 16,
-   "kiorkof": 10
-  },
-  {
    "player": "DeVonta Smith",
    "team": "PHI",
    "points": 7.3,
@@ -1282,6 +1371,17 @@
    "flock": 28,
    "ffr": null,
    "kiorkof": 30
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 7.3,
+   "finish": 53.5,
+   "played": true,
+   "josh-hayden": 5,
+   "flock": 13,
+   "ffr": 16,
+   "kiorkof": 10
   },
   {
    "player": "Ricky Pearsall",
@@ -1306,17 +1406,6 @@
    "kiorkof": 36
   },
   {
-   "player": "DJ Moore",
-   "team": "CHI",
-   "points": 7.1,
-   "finish": 59.0,
-   "played": true,
-   "josh-hayden": 32,
-   "flock": 25,
-   "ffr": null,
-   "kiorkof": 32
-  },
-  {
    "player": "Jerry Jeudy",
    "team": "CLE",
    "points": 7.1,
@@ -1326,6 +1415,17 @@
    "flock": 40,
    "ffr": null,
    "kiorkof": 38
+  },
+  {
+   "player": "DJ Moore",
+   "team": "CHI",
+   "points": 7.1,
+   "finish": 59.0,
+   "played": true,
+   "josh-hayden": 32,
+   "flock": 25,
+   "ffr": null,
+   "kiorkof": 32
   },
   {
    "player": "Garrett Wilson",
@@ -1416,17 +1516,6 @@
    "kiorkof": 31
   },
   {
-   "player": "Travis Hunter",
-   "team": "JAX",
-   "points": 3.7,
-   "finish": 81.5,
-   "played": true,
-   "josh-hayden": 30,
-   "flock": 33,
-   "ffr": 29,
-   "kiorkof": 33
-  },
-  {
    "player": "Marvin Harrison Jr.",
    "team": "ARI",
    "points": 3.7,
@@ -1436,6 +1525,17 @@
    "flock": 14,
    "ffr": 22,
    "kiorkof": 20
+  },
+  {
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "points": 3.7,
+   "finish": 81.5,
+   "played": true,
+   "josh-hayden": 30,
+   "flock": 33,
+   "ffr": 29,
+   "kiorkof": 33
   },
   {
    "player": "Darnell Mooney",

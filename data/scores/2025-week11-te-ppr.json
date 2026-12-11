@@ -99,25 +99,6 @@
    ]
   },
   {
-   "player": "Dallas Goedert",
-   "consensus": 9.7,
-   "finish": 32.0,
-   "points": 4.4,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 7,
-    "kiorkof": 11,
-    "josh-hayden": 11
-   },
-   "right": [
-    "kiorkof",
-    "josh-hayden"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Oronde Gadsden",
    "consensus": 3.7,
    "finish": 26.0,
@@ -134,6 +115,25 @@
    ],
    "wrong": [
     "josh-hayden"
+   ]
+  },
+  {
+   "player": "Dallas Goedert",
+   "consensus": 9.7,
+   "finish": 32.0,
+   "points": 4.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 7,
+    "kiorkof": 11,
+    "josh-hayden": 11
+   },
+   "right": [
+    "kiorkof",
+    "josh-hayden"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -278,7 +278,32 @@
     "gap": 10.8
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.62,
+   "gap_total": 79.73,
+   "gap_weight": 17.25,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Oronde Gadsden",
+     "rank": 4,
+     "finish": 26.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 11,
+     "finish": 32.0,
+     "gap": 7.1
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 6.0,
+     "gap": 6.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -363,7 +388,32 @@
     "gap": 32.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.34,
+   "gap_total": 92.13,
+   "gap_weight": 17.25,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Oronde Gadsden",
+     "rank": 4,
+     "finish": 26.0,
+     "gap": 11.8
+    },
+    {
+     "player": "Cade Otton",
+     "rank": 5,
+     "finish": 28.5,
+     "gap": 11.1
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 7,
+     "finish": 32.0,
+     "gap": 9.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -446,7 +496,32 @@
     "gap": 23.7
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.22,
+   "gap_total": 90.03,
+   "gap_weight": 17.25,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Oronde Gadsden",
+     "rank": 3,
+     "finish": 26.0,
+     "gap": 13.7
+    },
+    {
+     "player": "Cade Otton",
+     "rank": 5,
+     "finish": 28.5,
+     "gap": 11.1
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 8,
+     "finish": 36.0,
+     "gap": 9.6
+    }
+   ]
   }
  ],
  "players": [

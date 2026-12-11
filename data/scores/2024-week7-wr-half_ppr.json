@@ -29,8 +29,8 @@
   "Tyreek Hill",
   "DeVonta Smith",
   "Jameson Williams",
-  "Tank Dell",
-  "Deebo Samuel Sr."
+  "Deebo Samuel Sr.",
+  "Tank Dell"
  ],
  "surprise_spots": 12,
  "surprise_depth": 30,
@@ -556,7 +556,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 8.03,
+   "gap_total": 295.32,
+   "gap_weight": 36.79,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 11,
+     "finish": 129.5,
+     "gap": 17.1
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 5,
+     "finish": 43.0,
+     "gap": 14.2
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 16,
+     "finish": 102.5,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -662,7 +687,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 16.3
-   }
+   },
+   "accuracy_gap": 8.17,
+   "gap_total": 300.58,
+   "gap_weight": 36.79,
+   "gap_pool": 45,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 9,
+     "finish": 129.5,
+     "gap": 18.2
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 7,
+     "finish": 82.5,
+     "gap": 17.2
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 4,
+     "finish": 43.0,
+     "gap": 15.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -758,7 +808,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 8.38,
+   "gap_total": 308.41,
+   "gap_weight": 36.79,
+   "gap_pool": 45,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Malik Nabers",
+     "rank": 3,
+     "finish": 43.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Jayden Reed",
+     "rank": 9,
+     "finish": 82.5,
+     "gap": 15.8
+    },
+    {
+     "player": "Diontae Johnson",
+     "rank": 12,
+     "finish": 78.5,
+     "gap": 13.6
+    }
+   ]
   }
  ],
  "players": [
@@ -893,16 +968,6 @@
    "flock": 16
   },
   {
-   "player": "Chris Godwin Jr.",
-   "team": "TB",
-   "points": 10.0,
-   "finish": 21.5,
-   "played": true,
-   "kiorkof": 7,
-   "ffr": 10,
-   "flock": 7
-  },
-  {
    "player": "Khalil Shakir",
    "team": "BUF",
    "points": 10.0,
@@ -911,6 +976,16 @@
    "kiorkof": null,
    "ffr": 20,
    "flock": null
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "points": 10.0,
+   "finish": 21.5,
+   "played": true,
+   "kiorkof": 7,
+   "ffr": 10,
+   "flock": 7
   },
   {
    "player": "Mike Evans",
@@ -1183,16 +1258,6 @@
    "flock": 35
   },
   {
-   "player": "DeAndre Hopkins",
-   "team": "TEN",
-   "points": 0.3,
-   "finish": 102.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 46
-  },
-  {
    "player": "DeVonta Smith",
    "team": "PHI",
    "points": 0.3,
@@ -1203,6 +1268,16 @@
    "flock": 15
   },
   {
+   "player": "DeAndre Hopkins",
+   "team": "TEN",
+   "points": 0.3,
+   "finish": 102.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 46
+  },
+  {
    "player": "Jameson Williams",
    "team": "DET",
    "points": 0.1,
@@ -1211,16 +1286,6 @@
    "kiorkof": 31,
    "ffr": 22,
    "flock": 30
-  },
-  {
-   "player": "Tank Dell",
-   "team": "HOU",
-   "points": 0,
-   "finish": 129.5,
-   "played": true,
-   "kiorkof": 19,
-   "ffr": 21,
-   "flock": 24
   },
   {
    "player": "JuJu Smith-Schuster",
@@ -1251,6 +1316,16 @@
    "kiorkof": 30,
    "ffr": null,
    "flock": 43
+  },
+  {
+   "player": "Tank Dell",
+   "team": "HOU",
+   "points": 0,
+   "finish": 129.5,
+   "played": true,
+   "kiorkof": 19,
+   "ffr": 21,
+   "flock": 24
   },
   {
    "player": "Cooper Kupp",

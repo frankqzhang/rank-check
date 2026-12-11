@@ -313,7 +313,32 @@
     "gap": 8.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.06,
+   "gap_total": 116.18,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Isaiah Likely",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 12.9
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 6,
+     "finish": 38.0,
+     "gap": 12.2
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "rank": 10,
+     "finish": 55.5,
+     "gap": 11.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -396,7 +421,32 @@
     "gap": 34.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.29,
+   "gap_total": 120.53,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "George Kittle",
+     "rank": 3,
+     "finish": 22.5,
+     "gap": 12.5
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "rank": 11,
+     "finish": 55.5,
+     "gap": 10.7
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 9.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -479,7 +529,32 @@
     "gap": 47.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.93,
+   "gap_total": 132.92,
+   "gap_weight": 19.17,
+   "gap_pool": 24,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Harold Fannin Jr.",
+     "rank": 5,
+     "finish": 55.5,
+     "gap": 15.5
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 15.3
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 14.6
+    }
+   ]
   }
  ],
  "players": [
@@ -584,16 +659,6 @@
    "kiorkof": 17
   },
   {
-   "player": "Mike Gesicki",
-   "team": "CIN",
-   "points": 7.4,
-   "finish": 22.5,
-   "played": true,
-   "ffr": 13,
-   "flock": 16,
-   "kiorkof": 13
-  },
-  {
    "player": "George Kittle",
    "team": "SF",
    "points": 7.4,
@@ -602,6 +667,16 @@
    "ffr": 3,
    "flock": 4,
    "kiorkof": 3
+  },
+  {
+   "player": "Mike Gesicki",
+   "team": "CIN",
+   "points": 7.4,
+   "finish": 22.5,
+   "played": true,
+   "ffr": 13,
+   "flock": 16,
+   "kiorkof": 13
   },
   {
    "player": "Dalton Schultz",

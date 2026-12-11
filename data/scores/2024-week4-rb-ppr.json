@@ -11,8 +11,8 @@
   "Chuba Hubbard",
   "Kyren Williams",
   "Brian Robinson Jr.",
-  "Jonathan Taylor",
   "Jahmyr Gibbs",
+  "Jonathan Taylor",
   "Tony Pollard",
   "James Conner",
   "Aaron Jones Sr.",
@@ -383,7 +383,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 24.3
-   }
+   },
+   "accuracy_gap": 7.4,
+   "gap_total": 249.45,
+   "gap_weight": 33.73,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Breece Hall",
+     "rank": 3,
+     "finish": 54.0,
+     "gap": 22.8
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 22.0
+    },
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 46.0,
+     "gap": 18.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -488,7 +513,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 24.3
-   }
+   },
+   "accuracy_gap": 7.42,
+   "gap_total": 250.14,
+   "gap_weight": 33.73,
+   "gap_pool": 39,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Breece Hall",
+     "rank": 3,
+     "finish": 54.0,
+     "gap": 22.8
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 22.0
+    },
+    {
+     "player": "Kenneth Walker III",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 20.5
+    }
+   ]
   },
   {
    "id": "flock",
@@ -591,7 +641,32 @@
     "hit": false,
     "lean": 1.3,
     "gap": 14.7
-   }
+   },
+   "accuracy_gap": 7.58,
+   "gap_total": 255.62,
+   "gap_weight": 33.73,
+   "gap_pool": 39,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Breece Hall",
+     "rank": 2,
+     "finish": 54.0,
+     "gap": 26.4
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 21.0,
+     "gap": 22.0
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.2
+    }
+   ]
   }
  ],
  "players": [
@@ -696,16 +771,6 @@
    "flock": 14
   },
   {
-   "player": "Jonathan Taylor",
-   "team": "IND",
-   "points": 19.8,
-   "finish": 12.5,
-   "played": true,
-   "kiorkof": 9,
-   "ffr": 13,
-   "flock": 10
-  },
-  {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "points": 19.8,
@@ -714,6 +779,16 @@
    "kiorkof": 12,
    "ffr": 8,
    "flock": 5
+  },
+  {
+   "player": "Jonathan Taylor",
+   "team": "IND",
+   "points": 19.8,
+   "finish": 12.5,
+   "played": true,
+   "kiorkof": 9,
+   "ffr": 13,
+   "flock": 10
   },
   {
    "player": "Tony Pollard",
@@ -846,16 +921,6 @@
    "flock": null
   },
   {
-   "player": "Rachaad White",
-   "team": "TB",
-   "points": 10.4,
-   "finish": 29.5,
-   "played": true,
-   "kiorkof": 28,
-   "ffr": 27,
-   "flock": 24
-  },
-  {
    "player": "Zach Charbonnet",
    "team": "SEA",
    "points": 10.4,
@@ -864,6 +929,16 @@
    "kiorkof": 26,
    "ffr": null,
    "flock": 31
+  },
+  {
+   "player": "Rachaad White",
+   "team": "TB",
+   "points": 10.4,
+   "finish": 29.5,
+   "played": true,
+   "kiorkof": 28,
+   "ffr": 27,
+   "flock": 24
   },
   {
    "player": "Najee Harris",

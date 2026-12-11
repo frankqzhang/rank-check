@@ -603,7 +603,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 7.68,
+   "gap_total": 280.42,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Malik Nabers",
+     "rank": 6,
+     "finish": 50.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 8,
+     "finish": 60.0,
+     "gap": 16.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -708,7 +733,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 15.8
-   }
+   },
+   "accuracy_gap": 7.86,
+   "gap_total": 286.87,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 22,
+     "finish": 1.0,
+     "gap": 21.9
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 5,
+     "finish": 60.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 7,
+     "finish": 53.5,
+     "gap": 15.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -814,7 +864,32 @@
     "hit": false,
     "lean": 2.8,
     "gap": 16.2
-   }
+   },
+   "accuracy_gap": 7.81,
+   "gap_total": 285.13,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 19.9
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 8,
+     "finish": 60.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 7,
+     "finish": 53.5,
+     "gap": 15.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -920,7 +995,32 @@
     "hit": false,
     "lean": 7.8,
     "gap": 17.2
-   }
+   },
+   "accuracy_gap": 7.51,
+   "gap_total": 274.11,
+   "gap_weight": 36.5,
+   "gap_pool": 44,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "George Pickens",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Chris Olave",
+     "rank": 7,
+     "finish": 60.0,
+     "gap": 17.0
+    },
+    {
+     "player": "Christian Watson",
+     "rank": 8,
+     "finish": 53.5,
+     "gap": 14.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1486,17 +1586,6 @@
    "kiorkof": 33
   },
   {
-   "player": "Carnell Tate",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "ffr": 32,
-   "flock": null,
-   "josh-hayden": null,
-   "kiorkof": 39
-  },
-  {
    "player": "Jordan Addison",
    "team": null,
    "points": null,
@@ -1506,6 +1595,17 @@
    "flock": 50,
    "josh-hayden": 41,
    "kiorkof": 40
+  },
+  {
+   "player": "Carnell Tate",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "ffr": 32,
+   "flock": null,
+   "josh-hayden": null,
+   "kiorkof": 39
   },
   {
    "player": "Ladd McConkey",

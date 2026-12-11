@@ -13,8 +13,8 @@
   "Kyren Williams",
   "Aaron Jones Sr.",
   "Braelon Allen",
-  "D'Andre Swift",
   "Christian McCaffrey",
+  "D'Andre Swift",
   "Bijan Robinson",
   "J.K. Dobbins",
   "Ollie Gordon II",
@@ -40,27 +40,6 @@
  "surprise_depth": 32,
  "surprises": [
   {
-   "player": "RJ Harvey",
-   "consensus": 27.5,
-   "finish": 70.0,
-   "points": 0.7,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 24,
-    "flock": 27,
-    "ffr": 29,
-    "kiorkof": 30
-   },
-   "right": [
-    "ffr",
-    "kiorkof"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "flock"
-   ]
-  },
-  {
    "player": "David Montgomery",
    "consensus": 24.0,
    "finish": 66.5,
@@ -79,6 +58,27 @@
     "josh-hayden",
     "flock",
     "ffr"
+   ]
+  },
+  {
+   "player": "RJ Harvey",
+   "consensus": 27.5,
+   "finish": 70.0,
+   "points": 0.7,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 24,
+    "flock": 27,
+    "ffr": 29,
+    "kiorkof": 30
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
    ]
   },
   {
@@ -228,27 +228,6 @@
    ]
   },
   {
-   "player": "Rhamondre Stevenson",
-   "consensus": 28.0,
-   "finish": 9.0,
-   "points": 17.5,
-   "kind": "breakout",
-   "ranks": {
-    "josh-hayden": null,
-    "flock": null,
-    "ffr": 26,
-    "kiorkof": 20
-   },
-   "right": [
-    "ffr",
-    "kiorkof"
-   ],
-   "wrong": [
-    "josh-hayden",
-    "flock"
-   ]
-  },
-  {
    "player": "Bucky Irving",
    "consensus": 22.0,
    "finish": 3.0,
@@ -267,6 +246,27 @@
    "wrong": [
     "josh-hayden",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "consensus": 28.0,
+   "finish": 9.0,
+   "points": 17.5,
+   "kind": "breakout",
+   "ranks": {
+    "josh-hayden": null,
+    "flock": null,
+    "ffr": 26,
+    "kiorkof": 20
+   },
+   "right": [
+    "ffr",
+    "kiorkof"
+   ],
+   "wrong": [
+    "josh-hayden",
+    "flock"
    ]
   },
   {
@@ -291,27 +291,6 @@
    ]
   },
   {
-   "player": "Quinshon Judkins",
-   "consensus": 17.8,
-   "finish": 33.0,
-   "points": 8.0,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 18,
-    "flock": 20,
-    "ffr": 18,
-    "kiorkof": 15
-   },
-   "right": [
-    "josh-hayden",
-    "flock",
-    "ffr"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Cam Skattebo",
    "consensus": 18.8,
    "finish": 34.0,
@@ -330,6 +309,27 @@
    ],
    "wrong": [
     "ffr"
+   ]
+  },
+  {
+   "player": "Quinshon Judkins",
+   "consensus": 17.8,
+   "finish": 33.0,
+   "points": 8.0,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 18,
+    "flock": 20,
+    "ffr": 18,
+    "kiorkof": 15
+   },
+   "right": [
+    "josh-hayden",
+    "flock",
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -494,7 +494,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 6.14,
+   "gap_total": 221.06,
+   "gap_weight": 36.0,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 23,
+     "finish": 3.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 14.5,
+     "gap": 14.2
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 6,
+     "finish": 25.5,
+     "gap": 11.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -599,7 +624,32 @@
     "hit": false,
     "lean": 0.2,
     "gap": 14.8
-   }
+   },
+   "accuracy_gap": 6.6,
+   "gap_total": 237.69,
+   "gap_weight": 36.0,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonathan Taylor",
+     "rank": 3,
+     "finish": 25.5,
+     "gap": 16.8
+    },
+    {
+     "player": "Jaylen Warren",
+     "rank": 15,
+     "finish": 2.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 14.5,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "flock",
@@ -704,7 +754,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 6.76,
+   "gap_total": 243.43,
+   "gap_weight": 36.0,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 21,
+     "finish": 3.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 4,
+     "finish": 25.5,
+     "gap": 14.6
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 14.5,
+     "gap": 14.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -790,16 +865,41 @@
    },
    "best_breakout_call": null,
    "worst_breakout_call": {
-    "player": "Rhamondre Stevenson",
-    "rank": null,
-    "consensus": 28.0,
-    "finish": 9.0,
-    "points": 17.5,
+    "player": "Bucky Irving",
+    "rank": 27,
+    "consensus": 22.0,
+    "finish": 3.0,
+    "points": 31.5,
     "kind": "breakout",
     "hit": false,
     "lean": 5.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 6.69,
+   "gap_total": 240.78,
+   "gap_weight": 36.0,
+   "gap_pool": 43,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bucky Irving",
+     "rank": 27,
+     "finish": 3.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Jonathan Taylor",
+     "rank": 3,
+     "finish": 25.5,
+     "gap": 16.8
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 6,
+     "finish": 35.0,
+     "gap": 14.7
+    }
+   ]
   }
  ],
  "players": [
@@ -903,17 +1003,6 @@
    "kiorkof": 19
   },
   {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "points": 17.3,
-   "finish": 10.5,
-   "played": true,
-   "josh-hayden": 13,
-   "flock": 14,
-   "ffr": 11,
-   "kiorkof": 14
-  },
-  {
    "player": "Christian McCaffrey",
    "team": "SF",
    "points": 17.3,
@@ -923,6 +1012,17 @@
    "flock": 3,
    "ffr": 4,
    "kiorkof": 4
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "points": 17.3,
+   "finish": 10.5,
+   "played": true,
+   "josh-hayden": 13,
+   "flock": 14,
+   "ffr": 11,
+   "kiorkof": 14
   },
   {
    "player": "MarShawn Lloyd",

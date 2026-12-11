@@ -284,7 +284,32 @@
     "lean": 0.5,
     "gap": 15.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.94,
+   "gap_total": 120.87,
+   "gap_weight": 20.33,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 6,
+     "finish": 40.0,
+     "gap": 11.9
+    },
+    {
+     "player": "Mike Gesicki",
+     "rank": 16,
+     "finish": 1.0,
+     "gap": 10.5
+    },
+    {
+     "player": "David Njoku",
+     "rank": 4,
+     "finish": 18.0,
+     "gap": 9.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -379,7 +404,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 15.5
-   }
+   },
+   "accuracy_gap": 6.11,
+   "gap_total": 124.24,
+   "gap_weight": 20.33,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Mike Gesicki",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 11.2
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 7,
+     "finish": 40.0,
+     "gap": 10.9
+    }
+   ]
   }
  ],
  "players": [

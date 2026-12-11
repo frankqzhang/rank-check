@@ -589,7 +589,32 @@
     "lean": 2.8,
     "gap": 22.8
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.98,
+   "gap_total": 311.84,
+   "gap_weight": 34.73,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rome Odunze",
+     "rank": 7,
+     "finish": 63.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Jaylen Waddle",
+     "rank": 12,
+     "finish": 89.5,
+     "gap": 17.2
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 26,
+     "finish": 2.0,
+     "gap": 15.9
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -695,7 +720,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 8.88,
+   "gap_total": 308.43,
+   "gap_weight": 34.73,
+   "gap_pool": 41,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 3,
+     "finish": 39.5,
+     "gap": 19.3
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 19.0
+    },
+    {
+     "player": "Keenan Allen",
+     "rank": 31,
+     "finish": 3.0,
+     "gap": 16.8
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -800,7 +850,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 17.8
-   }
+   },
+   "accuracy_gap": 9.64,
+   "gap_total": 334.82,
+   "gap_weight": 34.73,
+   "gap_pool": 41,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 26.5
+    },
+    {
+     "player": "Drake London",
+     "rank": 2,
+     "finish": 39.5,
+     "gap": 21.8
+    },
+    {
+     "player": "Mike Evans",
+     "rank": 13,
+     "finish": 130.0,
+     "gap": 19.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -898,7 +973,32 @@
     "hit": false,
     "lean": 6.8,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 9.27,
+   "gap_total": 322.01,
+   "gap_weight": 34.73,
+   "gap_pool": 41,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Mike Evans",
+     "rank": 13,
+     "finish": 130.0,
+     "gap": 19.1
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 1,
+     "finish": 15.0,
+     "gap": 19.0
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 17.2
+    }
+   ]
   }
  ],
  "players": [
@@ -1398,17 +1498,6 @@
    "kiorkof": 22
   },
   {
-   "player": "Mike Evans",
-   "team": "TB",
-   "points": 0,
-   "finish": 130.0,
-   "played": true,
-   "josh-hayden": 13,
-   "flock": null,
-   "ffr": 12,
-   "kiorkof": 17
-  },
-  {
    "player": "Jameson Williams",
    "team": "DET",
    "points": 0,
@@ -1431,6 +1520,28 @@
    "kiorkof": null
   },
   {
+   "player": "Mike Evans",
+   "team": "TB",
+   "points": 0,
+   "finish": 130.0,
+   "played": true,
+   "josh-hayden": 13,
+   "flock": null,
+   "ffr": 12,
+   "kiorkof": 17
+  },
+  {
+   "player": "Ricky Pearsall",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": null,
+   "ffr": 29,
+   "kiorkof": null
+  },
+  {
    "player": "Christian Kirk",
    "team": null,
    "points": null,
@@ -1442,14 +1553,14 @@
    "kiorkof": null
   },
   {
-   "player": "Josh Downs",
+   "player": "Puka Nacua",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "josh-hayden": null,
-   "flock": 49,
-   "ffr": null,
+   "flock": null,
+   "ffr": 27,
    "kiorkof": null
   },
   {
@@ -1464,28 +1575,6 @@
    "kiorkof": 36
   },
   {
-   "player": "Ricky Pearsall",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 29,
-   "kiorkof": null
-  },
-  {
-   "player": "Jakobi Meyers",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 48,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Terry McLaurin",
    "team": null,
    "points": null,
@@ -1497,14 +1586,25 @@
    "kiorkof": 37
   },
   {
-   "player": "Puka Nacua",
+   "player": "Josh Downs",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "josh-hayden": null,
-   "flock": null,
-   "ffr": 27,
+   "flock": 49,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Jakobi Meyers",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 48,
+   "ffr": null,
    "kiorkof": null
   }
  ]

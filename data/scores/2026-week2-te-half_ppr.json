@@ -11,8 +11,8 @@
   "Trey McBride",
   "Tyler Warren",
   "Juwan Johnson",
-  "Mark Andrews",
   "Harold Fannin Jr.",
+  "Mark Andrews",
   "Isaiah Likely",
   "Hunter Henry",
   "Tucker Kraft",
@@ -296,7 +296,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 6.26,
+   "gap_total": 109.64,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 3,
+     "finish": 56.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 11.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -399,7 +424,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 11.7
-   }
+   },
+   "accuracy_gap": 6.66,
+   "gap_total": 116.47,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Dallas Goedert",
+     "rank": 3,
+     "finish": 54.0,
+     "gap": 15.4
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 14.7
+    },
+    {
+     "player": "Colston Loveland",
+     "rank": 5,
+     "finish": 56.0,
+     "gap": 13.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -502,7 +552,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 12.3
-   }
+   },
+   "accuracy_gap": 6.53,
+   "gap_total": 114.2,
+   "gap_weight": 17.5,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 2,
+     "finish": 56.0,
+     "gap": 18.1
+    },
+    {
+     "player": "Travis Kelce",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 6,
+     "finish": 54.0,
+     "gap": 12.0
+    }
+   ]
   }
  ],
  "players": [

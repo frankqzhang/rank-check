@@ -5,8 +5,8 @@
  "scoring": "ppr",
  "players_who_played": 155,
  "shared_pool": [
-  "George Pickens",
   "Drake London",
+  "George Pickens",
   "Jaxon Smith-Njigba",
   "Ja'Marr Chase",
   "Ladd McConkey",
@@ -22,8 +22,8 @@
   "Keenan Allen",
   "Stefon Diggs",
   "Deebo Samuel Sr.",
-  "Marvin Harrison Jr.",
   "Rome Odunze",
+  "Marvin Harrison Jr.",
   "Puka Nacua",
   "Emeka Egbuka",
   "Garrett Wilson",
@@ -53,6 +53,21 @@
     "ffr",
     "kiorkof"
    ]
+  },
+  {
+   "player": "Puka Nacua",
+   "consensus": 1.0,
+   "finish": 67.5,
+   "points": 4.8,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 1,
+    "flock": 1,
+    "ffr": 1,
+    "kiorkof": 1
+   },
+   "right": [],
+   "wrong": []
   },
   {
    "player": "Emeka Egbuka",
@@ -95,21 +110,6 @@
     "josh-hayden",
     "ffr"
    ]
-  },
-  {
-   "player": "Puka Nacua",
-   "consensus": 1.0,
-   "finish": 67.5,
-   "points": 4.8,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 1,
-    "flock": 1,
-    "ffr": 1,
-    "kiorkof": 1
-   },
-   "right": [],
-   "wrong": []
   },
   {
    "player": "Michael Pittman Jr.",
@@ -195,25 +195,6 @@
    ]
   },
   {
-   "player": "Deebo Samuel Sr.",
-   "consensus": 8.0,
-   "finish": 60.5,
-   "points": 5.4,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 8,
-    "flock": 8,
-    "ffr": 9,
-    "kiorkof": 7
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Troy Franklin",
    "consensus": 30.5,
    "finish": 83.0,
@@ -232,6 +213,25 @@
    ],
    "wrong": [
     "josh-hayden"
+   ]
+  },
+  {
+   "player": "Deebo Samuel Sr.",
+   "consensus": 8.0,
+   "finish": 60.5,
+   "points": 5.4,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 8,
+    "flock": 8,
+    "ffr": 9,
+    "kiorkof": 7
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof"
    ]
   },
   {
@@ -607,7 +607,32 @@
     "hit": false,
     "lean": 5.2,
     "gap": 14.2
-   }
+   },
+   "accuracy_gap": 8.61,
+   "gap_total": 317.66,
+   "gap_weight": 36.9,
+   "gap_pool": 45,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 67.5,
+     "gap": 31.9
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 4,
+     "finish": 71.0,
+     "gap": 22.6
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 7,
+     "finish": 63.5,
+     "gap": 17.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -714,7 +739,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 8.85,
+   "gap_total": 326.36,
+   "gap_weight": 36.9,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 67.5,
+     "gap": 31.9
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 4,
+     "finish": 71.0,
+     "gap": 22.6
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "rank": 7,
+     "finish": 60.5,
+     "gap": 17.1
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -821,7 +871,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 18.0
-   }
+   },
+   "accuracy_gap": 9.58,
+   "gap_total": 353.41,
+   "gap_weight": 36.9,
+   "gap_pool": 45,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 67.5,
+     "gap": 31.9
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 4,
+     "finish": 71.0,
+     "gap": 22.6
+    },
+    {
+     "player": "Courtland Sutton",
+     "rank": 7,
+     "finish": 88.5,
+     "gap": 20.7
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -926,21 +1001,35 @@
     "hit": false,
     "lean": 5.8,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 8.96,
+   "gap_total": 330.58,
+   "gap_weight": 36.9,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 67.5,
+     "gap": 31.9
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 6,
+     "finish": 71.0,
+     "gap": 19.6
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 7,
+     "finish": 63.5,
+     "gap": 17.5
+    }
+   ]
   }
  ],
  "players": [
-  {
-   "player": "George Pickens",
-   "team": "DAL",
-   "points": 31.8,
-   "finish": 1.5,
-   "played": true,
-   "josh-hayden": 3,
-   "flock": 5,
-   "ffr": 5,
-   "kiorkof": 6
-  },
   {
    "player": "Drake London",
    "team": "ATL",
@@ -951,6 +1040,17 @@
    "flock": 9,
    "ffr": 11,
    "kiorkof": 5
+  },
+  {
+   "player": "George Pickens",
+   "team": "DAL",
+   "points": 31.8,
+   "finish": 1.5,
+   "played": true,
+   "josh-hayden": 3,
+   "flock": 5,
+   "ffr": 5,
+   "kiorkof": 6
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -975,17 +1075,6 @@
    "kiorkof": 8
   },
   {
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "points": 23.0,
-   "finish": 6.5,
-   "played": true,
-   "josh-hayden": 19,
-   "flock": 20,
-   "ffr": 16,
-   "kiorkof": 20
-  },
-  {
    "player": "Brian Thomas Jr.",
    "team": "JAX",
    "points": 23.0,
@@ -995,6 +1084,17 @@
    "flock": 25,
    "ffr": 20,
    "kiorkof": 19
+  },
+  {
+   "player": "Ladd McConkey",
+   "team": "LAC",
+   "points": 23.0,
+   "finish": 6.5,
+   "played": true,
+   "josh-hayden": 19,
+   "flock": 20,
+   "ffr": 16,
+   "kiorkof": 20
   },
   {
    "player": "Marquise Brown",
@@ -1129,17 +1229,6 @@
    "kiorkof": null
   },
   {
-   "player": "Cooper Kupp",
-   "team": "SEA",
-   "points": 12.0,
-   "finish": 24.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 37,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Tre Tucker",
    "team": "LV",
    "points": 12.0,
@@ -1147,6 +1236,17 @@
    "played": true,
    "josh-hayden": 30,
    "flock": 39,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "points": 12.0,
+   "finish": 24.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 37,
    "ffr": null,
    "kiorkof": null
   },
@@ -1338,17 +1438,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Marvin Harrison Jr.",
-   "team": "ARI",
-   "points": 5.2,
-   "finish": 63.5,
-   "played": true,
-   "josh-hayden": 26,
-   "flock": 24,
-   "ffr": 24,
-   "kiorkof": 22
-  },
-  {
    "player": "Rome Odunze",
    "team": "CHI",
    "points": 5.2,
@@ -1358,6 +1447,17 @@
    "flock": 7,
    "ffr": 6,
    "kiorkof": 9
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "ARI",
+   "points": 5.2,
+   "finish": 63.5,
+   "played": true,
+   "josh-hayden": 26,
+   "flock": 24,
+   "ffr": 24,
+   "kiorkof": 22
   },
   {
    "player": "Puka Nacua",
@@ -1470,17 +1570,6 @@
    "kiorkof": null
   },
   {
-   "player": "Chris Godwin Jr.",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 49,
-   "ffr": 30,
-   "kiorkof": 37
-  },
-  {
    "player": "Quentin Johnston",
    "team": null,
    "points": null,
@@ -1492,17 +1581,6 @@
    "kiorkof": 36
   },
   {
-   "player": "Calvin Austin III",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": 50,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Ricky Pearsall",
    "team": null,
    "points": null,
@@ -1512,6 +1590,28 @@
    "flock": null,
    "ffr": 29,
    "kiorkof": 38
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 49,
+   "ffr": 30,
+   "kiorkof": 37
+  },
+  {
+   "player": "Calvin Austin III",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 50,
+   "ffr": null,
+   "kiorkof": null
   }
  ]
 }

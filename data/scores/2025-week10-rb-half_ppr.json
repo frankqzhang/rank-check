@@ -261,27 +261,6 @@
    ]
   },
   {
-   "player": "Christian McCaffrey",
-   "consensus": 1.5,
-   "finish": 16.0,
-   "points": 13.6,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 2,
-    "kiorkof": 1,
-    "ffr": 2,
-    "flock": 1
-   },
-   "right": [
-    "josh-hayden",
-    "ffr"
-   ],
-   "wrong": [
-    "kiorkof",
-    "flock"
-   ]
-  },
-  {
    "player": "Derrick Henry",
    "consensus": 8.5,
    "finish": 23.0,
@@ -300,6 +279,27 @@
    ],
    "wrong": [
     "josh-hayden"
+   ]
+  },
+  {
+   "player": "Christian McCaffrey",
+   "consensus": 1.5,
+   "finish": 16.0,
+   "points": 13.6,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 2,
+    "kiorkof": 1,
+    "ffr": 2,
+    "flock": 1
+   },
+   "right": [
+    "josh-hayden",
+    "ffr"
+   ],
+   "wrong": [
+    "kiorkof",
+    "flock"
    ]
   },
   {
@@ -509,7 +509,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 15.2
-   }
+   },
+   "accuracy_gap": 6.31,
+   "gap_total": 203.42,
+   "gap_weight": 32.25,
+   "gap_pool": 36,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Kyle Monangai",
+     "rank": 4,
+     "finish": 29.5,
+     "gap": 14.5
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 13.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -616,7 +641,32 @@
     "hit": false,
     "lean": 7.5,
     "gap": 19.5
-   }
+   },
+   "accuracy_gap": 6.37,
+   "gap_total": 205.52,
+   "gap_weight": 32.25,
+   "gap_pool": 36,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 18.9
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 31,
+     "finish": 4.0,
+     "gap": 14.9
+    },
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 14.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -719,7 +769,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.15,
+   "gap_total": 198.21,
+   "gap_weight": 32.25,
+   "gap_pool": 36,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "James Cook III",
+     "rank": 4,
+     "finish": 31.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 16.0,
+     "gap": 13.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -822,7 +897,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 6.38,
+   "gap_total": 205.91,
+   "gap_weight": 32.25,
+   "gap_pool": 36,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 16.0,
+     "gap": 18.9
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 3,
+     "finish": 24.0,
+     "gap": 14.6
+    },
+    {
+     "player": "James Cook III",
+     "rank": 5,
+     "finish": 31.0,
+     "gap": 14.0
+    }
+   ]
   }
  ],
  "players": [
@@ -1300,17 +1400,6 @@
    "flock": null
   },
   {
-   "player": "Trey Benson",
-   "team": "ARI",
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "kiorkof": 36,
-   "ffr": null,
-   "flock": null
-  },
-  {
    "player": "Bucky Irving",
    "team": null,
    "points": null,
@@ -1318,6 +1407,17 @@
    "played": false,
    "josh-hayden": null,
    "kiorkof": 34,
+   "ffr": null,
+   "flock": null
+  },
+  {
+   "player": "Trey Benson",
+   "team": "ARI",
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "kiorkof": 36,
    "ffr": null,
    "flock": null
   },

@@ -13,8 +13,8 @@
   "James Cook III",
   "Kenneth Walker III",
   "Kenny Gainwell",
-  "Derrick Henry",
   "Jahmyr Gibbs",
+  "Derrick Henry",
   "RJ Harvey",
   "Saquon Barkley",
   "De'Von Achane",
@@ -506,7 +506,32 @@
     "hit": false,
     "lean": 4.3,
     "gap": 25.7
-   }
+   },
+   "accuracy_gap": 6.47,
+   "gap_total": 247.62,
+   "gap_weight": 38.25,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 8,
+     "finish": 53.0,
+     "gap": 16.7
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Ashton Jeanty",
+     "rank": 33,
+     "finish": 3.0,
+     "gap": 15.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -612,7 +637,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 24.3
-   }
+   },
+   "accuracy_gap": 6.96,
+   "gap_total": 266.32,
+   "gap_weight": 38.25,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Chase Brown",
+     "rank": 13,
+     "finish": 1.0,
+     "gap": 18.0
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 7,
+     "finish": 53.0,
+     "gap": 17.7
+    },
+    {
+     "player": "TreVeyon Henderson",
+     "rank": 12,
+     "finish": 61.0,
+     "gap": 15.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -718,7 +768,32 @@
     "hit": false,
     "lean": 2.3,
     "gap": 15.7
-   }
+   },
+   "accuracy_gap": 6.5,
+   "gap_total": 248.74,
+   "gap_weight": 38.25,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Chase Brown",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 17.3
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 9,
+     "finish": 53.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Bucky Irving",
+     "rank": 8,
+     "finish": 43.0,
+     "gap": 14.5
+    }
+   ]
   }
  ],
  "players": [
@@ -803,16 +878,6 @@
    "flock": 24
   },
   {
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "points": 22.8,
-   "finish": 9.5,
-   "played": true,
-   "josh-hayden": 7,
-   "kiorkof": 10,
-   "flock": 10
-  },
-  {
    "player": "Jahmyr Gibbs",
    "team": "DET",
    "points": 22.8,
@@ -821,6 +886,16 @@
    "josh-hayden": 1,
    "kiorkof": 2,
    "flock": 2
+  },
+  {
+   "player": "Derrick Henry",
+   "team": "BAL",
+   "points": 22.8,
+   "finish": 9.5,
+   "played": true,
+   "josh-hayden": 7,
+   "kiorkof": 10,
+   "flock": 10
   },
   {
    "player": "RJ Harvey",
@@ -1013,16 +1088,6 @@
    "flock": 38
   },
   {
-   "player": "Rico Dowdle",
-   "team": "CAR",
-   "points": 8.3,
-   "finish": 38.0,
-   "played": true,
-   "josh-hayden": 23,
-   "kiorkof": 16,
-   "flock": 20
-  },
-  {
    "player": "Breece Hall",
    "team": "NYJ",
    "points": 8.3,
@@ -1031,6 +1096,16 @@
    "josh-hayden": 21,
    "kiorkof": 21,
    "flock": 18
+  },
+  {
+   "player": "Rico Dowdle",
+   "team": "CAR",
+   "points": 8.3,
+   "finish": 38.0,
+   "played": true,
+   "josh-hayden": 23,
+   "kiorkof": 16,
+   "flock": 20
   },
   {
    "player": "Bucky Irving",
@@ -1143,14 +1218,14 @@
    "flock": null
   },
   {
-   "player": "Devin Neal",
-   "team": "NO",
+   "player": "Woody Marks",
+   "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": null,
-   "kiorkof": null,
-   "flock": 40
+   "josh-hayden": 39,
+   "kiorkof": 35,
+   "flock": 39
   },
   {
    "player": "Alvin Kamara",
@@ -1163,14 +1238,14 @@
    "flock": null
   },
   {
-   "player": "Woody Marks",
-   "team": null,
+   "player": "Devin Neal",
+   "team": "NO",
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": 39,
-   "kiorkof": 35,
-   "flock": 39
+   "josh-hayden": null,
+   "kiorkof": null,
+   "flock": 40
   }
  ]
 }

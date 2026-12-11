@@ -319,7 +319,32 @@
     "lean": 0.7,
     "gap": 9.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.82,
+   "gap_total": 138.07,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 27.5,
+     "gap": 20.9
+    },
+    {
+     "player": "Trey McBride",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 11.4
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 8,
+     "finish": 36.0,
+     "gap": 9.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -414,7 +439,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 9.7
-   }
+   },
+   "accuracy_gap": 7.22,
+   "gap_total": 146.14,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Trey McBride",
+     "rank": 1,
+     "finish": 13.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 4,
+     "finish": 36.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 3,
+     "finish": 27.5,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -509,7 +559,32 @@
     "hit": false,
     "lean": 0.3,
     "gap": 9.7
-   }
+   },
+   "accuracy_gap": 7.48,
+   "gap_total": 151.49,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 27.5,
+     "gap": 16.7
+    },
+    {
+     "player": "Tyler Warren",
+     "rank": 4,
+     "finish": 36.0,
+     "gap": 14.2
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 5,
+     "finish": 1.0,
+     "gap": 9.9
+    }
+   ]
   }
  ],
  "players": [

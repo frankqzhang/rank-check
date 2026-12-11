@@ -67,19 +67,6 @@
    "wrong": []
   },
   {
-   "player": "Jayden Daniels",
-   "consensus": 3.0,
-   "finish": 12.0,
-   "points": 20.72,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 3,
-    "flock": 3
-   },
-   "right": [],
-   "wrong": []
-  },
-  {
    "player": "Brock Purdy",
    "consensus": 8.0,
    "finish": 17.0,
@@ -95,6 +82,19 @@
    "wrong": [
     "kiorkof"
    ]
+  },
+  {
+   "player": "Jayden Daniels",
+   "consensus": 3.0,
+   "finish": 12.0,
+   "points": 20.72,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 3,
+    "flock": 3
+   },
+   "right": [],
+   "wrong": []
   },
   {
    "player": "Patrick Mahomes",
@@ -215,7 +215,32 @@
     "gap": 8.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.16,
+   "gap_total": 122.37,
+   "gap_weight": 17.08,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 2,
+     "finish": 19.0,
+     "gap": 16.4
+    },
+    {
+     "player": "Kirk Cousins",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 10.4
+    },
+    {
+     "player": "Jayden Daniels",
+     "rank": 3,
+     "finish": 12.0,
+     "gap": 9.2
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -298,7 +323,32 @@
     "gap": 8.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.02,
+   "gap_total": 119.91,
+   "gap_weight": 17.08,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 19.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Kirk Cousins",
+     "rank": null,
+     "finish": 1.0,
+     "gap": 10.4
+    },
+    {
+     "player": "Joe Burrow",
+     "rank": 9,
+     "finish": 2.0,
+     "gap": 9.6
+    }
+   ]
   }
  ],
  "players": [

@@ -265,7 +265,32 @@
     "lean": 2.5,
     "gap": 8.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.86,
+   "gap_total": 159.43,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 28.0,
+     "gap": 27.0
+    },
+    {
+     "player": "Anthony Richardson Sr.",
+     "rank": 4,
+     "finish": 21.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Kyler Murray",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 11.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -358,7 +383,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 8.5
-   }
+   },
+   "accuracy_gap": 8.09,
+   "gap_total": 145.63,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Anthony Richardson Sr.",
+     "rank": 3,
+     "finish": 21.0,
+     "gap": 15.1
+    },
+    {
+     "player": "Jared Goff",
+     "rank": 9,
+     "finish": 25.0,
+     "gap": 10.7
+    },
+    {
+     "player": "Matthew Stafford",
+     "rank": 14,
+     "finish": 31.0,
+     "gap": 9.7
+    }
+   ]
   }
  ],
  "players": [

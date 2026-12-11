@@ -481,7 +481,32 @@
     "lean": 0.5,
     "gap": 21.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.18,
+   "gap_total": 255.76,
+   "gap_weight": 35.62,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Emeka Egbuka",
+     "rank": 4,
+     "finish": 55.0,
+     "gap": 20.1
+    },
+    {
+     "player": "Quentin Johnston",
+     "rank": 17,
+     "finish": 116.5,
+     "gap": 16.8
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 21.0,
+     "gap": 16.5
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -577,7 +602,32 @@
     "lean": 6.5,
     "gap": 21.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.28,
+   "gap_total": 259.44,
+   "gap_weight": 35.62,
+   "gap_pool": 43,
+   "gap_penalties": 4,
+   "biggest_gaps": [
+    {
+     "player": "Emeka Egbuka",
+     "rank": 2,
+     "finish": 55.0,
+     "gap": 25.0
+    },
+    {
+     "player": "Courtland Sutton",
+     "rank": 5,
+     "finish": 36.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Ladd McConkey",
+     "rank": null,
+     "finish": 6.5,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -675,7 +725,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 6.51,
+   "gap_total": 231.8,
+   "gap_weight": 35.62,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Quentin Johnston",
+     "rank": 22,
+     "finish": 116.5,
+     "gap": 14.9
+    },
+    {
+     "player": "Emeka Egbuka",
+     "rank": 9,
+     "finish": 55.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 3,
+     "finish": 21.0,
+     "gap": 14.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -772,7 +847,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 7.45,
+   "gap_total": 265.48,
+   "gap_weight": 35.62,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Emeka Egbuka",
+     "rank": 6,
+     "finish": 55.0,
+     "gap": 17.1
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 21.0,
+     "gap": 16.5
+    },
+    {
+     "player": "Quentin Johnston",
+     "rank": 23,
+     "finish": 116.5,
+     "gap": 14.5
+    }
+   ]
   }
  ],
  "players": [
@@ -1008,17 +1108,6 @@
    "kiorkof": 36
   },
   {
-   "player": "DJ Moore",
-   "team": "CHI",
-   "points": 11.6,
-   "finish": 31.5,
-   "played": true,
-   "josh-hayden": 24,
-   "flock": 28,
-   "ffr": 24,
-   "kiorkof": null
-  },
-  {
    "player": "Jordan Addison",
    "team": "MIN",
    "points": 11.6,
@@ -1028,6 +1117,17 @@
    "flock": 22,
    "ffr": 19,
    "kiorkof": 16
+  },
+  {
+   "player": "DJ Moore",
+   "team": "CHI",
+   "points": 11.6,
+   "finish": 31.5,
+   "played": true,
+   "josh-hayden": 24,
+   "flock": 28,
+   "ffr": 24,
+   "kiorkof": null
   },
   {
    "player": "Tee Higgins",
@@ -1261,6 +1361,17 @@
    "kiorkof": 31
   },
   {
+   "player": "Quentin Johnston",
+   "team": "LAC",
+   "points": 0,
+   "finish": 116.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 15,
+   "ffr": 20,
+   "kiorkof": 21
+  },
+  {
    "player": "Jerry Jeudy",
    "team": "CLE",
    "points": 0,
@@ -1272,15 +1383,15 @@
    "kiorkof": null
   },
   {
-   "player": "Quentin Johnston",
-   "team": "LAC",
-   "points": 0,
-   "finish": 116.5,
-   "played": true,
+   "player": "Ricky Pearsall",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
    "josh-hayden": null,
-   "flock": 15,
-   "ffr": 20,
-   "kiorkof": 21
+   "flock": null,
+   "ffr": 30,
+   "kiorkof": 40
   },
   {
    "player": "Christian Kirk",
@@ -1305,15 +1416,15 @@
    "kiorkof": null
   },
   {
-   "player": "Ricky Pearsall",
+   "player": "A.J. Brown",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 30,
-   "kiorkof": 40
+   "josh-hayden": 40,
+   "flock": 42,
+   "ffr": 28,
+   "kiorkof": 39
   },
   {
    "player": "Drake London",
@@ -1325,17 +1436,6 @@
    "flock": 41,
    "ffr": 27,
    "kiorkof": 38
-  },
-  {
-   "player": "A.J. Brown",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 40,
-   "flock": 42,
-   "ffr": 28,
-   "kiorkof": 39
   }
  ]
 }

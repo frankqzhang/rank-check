@@ -667,7 +667,32 @@
     "lean": 5.7,
     "gap": 19.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.69,
+   "gap_total": 328.03,
+   "gap_weight": 37.73,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 13.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Drake London",
+     "rank": 13,
+     "finish": 114.0,
+     "gap": 15.9
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 5,
+     "finish": 41.0,
+     "gap": 13.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -772,7 +797,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 19.7
-   }
+   },
+   "accuracy_gap": 8.89,
+   "gap_total": 335.48,
+   "gap_weight": 37.73,
+   "gap_pool": 47,
+   "gap_penalties": 3,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 10,
+     "finish": 114.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 13.5,
+     "gap": 16.6
+    },
+    {
+     "player": "CeeDee Lamb",
+     "rank": 4,
+     "finish": 41.0,
+     "gap": 15.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -867,7 +917,32 @@
     "hit": false,
     "lean": 6.3,
     "gap": 19.7
-   }
+   },
+   "accuracy_gap": 9.0,
+   "gap_total": 339.71,
+   "gap_weight": 37.73,
+   "gap_pool": 47,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Drake London",
+     "rank": 11,
+     "finish": 114.0,
+     "gap": 16.9
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 1,
+     "finish": 13.5,
+     "gap": 16.6
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 2,
+     "finish": 21.5,
+     "gap": 14.9
+    }
+   ]
   }
  ],
  "players": [
@@ -1202,16 +1277,6 @@
    "kiorkof": 23
   },
   {
-   "player": "Emeka Egbuka",
-   "team": "TB",
-   "points": 3.5,
-   "finish": 72.0,
-   "played": true,
-   "josh-hayden": null,
-   "ffr": null,
-   "kiorkof": 35
-  },
-  {
    "player": "Kyle Williams",
    "team": "NE",
    "points": 3.5,
@@ -1220,6 +1285,16 @@
    "josh-hayden": 39,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "points": 3.5,
+   "finish": 72.0,
+   "played": true,
+   "josh-hayden": null,
+   "ffr": null,
+   "kiorkof": 35
   },
   {
    "player": "DeVonta Smith",

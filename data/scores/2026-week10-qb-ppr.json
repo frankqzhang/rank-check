@@ -202,7 +202,32 @@
     "gap": 11.7
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.1,
+   "gap_total": 104.29,
+   "gap_weight": 17.08,
+   "gap_pool": 20,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Drake Maye",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Tyler Shough",
+     "rank": 6,
+     "finish": 23.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 9,
+     "finish": 1.5,
+     "gap": 10.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -285,7 +310,32 @@
     "gap": 25.3
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 6.19,
+   "gap_total": 105.73,
+   "gap_weight": 17.08,
+   "gap_pool": 20,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Drake Maye",
+     "rank": 3,
+     "finish": 29.0,
+     "gap": 21.6
+    },
+    {
+     "player": "Tyler Shough",
+     "rank": 6,
+     "finish": 23.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 9,
+     "finish": 1.5,
+     "gap": 10.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -368,7 +418,32 @@
     "gap": 12.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.11,
+   "gap_total": 121.44,
+   "gap_weight": 17.08,
+   "gap_pool": 20,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Drake Maye",
+     "rank": 4,
+     "finish": 29.0,
+     "gap": 20.2
+    },
+    {
+     "player": "Bryce Young",
+     "rank": 6,
+     "finish": 25.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Dak Prescott",
+     "rank": 12,
+     "finish": 1.5,
+     "gap": 12.9
+    }
+   ]
   }
  ],
  "players": [

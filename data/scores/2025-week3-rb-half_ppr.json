@@ -479,7 +479,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 22.0
-   }
+   },
+   "accuracy_gap": 6.78,
+   "gap_total": 227.15,
+   "gap_weight": 33.5,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 17.8
+    },
+    {
+     "player": "David Montgomery",
+     "rank": 27,
+     "finish": 2.0,
+     "gap": 14.0
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 4,
+     "finish": 22.0,
+     "gap": 12.1
+    }
+   ]
   },
   {
    "id": "flock",
@@ -584,7 +609,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 12.8
-   }
+   },
+   "accuracy_gap": 6.89,
+   "gap_total": 230.81,
+   "gap_weight": 33.5,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 3,
+     "finish": 31.0,
+     "gap": 16.8
+    },
+    {
+     "player": "David Montgomery",
+     "rank": 30,
+     "finish": 2.0,
+     "gap": 14.6
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 1,
+     "finish": 8.0,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -689,7 +739,32 @@
     "hit": false,
     "lean": 1.2,
     "gap": 23.8
-   }
+   },
+   "accuracy_gap": 6.79,
+   "gap_total": 227.6,
+   "gap_weight": 33.5,
+   "gap_pool": 38,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Saquon Barkley",
+     "rank": 1,
+     "finish": 31.0,
+     "gap": 24.6
+    },
+    {
+     "player": "David Montgomery",
+     "rank": 29,
+     "finish": 2.0,
+     "gap": 14.4
+    },
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -792,7 +867,32 @@
     "hit": false,
     "lean": 1.8,
     "gap": 27.2
-   }
+   },
+   "accuracy_gap": 6.85,
+   "gap_total": 229.36,
+   "gap_weight": 33.5,
+   "gap_pool": 38,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 14.0,
+     "gap": 17.8
+    },
+    {
+     "player": "David Montgomery",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 14.9
+    },
+    {
+     "player": "Derrick Henry",
+     "rank": 3,
+     "finish": 22.0,
+     "gap": 14.0
+    }
+   ]
   }
  ],
  "players": [

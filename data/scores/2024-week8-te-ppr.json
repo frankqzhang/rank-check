@@ -11,8 +11,8 @@
   "George Kittle",
   "Trey McBride",
   "David Njoku",
-  "Sam LaPorta",
   "Tucker Kraft",
+  "Sam LaPorta",
   "Mark Andrews",
   "Evan Engram",
   "Dalton Kincaid",
@@ -188,7 +188,32 @@
     "gap": 13.5
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 4.65,
+   "gap_total": 82.15,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Cade Otton",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 14.1
+    },
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 13.8
+    },
+    {
+     "player": "George Kittle",
+     "rank": 1,
+     "finish": 4.0,
+     "gap": 9.6
+    }
+   ]
   },
   {
    "id": "flock",
@@ -273,7 +298,32 @@
     "gap": 17.0
    },
    "best_breakout_call": null,
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.0,
+   "gap_total": 88.4,
+   "gap_weight": 17.67,
+   "gap_pool": 21,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 18.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Cade Otton",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 9,
+     "finish": 2.0,
+     "gap": 9.7
+    }
+   ]
   }
  ],
  "players": [
@@ -332,15 +382,6 @@
    "flock": 8
   },
   {
-   "player": "Sam LaPorta",
-   "team": "DET",
-   "points": 16.8,
-   "finish": 8.5,
-   "played": true,
-   "kiorkof": 16,
-   "flock": 13
-  },
-  {
    "player": "Tucker Kraft",
    "team": "GB",
    "points": 16.8,
@@ -348,6 +389,15 @@
    "played": true,
    "kiorkof": 5,
    "flock": 12
+  },
+  {
+   "player": "Sam LaPorta",
+   "team": "DET",
+   "points": 16.8,
+   "finish": 8.5,
+   "played": true,
+   "kiorkof": 16,
+   "flock": 13
   },
   {
    "player": "Zach Ertz",

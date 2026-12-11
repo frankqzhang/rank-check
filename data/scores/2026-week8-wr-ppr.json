@@ -26,8 +26,8 @@
   "Parker Washington",
   "Drake London",
   "DK Metcalf",
-  "Omar Cooper Jr.",
   "Tre Tucker",
+  "Omar Cooper Jr.",
   "Zay Flowers"
  ],
  "surprise_spots": 12,
@@ -557,7 +557,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 16.5
-   }
+   },
+   "accuracy_gap": 8.38,
+   "gap_total": 306.87,
+   "gap_weight": 36.62,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Zay Flowers",
+     "rank": 5,
+     "finish": 115.5,
+     "gap": 24.7
+    },
+    {
+     "player": "Drake London",
+     "rank": 9,
+     "finish": 78.5,
+     "gap": 17.6
+    },
+    {
+     "player": "Parker Washington",
+     "rank": 10,
+     "finish": 65.0,
+     "gap": 15.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -664,7 +689,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 17.0
-   }
+   },
+   "accuracy_gap": 8.2,
+   "gap_total": 300.48,
+   "gap_weight": 36.62,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Zay Flowers",
+     "rank": 7,
+     "finish": 115.5,
+     "gap": 22.7
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 78.5,
+     "gap": 20.2
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 10,
+     "finish": 1.0,
+     "gap": 16.1
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -771,7 +821,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 18.2
-   }
+   },
+   "accuracy_gap": 8.15,
+   "gap_total": 298.41,
+   "gap_weight": 36.62,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Zay Flowers",
+     "rank": 5,
+     "finish": 115.5,
+     "gap": 24.7
+    },
+    {
+     "player": "Drake London",
+     "rank": 7,
+     "finish": 78.5,
+     "gap": 19.4
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 8,
+     "finish": 1.0,
+     "gap": 14.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -869,7 +944,32 @@
     "hit": false,
     "lean": 5.8,
     "gap": 18.2
-   }
+   },
+   "accuracy_gap": 8.43,
+   "gap_total": 308.8,
+   "gap_weight": 36.62,
+   "gap_pool": 44,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Zay Flowers",
+     "rank": 7,
+     "finish": 115.5,
+     "gap": 22.7
+    },
+    {
+     "player": "Drake London",
+     "rank": 6,
+     "finish": 78.5,
+     "gap": 20.2
+    },
+    {
+     "player": "Tee Higgins",
+     "rank": 11,
+     "finish": 1.0,
+     "gap": 16.7
+    }
+   ]
   }
  ],
  "players": [
@@ -1358,15 +1458,15 @@
    "kiorkof": null
   },
   {
-   "player": "Omar Cooper Jr.",
-   "team": "NYJ",
+   "player": "Tre Tucker",
+   "team": "LV",
    "points": 0,
    "finish": 115.5,
    "played": true,
-   "ffr": 25,
-   "flock": 30,
-   "josh-hayden": 26,
-   "kiorkof": 23
+   "ffr": 20,
+   "flock": 24,
+   "josh-hayden": 21,
+   "kiorkof": 25
   },
   {
    "player": "Chris Godwin Jr.",
@@ -1380,15 +1480,15 @@
    "kiorkof": null
   },
   {
-   "player": "Tre Tucker",
-   "team": "LV",
+   "player": "Omar Cooper Jr.",
+   "team": "NYJ",
    "points": 0,
    "finish": 115.5,
    "played": true,
-   "ffr": 20,
-   "flock": 24,
-   "josh-hayden": 21,
-   "kiorkof": 25
+   "ffr": 25,
+   "flock": 30,
+   "josh-hayden": 26,
+   "kiorkof": 23
   },
   {
    "player": "Zay Flowers",
@@ -1402,15 +1502,15 @@
    "kiorkof": 5
   },
   {
-   "player": "DeVonta Smith",
+   "player": "A.J. Brown",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "ffr": 30,
-   "flock": null,
-   "josh-hayden": null,
-   "kiorkof": null
+   "ffr": 29,
+   "flock": 48,
+   "josh-hayden": 38,
+   "kiorkof": 34
   },
   {
    "player": "Emeka Egbuka",
@@ -1424,15 +1524,15 @@
    "kiorkof": 35
   },
   {
-   "player": "A.J. Brown",
+   "player": "DeVonta Smith",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "ffr": 29,
-   "flock": 48,
-   "josh-hayden": 38,
-   "kiorkof": 34
+   "ffr": 30,
+   "flock": null,
+   "josh-hayden": null,
+   "kiorkof": null
   },
   {
    "player": "Carnell Tate",

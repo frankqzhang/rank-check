@@ -16,8 +16,8 @@
   "Hunter Henry",
   "Harold Fannin Jr.",
   "George Kittle",
-  "Kyle Pitts Sr.",
-  "Colston Loveland"
+  "Colston Loveland",
+  "Kyle Pitts Sr."
  ],
  "surprise_spots": 8,
  "surprise_depth": 17,
@@ -193,25 +193,6 @@
    ]
   },
   {
-   "player": "Isaiah Likely",
-   "consensus": 10.3,
-   "finish": 1.0,
-   "points": 23.8,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": 5,
-    "flock": 14,
-    "kiorkof": 12
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Dalton Kincaid",
    "consensus": 14.3,
    "finish": 5.0,
@@ -227,6 +208,25 @@
    ],
    "wrong": [
     "ffr",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Isaiah Likely",
+   "consensus": 10.3,
+   "finish": 1.0,
+   "points": 23.8,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": 5,
+    "flock": 14,
+    "kiorkof": 12
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
     "kiorkof"
    ]
   },
@@ -373,7 +373,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 9.3
-   }
+   },
+   "accuracy_gap": 5.69,
+   "gap_total": 112.06,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 3,
+     "finish": 87.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 4,
+     "finish": 87.0,
+     "gap": 14.5
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 10,
+     "finish": 2.0,
+     "gap": 8.8
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -478,7 +503,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 9.3
-   }
+   },
+   "accuracy_gap": 6.05,
+   "gap_total": 119.25,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 3,
+     "finish": 87.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 5,
+     "finish": 87.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 12,
+     "finish": 1.0,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "flock",
@@ -581,7 +631,32 @@
     "hit": false,
     "lean": 3.7,
     "gap": 9.3
-   }
+   },
+   "accuracy_gap": 6.92,
+   "gap_total": 136.35,
+   "gap_weight": 19.71,
+   "gap_pool": 25,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Colston Loveland",
+     "rank": 2,
+     "finish": 87.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Isaiah Likely",
+     "rank": 14,
+     "finish": 1.0,
+     "gap": 13.9
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 5,
+     "finish": 87.0,
+     "gap": 13.4
+    }
+   ]
   }
  ],
  "players": [
@@ -766,16 +841,6 @@
    "kiorkof": 13
   },
   {
-   "player": "Kyle Pitts Sr.",
-   "team": "ATL",
-   "points": 0,
-   "finish": 87.0,
-   "played": true,
-   "ffr": 3,
-   "flock": 5,
-   "kiorkof": 4
-  },
-  {
    "player": "Colston Loveland",
    "team": "CHI",
    "points": 0,
@@ -784,6 +849,16 @@
    "ffr": 2,
    "flock": 2,
    "kiorkof": 2
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 0,
+   "finish": 87.0,
+   "played": true,
+   "ffr": 3,
+   "flock": 5,
+   "kiorkof": 4
   },
   {
    "player": "Brock Bowers",

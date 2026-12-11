@@ -17,8 +17,8 @@
   "Dalton Kincaid",
   "T.J. Hockenson",
   "Sam LaPorta",
-  "Dalton Schultz",
   "Mark Andrews",
+  "Dalton Schultz",
   "Kyle Pitts Sr.",
   "Zach Ertz"
  ],
@@ -128,23 +128,6 @@
    ]
   },
   {
-   "player": "Mike Gesicki",
-   "consensus": 16.5,
-   "finish": 1.0,
-   "points": 24.5,
-   "kind": "breakout",
-   "ranks": {
-    "kiorkof": 16,
-    "flock": 19
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "flock"
-   ]
-  },
-  {
    "player": "T.J. Hockenson",
    "consensus": 12.5,
    "finish": 28.0,
@@ -173,6 +156,23 @@
    },
    "right": [],
    "wrong": []
+  },
+  {
+   "player": "Mike Gesicki",
+   "consensus": 16.5,
+   "finish": 1.0,
+   "points": 24.5,
+   "kind": "breakout",
+   "ranks": {
+    "kiorkof": 16,
+    "flock": 19
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "flock"
+   ]
   },
   {
    "player": "Dalton Kincaid",
@@ -301,7 +301,32 @@
     "lean": 0.5,
     "gap": 15.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.56,
+   "gap_total": 113.03,
+   "gap_weight": 20.33,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 6,
+     "finish": 40.0,
+     "gap": 10.2
+    },
+    {
+     "player": "Mike Gesicki",
+     "rank": 16,
+     "finish": 1.0,
+     "gap": 9.4
+    },
+    {
+     "player": "David Njoku",
+     "rank": 4,
+     "finish": 21.0,
+     "gap": 9.0
+    }
+   ]
   },
   {
    "id": "flock",
@@ -396,7 +421,32 @@
     "hit": false,
     "lean": 0.5,
     "gap": 15.5
-   }
+   },
+   "accuracy_gap": 5.58,
+   "gap_total": 113.4,
+   "gap_weight": 20.33,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 11.0
+    },
+    {
+     "player": "Mike Gesicki",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 10.0
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 7,
+     "finish": 40.0,
+     "gap": 9.1
+    }
+   ]
   }
  ],
  "players": [
@@ -518,15 +568,6 @@
    "flock": 9
   },
   {
-   "player": "Dalton Schultz",
-   "team": "HOU",
-   "points": 3.6,
-   "finish": 30.5,
-   "played": true,
-   "kiorkof": 15,
-   "flock": 14
-  },
-  {
    "player": "Mark Andrews",
    "team": "BAL",
    "points": 3.6,
@@ -534,6 +575,15 @@
    "played": true,
    "kiorkof": 9,
    "flock": 15
+  },
+  {
+   "player": "Dalton Schultz",
+   "team": "HOU",
+   "points": 3.6,
+   "finish": 30.5,
+   "played": true,
+   "kiorkof": 15,
+   "flock": 14
   },
   {
    "player": "Kyle Pitts Sr.",

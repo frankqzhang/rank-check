@@ -302,7 +302,32 @@
     "lean": 1.7,
     "gap": 10.7
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.5,
+   "gap_total": 152.98,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 1,
+     "finish": 23.5,
+     "gap": 20.7
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 5,
+     "finish": 76.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Mark Andrews",
+     "rank": 6,
+     "finish": 76.0,
+     "gap": 14.5
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -405,7 +430,32 @@
     "hit": false,
     "lean": 2.7,
     "gap": 8.3
-   }
+   },
+   "accuracy_gap": 7.15,
+   "gap_total": 128.78,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 8,
+     "finish": 76.0,
+     "gap": 12.7
+    },
+    {
+     "player": "Dallas Goedert",
+     "rank": 1,
+     "finish": 6.0,
+     "gap": 12.3
+    },
+    {
+     "player": "Dalton Kincaid",
+     "rank": 2,
+     "finish": 11.0,
+     "gap": 10.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -508,7 +558,32 @@
     "hit": false,
     "lean": 3.3,
     "gap": 10.7
-   }
+   },
+   "accuracy_gap": 7.35,
+   "gap_total": 132.26,
+   "gap_weight": 18.0,
+   "gap_pool": 22,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Brock Bowers",
+     "rank": 2,
+     "finish": 23.5,
+     "gap": 15.6
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "rank": 8,
+     "finish": 76.0,
+     "gap": 12.7
+    },
+    {
+     "player": "Pat Freiermuth",
+     "rank": null,
+     "finish": 2.0,
+     "gap": 10.8
+    }
+   ]
   }
  ],
  "players": [
@@ -623,16 +698,6 @@
    "flock": 7
   },
   {
-   "player": "Cole Kmet",
-   "team": "CHI",
-   "points": 6.4,
-   "finish": 20.5,
-   "played": true,
-   "kiorkof": 9,
-   "ffr": 11,
-   "flock": 9
-  },
-  {
    "player": "Dalton Schultz",
    "team": "HOU",
    "points": 6.4,
@@ -641,6 +706,16 @@
    "kiorkof": 16,
    "ffr": null,
    "flock": 13
+  },
+  {
+   "player": "Cole Kmet",
+   "team": "CHI",
+   "points": 6.4,
+   "finish": 20.5,
+   "played": true,
+   "kiorkof": 9,
+   "ffr": 11,
+   "flock": 9
   },
   {
    "player": "Tyler Conklin",
@@ -713,16 +788,6 @@
    "flock": 10
   },
   {
-   "player": "Kyle Pitts Sr.",
-   "team": "ATL",
-   "points": 0,
-   "finish": 76.0,
-   "played": true,
-   "kiorkof": 8,
-   "ffr": 8,
-   "flock": 5
-  },
-  {
    "player": "Mark Andrews",
    "team": "BAL",
    "points": 0,
@@ -731,6 +796,16 @@
    "kiorkof": 12,
    "ffr": null,
    "flock": 6
+  },
+  {
+   "player": "Kyle Pitts Sr.",
+   "team": "ATL",
+   "points": 0,
+   "finish": 76.0,
+   "played": true,
+   "kiorkof": 8,
+   "ffr": 8,
+   "flock": 5
   }
  ]
 }

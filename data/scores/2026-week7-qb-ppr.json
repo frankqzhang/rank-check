@@ -80,25 +80,6 @@
    ]
   },
   {
-   "player": "Geno Smith",
-   "consensus": 16.7,
-   "finish": 5.0,
-   "points": 24.48,
-   "kind": "breakout",
-   "ranks": {
-    "ffr": null,
-    "flock": null,
-    "kiorkof": 16
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr",
-    "flock"
-   ]
-  },
-  {
    "player": "Patrick Mahomes",
    "consensus": 13.3,
    "finish": 25.0,
@@ -115,6 +96,25 @@
    "wrong": [
     "flock",
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Geno Smith",
+   "consensus": 16.7,
+   "finish": 5.0,
+   "points": 24.48,
+   "kind": "breakout",
+   "ranks": {
+    "ffr": null,
+    "flock": null,
+    "kiorkof": 16
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr",
+    "flock"
    ]
   },
   {
@@ -258,7 +258,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.56,
+   "gap_total": 118.96,
+   "gap_weight": 18.12,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bryce Young",
+     "rank": 11,
+     "finish": 24.0,
+     "gap": 9.0
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 7,
+     "finish": 19.0,
+     "gap": 8.7
+    },
+    {
+     "player": "Patrick Mahomes",
+     "rank": 12,
+     "finish": 25.0,
+     "gap": 8.4
+    }
+   ]
   },
   {
    "id": "flock",
@@ -363,7 +388,32 @@
     "hit": false,
     "lean": 0.7,
     "gap": 8.3
-   }
+   },
+   "accuracy_gap": 6.07,
+   "gap_total": 110.03,
+   "gap_weight": 18.12,
+   "gap_pool": 22,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Joe Burrow",
+     "rank": 7,
+     "finish": 1.0,
+     "gap": 11.2
+    },
+    {
+     "player": "Bryce Young",
+     "rank": 10,
+     "finish": 24.0,
+     "gap": 9.7
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 6,
+     "finish": 19.0,
+     "gap": 9.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -456,7 +506,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.0
-   }
+   },
+   "accuracy_gap": 6.89,
+   "gap_total": 124.93,
+   "gap_weight": 18.12,
+   "gap_pool": 22,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Jared Goff",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Brock Purdy",
+     "rank": 3,
+     "finish": 19.0,
+     "gap": 13.4
+    },
+    {
+     "player": "Bryce Young",
+     "rank": 7,
+     "finish": 24.0,
+     "gap": 12.1
+    }
+   ]
   }
  ],
  "players": [

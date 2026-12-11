@@ -31,8 +31,8 @@
   "Derrick Henry",
   "Quinshon Judkins",
   "Braelon Allen",
-  "D'Andre Swift",
   "Aaron Jones Sr.",
+  "D'Andre Swift",
   "Josh Jacobs"
  ],
  "surprise_spots": 12,
@@ -426,7 +426,32 @@
     "lean": 2.2,
     "gap": 12.2
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 5.8,
+   "gap_total": 212.9,
+   "gap_weight": 36.71,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 17.8
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 10,
+     "finish": 54.5,
+     "gap": 15.7
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 14,
+     "finish": 66.5,
+     "gap": 14.5
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -523,7 +548,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 5.78,
+   "gap_total": 212.34,
+   "gap_weight": 36.71,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Jacobs",
+     "rank": 9,
+     "finish": 66.5,
+     "gap": 18.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 17.8
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 10,
+     "finish": 54.5,
+     "gap": 15.7
+    }
+   ]
   },
   {
    "id": "flock",
@@ -619,7 +669,32 @@
     "hit": false,
     "lean": 1.0,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 6.33,
+   "gap_total": 232.26,
+   "gap_weight": 36.71,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 11,
+     "finish": 66.5,
+     "gap": 16.6
+    },
+    {
+     "player": "D'Andre Swift",
+     "rank": 10,
+     "finish": 54.5,
+     "gap": 15.7
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -715,7 +790,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 12.2
-   }
+   },
+   "accuracy_gap": 6.44,
+   "gap_total": 236.41,
+   "gap_weight": 36.71,
+   "gap_pool": 44,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "D'Andre Swift",
+     "rank": 7,
+     "finish": 54.5,
+     "gap": 18.1
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "rank": 1,
+     "finish": 12.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Josh Jacobs",
+     "rank": 13,
+     "finish": 66.5,
+     "gap": 15.2
+    }
+   ]
   }
  ],
  "players": [
@@ -918,17 +1018,6 @@
    "kiorkof": 32
   },
   {
-   "player": "Emmett Johnson",
-   "team": "KC",
-   "points": 9.4,
-   "finish": 23.5,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 40,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Jonathan Taylor",
    "team": "IND",
    "points": 9.4,
@@ -938,6 +1027,17 @@
    "flock": 14,
    "ffr": 8,
    "kiorkof": 9
+  },
+  {
+   "player": "Emmett Johnson",
+   "team": "KC",
+   "points": 9.4,
+   "finish": 23.5,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 40,
+   "ffr": null,
+   "kiorkof": null
   },
   {
    "player": "Kyren Williams",
@@ -1127,17 +1227,6 @@
    "kiorkof": null
   },
   {
-   "player": "D'Andre Swift",
-   "team": "CHI",
-   "points": 3.1,
-   "finish": 54.5,
-   "played": true,
-   "josh-hayden": 10,
-   "flock": 10,
-   "ffr": 7,
-   "kiorkof": 10
-  },
-  {
    "player": "Aaron Jones Sr.",
    "team": "MIN",
    "points": 3.1,
@@ -1147,6 +1236,17 @@
    "flock": 35,
    "ffr": 28,
    "kiorkof": 31
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "points": 3.1,
+   "finish": 54.5,
+   "played": true,
+   "josh-hayden": 10,
+   "flock": 10,
+   "ffr": 7,
+   "kiorkof": 10
   },
   {
    "player": "Josh Jacobs",
@@ -1171,17 +1271,6 @@
    "kiorkof": 29
   },
   {
-   "player": "Kendre Miller",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": 37,
-   "flock": 41,
-   "ffr": 32,
-   "kiorkof": null
-  },
-  {
    "player": "David Montgomery",
    "team": null,
    "points": null,
@@ -1204,6 +1293,17 @@
    "kiorkof": 39
   },
   {
+   "player": "Cam Skattebo",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": 36,
+   "flock": null,
+   "ffr": 31,
+   "kiorkof": 38
+  },
+  {
    "player": "Kyle Monangai",
    "team": null,
    "points": null,
@@ -1215,15 +1315,15 @@
    "kiorkof": null
   },
   {
-   "player": "Cam Skattebo",
+   "player": "Kendre Miller",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "josh-hayden": 36,
-   "flock": null,
-   "ffr": 31,
-   "kiorkof": 38
+   "josh-hayden": 37,
+   "flock": 41,
+   "ffr": 32,
+   "kiorkof": null
   }
  ]
 }

@@ -11,8 +11,8 @@
   "Jaxon Smith-Njigba",
   "A.J. Brown",
   "Ja'Marr Chase",
-  "Tee Higgins",
   "Davante Adams",
+  "Tee Higgins",
   "Amon-Ra St. Brown",
   "CeeDee Lamb",
   "Terry McLaurin",
@@ -24,8 +24,8 @@
   "Malik Nabers",
   "Puka Nacua",
   "Nico Collins",
-  "Mike Evans",
   "Tyreek Hill",
+  "Mike Evans",
   "Garrett Wilson",
   "DeVonta Smith",
   "Drake London",
@@ -444,7 +444,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 27.0
-   }
+   },
+   "accuracy_gap": 7.66,
+   "gap_total": 276.68,
+   "gap_weight": 36.1,
+   "gap_pool": 43,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Nico Collins",
+     "rank": 2,
+     "finish": 33.0,
+     "gap": 20.6
+    },
+    {
+     "player": "Jerry Jeudy",
+     "rank": 11,
+     "finish": 83.5,
+     "gap": 17.1
+    },
+    {
+     "player": "Puka Nacua",
+     "rank": 3,
+     "finish": 30.0,
+     "gap": 16.9
+    }
+   ]
   },
   {
    "id": "flock",
@@ -547,7 +572,32 @@
     "hit": false,
     "lean": 2.0,
     "gap": 27.0
-   }
+   },
+   "accuracy_gap": 7.59,
+   "gap_total": 274.07,
+   "gap_weight": 36.1,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Keenan Allen",
+     "rank": 35,
+     "finish": 2.0,
+     "gap": 15.9
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 15.0
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -652,7 +702,32 @@
     "hit": false,
     "lean": 1.7,
     "gap": 25.3
-   }
+   },
+   "accuracy_gap": 7.76,
+   "gap_total": 280.12,
+   "gap_weight": 36.1,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Puka Nacua",
+     "rank": 2,
+     "finish": 30.0,
+     "gap": 19.7
+    },
+    {
+     "player": "Nico Collins",
+     "rank": 3,
+     "finish": 33.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 9.0,
+     "gap": 15.0
+    }
+   ]
   }
  ],
  "players": [
@@ -737,16 +812,6 @@
    "flock": 1
   },
   {
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "points": 19.8,
-   "finish": 13.5,
-   "played": true,
-   "kiorkof": 11,
-   "ffr": 13,
-   "flock": 13
-  },
-  {
    "player": "Davante Adams",
    "team": "NYJ",
    "points": 19.8,
@@ -755,6 +820,16 @@
    "kiorkof": 10,
    "ffr": 10,
    "flock": 10
+  },
+  {
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "points": 19.8,
+   "finish": 13.5,
+   "played": true,
+   "kiorkof": 11,
+   "ffr": 13,
+   "flock": 13
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -907,16 +982,6 @@
    "flock": 5
   },
   {
-   "player": "Mike Evans",
-   "team": "TB",
-   "points": 11.9,
-   "finish": 35.0,
-   "played": true,
-   "kiorkof": 5,
-   "ffr": 7,
-   "flock": 7
-  },
-  {
    "player": "Tyreek Hill",
    "team": "MIA",
    "points": 11.9,
@@ -925,6 +990,16 @@
    "kiorkof": 8,
    "ffr": 16,
    "flock": 11
+  },
+  {
+   "player": "Mike Evans",
+   "team": "TB",
+   "points": 11.9,
+   "finish": 35.0,
+   "played": true,
+   "kiorkof": 5,
+   "ffr": 7,
+   "flock": 7
   },
   {
    "player": "Garrett Wilson",
@@ -937,16 +1012,6 @@
    "flock": 17
   },
   {
-   "player": "Jayden Reed",
-   "team": "GB",
-   "points": 11.1,
-   "finish": 39.5,
-   "played": true,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 36
-  },
-  {
    "player": "DeVonta Smith",
    "team": "PHI",
    "points": 11.1,
@@ -955,6 +1020,16 @@
    "kiorkof": 21,
    "ffr": 30,
    "flock": 21
+  },
+  {
+   "player": "Jayden Reed",
+   "team": "GB",
+   "points": 11.1,
+   "finish": 39.5,
+   "played": true,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 36
   },
   {
    "player": "Drake London",

@@ -5,12 +5,12 @@
  "scoring": "ppr",
  "players_who_played": 42,
  "shared_pool": [
-  "Lamar Jackson",
   "Drake Maye",
+  "Lamar Jackson",
   "Dak Prescott",
   "Patrick Mahomes",
-  "Trevor Lawrence",
   "Bo Nix",
+  "Trevor Lawrence",
   "Baker Mayfield",
   "Justin Herbert",
   "Caleb Williams",
@@ -296,7 +296,32 @@
     "lean": 3.5,
     "gap": 13.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 10.74,
+   "gap_total": 217.39,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Justin Fields",
+     "rank": 6,
+     "finish": 35.0,
+     "gap": 22.2
+    },
+    {
+     "player": "Joe Burrow",
+     "rank": 4,
+     "finish": 30.0,
+     "gap": 20.8
+    },
+    {
+     "player": "Josh Allen",
+     "rank": 2,
+     "finish": 25.0,
+     "gap": 20.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -389,7 +414,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 10.88,
+   "gap_total": 220.37,
+   "gap_weight": 20.25,
+   "gap_pool": 26,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Josh Allen",
+     "rank": 1,
+     "finish": 25.0,
+     "gap": 24.3
+    },
+    {
+     "player": "Justin Fields",
+     "rank": 5,
+     "finish": 35.0,
+     "gap": 23.5
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 3,
+     "finish": 26.0,
+     "gap": 18.4
+    }
+   ]
   }
  ],
  "players": [
@@ -412,15 +462,6 @@
    "josh-hayden": 30
   },
   {
-   "player": "Lamar Jackson",
-   "team": "BAL",
-   "points": 26.3,
-   "finish": 3.5,
-   "played": true,
-   "kiorkof": 2,
-   "josh-hayden": 1
-  },
-  {
    "player": "Drake Maye",
    "team": "NE",
    "points": 26.3,
@@ -428,6 +469,15 @@
    "played": true,
    "kiorkof": 14,
    "josh-hayden": 14
+  },
+  {
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "points": 26.3,
+   "finish": 3.5,
+   "played": true,
+   "kiorkof": 2,
+   "josh-hayden": 1
   },
   {
    "player": "Dak Prescott",
@@ -484,15 +534,6 @@
    "josh-hayden": 29
   },
   {
-   "player": "Bo Nix",
-   "team": "DEN",
-   "points": 21.24,
-   "finish": 11.5,
-   "played": true,
-   "kiorkof": 11,
-   "josh-hayden": 10
-  },
-  {
    "player": "Trevor Lawrence",
    "team": "JAX",
    "points": 21.24,
@@ -500,6 +541,15 @@
    "played": true,
    "kiorkof": 13,
    "josh-hayden": 15
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "points": 21.24,
+   "finish": 11.5,
+   "played": true,
+   "kiorkof": 11,
+   "josh-hayden": 10
   },
   {
    "player": "Jordan Love",

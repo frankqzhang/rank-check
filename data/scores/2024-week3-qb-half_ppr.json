@@ -269,7 +269,32 @@
     "lean": 2.5,
     "gap": 8.5
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 8.19,
+   "gap_total": 153.58,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jalen Hurts",
+     "rank": 2,
+     "finish": 24.0,
+     "gap": 19.5
+    },
+    {
+     "player": "Anthony Richardson Sr.",
+     "rank": 8,
+     "finish": 31.0,
+     "gap": 17.3
+    },
+    {
+     "player": "C.J. Stroud",
+     "rank": 7,
+     "finish": 25.0,
+     "gap": 12.5
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -364,7 +389,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 8.5
-   }
+   },
+   "accuracy_gap": 8.26,
+   "gap_total": 154.92,
+   "gap_weight": 18.75,
+   "gap_pool": 23,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Derek Carr",
+     "rank": 5,
+     "finish": 29.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Anthony Richardson Sr.",
+     "rank": 9,
+     "finish": 31.0,
+     "gap": 16.2
+    },
+    {
+     "player": "Jalen Hurts",
+     "rank": 4,
+     "finish": 24.0,
+     "gap": 15.3
+    }
+   ]
   }
  ],
  "players": [

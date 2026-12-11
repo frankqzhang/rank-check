@@ -285,27 +285,6 @@
    ]
   },
   {
-   "player": "Josh Jacobs",
-   "consensus": 4.8,
-   "finish": 19.0,
-   "points": 13.5,
-   "kind": "bust",
-   "ranks": {
-    "josh-hayden": 5,
-    "kiorkof": 4,
-    "ffr": 4,
-    "flock": 6
-   },
-   "right": [
-    "josh-hayden",
-    "flock"
-   ],
-   "wrong": [
-    "kiorkof",
-    "ffr"
-   ]
-  },
-  {
    "player": "Breece Hall",
    "consensus": 18.2,
    "finish": 4.0,
@@ -323,6 +302,27 @@
     "flock"
    ],
    "wrong": [
+    "ffr"
+   ]
+  },
+  {
+   "player": "Josh Jacobs",
+   "consensus": 4.8,
+   "finish": 19.0,
+   "points": 13.5,
+   "kind": "bust",
+   "ranks": {
+    "josh-hayden": 5,
+    "kiorkof": 4,
+    "ffr": 4,
+    "flock": 6
+   },
+   "right": [
+    "josh-hayden",
+    "flock"
+   ],
+   "wrong": [
+    "kiorkof",
     "ffr"
    ]
   },
@@ -515,7 +515,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 17.8
-   }
+   },
+   "accuracy_gap": 6.67,
+   "gap_total": 229.27,
+   "gap_weight": 34.38,
+   "gap_pool": 40,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 1,
+     "finish": 36.5,
+     "gap": 27.3
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Quinshon Judkins",
+     "rank": 12,
+     "finish": 41.0,
+     "gap": 11.1
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -618,7 +643,32 @@
     "hit": false,
     "lean": 0.8,
     "gap": 17.8
-   }
+   },
+   "accuracy_gap": 6.39,
+   "gap_total": 219.59,
+   "gap_weight": 34.38,
+   "gap_pool": 40,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 36.5,
+     "gap": 22.0
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Quinshon Judkins",
+     "rank": 13,
+     "finish": 41.0,
+     "gap": 10.4
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -721,7 +771,32 @@
     "hit": false,
     "lean": 6.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 6.93,
+   "gap_total": 238.13,
+   "gap_weight": 34.38,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 36.5,
+     "gap": 22.0
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Breece Hall",
+     "rank": 24,
+     "finish": 4.0,
+     "gap": 13.3
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -824,7 +899,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 13.5
-   }
+   },
+   "accuracy_gap": 6.87,
+   "gap_total": 236.0,
+   "gap_weight": 34.38,
+   "gap_pool": 40,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Bijan Robinson",
+     "rank": 2,
+     "finish": 36.5,
+     "gap": 22.0
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 15.6
+    },
+    {
+     "player": "Jordan Mason",
+     "rank": 11,
+     "finish": 56.0,
+     "gap": 15.1
+    }
+   ]
   }
  ],
  "players": [
@@ -1269,17 +1369,6 @@
    "flock": 38
   },
   {
-   "player": "Jordan Mason",
-   "team": "MIN",
-   "points": 1.6,
-   "finish": 56.0,
-   "played": true,
-   "josh-hayden": 20,
-   "kiorkof": 11,
-   "ffr": 16,
-   "flock": 20
-  },
-  {
    "player": "Ray Davis",
    "team": "BUF",
    "points": 1.6,
@@ -1289,6 +1378,17 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 47
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "points": 1.6,
+   "finish": 56.0,
+   "played": true,
+   "josh-hayden": 20,
+   "kiorkof": 11,
+   "ffr": 16,
+   "flock": 20
   },
   {
    "player": "Jerome Ford",
@@ -1313,17 +1413,6 @@
    "flock": 41
   },
   {
-   "player": "Justice Hill",
-   "team": "BAL",
-   "points": 0.2,
-   "finish": 71.0,
-   "played": true,
-   "josh-hayden": null,
-   "kiorkof": null,
-   "ffr": null,
-   "flock": 34
-  },
-  {
    "player": "Chris Rodriguez Jr.",
    "team": "WAS",
    "points": 0.2,
@@ -1333,6 +1422,17 @@
    "kiorkof": null,
    "ffr": null,
    "flock": 37
+  },
+  {
+   "player": "Justice Hill",
+   "team": "BAL",
+   "points": 0.2,
+   "finish": 71.0,
+   "played": true,
+   "josh-hayden": null,
+   "kiorkof": null,
+   "ffr": null,
+   "flock": 34
   },
   {
    "player": "Brian Robinson Jr.",

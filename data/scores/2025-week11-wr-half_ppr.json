@@ -581,7 +581,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 21.0
-   }
+   },
+   "accuracy_gap": 8.94,
+   "gap_total": 329.38,
+   "gap_weight": 36.83,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 56.0,
+     "gap": 22.2
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 24,
+     "finish": 1.0,
+     "gap": 20.4
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "rank": 1,
+     "finish": 10.0,
+     "gap": 14.8
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -687,7 +712,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 19.0
-   }
+   },
+   "accuracy_gap": 8.79,
+   "gap_total": 323.79,
+   "gap_weight": 36.83,
+   "gap_pool": 45,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 56.0,
+     "gap": 27.0
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 18,
+     "finish": 1.0,
+     "gap": 18.4
+    },
+    {
+     "player": "Rashee Rice",
+     "rank": 4,
+     "finish": 38.0,
+     "gap": 14.9
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -790,7 +840,32 @@
     "hit": false,
     "lean": 3.0,
     "gap": 23.0
-   }
+   },
+   "accuracy_gap": 9.19,
+   "gap_total": 338.52,
+   "gap_weight": 36.83,
+   "gap_pool": 45,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 56.0,
+     "gap": 27.0
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 25,
+     "finish": 1.0,
+     "gap": 20.7
+    },
+    {
+     "player": "Jaylen Waddle",
+     "rank": 5,
+     "finish": 40.0,
+     "gap": 13.7
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -895,7 +970,32 @@
     "hit": false,
     "lean": 6.5,
     "gap": 23.5
-   }
+   },
+   "accuracy_gap": 9.16,
+   "gap_total": 337.22,
+   "gap_weight": 36.83,
+   "gap_pool": 45,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 56.0,
+     "gap": 27.0
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "rank": 35,
+     "finish": 1.0,
+     "gap": 23.3
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "rank": 5,
+     "finish": 51.0,
+     "gap": 15.6
+    }
+   ]
   }
  ],
  "players": [
@@ -1494,17 +1594,6 @@
    "kiorkof": 29
   },
   {
-   "player": "Kendrick Bourne",
-   "team": "SF",
-   "points": 0,
-   "finish": 130.0,
-   "played": true,
-   "josh-hayden": null,
-   "flock": 51,
-   "ffr": null,
-   "kiorkof": null
-  },
-  {
    "player": "Olamide Zaccheaus",
    "team": "CHI",
    "points": 0,
@@ -1512,6 +1601,17 @@
    "played": true,
    "josh-hayden": null,
    "flock": 53,
+   "ffr": null,
+   "kiorkof": null
+  },
+  {
+   "player": "Kendrick Bourne",
+   "team": "SF",
+   "points": 0,
+   "finish": 130.0,
+   "played": true,
+   "josh-hayden": null,
+   "flock": 51,
    "ffr": null,
    "kiorkof": null
   },
@@ -1527,15 +1627,15 @@
    "kiorkof": 22
   },
   {
-   "player": "Darius Slayton",
+   "player": "Kayshon Boutte",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
    "josh-hayden": null,
-   "flock": 56,
-   "ffr": null,
-   "kiorkof": 36
+   "flock": null,
+   "ffr": 30,
+   "kiorkof": null
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -1549,17 +1649,6 @@
    "kiorkof": null
   },
   {
-   "player": "Kayshon Boutte",
-   "team": null,
-   "points": null,
-   "finish": null,
-   "played": false,
-   "josh-hayden": null,
-   "flock": null,
-   "ffr": 30,
-   "kiorkof": null
-  },
-  {
    "player": "Keon Coleman",
    "team": null,
    "points": null,
@@ -1569,6 +1658,17 @@
    "flock": 57,
    "ffr": null,
    "kiorkof": null
+  },
+  {
+   "player": "Darius Slayton",
+   "team": null,
+   "points": null,
+   "finish": null,
+   "played": false,
+   "josh-hayden": null,
+   "flock": 56,
+   "ffr": null,
+   "kiorkof": 36
   },
   {
    "player": "Rashod Bateman",

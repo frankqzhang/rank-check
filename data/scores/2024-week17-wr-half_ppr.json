@@ -17,8 +17,8 @@
   "Jordan Addison",
   "Tyreek Hill",
   "Ja'Marr Chase",
-  "Garrett Wilson",
   "Drake London",
+  "Garrett Wilson",
   "Courtland Sutton",
   "Justin Jefferson",
   "A.J. Brown",
@@ -168,23 +168,6 @@
    ]
   },
   {
-   "player": "George Pickens",
-   "consensus": 25.5,
-   "finish": 54.0,
-   "points": 6.5,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": null,
-    "ffr": 20
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "DK Metcalf",
    "consensus": 29.5,
    "finish": 58.0,
@@ -199,6 +182,23 @@
    ],
    "wrong": [
     "kiorkof"
+   ]
+  },
+  {
+   "player": "George Pickens",
+   "consensus": 25.5,
+   "finish": 54.0,
+   "points": 6.5,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": null,
+    "ffr": 20
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr"
    ]
   },
   {
@@ -330,14 +330,14 @@
    ]
   },
   {
-   "player": "Jalen McMillan",
-   "consensus": 28.0,
-   "finish": 12.0,
-   "points": 20.5,
+   "player": "Adam Thielen",
+   "consensus": 22.0,
+   "finish": 6.0,
+   "points": 25.5,
    "kind": "breakout",
    "ranks": {
-    "kiorkof": 25,
-    "ffr": null
+    "kiorkof": 19,
+    "ffr": 25
    },
    "right": [
     "kiorkof"
@@ -347,14 +347,14 @@
    ]
   },
   {
-   "player": "Adam Thielen",
-   "consensus": 22.0,
-   "finish": 6.0,
-   "points": 25.5,
+   "player": "Jalen McMillan",
+   "consensus": 28.0,
+   "finish": 12.0,
+   "points": 20.5,
    "kind": "breakout",
    "ranks": {
-    "kiorkof": 19,
-    "ffr": 25
+    "kiorkof": 25,
+    "ffr": null
    },
    "right": [
     "kiorkof"
@@ -381,23 +381,6 @@
    ]
   },
   {
-   "player": "Puka Nacua",
-   "consensus": 3.5,
-   "finish": 16.0,
-   "points": 17.9,
-   "kind": "bust",
-   "ranks": {
-    "kiorkof": 4,
-    "ffr": 3
-   },
-   "right": [
-    "kiorkof"
-   ],
-   "wrong": [
-    "ffr"
-   ]
-  },
-  {
    "player": "Jauan Jennings",
    "consensus": 27.0,
    "finish": 39.5,
@@ -412,6 +395,23 @@
    ],
    "wrong": [
     "kiorkof"
+   ]
+  },
+  {
+   "player": "Puka Nacua",
+   "consensus": 3.5,
+   "finish": 16.0,
+   "points": 17.9,
+   "kind": "bust",
+   "ranks": {
+    "kiorkof": 4,
+    "ffr": 3
+   },
+   "right": [
+    "kiorkof"
+   ],
+   "wrong": [
+    "ffr"
    ]
   }
  ],
@@ -499,17 +499,42 @@
     "gap": 19.5
    },
    "best_breakout_call": {
-    "player": "Jalen McMillan",
-    "rank": 25,
-    "consensus": 28.0,
-    "finish": 12.0,
-    "points": 20.5,
+    "player": "Adam Thielen",
+    "rank": 19,
+    "consensus": 22.0,
+    "finish": 6.0,
+    "points": 25.5,
     "kind": "breakout",
     "hit": true,
     "lean": 3.0,
     "gap": 16.0
    },
-   "worst_breakout_call": null
+   "worst_breakout_call": null,
+   "accuracy_gap": 7.55,
+   "gap_total": 269.92,
+   "gap_weight": 35.77,
+   "gap_pool": 43,
+   "gap_penalties": 2,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 23.0,
+     "gap": 19.6
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 29.0,
+     "gap": 17.4
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 10,
+     "finish": 113.0,
+     "gap": 17.3
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -595,16 +620,41 @@
    },
    "best_breakout_call": null,
    "worst_breakout_call": {
-    "player": "Jalen McMillan",
-    "rank": null,
-    "consensus": 28.0,
-    "finish": 12.0,
-    "points": 20.5,
+    "player": "Adam Thielen",
+    "rank": 25,
+    "consensus": 22.0,
+    "finish": 6.0,
+    "points": 25.5,
     "kind": "breakout",
     "hit": false,
     "lean": 3.0,
     "gap": 16.0
-   }
+   },
+   "accuracy_gap": 8.13,
+   "gap_total": 290.73,
+   "gap_weight": 35.77,
+   "gap_pool": 43,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 23.0,
+     "gap": 19.6
+    },
+    {
+     "player": "Terry McLaurin",
+     "rank": 9,
+     "finish": 113.0,
+     "gap": 17.9
+    },
+    {
+     "player": "Justin Jefferson",
+     "rank": 2,
+     "finish": 29.0,
+     "gap": 17.4
+    }
+   ]
   }
  ],
  "players": [
@@ -753,15 +803,6 @@
    "ffr": null
   },
   {
-   "player": "Garrett Wilson",
-   "team": "NYJ",
-   "points": 14.1,
-   "finish": 25.5,
-   "played": true,
-   "kiorkof": 31,
-   "ffr": 17
-  },
-  {
    "player": "Drake London",
    "team": "ATL",
    "points": 14.1,
@@ -769,6 +810,15 @@
    "played": true,
    "kiorkof": 21,
    "ffr": 21
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "points": 14.1,
+   "finish": 25.5,
+   "played": true,
+   "kiorkof": 31,
+   "ffr": 17
   },
   {
    "player": "Courtland Sutton",

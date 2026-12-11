@@ -411,7 +411,32 @@
     "hit": false,
     "lean": 2.2,
     "gap": 13.8
-   }
+   },
+   "accuracy_gap": 6.03,
+   "gap_total": 199.88,
+   "gap_weight": 33.12,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Jonah Coleman",
+     "rank": 3,
+     "finish": 25.0,
+     "gap": 16.0
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 24,
+     "finish": 3.0,
+     "gap": 13.6
+    },
+    {
+     "player": "Chase Brown",
+     "rank": 11,
+     "finish": 49.0,
+     "gap": 12.9
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -514,7 +539,32 @@
     "hit": false,
     "lean": 4.2,
     "gap": 24.8
-   }
+   },
+   "accuracy_gap": 5.71,
+   "gap_total": 189.05,
+   "gap_weight": 33.12,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": null,
+     "finish": 3.0,
+     "gap": 15.8
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 14,
+     "finish": 71.0,
+     "gap": 13.8
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 12.6
+    }
+   ]
   },
   {
    "id": "kiorkof",
@@ -619,7 +669,32 @@
     "hit": false,
     "lean": 4.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 5.57,
+   "gap_total": 184.47,
+   "gap_weight": 33.12,
+   "gap_pool": 37,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 26,
+     "finish": 3.0,
+     "gap": 14.3
+    },
+    {
+     "player": "Emmett Johnson",
+     "rank": 2,
+     "finish": 13.0,
+     "gap": 12.6
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 17,
+     "finish": 71.0,
+     "gap": 12.2
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -715,7 +790,32 @@
     "hit": false,
     "lean": 5.0,
     "gap": 15.0
-   }
+   },
+   "accuracy_gap": 5.76,
+   "gap_total": 190.93,
+   "gap_weight": 33.12,
+   "gap_pool": 37,
+   "gap_penalties": 1,
+   "biggest_gaps": [
+    {
+     "player": "Rhamondre Stevenson",
+     "rank": 29,
+     "finish": 3.0,
+     "gap": 15.0
+    },
+    {
+     "player": "Christian McCaffrey",
+     "rank": 2,
+     "finish": 14.0,
+     "gap": 13.3
+    },
+    {
+     "player": "Saquon Barkley",
+     "rank": 16,
+     "finish": 71.0,
+     "gap": 12.8
+    }
+   ]
   }
  ],
  "players": [

@@ -9,8 +9,8 @@
   "Rome Odunze",
   "Jaxon Smith-Njigba",
   "Zay Flowers",
-  "Amon-Ra St. Brown",
   "Carnell Tate",
+  "Amon-Ra St. Brown",
   "CeeDee Lamb",
   "Chris Olave",
   "Christian Watson",
@@ -394,27 +394,6 @@
    ]
   },
   {
-   "player": "Justin Jefferson",
-   "consensus": 7.0,
-   "finish": 22.0,
-   "points": 11.4,
-   "kind": "bust",
-   "ranks": {
-    "ffr": 12,
-    "flock": 5,
-    "josh-hayden": 5,
-    "kiorkof": 6
-   },
-   "right": [
-    "ffr"
-   ],
-   "wrong": [
-    "flock",
-    "josh-hayden",
-    "kiorkof"
-   ]
-  },
-  {
    "player": "Caleb Douglas",
    "consensus": 30.5,
    "finish": 45.5,
@@ -432,6 +411,27 @@
    ],
    "wrong": [
     "flock",
+    "kiorkof"
+   ]
+  },
+  {
+   "player": "Justin Jefferson",
+   "consensus": 7.0,
+   "finish": 22.0,
+   "points": 11.4,
+   "kind": "bust",
+   "ranks": {
+    "ffr": 12,
+    "flock": 5,
+    "josh-hayden": 5,
+    "kiorkof": 6
+   },
+   "right": [
+    "ffr"
+   ],
+   "wrong": [
+    "flock",
+    "josh-hayden",
     "kiorkof"
    ]
   }
@@ -542,7 +542,32 @@
     "hit": false,
     "lean": 1.5,
     "gap": 15.5
-   }
+   },
+   "accuracy_gap": 6.93,
+   "gap_total": 264.62,
+   "gap_weight": 38.21,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 3,
+     "finish": 82.5,
+     "gap": 22.4
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 17,
+     "finish": 1.0,
+     "gap": 17.8
+    },
+    {
+     "player": "Matthew Golden",
+     "rank": 9,
+     "finish": 62.5,
+     "gap": 13.8
+    }
+   ]
   },
   {
    "id": "flock",
@@ -649,7 +674,32 @@
     "hit": false,
     "lean": 3.2,
     "gap": 22.8
-   }
+   },
+   "accuracy_gap": 6.91,
+   "gap_total": 263.9,
+   "gap_weight": 38.21,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 82.5,
+     "gap": 29.6
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 16,
+     "finish": 1.0,
+     "gap": 17.5
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 29,
+     "finish": 3.0,
+     "gap": 14.4
+    }
+   ]
   },
   {
    "id": "josh-hayden",
@@ -756,7 +806,32 @@
     "hit": false,
     "lean": 2.5,
     "gap": 20.0
-   }
+   },
+   "accuracy_gap": 7.12,
+   "gap_total": 272.07,
+   "gap_weight": 38.21,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 1,
+     "finish": 82.5,
+     "gap": 29.6
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 19,
+     "finish": 1.0,
+     "gap": 18.5
+    },
+    {
+     "player": "Rome Odunze",
+     "rank": 24,
+     "finish": 3.0,
+     "gap": 13.0
+    }
+   ]
   },
   {
    "id": "ffr",
@@ -863,7 +938,32 @@
     "hit": false,
     "lean": 3.5,
     "gap": 17.5
-   }
+   },
+   "accuracy_gap": 7.22,
+   "gap_total": 276.01,
+   "gap_weight": 38.21,
+   "gap_pool": 47,
+   "gap_penalties": 0,
+   "biggest_gaps": [
+    {
+     "player": "Ja'Marr Chase",
+     "rank": 2,
+     "finish": 82.5,
+     "gap": 24.9
+    },
+    {
+     "player": "DeVonta Smith",
+     "rank": 22,
+     "finish": 1.0,
+     "gap": 19.6
+    },
+    {
+     "player": "Luther Burden III",
+     "rank": 6,
+     "finish": 52.5,
+     "gap": 14.6
+    }
+   ]
   }
  ],
  "players": [
@@ -923,17 +1023,6 @@
    "kiorkof": 14
   },
   {
-   "player": "Amon-Ra St. Brown",
-   "team": "DET",
-   "points": 18.1,
-   "finish": 7.5,
-   "played": true,
-   "ffr": 4,
-   "flock": 4,
-   "josh-hayden": 4,
-   "kiorkof": 4
-  },
-  {
    "player": "Carnell Tate",
    "team": "TEN",
    "points": 18.1,
@@ -945,15 +1034,15 @@
    "kiorkof": 23
   },
   {
-   "player": "Emeka Egbuka",
-   "team": "TB",
-   "points": 16.9,
-   "finish": 10.0,
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "points": 18.1,
+   "finish": 7.5,
    "played": true,
-   "ffr": null,
-   "flock": 29,
-   "josh-hayden": 33,
-   "kiorkof": 30
+   "ffr": 4,
+   "flock": 4,
+   "josh-hayden": 4,
+   "kiorkof": 4
   },
   {
    "player": "CeeDee Lamb",
@@ -965,6 +1054,17 @@
    "flock": 2,
    "josh-hayden": 3,
    "kiorkof": 2
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "points": 16.9,
+   "finish": 10.0,
+   "played": true,
+   "ffr": null,
+   "flock": 29,
+   "josh-hayden": 33,
+   "kiorkof": 30
   },
   {
    "player": "Chris Olave",
@@ -1275,17 +1375,6 @@
    "kiorkof": 7
   },
   {
-   "player": "Rashee Rice",
-   "team": "KC",
-   "points": 2.9,
-   "finish": 70.0,
-   "played": true,
-   "ffr": 21,
-   "flock": 21,
-   "josh-hayden": 24,
-   "kiorkof": 29
-  },
-  {
    "player": "Tre Tucker",
    "team": "LV",
    "points": 2.9,
@@ -1295,6 +1384,17 @@
    "flock": 40,
    "josh-hayden": null,
    "kiorkof": null
+  },
+  {
+   "player": "Rashee Rice",
+   "team": "KC",
+   "points": 2.9,
+   "finish": 70.0,
+   "played": true,
+   "ffr": 21,
+   "flock": 21,
+   "josh-hayden": 24,
+   "kiorkof": 29
   },
   {
    "player": "DJ Moore",
@@ -1385,15 +1485,15 @@
    "kiorkof": null
   },
   {
-   "player": "Parker Washington",
+   "player": "Tee Higgins",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "ffr": 32,
-   "flock": 48,
-   "josh-hayden": 39,
-   "kiorkof": 34
+   "ffr": 31,
+   "flock": 49,
+   "josh-hayden": 40,
+   "kiorkof": 35
   },
   {
    "player": "Denzel Boston",
@@ -1407,15 +1507,15 @@
    "kiorkof": 36
   },
   {
-   "player": "Tee Higgins",
+   "player": "Parker Washington",
    "team": null,
    "points": null,
    "finish": null,
    "played": false,
-   "ffr": 31,
-   "flock": 49,
-   "josh-hayden": 40,
-   "kiorkof": 35
+   "ffr": 32,
+   "flock": 48,
+   "josh-hayden": 39,
+   "kiorkof": 34
   }
  ]
 }
