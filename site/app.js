@@ -65,10 +65,33 @@ function chips() {
 }
 
 // ---------- summary page ----------
+// the newest season is the one still being played
+const LIVE = () => season === SEASONS[0];
+const names = ids => { const n = ids.map(id => `${chip(id)}<b>${esc(C(id).name)}</b>`); return n.length < 3 ? n.join(' and ') : n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1]; };
+
+// the answer up front: who leads, by how much, and what the number means
+function verdict() {
+  const lb = LB().filter(r => sc(r) != null);
+  if (!lb.length) return '';
+  const top = sc(lb[0]), lead = lb.filter(r => rate(sc(r)) === rate(top)), next = lb[lead.length];
+  const when = LIVE() ? `through week ${P.weeks[P.weeks.length - 1].week}` : `in ${D.season}`;
+  let t = lead.length > 1 ? `${names(lead.map(r => r.id))} are tied for first ${when} at <b>${rate(top)}</b>.`
+    : `${names([lb[0].id])} ${LIVE() ? 'leads' : 'finished first'} ${when} with <b>${rate(top)}</b>`
+      + (next ? `, ${((top - sc(next)) * 100).toFixed(1)} points ahead of ${esc(C(next.id).name)}.` : '.');
+  t += BAL() ? ' That\'s how often a board called the week\'s surprises right, with breakouts and busts counting equally.'
+    : ' That\'s how often a board saw a breakout coming: it ranked the player above the consensus before his big week.';
+  t += top >= .5 ? ' A coin flip gets 50%.' : ` Nobody ${LIVE() ? 'is beating' : 'beat'} a coin flip (50%)${LIVE() ? ' yet' : ''}.`;
+  // a leader with few boards may just have had a lucky stretch; say so
+  const n = P.weeks.length;
+  lead.forEach(r => { if (r.weeks_scored < n * .75) t += ` ${esc(C(r.id).name)} posted ${N()[0]} rankings in only ${r.weeks_scored} of the ${n} weeks.`; });
+  return t;
+}
+
 function hero() {
   const lb = LB();
-  $('#title').textContent = `${D.season} ${N()[0]} rankings`;
-  $('#chart-title').textContent = BAL() ? 'Balanced score by week' : 'Breakouts called right, by week';
+  $('#title').textContent = `Who ${LIVE() ? 'ranks' : 'ranked'} ${D.season} ${N()[1]} best?`;
+  $('#verdict').innerHTML = verdict();
+  $('#chart-title').textContent = BAL() ? 'Season score after each week' : 'Breakouts called right, season to date';
   $('#scoreboard').innerHTML = lb.map((r, i) => `<div class="sb${i ? '' : ' lead'}"><span class="pos">${i + 1}</span>
     <span class="who">${chip(r.id)}<a href="${esc(C(r.id).channel_url)}">${esc(C(r.id).name)}</a></span>
     <span class="big">${rate(sc(r))}</span>
@@ -103,16 +126,29 @@ function weekWinner(w) {
   return Object.keys(s).filter(id => sc(s[id]) === best);
 }
 
+// the season race: each ranker's score on every call from the first week through week w, pooled the way the
+// season standings pool them, so the last point is the standings number
+function race() {
+  const out = {};
+  IDS().forEach(id => { const b = [0, 0], u = [0, 0]; let any = false; out[id] = {};
+    P.weeks.forEach(x => { const s = x.scores[fmt][id];
+      if (s) { any = true; b[0] += s.breakout_calls[0]; b[1] += s.breakout_calls[1]; u[0] += s.bust_calls[0]; u[1] += s.bust_calls[1]; }
+      const br = hmRate(b), bu = hmRate(u), both = [br, bu].filter(v => v >= 0);
+      out[id][x.week] = !any ? null : BAL() ? (both.length ? both.reduce((p, q) => p + q) / both.length : null) : (br < 0 ? null : br); }); });
+  return out;
+}
+
 function drawChart() {
   const box = $('#chart'); if (!box || !D) return;
   const svg = box.querySelector('svg'), Wd = box.clientWidth, H = box.clientHeight;
   if (!Wd) return;
-  const lb = LB(), wks = P.weeks.map(w => w.week), narrow = Wd < 520;
-  const vals = lb.flatMap(r => wks.map(w => acc(r, w))).filter(v => v != null);
+  const lb = LB(), wks = P.weeks.map(w => w.week), narrow = Wd < 520, R = race();
+  const cum = (r, w) => R[r.id]?.[w] ?? null, had = (r, w) => !!W(w).scores[fmt][r.id];
+  const vals = lb.flatMap(r => wks.map(w => cum(r, w))).filter(v => v != null);
   const vmin = Math.min(...vals, .5), vmax = Math.max(...vals, .5), st = vmax - vmin > .35 ? .1 : .05;
   const k0 = Math.max(0, Math.floor((vmin - .02) / st)), k1 = Math.min(Math.round(1 / st), Math.ceil((vmax + .02) / st));
   const lo = k0 * st, hi = k1 * st;
-  const m = {l: 40, r: narrow ? 52 : 104, t: 12, b: 62};
+  const m = {l: 40, r: narrow ? 52 : 150, t: 12, b: 62};
   const x = w => m.l + (wks.indexOf(w) + .5) * (Wd - m.l - m.r) / wks.length;
   const y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
   const step = (Wd - m.l - m.r) / wks.length;
@@ -125,14 +161,15 @@ function drawChart() {
   g += `<text x="${m.l - 6}" y="${H - 14}" text-anchor="end">Best</text>`;
   wks.forEach(w => { const win = weekWinner(w), bw = Math.min(16, step - 4) / Math.max(1, win.length);
     win.forEach((id, k) => g += `<rect x="${x(w) - Math.min(16, step - 4) / 2 + k * bw}" y="${H - 26}" width="${bw - (win.length > 1 ? 1 : 0)}" height="16" rx="3" style="fill:${col(id)}"><title>Week ${w}: ${esc(C(id).name)}</title></rect>`); });
-  IDS().forEach(id => { const c = C(id), r = lb.find(z => z.id === id); let d = '', pen = false;
-    wks.forEach(w => { const v = acc(r, w); if (v == null) { pen = false; return; } d += `${pen ? 'L' : 'M'}${x(w)},${y(v)}`; pen = true; });
+  // the running score carries across a week a ranker skipped; dots mark the weeks they posted a board
+  IDS().forEach(id => { const c = C(id), r = lb.find(z => z.id === id); let d = '';
+    wks.forEach(w => { const v = cum(r, w); if (v != null) d += `${d ? 'L' : 'M'}${x(w)},${y(v)}`; });
     g += `<path class="line" d="${d}" fill="none" style="stroke:${col(c.id)}" stroke-width="2" stroke-linejoin="round"/>`;
-    g += wks.filter(w => acc(r, w) != null).map(w => `<circle cx="${x(w)}" cy="${y(acc(r, w))}" r="4" style="fill:${col(c.id)};stroke:var(--bg)" stroke-width="2"/>`).join(''); });
-  const last = wks[wks.length - 1], lastVal = r => { for (let i = wks.length - 1; i >= 0; i--) if (acc(r, wks[i]) != null) return acc(r, wks[i]); return .5; };
-  const ends = lb.map(r => ({id: r.id, y: y(lastVal(r))})).sort((a, b) => a.y - b.y);
+    g += wks.filter(w => had(r, w) && cum(r, w) != null).map(w => `<circle cx="${x(w)}" cy="${y(cum(r, w))}" r="4" style="fill:${col(c.id)};stroke:var(--bg)" stroke-width="2"/>`).join(''); });
+  const last = wks[wks.length - 1];
+  const ends = lb.filter(r => cum(r, last) != null).map(r => ({id: r.id, v: cum(r, last), y: y(cum(r, last))})).sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) ends[i].y = Math.max(ends[i].y, ends[i - 1].y + 16);
-  ends.forEach(e => g += `<text x="${x(last) + 10}" y="${e.y + 4}" style="fill:var(--ink)">${esc(narrow || C(e.id).name.length > 14 ? C(e.id).abbr : C(e.id).name)}</text>`);
+  ends.forEach(e => g += `<text x="${x(last) + 10}" y="${e.y + 4}"><tspan style="fill:var(--ink)">${esc(narrow || C(e.id).name.length > 14 ? C(e.id).abbr : C(e.id).name)}</tspan>${narrow ? '' : ' ' + rate(e.v)}</text>`);
   g += wks.map(w => `<rect data-w="${w}" x="${x(w) - step / 2}" y="${m.t}" width="${step}" height="${H - m.t}" fill="transparent" style="cursor:pointer"/>`).join('');
   g += `<line id="xh" y1="${m.t}" y2="${H - m.b}" style="stroke:var(--mute)" visibility="hidden"/>`;
   svg.innerHTML = g;
@@ -140,10 +177,9 @@ function drawChart() {
   svg.querySelectorAll('rect[data-w]').forEach(r => {
     const w = +r.dataset.w, show = () => {
       const xh = svg.querySelector('#xh'); xh.setAttribute('x1', x(w)); xh.setAttribute('x2', x(w)); xh.setAttribute('visibility', 'visible');
-      const s = W(w).scores[fmt], rows = lb.map(z => [z.id, acc(z, w)]).sort((a, b) => (b[1] ?? -1) - (a[1] ?? -1)), win = weekWinner(w);
-      const [tb, tu] = kinds(W(w).surprises[fmt]), x2 = id => s[id].breakout_calls;
-      tip.innerHTML = `<b>Week ${w}: ${BAL() ? `${plural(tb, 'breakout', 'breakouts')}, ${plural(tu, 'bust', 'busts')}` : plural(tb, 'breakout', 'breakouts')}</b>` + rows.map(([id, v]) =>
-        `<div>${chip(id)}${esc(C(id).name)}${win.includes(id) ? ' ★' : ''}<em>${rate(v)}${BAL() ? '' : ` · ${x2(id)[0]} of ${x2(id)[0] + x2(id)[1]}`}</em></div>`).join('');
+      const rows = lb.map(z => [z.id, cum(z, w), acc(z, w)]).sort((a, b) => (b[1] ?? -1) - (a[1] ?? -1)), win = weekWinner(w);
+      tip.innerHTML = `<b>Through week ${w}</b><div class="th"><em>Season</em><em class="w">Wk ${w}</em></div>` + rows.map(([id, v, wv]) =>
+        `<div>${chip(id)}${esc(C(id).name)}${win.includes(id) ? ' ★' : ''}<em>${rate(v)}</em><em class="w">${rate(wv)}</em></div>`).join('');
       tip.hidden = false; const tw = tip.offsetWidth; tip.style.left = (x(w) + 14 + tw > Wd ? x(w) - 14 - tw : x(w) + 14) + 'px'; tip.style.top = m.t + 'px'; };
     r.addEventListener('mouseenter', show); r.addEventListener('focus', show);
     r.addEventListener('mouseleave', () => { tip.hidden = true; svg.querySelector('#xh')?.setAttribute('visibility', 'hidden'); });
@@ -151,7 +187,44 @@ function drawChart() {
   });
 }
 
+// ---------- the week's stories: best call, worst miss, biggest surprise ----------
+const HEADSHOT = id => `https://sleepercdn.com/content/nfl/players/thumb/${encodeURIComponent(id)}.jpg`;
+const initials = n => n.replace(/\b(Jr|Sr|II|III|IV)\.?$/g, '').trim().split(/\s+/).map(w => w[0]).filter(Boolean).slice(0, 2).join('').toUpperCase();
+const slot = f => Number.isInteger(f) ? `${pos}${f}` : `${pos}${Math.floor(f)} (tied)`;
+
+function stories() {
+  const wk = W(week), s = wk.scores[fmt], ids = IDS().filter(id => s[id]);
+  const who = Object.fromEntries(wk.players.map(p => [p.n, p]));
+  const [bestKey, worstKey] = BAL() ? ['best_call', 'worst_call'] : ['best_breakout_call', 'worst_breakout_call'];
+  // the boldest call: the one furthest from the consensus (then the bigger surprise); rankers who made the same call share it
+  const boldest = k => { let top = null;
+    ids.forEach(id => { const c = s[id][k]; if (!c) return;
+      if (!top || c.lean > top.c.lean || (c.lean === top.c.lean && c.gap > top.c.gap)) top = {c, ids: [id]};
+      else if (c.player === top.c.player && c.lean === top.c.lean && c.rank === top.c.rank) top.ids.push(id); });
+    return top; };
+  const face = name => { const p = who[name];
+    return `<span class="face" aria-hidden="true">${esc(initials(name))}${p?.id ? `<img src="${HEADSHOT(p.id)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</span>`; };
+  const head = (tag, name, pts) => `<p class="tag">${tag}</p><div class="pl">${face(name)}<div><b>${esc(name)}</b><small>${esc(who[name]?.t || '')}${who[name]?.t ? ' · ' : ''}${Number(pts).toFixed(1)} pts</small></div></div>`;
+  const told = (x, ids) => { const up = (x.kind === 'breakout') === x.hit, their = ids.length > 1 ? 'their boards' : 'their board';
+    const said = x.rank == null ? `${names(ids)} left ${esc(x.player)} off ${their}`
+      : `${names(ids)} ranked ${esc(x.player)} ${pos}${x.rank}, ${up ? 'above' : 'below'} the consensus (${pos}${Math.round(x.consensus)})`;
+    return `${said}. He finished ${slot(x.finish)}.`; };
+  const out = [], seen = new Set();
+  const best = boldest(bestKey), worst = boldest(worstKey);
+  if (best) { seen.add(best.c.player); out.push(`<article class="story">${head('✓ Call of the week', best.c.player, best.c.points)}<p>${told(best.c, best.ids)}</p></article>`); }
+  if (worst) { seen.add(worst.c.player); out.push(`<article class="story">${head('✗ Miss of the week', worst.c.player, worst.c.points)}<p>${told(worst.c, worst.ids)}</p></article>`); }
+  // surprises come sorted biggest first; skip a player already told above when there's another
+  const sp = wk.surprises[fmt].filter(x => BAL() || x.kind === 'breakout');
+  const big = sp.find(x => !seen.has(x.player)) || sp[0];
+  if (big) { const up = big.kind === 'breakout', right = ids.filter(id => big.right.includes(id));
+    out.push(`<article class="story">${head(up ? '↑ Biggest breakout' : '↓ Biggest bust', big.player, big.points)}<p>The consensus had ${esc(big.player)} around ${pos}${Math.round(big.consensus)}. He finished ${slot(big.finish)}. `
+      + (right.length ? `${names(right)} had him ${up ? 'higher' : 'lower'} than the consensus.` : `No board had him ${up ? 'higher' : 'lower'} than the consensus.`) + '</p></article>'); }
+  $('#stories').innerHTML = out.join('');
+  $('#stories').hidden = !out.length;
+}
+
 function summaryWeek() {
+  stories();
   const wk = W(week), s = wk.scores[fmt], sp = wk.surprises[fmt];
   const order = Object.keys(s).sort((a, b) => (sc(s[b]) ?? -1) - (sc(s[a]) ?? -1) || s[b].pairwise_accuracy_shared - s[a].pairwise_accuracy_shared);
   $('#week-title').textContent = `Week ${week}: ${weekCounts(sp)}`;

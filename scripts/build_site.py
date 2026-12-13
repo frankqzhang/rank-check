@@ -97,6 +97,7 @@ def build(season, pos):
         for pid, row in players.items():
             r = played.get(pid)
             rows.append({
+                "id": pid,  # Sleeper player id: the site's headshots are sleepercdn.com/content/nfl/players/thumb/<id>.jpg
                 "n": row["name"], "t": row["team"],
                 "pts": [round(r["stats"][f"pts_{f}"] or 0, 1) for f in FORMATS] if r else None,
                 "fin": [finish[f][pid] for f in FORMATS] if r else None,

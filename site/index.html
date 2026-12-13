@@ -8,7 +8,7 @@
 <meta name="description" content="Weekly fantasy football rankings from YouTube creators, graded against what actually happened.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=84862c033c">
+<link rel="stylesheet" href="style.css?v=18019a9a8c">
 </head>
 <body data-page="summary">
 <header class="turf band" style="padding-bottom:clamp(28px,4vw,48px)">
@@ -22,13 +22,15 @@
       <div class="seg" role="group" aria-label="Headline score"><button data-m="balanced" title="Breakouts and busts weighted equally">Balanced</button><button data-m="breakouts" title="Breakout calls only">Breakouts</button></div>
       <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
     </div>
+    <p class="pitch">We grade fantasy football YouTubers' weekly rankings against what actually happened.</p>
     <h1 id="title">Rank Check</h1>
+    <p class="verdict" id="verdict"></p>
     <p class="note" id="season-note" hidden></p>
     <div class="hero">
       <div class="panel">
-        <h3 id="chart-title">Share of surprises called right, by week</h3>
+        <h3 id="chart-title">Season score after each week</h3>
         <div class="legend" id="legend"></div>
-        <div class="fig" id="chart"><svg role="img" aria-label="Weekly share of surprises called right, by ranker"></svg></div>
+        <div class="fig" id="chart"><svg role="img" aria-label="Season score after each week, by ranker"></svg></div>
       </div>
       <div class="board" id="scoreboard"><p id="status">Loading scores…</p></div>
     </div>
@@ -47,6 +49,7 @@
     <div class="wrap">
       <div class="chips" id="chips" role="group" aria-label="Week"></div>
       <h2 id="week-title">Week</h2>
+      <div class="stories" id="stories"></div>
       <div class="cards" id="cards"></div>
       <p class="more"><a id="to-breakouts" href="breakouts.html" data-to="breakouts.html">This week's breakouts and who called each →</a><a id="to-players" href="players.html" data-to="players.html">Every ranked player this week →</a></p>
     </div>
@@ -90,6 +93,6 @@
 </main>
 
 <footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
-<script src="app.js?v=5dde253ac8"></script>
+<script src="app.js?v=627ee59cc4"></script>
 </body>
 </html>
