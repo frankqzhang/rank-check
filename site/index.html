@@ -8,7 +8,7 @@
 <meta name="description" content="Weekly fantasy football rankings from YouTube creators, graded against what actually happened.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=18019a9a8c">
+<link rel="stylesheet" href="style.css?v=3831139a6b">
 </head>
 <body data-page="summary">
 <header class="turf band" style="padding-bottom:clamp(28px,4vw,48px)">
@@ -17,8 +17,8 @@
       <a class="mark" href="./" data-home="./"><i></i>Rank Check</a>
       <nav><a href="./" data-home="./" aria-current="page">Summary</a><a href="players.html" data-to="players.html">Every player</a><a href="breakouts.html" data-to="breakouts.html">Breakouts</a><a href="#method">How it's scored</a></nav>
       <div class="segs">
-      <div class="seg" role="group" aria-label="Season"><button data-s="2026">2026</button><button data-s="2025">2025</button><button data-s="2024">2024</button></div>
-      <div class="seg" role="group" aria-label="Position"><button data-p="QB" title="Quarterbacks">QB</button><button data-p="RB" title="Running backs">RB</button><button data-p="WR" title="Wide receivers">WR</button><button data-p="TE" title="Tight ends">TE</button></div>
+      <div class="seg" role="group" aria-label="Season"><button data-s="2026">2026</button><button data-s="2025">2025</button><button data-s="2024">2024</button><button data-s="all" title="Every season" hidden>All</button></div>
+      <div class="seg" role="group" aria-label="Position"><button data-p="ALL" title="Every position pooled">Overall</button><button data-p="QB" title="Quarterbacks">QB</button><button data-p="RB" title="Running backs">RB</button><button data-p="WR" title="Wide receivers">WR</button><button data-p="TE" title="Tight ends">TE</button></div>
       <div class="seg" role="group" aria-label="Headline score"><button data-m="balanced" title="Breakouts and busts weighted equally">Balanced</button><button data-m="breakouts" title="Breakout calls only">Breakouts</button></div>
       <div class="seg" role="group" aria-label="Scoring format"><button data-f="ppr">PPR</button><button data-f="half_ppr">Half-PPR</button></div></div>
     </div>
@@ -41,6 +41,7 @@
   <section class="band" id="season">
     <div class="wrap">
       <h2 id="season-title">Season standings</h2>
+      <p class="lede" id="season-lede" hidden></p>
       <div class="scroll"><table class="stack" id="standings"></table></div>
     </div>
   </section>
@@ -75,6 +76,10 @@
             <li><b>Top-12 points</b>: total points scored by a ranker's top 12, averaged per week.</li>
             <li><b>Accuracy gap</b>: how many fantasy points a ranker's board was off by, per player. Lower is better. See below.</li>
           </ul>
+          <h3>Overall</h3>
+          <p>The Overall view pools every surprise call a channel made at every position and scores them the same way: balanced or breakouts, whichever is selected. Each call counts once, so running backs and wide receivers, which produce the most surprises, count for the most. Choose All under the seasons to pool every season.</p>
+          <p><b>Head-to-head</b> treats every week two channels both ranked a position as a game: the higher score that week wins, and equal scores tie.</p>
+          <p><b>Margin of error.</b> A season of calls pins a score down only to about ±5 points (95% confidence); three seasons, about ±3. When the gap between the leader and another channel is smaller than their combined margin, we call it too close to call. A channel that skipped positions or weeks is scored on the boards it posted; the table shows how many that was.</p>
           <h3>Accuracy gap</h3>
           <p>Surprise calls ask who beat the crowd. The accuracy gap asks who was closest on everyone. It follows <a href="https://support.fantasypros.com/hc/en-us/articles/115002307688-How-do-you-measure-the-draft-accuracy-of-fantasy-football-experts">FantasyPros' draft-accuracy method</a>, adapted to weekly boards.</p>
           <p>Every rank is worth the points that rank usually scores in a week: the average over the three previous seasons. Ranking a receiver 5th predicts about what the WR5 scores in a typical week. If he finishes 30th, the gap is the difference between what a WR5 and a WR30 usually score. Misses near the top cost more than misses at the bottom, because the top of the scale is steeper.</p>
@@ -93,6 +98,6 @@
 </main>
 
 <footer class="band" style="border-top:1px solid var(--rule)"><div class="wrap" id="foot">Rank Check. Rankings belong to their creators; we link to every video we grade.</div></footer>
-<script src="app.js?v=627ee59cc4"></script>
+<script src="app.js?v=ccda204ef5"></script>
 </body>
 </html>
